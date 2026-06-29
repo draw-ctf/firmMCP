@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "milvus-mcp-server": {
+      "command": "C:\\draw\\project\\mcp-in-action-main\\mcp-rag\\venv_mcp_rag\\Scripts\\python.exe", 
+      "args": [
+        "-m",
+        "app.main",
+        "--transport",
+        "stdio"
+      ],
+      "cwd": "C:\\draw\\project\\mcp-in-action-main\\mcp-rag\\milvus-mcp-server",
+      "env": {
+        "MILVUS_HOST": "localhost",
+        "MILVUS_PORT": "19530",
+        "EMBEDDING_MODEL": "all-MiniLM-L6-v2",
+        "KNOWLEDGE_COLLECTION": "knowledge_store",
+        "FAQ_COLLECTION": "faq_store",
+        "VECTOR_DIMENSION": "384",
+        "HF_ENDPOINT": "https://hf-mirror.com"
+      }
+    }
+  }
+}

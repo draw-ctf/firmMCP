@@ -1,0 +1,56 @@
+.aider*
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.secret
+*.secrets
+cookies.txt
+
+# Private keys and certificates
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+
+# Databases and local state
+*.db
+*.sqlite
+*.sqlite3
+
+# Archives and firmware blobs
+*.zip
+*.trx
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.bin
+*.img
+
+# Dependencies and tool caches
+node_modules/
+.kilocode/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+
+# Large local datasets and extracted analysis artifacts
+/Dynamic_analysis/
+/MDB-MCP/
+/attachment/
+/test/
+/test_data/
+
+# Generated service volumes
+/mcp-in-action/mcp-rag/milvus-mcp-server/volumes/

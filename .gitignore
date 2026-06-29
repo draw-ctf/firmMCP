@@ -51,6 +51,8 @@ Thumbs.db
 # Backups of nested repository metadata
 /.nested_git_backup/
 /.public_backup/
+/.sensitive_backup/
+/Dynamic_analysis/vuln/
 
 # Keep Dynamic_analysis public workflow/config content
 !/Dynamic_analysis/.kilocode/

@@ -1,0 +1,22 @@
+Variable: __libc_start_main_ptr
+Address:  0x3fe0
+Segment:  .got
+Size:     8 bytes
+--------------------
+
+Definition:
+.got:0x3fe0 dq offset __libc_start_main
+
+[*] Initial Data:
+    Hex: 58 40 00 00 00 00 00 00...
+    Str: X@.........
+
+
+[*] Usage Context:
+--------------------
+    Function: start (0x1140)
+    Xref:     0x1168
+    Disasm: call    cs:__libc_start_main_ptr
+
+[*] All References (Address only):
+    .got:0x3fe0 DATA XREF: start+0x28

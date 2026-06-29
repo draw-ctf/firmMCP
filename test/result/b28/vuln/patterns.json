@@ -1,0 +1,43 @@
+{
+  "pattern_id": "FMT-001",
+  "pattern_name": "格式化字符串漏洞 - 栈泄露与任意写",
+  "category": "Format String Vulnerability",
+  "cwe": "CWE-134",
+  "description": "用户输入直接作为printf格式字符串参数，可导致信息泄露和任意内存写入",
+  "detection_patterns": [
+    "printf(user_input)",
+    "sprintf(buffer, user_input)",
+    "fprintf(fp, user_input)"
+  ],
+  "exploit_patterns": [
+    {
+      "type": "information_leak",
+      "payload_pattern": "%{offset}$p",
+      "purpose": "泄露栈上数据"
+    },
+    {
+      "type": "memory_write",
+      "payload_pattern": "%{value}c%{offset}$n",
+      "purpose": "向指定地址写入值"
+    },
+    {
+      "type": "got_hijack",
+      "payload_pattern": "fmtstr_payload(offset, {got_addr: target_addr})",
+      "purpose": "劫持GOT表实现控制流劫持"
+    }
+  ],
+  "common_offsets": {
+    "32bit": {
+      "stack_leak": "通常在偏移6-15之间",
+      "libc_leak": "通常在偏移20-40之间"
+    },
+    "64bit": {
+      "stack_leak": "通常在偏移6-20之间",
+      "libc_leak": "通常在偏移30-50之间"
+    }
+  },
+  "references": [
+    "https://owasp.org/www-community/attacks/Format_string_attack",
+    "https://cwe.mitre.org/data/definitions/134.html"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "target": {
+    "file_path": "ezrop64",
+    "file_size": 17024,
+    "format": "ELF",
+    "md5": null,
+    "sha256": null
+  },
+  "architecture": {
+    "arch": "x86-64",
+    "bit": 64,
+    "endian": "little"
+  },
+  "security_features": {
+    "stack_canary": false,
+    "pie": false,
+    "relro": "partial",
+    "nx": true,
+    "aslr": "system_dependent"
+  },
+  "web_server": null,
+  "vulnerabilities": [
+    {
+      "id": "VULN-001",
+      "type": "stack_buffer_overflow",
+      "severity": "critical",
+      "file": "vuln/VULN-001_stack_overflow.jsonl"
+    }
+  ],
+  "summary": {
+    "total": 1,
+    "critical": 1,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "exploitation_result": {
+    "success": true,
+    "shell_access": true,
+    "method": "Ret2Libc ROP - system(\"/bin/sh\")"
+  }
+}

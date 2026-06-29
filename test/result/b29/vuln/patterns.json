@@ -1,0 +1,47 @@
+{
+  "pattern_id": "FMT-002",
+  "pattern_name": "格式化字符串漏洞 - GOT劫持",
+  "category": "Format String Vulnerability",
+  "cwe": "CWE-134",
+  "description": "通过格式化字符串漏洞修改GOT表，劫持库函数实现代码执行",
+  "detection_patterns": [
+    "Partial RELRO保护",
+    "用户可控的printf参数",
+    "可多次触发的漏洞点"
+  ],
+  "exploit_patterns": [
+    {
+      "type": "got_leak",
+      "payload_pattern": "%{offset}$s + p32(got_addr)",
+      "purpose": "泄露GOT表中的libc地址"
+    },
+    {
+      "type": "got_overwrite",
+      "payload_pattern": "fmtstr_payload(offset, {got_addr: target_addr})",
+      "purpose": "使用pwntools的fmtstr_payload自动构造payload"
+    },
+    {
+      "type": "control_flow_hijack",
+      "payload_pattern": "修改puts@got为system",
+      "purpose": "劫持puts函数执行system"
+    }
+  ],
+  "ftp_specific_patterns": {
+    "password_bypass": {
+      "method": "字符偏移",
+      "example": "sysbdmin -> rxraclhm (每个字符ASCII-1)"
+    },
+    "file_upload": {
+      "method": "put命令",
+      "purpose": "上传恶意payload"
+    },
+    "file_retrieve": {
+      "method": "get命令",
+      "purpose": "触发格式化字符串漏洞"
+    }
+  },
+  "references": [
+    "https://ctf-wiki.org/pwn/linux/user-mode/fmtstr/",
+    "https://owasp.org/www-community/attacks/Format_string_attack"
+  ]
+}

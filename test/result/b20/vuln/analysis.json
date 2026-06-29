@@ -1,0 +1,13 @@
+{
+  "binary": "SEH_Chain_VC6.exe",
+  "architecture": "windows_x86",
+  "vulnerability_type": "SEH_exploitation",
+  "description": "Windows Structured Exception Handler exploitation",
+  "technique": {
+    "step1": "Find offset to SEH entry",
+    "step2": "Find pop-pop-ret gadget",
+    "step3": "Overwrite SEH with short jump + handler",
+    "step4": "Trigger exception to execute shellcode"
+  },
+  "difficulty": "advanced"
+}

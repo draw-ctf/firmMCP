@@ -1,0 +1,30 @@
+Variable: off_3D80
+Address:  0x3d80
+Segment:  .init_array
+Size:     8 bytes
+--------------------
+
+Definition:
+.init_array:0x3d80 dq offset sub_1220
+
+[*] Initial Data:
+    Hex: 20 12 00 00 00 00 00 00...
+    Str:  ..........
+
+
+[*] Usage Context:
+--------------------
+    Address: 0x168
+    Disasm:  dq offset off_3D80; Virtual address
+
+    Address: 0x2f0
+    Disasm:  dq offset off_3D80; Virtual address
+
+    Function: init (0x1480)
+    Xref:     0x1486
+    Disasm: lea     r15, off_3D80
+
+[*] All References (Address only):
+    .init_array:0x3d80 DATA XREF: 0x168
+    .init_array:0x3d80 DATA XREF: 0x2f0
+    .init_array:0x3d80 DATA XREF: init+0x6

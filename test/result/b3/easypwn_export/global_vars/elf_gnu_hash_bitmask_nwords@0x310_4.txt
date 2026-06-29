@@ -1,0 +1,14 @@
+Variable: elf_gnu_hash_bitmask_nwords
+Address:  0x310
+Segment:  LOAD
+Size:     4 bytes
+--------------------
+
+Definition:
+LOAD:0x310 dd 1
+
+[*] Initial Data:
+    Hex: 01 00 00 00...
+    Str: .......
+
+[*] All References (Address only):

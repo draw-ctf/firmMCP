@@ -1,0 +1,22 @@
+Variable: qword_602008
+Address:  0x602008
+Segment:  .got.plt
+Size:     8 bytes
+--------------------
+
+Definition:
+.got.plt:0x602008 dq 0
+
+[*] Initial Data:
+    Hex: 00 00 00 00 00 00 00 00...
+    Str: ...........
+
+
+[*] Usage Context:
+--------------------
+    Function: sub_4006C0 (0x4006c0)
+    Xref:     0x4006c0
+    Disasm: push    cs:qword_602008
+
+[*] All References (Address only):
+    .got.plt:0x602008 DATA XREF: sub_4006C0+0x0

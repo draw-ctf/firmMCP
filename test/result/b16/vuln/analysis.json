@@ -1,0 +1,11 @@
+{
+  "binary": "fuckup",
+  "architecture": "i386",
+  "vulnerability_type": "SROP",
+  "description": "Sigreturn Oriented Programming - control all registers via signal frame",
+  "syscall_numbers": {
+    "sigreturn": 119,
+    "execve": 11
+  },
+  "difficulty": "expert"
+}

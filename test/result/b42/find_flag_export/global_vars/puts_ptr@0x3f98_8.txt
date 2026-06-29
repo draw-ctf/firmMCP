@@ -1,0 +1,22 @@
+Variable: puts_ptr
+Address:  0x3f98
+Segment:  .got
+Size:     8 bytes
+--------------------
+
+Definition:
+.got:0x3f98 dq offset puts
+
+[*] Initial Data:
+    Hex: 30 40 00 00 00 00 00 00...
+    Str: 0@.........
+
+
+[*] Usage Context:
+--------------------
+    Function: .puts (0x10c0)
+    Xref:     0x10c4
+    Disasm: bnd jmp cs:puts_ptr
+
+[*] All References (Address only):
+    .got:0x3f98 DATA XREF: .puts+0x4

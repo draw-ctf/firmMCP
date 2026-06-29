@@ -1,0 +1,22 @@
+Variable: dword_804A004
+Address:  0x804a004
+Segment:  .got.plt
+Size:     4 bytes
+--------------------
+
+Definition:
+.got.plt:0x804a004 dd 0
+
+[*] Initial Data:
+    Hex: 00 00 00 00...
+    Str: .......
+
+
+[*] Usage Context:
+--------------------
+    Function: sub_80483A0 (0x80483a0)
+    Xref:     0x80483a0
+    Disasm: push    ds:dword_804A004
+
+[*] All References (Address only):
+    .got.plt:0x804a004 DATA XREF: sub_80483A0+0x0

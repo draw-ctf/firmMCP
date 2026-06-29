@@ -1,0 +1,35 @@
+{
+  "vuln_id": "VULN-002",
+  "binary": "heapcreator",
+  "type": "Information Disclosure",
+  "severity": "High",
+  "cvss_score": 7.5,
+  "file": "heapcreator.c",
+  "vulnerable_function": "show_heap",
+  "function_addr": "0x00400b5d",
+  "description": "Information disclosure through heap content printing. The show_heap function prints heap content without proper termination, potentially leaking heap or libc addresses.",
+  "evidence": {
+    "source_code": {
+      "location": "heapcreator.c:92",
+      "code": "printf(\"Size : %ld\\nContent : %s\\n\", heaparray[idx]->size, heaparray[idx]->content);"
+    },
+    "root_cause": "printf with %s reads until null terminator, can leak adjacent data"
+  },
+  "attack_vector": {
+    "method": "Leak libc addresses through corrupted heap pointer",
+    "exploitation_steps": [
+      "Corrupt heap content pointer to point to GOT entry",
+      "Call show_heap to print GOT content",
+      "Parse leaked address to calculate libc base"
+    ]
+  },
+  "impact": {
+    "description": "ASLR bypass through address leak",
+    "consequences": [
+      "Libc base address disclosure",
+      "Bypass ASLR protection",
+      "Enable reliable exploitation"
+    ]
+  },
+  "status": "VERIFIED"
+}

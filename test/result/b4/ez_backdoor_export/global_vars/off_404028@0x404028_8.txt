@@ -1,0 +1,22 @@
+Variable: off_404028
+Address:  0x404028
+Segment:  .got.plt
+Size:     8 bytes
+--------------------
+
+Definition:
+.got.plt:0x404028 dq offset system
+
+[*] Initial Data:
+    Hex: A8 40 40 00 00 00 00 00...
+    Str: .@@........
+
+
+[*] Usage Context:
+--------------------
+    Function: .system (0x401090)
+    Xref:     0x401094
+    Disasm: bnd jmp cs:off_404028
+
+[*] All References (Address only):
+    .got.plt:0x404028 DATA XREF: .system+0x4

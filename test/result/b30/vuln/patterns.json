@@ -1,0 +1,39 @@
+{
+  "pattern_id": "FMT-003",
+  "pattern_name": "格式化字符串漏洞 - 栈数据泄露",
+  "category": "Format String Vulnerability",
+  "cwe": "CWE-134",
+  "description": "敏感数据存储在栈上，通过格式化字符串漏洞直接泄露",
+  "detection_patterns": [
+    "敏感数据作为局部变量存储",
+    "printf(user_input)",
+    "敏感数据在printf调用时仍在栈上"
+  ],
+  "exploit_patterns": [
+    {
+      "type": "stack_leak",
+      "payload_pattern": "%{offset}$s",
+      "purpose": "泄露栈上的字符串数据"
+    },
+    {
+      "type": "pointer_leak",
+      "payload_pattern": "%{offset}$p",
+      "purpose": "泄露栈上的指针数据"
+    }
+  ],
+  "64bit_specifics": {
+    "calling_convention": "System V AMD64 ABI",
+    "register_args": "前6个参数通过RDI, RSI, RDX, RCX, R8, R9传递",
+    "stack_offset_start": "从第7个参数开始使用栈传递",
+    "format_string_offset": "格式化字符串通常在偏移6或更高"
+  },
+  "flag_location_patterns": [
+    "char flag[100] = 'flag{...}'",
+    "read(fd, flag_buffer, size)",
+    "从文件读取flag到栈变量"
+  ],
+  "references": [
+    "https://ctf-wiki.org/pwn/linux/user-mode/fmtstr/",
+    "https://owasp.org/www-community/attacks/Format_string_attack"
+  ]
+}

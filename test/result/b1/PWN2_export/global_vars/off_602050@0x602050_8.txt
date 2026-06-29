@@ -1,0 +1,22 @@
+Variable: off_602050
+Address:  0x602050
+Segment:  .got.plt
+Size:     8 bytes
+--------------------
+
+Definition:
+.got.plt:0x602050 dq offset gets
+
+[*] Initial Data:
+    Hex: F0 20 60 00 00 00 00 00...
+    Str: . `........
+
+
+[*] Usage Context:
+--------------------
+    Function: .gets (0x400740)
+    Xref:     0x400740
+    Disasm: jmp     cs:off_602050
+
+[*] All References (Address only):
+    .got.plt:0x602050 DATA XREF: .gets+0x0

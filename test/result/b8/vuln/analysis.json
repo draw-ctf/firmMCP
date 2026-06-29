@@ -1,0 +1,24 @@
+{
+  "binary": "rop",
+  "architecture": "i386",
+  "vulnerability_type": "ret2syscall",
+  "description": "Statically linked binary - use syscall to get shell",
+  "offset": 112,
+  "key_gadgets": {
+    "pop_eax_ret": "0x080bb196",
+    "pop_edx_ecx_ebx_ret": "0x0806eb90",
+    "int_0x80": "0x08049421",
+    "binsh_string": "0x080be408"
+  },
+  "syscall_setup": {
+    "eax": "0xb (execve)",
+    "ebx": "/bin/sh address",
+    "ecx": "0",
+    "edx": "0"
+  },
+  "exploit_strategy": {
+    "type": "ret2syscall",
+    "description": "Construct ROP chain to set registers and trigger int 0x80"
+  },
+  "difficulty": "intermediate"
+}

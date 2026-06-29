@@ -1,0 +1,7 @@
+{
+  "binary": "note",
+  "architecture": "amd64",
+  "vulnerability_type": "heap_exploitation",
+  "description": "Heap exploitation with fake frame",
+  "difficulty": "expert"
+}

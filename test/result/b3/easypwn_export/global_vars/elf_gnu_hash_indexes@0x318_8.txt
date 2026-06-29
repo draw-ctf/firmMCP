@@ -1,0 +1,14 @@
+Variable: elf_gnu_hash_indexes
+Address:  0x318
+Segment:  LOAD
+Size:     8 bytes
+--------------------
+
+Definition:
+LOAD:0x318 dq 10010000810000h
+
+[*] Initial Data:
+    Hex: 00 00 81 00 00 01 10 00...
+    Str: ...........
+
+[*] All References (Address only):

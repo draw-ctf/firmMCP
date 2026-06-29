@@ -1,0 +1,22 @@
+Variable: off_804A01C
+Address:  0x804a01c
+Segment:  .got.plt
+Size:     4 bytes
+--------------------
+
+Definition:
+.got.plt:0x804a01c dd offset setvbuf
+
+[*] Initial Data:
+    Hex: 94 A1 04 08...
+    Str: .......
+
+
+[*] Usage Context:
+--------------------
+    Function: .setvbuf (0x80483f0)
+    Xref:     0x80483f0
+    Disasm: jmp     ds:off_804A01C
+
+[*] All References (Address only):
+    .got.plt:0x804a01c DATA XREF: .setvbuf+0x0

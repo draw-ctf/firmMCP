@@ -1,0 +1,26 @@
+Variable: dword_338
+Address:  0x338
+Segment:  LOAD
+Size:     4 bytes
+--------------------
+
+Definition:
+LOAD:0x338 dd 4; Name Size
+; Name Size
+
+[*] Initial Data:
+    Hex: 04 00 00 00...
+    Str: .......
+
+
+[*] Usage Context:
+--------------------
+    Address: 0x1d8
+    Disasm:  dq offset dword_338; Virtual address
+
+    Address: 0x248
+    Disasm:  dq offset dword_338; Virtual address
+
+[*] All References (Address only):
+    LOAD:0x338 DATA XREF: 0x1d8
+    LOAD:0x338 DATA XREF: 0x248

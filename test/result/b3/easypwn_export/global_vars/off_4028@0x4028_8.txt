@@ -1,0 +1,22 @@
+Variable: off_4028
+Address:  0x4028
+Segment:  .got.plt
+Size:     8 bytes
+--------------------
+
+Definition:
+.got.plt:0x4028 dq offset close
+
+[*] Initial Data:
+    Hex: A8 40 00 00 00 00 00 00...
+    Str: .@.........
+
+
+[*] Usage Context:
+--------------------
+    Function: .close (0x1050)
+    Xref:     0x1050
+    Disasm: jmp     cs:off_4028
+
+[*] All References (Address only):
+    .got.plt:0x4028 DATA XREF: .close+0x0

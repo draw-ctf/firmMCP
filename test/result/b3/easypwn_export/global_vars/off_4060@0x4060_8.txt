@@ -1,0 +1,22 @@
+Variable: off_4060
+Address:  0x4060
+Segment:  .got.plt
+Size:     8 bytes
+--------------------
+
+Definition:
+.got.plt:0x4060 dq offset fopen
+
+[*] Initial Data:
+    Hex: E8 40 00 00 00 00 00 00...
+    Str: .@.........
+
+
+[*] Usage Context:
+--------------------
+    Function: .fopen (0x10c0)
+    Xref:     0x10c0
+    Disasm: jmp     cs:off_4060
+
+[*] All References (Address only):
+    .got.plt:0x4060 DATA XREF: .fopen+0x0

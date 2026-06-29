@@ -1,0 +1,23 @@
+Variable: __do_global_dtors_aux_fini_array_entry
+Address:  0x8049f0c
+Segment:  .fini_array
+Size:     4 bytes
+--------------------
+
+Definition:
+.fini_array:0x8049f0c dd offset __do_global_dtors_aux; Alternative name is '__init_array_end'
+; Alternative name is '__init_array_end'
+
+[*] Initial Data:
+    Hex: C0 84 04 08...
+    Str: .......
+
+
+[*] Usage Context:
+--------------------
+    Function: __libc_csu_init (0x80485f0)
+    Xref:     0x8048606
+    Disasm: lea     esi, (__do_global_dtors_aux_fini_array_entry - 804A000h)[ebx]
+
+[*] All References (Address only):
+    .fini_array:0x8049f0c DATA XREF: __libc_csu_init+0x16

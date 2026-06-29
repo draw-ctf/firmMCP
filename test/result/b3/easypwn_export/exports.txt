@@ -1,0 +1,16 @@
+# Exports
+# Format: func-addr:func-name
+#============================================================
+
+0x13e0:__libc_csu_fini
+0x4080:__bss_start
+0x13e4:.term_proc
+0x4078:__dso_handle
+0x2000:_IO_stdin_used
+0x1380:__libc_csu_init
+0x10f0:_start
+0x133c:main
+0x1254:check
+0x11d5:print_flag
+0x4070:__data_start
+0x1000:.init_proc

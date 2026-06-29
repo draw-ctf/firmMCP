@@ -1,0 +1,22 @@
+Variable: _ITM_deregisterTMCloneTable_ptr
+Address:  0x3fd8
+Segment:  .got
+Size:     8 bytes
+--------------------
+
+Definition:
+.got:0x3fd8 dq offset _ITM_deregisterTMCloneTable
+
+[*] Initial Data:
+    Hex: 00 41 00 00 00 00 00 00...
+    Str: .A.........
+
+
+[*] Usage Context:
+--------------------
+    Function: deregister_tm_clones (0x1120)
+    Xref:     0x1133
+    Disasm: mov     rax, cs:_ITM_deregisterTMCloneTable_ptr
+
+[*] All References (Address only):
+    .got:0x3fd8 DATA XREF: deregister_tm_clones+0x13

@@ -1,0 +1,22 @@
+Variable: off_4018
+Address:  0x4018
+Segment:  .got.plt
+Size:     8 bytes
+--------------------
+
+Definition:
+.got.plt:0x4018 dq offset puts
+
+[*] Initial Data:
+    Hex: 98 40 00 00 00 00 00 00...
+    Str: .@.........
+
+
+[*] Usage Context:
+--------------------
+    Function: .puts (0x1030)
+    Xref:     0x1030
+    Disasm: jmp     cs:off_4018
+
+[*] All References (Address only):
+    .got.plt:0x4018 DATA XREF: .puts+0x0

@@ -1,0 +1,44 @@
+Variable: stdout
+Address:  0x4010
+Segment:  .bss
+Size:     8 bytes
+Type:     FILE *
+--------------------
+
+Definition:
+.bss:0x4010 dq ?; Copy of shared data
+; Copy of shared data
+
+
+[*] Usage Context:
+--------------------
+    Address: 0x508
+    Disasm:  Elf64_Sym <offset aStdout - offset unk_550,\
+
+    Function: sub_1170 (0x1170)
+    Xref:     0x1170
+    Disasm: lea     rdi, stdout
+
+    Function: sub_1170 (0x1170)
+    Xref:     0x1177
+    Disasm: lea     rax, stdout
+
+    Function: sub_11A0 (0x11a0)
+    Xref:     0x11a0
+    Disasm: lea     rdi, stdout
+
+    Function: sub_11A0 (0x11a0)
+    Xref:     0x11a7
+    Disasm: lea     rsi, stdout
+
+    Function: main (0x13f9)
+    Xref:     0x1423
+    Disasm: mov     rax, cs:stdout
+
+[*] All References (Address only):
+    .bss:0x4010 DATA XREF: 0x508
+    .bss:0x4010 DATA XREF: sub_1170+0x0
+    .bss:0x4010 DATA XREF: sub_1170+0x7
+    .bss:0x4010 DATA XREF: sub_11A0+0x0
+    .bss:0x4010 DATA XREF: sub_11A0+0x7
+    .bss:0x4010 DATA XREF: main+0x2a

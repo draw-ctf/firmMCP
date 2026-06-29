@@ -1,0 +1,44 @@
+# Strings exported from IDA
+# Format: address | length | type | string
+#================================================================================
+
+0x318 | 28 | ASCII | /lib64/ld-linux-x86-64.so.2
+0x551 | 10 | ASCII | libc.so.6
+0x565 | 17 | ASCII | __stack_chk_fail
+0x576 | 6 | ASCII | stdin
+0x57c | 7 | ASCII | printf
+0x583 | 7 | ASCII | stdout
+0x58a | 10 | ASCII | setresgid
+0x594 | 7 | ASCII | system
+0x59b | 8 | ASCII | getegid
+0x5a3 | 15 | ASCII | __cxa_finalize
+0x5b2 | 8 | ASCII | setvbuf
+0x5ba | 18 | ASCII | __libc_start_main
+0x5cc | 10 | ASCII | GLIBC_2.4
+0x5d6 | 12 | ASCII | GLIBC_2.2.5
+0x5e2 | 28 | ASCII | _ITM_deregisterTMCloneTable
+0x5fe | 15 | ASCII | __gmon_start__
+0x60d | 26 | ASCII | _ITM_registerTMCloneTable
+0x2004 | 18 | ASCII | /bin/cat flag.txt
+0x2016 | 19 | ASCII | Ahhhh! Morning~~~\n
+0x2029 | 14 | ASCII |         .-"-.
+0x2037 | 15 | ASCII |        / 4 4 \
+0x2046 | 15 | ASCII |        \_ v _/
+0x2055 | 15 | ASCII |        //   \\
+0x2064 | 16 | ASCII |       ((     ))
+0x2074 | 22 | ASCII | =======""===""=======
+0x208a | 13 | ASCII |          |||
+0x2097 | 14 | ASCII |          '|'\n
+0x20a5 | 22 | ASCII | What a beautiful day!
+0x20bb | 23 | ASCII |        _.-^-._    .--.
+0x20d2 | 23 | ASCII |     .-'   _   '-. |__|
+0x20e9 | 23 | ASCII |    /     |_|     \|  |
+0x2100 | 23 | ASCII |   /               \  |
+0x2117 | 23 | ASCII |  /|     _____     |\ |
+0x212e | 23 | ASCII |   |    |==|==|    |  |
+0x2145 | 23 | ASCII |   |    |--|--|    |  |
+0x215c | 26 | ASCII | ^^^^^^^^^^^^^^^^^^^^^^^^\n
+0x2176 | 23 | ASCII | Hi! What's your name? 
+0x218d | 19 | ASCII | Nice to meet you, 
+0x21a0 | 16 | ASCII | Anything else? 
+0x225f | 6 | ASCII | :*3$"

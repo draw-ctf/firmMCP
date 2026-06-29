@@ -1,0 +1,19 @@
+# Imports
+# Format: func-addr:func-name
+#============================================================
+
+
+# Module: .dynsym
+0x4030:puts@@GLIBC_2.2.5
+0x4038:__stack_chk_fail@@GLIBC_2.4
+0x4040:setresgid@@GLIBC_2.2.5
+0x4048:system@@GLIBC_2.2.5
+0x4050:printf@@GLIBC_2.2.5
+0x4058:__libc_start_main@@GLIBC_2.2.5
+0x4060:gets@@GLIBC_2.2.5
+0x4068:getegid@@GLIBC_2.2.5
+0x4070:setvbuf@@GLIBC_2.2.5
+0x4078:__cxa_finalize@@GLIBC_2.2.5
+0x4080:_ITM_deregisterTMCloneTable
+0x4088:__gmon_start__
+0x4090:_ITM_registerTMCloneTable

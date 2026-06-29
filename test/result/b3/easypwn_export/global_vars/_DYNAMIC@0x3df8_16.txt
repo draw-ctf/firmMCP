@@ -1,0 +1,26 @@
+Variable: _DYNAMIC
+Address:  0x3df8
+Segment:  LOAD
+Size:     16 bytes
+--------------------
+
+Definition:
+LOAD:0x3df8 Elf64_Dyn <1, 60h>; DT_NEEDED libc.so.6
+; DT_NEEDED libc.so.6
+
+[*] Initial Data:
+    Hex: 01 00 00 00 00 00 00 00 60 00 00 00 00 00 00 00...
+    Str: ........`..........
+
+
+[*] Usage Context:
+--------------------
+    Address: 0x1a0
+    Disasm:  dq offset _DYNAMIC; Virtual address
+
+    Address: 0x4000
+    Disasm:  dq offset _DYNAMIC
+
+[*] All References (Address only):
+    LOAD:0x3df8 DATA XREF: 0x1a0
+    LOAD:0x3df8 DATA XREF: 0x4000

@@ -1,0 +1,22 @@
+Variable: off_602028
+Address:  0x602028
+Segment:  .got.plt
+Size:     8 bytes
+--------------------
+
+Definition:
+.got.plt:0x602028 dq offset strlen
+
+[*] Initial Data:
+    Hex: C8 20 60 00 00 00 00 00...
+    Str: . `........
+
+
+[*] Usage Context:
+--------------------
+    Function: .strlen (0x4006f0)
+    Xref:     0x4006f0
+    Disasm: jmp     cs:off_602028
+
+[*] All References (Address only):
+    .got.plt:0x602028 DATA XREF: .strlen+0x0

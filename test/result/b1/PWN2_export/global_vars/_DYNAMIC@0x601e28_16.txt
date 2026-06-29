@@ -1,0 +1,26 @@
+Variable: _DYNAMIC
+Address:  0x601e28
+Segment:  LOAD
+Size:     16 bytes
+--------------------
+
+Definition:
+LOAD:0x601e28 Elf64_Dyn <1, 1>; DT_NEEDED libc.so.6
+; DT_NEEDED libc.so.6
+
+[*] Initial Data:
+    Hex: 01 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00...
+    Str: ...................
+
+
+[*] Usage Context:
+--------------------
+    Address: 0x400130
+    Disasm:  dq offset _DYNAMIC; Virtual address
+
+    Address: 0x602000
+    Disasm:  dq offset _DYNAMIC
+
+[*] All References (Address only):
+    LOAD:0x601e28 DATA XREF: 0x400130
+    LOAD:0x601e28 DATA XREF: 0x602000

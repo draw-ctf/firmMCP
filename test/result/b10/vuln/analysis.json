@@ -1,0 +1,21 @@
+{
+  "binary": "shellcode",
+  "architecture": "amd64",
+  "vulnerability_type": "ret2shellcode",
+  "protection": {
+    "canary": false,
+    "nx": false,
+    "pie": true,
+    "relro": "partial"
+  },
+  "exploit_strategy": {
+    "type": "partial_overwrite",
+    "description": "PIE enabled, use partial overwrite to jump to shellcode"
+  },
+  "shellcode": {
+    "type": "execve",
+    "target": "/bin/sh",
+    "arch": "amd64"
+  },
+  "difficulty": "intermediate"
+}

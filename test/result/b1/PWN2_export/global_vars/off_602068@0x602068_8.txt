@@ -1,0 +1,22 @@
+Variable: off_602068
+Address:  0x602068
+Segment:  .got.plt
+Size:     8 bytes
+--------------------
+
+Definition:
+.got.plt:0x602068 dq offset __isoc99_scanf
+
+[*] Initial Data:
+    Hex: 08 21 60 00 00 00 00 00...
+    Str: .!`........
+
+
+[*] Usage Context:
+--------------------
+    Function: .__isoc99_scanf (0x400770)
+    Xref:     0x400770
+    Disasm: jmp     cs:off_602068
+
+[*] All References (Address only):
+    .got.plt:0x602068 DATA XREF: .__isoc99_scanf+0x0

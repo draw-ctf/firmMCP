@@ -1,0 +1,50 @@
+{
+  "vuln_id": "VULN-005",
+  "binary": "use_after_free",
+  "type": "Use-After-Free",
+  "severity": "Critical",
+  "cvss_score": 9.8,
+  "file": "use_after_free.c",
+  "vulnerable_function": "main",
+  "function_addr": "0x004005e2",
+  "description": "Classic Use-After-Free vulnerability. After freeing the NAME structure, the program continues to use the freed pointer without checking, leading to undefined behavior.",
+  "evidence": {
+    "source_code": {
+      "location": "use_after_free.c:16-17",
+      "code": "free(a);\na->func(\"I can also use it\");  // UAF here!"
+    },
+    "assembly": {
+      "location": "main+0x43",
+      "instructions": [
+        "0x400625: call free@plt",
+        "0x40062a: mov -0x8(%rbp),%rax",
+        "0x40062e: mov 0x8(%rax),%rax",
+        "0x400632: call *%rax"
+      ]
+    },
+    "root_cause": "Pointer 'a' used after free without NULL check"
+  },
+  "attack_vector": {
+    "method": "Heap manipulation to control freed memory",
+    "prerequisites": [
+      "Ability to allocate memory of same size as freed chunk",
+      "Control over allocated content"
+    ],
+    "exploitation_steps": [
+      "Allocate NAME structure (16 bytes)",
+      "Free the structure",
+      "Allocate new memory of same size (reuses freed chunk)",
+      "Control function pointer in new allocation",
+      "Trigger call through dangling pointer"
+    ]
+  },
+  "impact": {
+    "description": "Arbitrary code execution",
+    "consequences": [
+      "Call to arbitrary function pointer",
+      "Code execution with program privileges"
+    ]
+  },
+  "status": "DEMONSTRATION",
+  "note": "This is a demonstration binary showing UAF behavior, not an exploitable target"
+}

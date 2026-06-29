@@ -1,0 +1,103 @@
+{
+  "binary": "blind",
+  "source": "blind_fmt_got",
+  "architecture": {
+    "arch": "amd64",
+    "bits": 64,
+    "endian": "little",
+    "format": "ELF"
+  },
+  "protections": {
+    "RELRO": "Partial RELRO",
+    "Stack": "No canary found",
+    "NX": "NX enabled",
+    "PIE": "No PIE (0x400000)"
+  },
+  "vulnerabilities": [
+    {
+      "id": "VULN-001",
+      "type": "format_string",
+      "severity": "critical",
+      "location": {
+        "function": "main",
+        "description": "printf(input) in infinite loop"
+      },
+      "description": "盲注格式化字符串漏洞，程序无限循环读取输入并直接printf输出",
+      "root_cause": "程序在while(1)循环中读取用户输入并直接传递给printf，无二进制文件提供",
+      "exploitability": {
+        "level": "high",
+        "reason": "可以泄露程序内存重建二进制，泄露libc地址，修改GOT表"
+      }
+    }
+  ],
+  "exploit_strategy": {
+    "summary": "盲注利用：泄露程序内存 → 泄露libc地址 → 修改printf@got为system",
+    "steps": [
+      {
+        "step": 1,
+        "action": "泄露程序内存",
+        "detail": "使用%8$s泄露程序代码段(0x400000-0x401000)，重建部分二进制"
+      },
+      {
+        "step": 2,
+        "action": "定位GOT表",
+        "detail": "通过泄露的内存确定read@got(0x601020)和printf@got(0x601018)"
+      },
+      {
+        "step": 3,
+        "action": "泄露libc地址",
+        "detail": "泄露read@got获取read函数地址，使用LibcSearcher确定libc版本"
+      },
+      {
+        "step": 4,
+        "action": "计算system地址",
+        "detail": "根据libc版本计算system函数地址"
+      },
+      {
+        "step": 5,
+        "action": "修改printf@got",
+        "detail": "使用fmtstr_payload修改printf@got为system地址"
+      },
+      {
+        "step": 6,
+        "action": "触发利用",
+        "detail": "发送'/bin/sh;'触发system('/bin/sh')"
+      }
+    ]
+  },
+  "blind_exploit_techniques": {
+    "memory_leak": {
+      "method": "%{width}$s + marker + p64(addr)",
+      "marker": "STARTEND用于标记泄露数据的边界",
+      "width": "00008用于固定输出宽度"
+    },
+    "binary_reconstruction": {
+      "method": "逐字节泄露程序内存",
+      "range": "0x400000-0x401000",
+      "handling": "处理NULL字节和换行字符"
+    },
+    "got_overwrite": {
+      "method": "fmtstr_payload with write_size='short'",
+      "reason": "避免payload过长导致截断"
+    }
+  },
+  "dangerous_functions": [
+    {
+      "name": "printf",
+      "address": "GOT: 0x601018",
+      "usage": "格式化输出",
+      "risk": "GOT可被修改为system"
+    },
+    {
+      "name": "read",
+      "address": "GOT: 0x601020",
+      "usage": "读取输入",
+      "risk": "可用于泄露libc地址"
+    }
+  ],
+  "mitigation": [
+    "使用printf('%s', input)替代printf(input)",
+    "启用Full RELRO保护",
+    "限制输入长度和循环次数"
+  ]
+}

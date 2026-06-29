@@ -1,0 +1,22 @@
+# Exports
+# Format: func-addr:func-name
+#============================================================
+
+0x400c90:__libc_csu_fini
+0x602080:__bss_start
+0x602090:stdin@@GLIBC_2.2.5
+0x6020ac:x
+0x400c94:.term_proc
+0x4009a0:encrypt
+0x602078:__dso_handle
+0x400ca0:_IO_stdin_used
+0x4008a5:init
+0x400c20:__libc_csu_init
+0x400790:_start
+0x400886:handler
+0x400b28:main
+0x40091f:delete_char
+0x400aef:begin
+0x4006a0:.init_proc
+0x6020a0:stderr@@GLIBC_2.2.5
+0x602070:__data_start

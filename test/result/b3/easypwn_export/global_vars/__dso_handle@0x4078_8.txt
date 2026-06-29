@@ -1,0 +1,27 @@
+Variable: __dso_handle
+Address:  0x4078
+Segment:  .data
+Size:     8 bytes
+Type:     void *
+--------------------
+
+Definition:
+.data:0x4078 dq offset __dso_handle
+
+[*] Initial Data:
+    Hex: 78 40 00 00 00 00 00 00...
+    Str: x@.........
+
+
+[*] Usage Context:
+--------------------
+    Function: __do_global_dtors_aux (0x1190)
+    Xref:     0x11a7
+    Disasm: mov     rdi, cs:__dso_handle; void *
+
+    Address: 0x4078
+    Disasm:  dq offset __dso_handle
+
+[*] All References (Address only):
+    .data:0x4078 DATA XREF: __do_global_dtors_aux+0x17
+    .data:0x4078 DATA XREF: 0x4078

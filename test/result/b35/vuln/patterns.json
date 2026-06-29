@@ -1,0 +1,58 @@
+{
+  "pattern_id": "FMT-008",
+  "pattern_name": "格式化字符串漏洞 - 返回地址覆盖",
+  "category": "Format String Vulnerability",
+  "cwe": "CWE-134",
+  "description": "在Full RELRO保护下，通过格式化字符串覆盖返回地址实现控制流劫持",
+  "detection_patterns": [
+    "Full RELRO保护",
+    "printf(user_input)",
+    "格式化字符串在栈上"
+  ],
+  "exploit_patterns": [
+    {
+      "type": "stack_leak",
+      "payload_pattern": "%{offset}$p",
+      "purpose": "泄露栈地址以计算返回地址位置"
+    },
+    {
+      "type": "return_address_overwrite",
+      "payload_pattern": "%{value}c%{offset}$hn",
+      "purpose": "覆盖返回地址低字节跳转到目标地址"
+    },
+    {
+      "type": "partial_overwrite",
+      "payload_pattern": "只覆盖低2字节",
+      "purpose": "在地址范围内跳转，无需知道完整地址"
+    }
+  ],
+  "full_relro_bypass": {
+    "description": "Full RELRO下GOT表只读，需要其他利用方式",
+    "techniques": [
+      {
+        "name": "返回地址覆盖",
+        "prerequisite": "需要泄露栈地址",
+        "method": "覆盖返回地址到后门函数或ROP链"
+      },
+      {
+        "name": "Hook函数覆盖",
+        "prerequisite": "需要泄露libc地址",
+        "targets": ["__malloc_hook", "__free_hook", "__realloc_hook"]
+      },
+      {
+        "name": "栈迁移",
+        "prerequisite": "需要控制栈内容",
+        "method": "修改RBP实现栈迁移到可控区域"
+      }
+    ]
+  },
+  "64bit_return_address": {
+    "offset_from_leak": "需要根据泄露的栈地址计算",
+    "overwrite_method": "使用%hn覆盖2字节",
+    "example": "后门函数0x4008AA，覆盖返回地址低2字节为0x08AA"
+  },
+  "references": [
+    "https://ctf-wiki.org/pwn/linux/user-mode/fmtstr/",
+    "Full RELRO Bypass Techniques"
+  ]
+}

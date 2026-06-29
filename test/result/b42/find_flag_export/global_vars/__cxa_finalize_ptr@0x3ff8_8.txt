@@ -1,0 +1,27 @@
+Variable: __cxa_finalize_ptr
+Address:  0x3ff8
+Segment:  .got
+Size:     8 bytes
+--------------------
+
+Definition:
+.got:0x3ff8 dq offset __imp___cxa_finalize
+
+[*] Initial Data:
+    Hex: 78 40 00 00 00 00 00 00...
+    Str: x@.........
+
+
+[*] Usage Context:
+--------------------
+    Function: __cxa_finalize (0x10b0)
+    Xref:     0x10b4
+    Disasm: bnd jmp cs:__cxa_finalize_ptr
+
+    Function: sub_11E0 (0x11e0)
+    Xref:     0x11ee
+    Disasm: cmp     cs:__cxa_finalize_ptr, 0
+
+[*] All References (Address only):
+    .got:0x3ff8 DATA XREF: __cxa_finalize+0x4
+    .got:0x3ff8 DATA XREF: sub_11E0+0xe

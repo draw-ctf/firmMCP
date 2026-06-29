@@ -1,0 +1,22 @@
+Variable: gets_ptr
+Address:  0x3fc0
+Segment:  .got
+Size:     8 bytes
+--------------------
+
+Definition:
+.got:0x3fc0 dq offset gets
+
+[*] Initial Data:
+    Hex: 60 40 00 00 00 00 00 00...
+    Str: `@.........
+
+
+[*] Usage Context:
+--------------------
+    Function: .gets (0x1110)
+    Xref:     0x1114
+    Disasm: bnd jmp cs:gets_ptr
+
+[*] All References (Address only):
+    .got:0x3fc0 DATA XREF: .gets+0x4

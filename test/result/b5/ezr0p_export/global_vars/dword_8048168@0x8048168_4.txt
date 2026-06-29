@@ -1,0 +1,22 @@
+Variable: dword_8048168
+Address:  0x8048168
+Segment:  LOAD
+Size:     4 bytes
+--------------------
+
+Definition:
+LOAD:0x8048168 dd 4; Name Size
+; Name Size
+
+[*] Initial Data:
+    Hex: 04 00 00 00...
+    Str: .......
+
+
+[*] Usage Context:
+--------------------
+    Address: 0x80480dc
+    Disasm:  dd offset dword_8048168; Virtual address
+
+[*] All References (Address only):
+    LOAD:0x8048168 DATA XREF: 0x80480dc

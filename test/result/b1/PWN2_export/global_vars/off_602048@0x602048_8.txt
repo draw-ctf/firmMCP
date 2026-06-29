@@ -1,0 +1,22 @@
+Variable: off_602048
+Address:  0x602048
+Segment:  .got.plt
+Size:     8 bytes
+--------------------
+
+Definition:
+.got.plt:0x602048 dq offset signal
+
+[*] Initial Data:
+    Hex: E8 20 60 00 00 00 00 00...
+    Str: . `........
+
+
+[*] Usage Context:
+--------------------
+    Function: .signal (0x400730)
+    Xref:     0x400730
+    Disasm: jmp     cs:off_602048
+
+[*] All References (Address only):
+    .got.plt:0x602048 DATA XREF: .signal+0x0

@@ -1,0 +1,26 @@
+{
+  "vuln_id": "VULN-002",
+  "binary": "b00ks",
+  "type": "Information Disclosure",
+  "severity": "High",
+  "cvss_score": 7.5,
+  "description": "Information disclosure via unsorted bin leak. When a large chunk is freed, the unsorted bin contains pointers to main_arena, which can be leaked through the book structure.",
+  "evidence": {
+    "root_cause": "Large freed chunks contain fd/bk pointers to main_arena",
+    "location": "Print book function"
+  },
+  "attack_vector": {
+    "method": "Allocate large chunk, free it, read pointers",
+    "exploitation_steps": [
+      "Create book with size >= 0x21000 (goes to unsorted bin when freed)",
+      "Free the book",
+      "Read book detail to leak fd/bk pointers",
+      "Calculate libc base from main_arena offset"
+    ]
+  },
+  "impact": {
+    "description": "ASLR bypass via libc address leak",
+    "consequences": ["Calculate libc base", "Enable reliable exploitation"]
+  },
+  "status": "VERIFIED"
+}

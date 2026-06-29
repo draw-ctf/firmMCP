@@ -1,0 +1,23 @@
+Variable: byte_4028
+Address:  0x4028
+Segment:  .bss
+Size:     1 bytes
+--------------------
+
+Definition:
+.bss:0x4028 db ?
+
+
+[*] Usage Context:
+--------------------
+    Function: sub_11E0 (0x11e0)
+    Xref:     0x11e4
+    Disasm: cmp     cs:byte_4028, 0
+
+    Function: sub_11E0 (0x11e0)
+    Xref:     0x120c
+    Disasm: mov     cs:byte_4028, 1
+
+[*] All References (Address only):
+    .bss:0x4028 DATA XREF: sub_11E0+0x4
+    .bss:0x4028 DATA XREF: sub_11E0+0x2c

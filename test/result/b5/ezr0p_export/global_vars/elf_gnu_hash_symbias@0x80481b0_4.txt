@@ -1,0 +1,14 @@
+Variable: elf_gnu_hash_symbias
+Address:  0x80481b0
+Segment:  LOAD
+Size:     4 bytes
+--------------------
+
+Definition:
+LOAD:0x80481b0 dd 7
+
+[*] Initial Data:
+    Hex: 07 00 00 00...
+    Str: .......
+
+[*] All References (Address only):

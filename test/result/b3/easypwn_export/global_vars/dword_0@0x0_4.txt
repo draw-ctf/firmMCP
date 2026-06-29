@@ -1,0 +1,65 @@
+Variable: dword_0
+Address:  0x0
+Segment:  LOAD
+Size:     4 bytes
+--------------------
+
+Definition:
+LOAD:0x0 dd 464C457Fh; File format: \x7FELF
+; File format: \x7FELF
+
+[*] Initial Data:
+    Hex: 7F 45 4C 46...
+    Str: .ELF...
+
+
+[*] Usage Context:
+--------------------
+    Address: 0x348
+    Disasm:  Elf64_Sym <offset aItmDeregistert - offset unk_4E0,\
+
+    Address: 0x360
+    Disasm:  Elf64_Sym <offset aPuts - offset unk_4E0,\
+
+    Address: 0x378
+    Disasm:  Elf64_Sym <offset aSetbuf - offset unk_4E0,\
+
+    Address: 0x390
+    Disasm:  Elf64_Sym <offset aClose - offset unk_4E0,\
+
+    Address: 0x3a8
+    Disasm:  Elf64_Sym <offset aStrcspn - offset unk_4E0,\
+
+    Address: 0x3c0
+    Disasm:  Elf64_Sym <offset aRead - offset unk_4E0,\
+
+    Address: 0x3d8
+    Disasm:  Elf64_Sym <offset aLibcStartMain - offset unk_4E0,\
+
+    Address: 0x3f0
+    Disasm:  Elf64_Sym <offset aFgets - offset unk_4E0,\
+
+    Address: 0x408
+    Disasm:  Elf64_Sym <offset aStrcmp - offset unk_4E0,\
+
+    Address: 0x420
+    Disasm:  Elf64_Sym <offset aGmonStart - offset unk_4E0,\
+
+    ... and 6 more references.
+[*] All References (Address only):
+    LOAD:0x0 DATA XREF: 0x348
+    LOAD:0x0 DATA XREF: 0x360
+    LOAD:0x0 DATA XREF: 0x378
+    LOAD:0x0 DATA XREF: 0x390
+    LOAD:0x0 DATA XREF: 0x3a8
+    LOAD:0x0 DATA XREF: 0x3c0
+    LOAD:0x0 DATA XREF: 0x3d8
+    LOAD:0x0 DATA XREF: 0x3f0
+    LOAD:0x0 DATA XREF: 0x408
+    LOAD:0x0 DATA XREF: 0x420
+    LOAD:0x0 DATA XREF: 0x438
+    LOAD:0x0 DATA XREF: 0x450
+    LOAD:0x0 DATA XREF: 0x468
+    LOAD:0x0 DATA XREF: 0x480
+    LOAD:0x0 DATA XREF: 0x498
+    LOAD:0x0 DATA XREF: 0x4c8

@@ -1,0 +1,22 @@
+Variable: system_ptr
+Address:  0x3fb0
+Segment:  .got
+Size:     8 bytes
+--------------------
+
+Definition:
+.got:0x3fb0 dq offset system
+
+[*] Initial Data:
+    Hex: 48 40 00 00 00 00 00 00...
+    Str: H@.........
+
+
+[*] Usage Context:
+--------------------
+    Function: .system (0x10f0)
+    Xref:     0x10f4
+    Disasm: bnd jmp cs:system_ptr
+
+[*] All References (Address only):
+    .got:0x3fb0 DATA XREF: .system+0x4

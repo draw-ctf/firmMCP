@@ -1,0 +1,22 @@
+Variable: __gmon_start___ptr
+Address:  0x403ff8
+Segment:  .got
+Size:     8 bytes
+--------------------
+
+Definition:
+.got:0x403ff8 dq offset __gmon_start__
+
+[*] Initial Data:
+    Hex: C0 40 40 00 00 00 00 00...
+    Str: .@@........
+
+
+[*] Usage Context:
+--------------------
+    Function: .init_proc (0x401000)
+    Xref:     0x401008
+    Disasm: mov     rax, cs:__gmon_start___ptr
+
+[*] All References (Address only):
+    .got:0x403ff8 DATA XREF: .init_proc+0x8

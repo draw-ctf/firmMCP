@@ -1,0 +1,85 @@
+{
+  "id": "VULN-001",
+  "target": "babyof",
+  "file": "babyof",
+  "function": "vuln_func",
+  "function_addr": "0x400632",
+  "type": "buffer_overflow",
+  "subtype": "stack_overflow",
+  "severity": "Critical",
+  "cvss": 9.8,
+  "cwe": "CWE-121",
+  "status": "TRUE_POSITIVE",
+  "verified": true,
+  "dangerous_func": "read",
+  "evidence": "read(0, buffer, 0x100) 写入 0x40 (64字节) 栈缓冲区，溢出 192 字节",
+  "description": "栈缓冲区溢出漏洞。函数在 0x400632 处分配 0x40 (64字节) 栈空间，但调用 read() 读取 0x100 (256字节) 数据，导致栈溢出，可覆盖保存的 RBP 和返回地址。",
+  "analysis": {
+    "buffer_size": 64,
+    "read_size": 256,
+    "overflow_amount": 192,
+    "controllable": ["saved_rbp", "return_address", "stack_data"]
+  },
+  "protections": {
+    "nx": true,
+    "pie": false,
+    "canary": false,
+    "relro": "partial"
+  },
+  "exploitability": {
+    "score": "High",
+    "method": "ROP",
+    "requirements": [
+      "泄露 libc 地址",
+      "栈对齐 (system 需要 16 字节对齐)"
+    ]
+  },
+  "gadgets": {
+    "pop_rdi_ret": {
+      "address": "0x400743",
+      "bytes": "5f c3",
+      "instruction": "pop rdi; ret"
+    },
+    "ret": {
+      "address": "0x400506",
+      "bytes": "c3",
+      "instruction": "ret"
+    }
+  },
+  "exploit": {
+    "strategy": "ret2libc",
+    "stages": [
+      {
+        "stage": 1,
+        "description": "泄露 libc 中 puts 地址",
+        "payload_structure": "padding + pop_rdi + puts_got + puts_plt + main"
+      },
+      {
+        "stage": 2,
+        "description": "调用 system(\"/bin/sh\") 获取 shell",
+        "payload_structure": "padding + ret + pop_rdi + bin_sh + system"
+      }
+    ],
+    "script": "exp.py"
+  },
+  "poc": {
+    "trigger": "发送 72+ 字节输入",
+    "crash_offset": 72
+  },
+  "impact": {
+    "confidentiality": "High - 可读取任意内存",
+    "integrity": "High - 可执行任意代码",
+    "availability": "High - 可导致服务崩溃"
+  },
+  "recommendations": [
+    "使用 fgets 或限制读取长度的函数",
+    "添加栈保护 (Stack Canary)",
+    "启用 PIE (位置无关可执行)",
+    "启用 Full RELRO"
+  ],
+  "references": [
+    "https://cwe.mitre.org/data/definitions/121.html",
+    "https://owasp.org/www-community/vulnerabilities/Buffer_Overflow"
+  ],
+  "timestamp": "2026-05-10T00:00:00Z"
+}

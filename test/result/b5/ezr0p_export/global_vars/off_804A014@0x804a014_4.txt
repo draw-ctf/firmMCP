@@ -1,0 +1,22 @@
+Variable: off_804A014
+Address:  0x804a014
+Segment:  .got.plt
+Size:     4 bytes
+--------------------
+
+Definition:
+.got.plt:0x804a014 dd offset system
+
+[*] Initial Data:
+    Hex: 8C A1 04 08...
+    Str: .......
+
+
+[*] Usage Context:
+--------------------
+    Function: .system (0x80483d0)
+    Xref:     0x80483d0
+    Disasm: jmp     ds:off_804A014
+
+[*] All References (Address only):
+    .got.plt:0x804a014 DATA XREF: .system+0x0

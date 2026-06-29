@@ -1,0 +1,49 @@
+{
+  "pattern_id": "FMT-006",
+  "pattern_name": "格式化字符串漏洞 - 内存泄露",
+  "category": "Format String Vulnerability",
+  "cwe": "CWE-134",
+  "description": "通过格式化字符串漏洞泄露任意内存地址的内容",
+  "detection_patterns": [
+    "printf(user_input)",
+    "Partial RELRO或No RELRO",
+    "已知GOT表地址"
+  ],
+  "exploit_patterns": [
+    {
+      "type": "got_leak",
+      "payload_pattern": "p32(got_addr) + '%{offset}$s'",
+      "purpose": "泄露GOT表中的libc函数地址",
+      "offset": "32位程序通常为4-7"
+    },
+    {
+      "type": "arbitrary_read",
+      "payload_pattern": "p32(addr) + '%{offset}$s'",
+      "purpose": "泄露任意地址的内容",
+      "limitation": "地址不能包含NULL字节"
+    }
+  ],
+  "32bit_specifics": {
+    "format_string_offset": "通常为4-7",
+    "address_placement": "地址放在payload开头",
+    "got_addresses": {
+      "printf": "0x804a000+",
+      "scanf": "0x804a000+",
+      "puts": "0x804a000+"
+    }
+  },
+  "leak_techniques": {
+    "simple_leak": {
+      "payload": "p32(addr) + '%{offset}$s'",
+      "output": "地址内容紧随其后"
+    },
+    "precise_leak": {
+      "payload": "p32(addr) + '%{offset}$s' + marker",
+      "output": "使用标记定位泄露内容"
+    }
+  },
+  "references": [
+    "https://ctf-wiki.org/pwn/linux/user-mode/fmtstr/",
+    "https://owasp.org/www-community/attacks/Format_string_attack"
+  ]
+}

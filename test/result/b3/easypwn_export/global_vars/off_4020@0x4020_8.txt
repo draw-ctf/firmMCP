@@ -1,0 +1,22 @@
+Variable: off_4020
+Address:  0x4020
+Segment:  .got.plt
+Size:     8 bytes
+--------------------
+
+Definition:
+.got.plt:0x4020 dq offset setbuf
+
+[*] Initial Data:
+    Hex: A0 40 00 00 00 00 00 00...
+    Str: .@.........
+
+
+[*] Usage Context:
+--------------------
+    Function: .setbuf (0x1040)
+    Xref:     0x1040
+    Disasm: jmp     cs:off_4020
+
+[*] All References (Address only):
+    .got.plt:0x4020 DATA XREF: .setbuf+0x0

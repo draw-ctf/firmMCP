@@ -1,0 +1,53 @@
+{
+  "vuln_id": "RC-001",
+  "type": "TOCTOU_Race_Condition",
+  "severity": "HIGH",
+  "cvss_score": 7.8,
+  "file": "test.c",
+  "binary": "test",
+  "architecture": "x86-64",
+  "description": "Time-of-Check to Time-of-Use (TOCTOU) race condition vulnerability leading to stack buffer overflow",
+  "vulnerable_functions": ["check", "vuln"],
+  "root_cause": {
+    "location": "main()",
+    "line_range": "37-45",
+    "issue": "The check() function validates file size using stat(), then vuln() reads the file. Between these two operations, an attacker can replace the file with a symlink to a larger file containing overflow payload.",
+    "window": "Time gap between stat() in check() and open()/read() in vuln()"
+  },
+  "attack_vector": {
+    "type": "Symlink_Race",
+    "steps": [
+      "1. Create small file (<255 bytes) to pass size check",
+      "2. Create big file (>255 bytes) with overflow payload",
+      "3. Race: repeatedly swap small file with symlink to big file",
+      "4. Concurrent: run target binary on the race file",
+      "5. If timing succeeds: big file content read into buf[256], overflow return address",
+      "6. Return address overwritten with showflag() address -> flag revealed"
+    ]
+  },
+  "buffer_overflow": {
+    "buffer_size": 256,
+    "overflow_offset": 264,
+    "return_address_offset": 264,
+    "target_function": "showflag",
+    "target_address": "0x00400716"
+  },
+  "exploitation_requirements": {
+    "local_access": true,
+    "multiple_processes": true,
+    "timing_sensitive": true
+  },
+  "impact": {
+    "confidentiality": "Read protected flag file",
+    "integrity": "Potential code execution via ROP",
+    "availability": "Potential crash via corrupted stack"
+  },
+  "remediation": [
+    "Use open() with O_NOFOLLOW to prevent symlink following",
+    "Use fstat() on the opened file descriptor instead of stat() on path",
+    "Check file size after opening, not before",
+    "Use secure file operations with atomic checks"
+  ],
+  "status": "VERIFIED",
+  "poc_available": true
+}

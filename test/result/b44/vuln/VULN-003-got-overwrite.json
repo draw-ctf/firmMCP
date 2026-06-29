@@ -1,0 +1,33 @@
+{
+  "vuln_id": "VULN-003",
+  "binary": "heapcreator",
+  "type": "GOT Overwrite",
+  "severity": "Critical",
+  "cvss_score": 9.1,
+  "file": "heapcreator.c",
+  "vulnerable_function": "edit_heap",
+  "function_addr": "0x00400a74",
+  "description": "Global Offset Table (GOT) overwrite vulnerability. Through heap manipulation, attacker can write arbitrary values to GOT entries, redirecting library function calls.",
+  "evidence": {
+    "got_entries": {
+      "free@GOT": "0x602018",
+      "puts@GOT": "0x602020",
+      "printf@GOT": "0x602030"
+    },
+    "attack_surface": "Partial RELRO allows GOT writes"
+  },
+  "attack_vector": {
+    "method": "Point heap content pointer to GOT entry, then edit to overwrite",
+    "target": "free@GOT -> system@libc",
+    "trigger": "delete(heap_with_binsh) calls system(\"/bin/sh\")"
+  },
+  "impact": {
+    "description": "Arbitrary function call redirection",
+    "consequences": [
+      "Redirect free() to system()",
+      "Execute arbitrary commands",
+      "Full shell access"
+    ]
+  },
+  "status": "VERIFIED"
+}

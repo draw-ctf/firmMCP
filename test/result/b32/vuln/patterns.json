@@ -1,0 +1,56 @@
+{
+  "pattern_id": "FMT-005",
+  "pattern_name": "盲注格式化字符串漏洞 - 栈泄露",
+  "category": "Format String Vulnerability",
+  "cwe": "CWE-134",
+  "description": "无二进制文件情况下，通过遍历栈偏移泄露敏感信息",
+  "detection_patterns": [
+    "无限循环的printf(input)",
+    "无二进制文件提供",
+    "可多次发送payload"
+  ],
+  "exploit_patterns": [
+    {
+      "type": "stack_enumeration",
+      "payload_pattern": "%{i}$p",
+      "purpose": "遍历栈上所有指针值",
+      "method": "从偏移1开始逐步增加"
+    },
+    {
+      "type": "address_identification",
+      "patterns": {
+        "stack_address": "0x7fff开头的地址",
+        "libc_address": "0x7f开头的地址",
+        "program_address": "0x40或0x80开头的地址"
+      }
+    }
+  ],
+  "64bit_stack_layout": {
+    "description": "64位程序栈布局",
+    "offsets": {
+      "format_string": "偏移6-10",
+      "local_variables": "偏移10-30",
+      "saved_rbp": "偏移20-40",
+      "return_address": "偏移30-50",
+      "libc_addresses": "偏移40-100"
+    }
+  },
+  "leak_analysis": {
+    "canary_detection": {
+      "method": "查找以\\x00结尾的随机值",
+      "usage": "绕过Canary保护"
+    },
+    "libc_detection": {
+      "method": "查找0x7f开头的地址",
+      "usage": "计算libc基址"
+    },
+    "stack_detection": {
+      "method": "查找0x7fff开头的地址",
+      "usage": "确定栈位置"
+    }
+  },
+  "references": [
+    "https://ctf-wiki.org/pwn/linux/user-mode/fmtstr/",
+    "Blind Format String Attack Research"
+  ]
+}

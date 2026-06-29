@@ -1,0 +1,36 @@
+Variable: __frame_dummy_init_array_entry
+Address:  0x601e10
+Segment:  .init_array
+Size:     8 bytes
+--------------------
+
+Definition:
+.init_array:0x601e10 dq offset frame_dummy; Alternative name is '__init_array_start'
+; Alternative name is '__init_array_start'
+
+[*] Initial Data:
+    Hex: 60 08 40 00 00 00 00 00...
+    Str: `.@........
+
+
+[*] Usage Context:
+--------------------
+    Address: 0x4000f8
+    Disasm:  dq offset __frame_dummy_init_array_entry; Virtual address
+
+    Address: 0x400210
+    Disasm:  dq offset __frame_dummy_init_array_entry; Virtual address
+
+    Function: __libc_csu_init (0x400c20)
+    Xref:     0x400c2b
+    Disasm: lea     r12, __frame_dummy_init_array_entry
+
+    Function: __libc_csu_init (0x400c20)
+    Xref:     0x400c69
+    Disasm: call    ds:(__frame_dummy_init_array_entry - 601E10h)[r12+rbx*8]
+
+[*] All References (Address only):
+    .init_array:0x601e10 DATA XREF: 0x4000f8
+    .init_array:0x601e10 DATA XREF: 0x400210
+    .init_array:0x601e10 DATA XREF: __libc_csu_init+0xb
+    .init_array:0x601e10 DATA XREF: __libc_csu_init+0x49

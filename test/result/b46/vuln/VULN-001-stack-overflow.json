@@ -1,0 +1,30 @@
+{
+  "vuln_id": "VULN-001",
+  "binary": "ciscn_2019_n_1",
+  "type": "Stack Buffer Overflow",
+  "severity": "Critical",
+  "cvss_score": 9.8,
+  "description": "Stack buffer overflow in func() via gets(). Buffer is 0x30 bytes but gets() reads unlimited input, allowing return address overwrite.",
+  "evidence": {
+    "vulnerable_function": "func",
+    "function_addr": "0x00400676",
+    "buffer_size": "0x30 (48 bytes)",
+    "dangerous_func": "gets@plt"
+  },
+  "attack_vector": {
+    "method": "Stack overflow to overwrite return address",
+    "offset": "0x30 + 8 = 0x38 bytes",
+    "target": "system('cat /flag') at 0x4007cc"
+  },
+  "impact": {
+    "description": "Arbitrary code execution",
+    "consequences": ["Read flag", "Shell access"]
+  },
+  "protections": {
+    "RELRO": "Partial",
+    "Stack": "No canary",
+    "NX": "Enabled",
+    "PIE": "No PIE"
+  },
+  "status": "VERIFIED"
+}

@@ -1,0 +1,23 @@
+Variable: byte_601068
+Address:  0x601068
+Segment:  .bss
+Size:     1 bytes
+--------------------
+
+Definition:
+.bss:0x601068 db ?
+
+
+[*] Usage Context:
+--------------------
+    Function: sub_400600 (0x400600)
+    Xref:     0x400600
+    Disasm: cmp     cs:byte_601068, 0
+
+    Function: sub_400600 (0x400600)
+    Xref:     0x400612
+    Disasm: mov     cs:byte_601068, 1
+
+[*] All References (Address only):
+    .bss:0x601068 DATA XREF: sub_400600+0x0
+    .bss:0x601068 DATA XREF: sub_400600+0x12

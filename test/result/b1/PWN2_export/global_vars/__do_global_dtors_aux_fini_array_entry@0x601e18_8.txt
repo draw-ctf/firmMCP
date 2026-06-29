@@ -1,0 +1,23 @@
+Variable: __do_global_dtors_aux_fini_array_entry
+Address:  0x601e18
+Segment:  .fini_array
+Size:     8 bytes
+--------------------
+
+Definition:
+.fini_array:0x601e18 dq offset __do_global_dtors_aux; Alternative name is '__init_array_end'
+; Alternative name is '__init_array_end'
+
+[*] Initial Data:
+    Hex: 40 08 40 00 00 00 00 00...
+    Str: @.@........
+
+
+[*] Usage Context:
+--------------------
+    Function: __libc_csu_init (0x400c20)
+    Xref:     0x400c33
+    Disasm: lea     rbp, __do_global_dtors_aux_fini_array_entry
+
+[*] All References (Address only):
+    .fini_array:0x601e18 DATA XREF: __libc_csu_init+0x13

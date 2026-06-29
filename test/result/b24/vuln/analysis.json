@@ -1,0 +1,6 @@
+{
+  "binary": "pwn100",
+  "architecture": "amd64",
+  "vulnerability_type": "ret2__libc_csu_init",
+  "difficulty": "advanced"
+}

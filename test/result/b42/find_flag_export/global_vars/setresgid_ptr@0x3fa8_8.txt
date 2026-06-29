@@ -1,0 +1,22 @@
+Variable: setresgid_ptr
+Address:  0x3fa8
+Segment:  .got
+Size:     8 bytes
+--------------------
+
+Definition:
+.got:0x3fa8 dq offset setresgid
+
+[*] Initial Data:
+    Hex: 40 40 00 00 00 00 00 00...
+    Str: @@.........
+
+
+[*] Usage Context:
+--------------------
+    Function: .setresgid (0x10e0)
+    Xref:     0x10e4
+    Disasm: bnd jmp cs:setresgid_ptr
+
+[*] All References (Address only):
+    .got:0x3fa8 DATA XREF: .setresgid+0x4

@@ -1,0 +1,6 @@
+{
+  "binary": "babypie",
+  "architecture": "amd64",
+  "vulnerability_type": "partial_overwrite",
+  "difficulty": "advanced"
+}

@@ -1,0 +1,30 @@
+Variable: off_600E10
+Address:  0x600e10
+Segment:  .init_array
+Size:     8 bytes
+--------------------
+
+Definition:
+.init_array:0x600e10 dq offset sub_400630
+
+[*] Initial Data:
+    Hex: 30 06 40 00 00 00 00 00...
+    Str: 0.@........
+
+
+[*] Usage Context:
+--------------------
+    Address: 0x4000f8
+    Disasm:  dq offset off_600E10; Virtual address
+
+    Address: 0x400210
+    Disasm:  dq offset off_600E10; Virtual address
+
+    Function: init (0x4006e0)
+    Xref:     0x4006eb
+    Disasm: lea     r12, off_600E10
+
+[*] All References (Address only):
+    .init_array:0x600e10 DATA XREF: 0x4000f8
+    .init_array:0x600e10 DATA XREF: 0x400210
+    .init_array:0x600e10 DATA XREF: init+0xb

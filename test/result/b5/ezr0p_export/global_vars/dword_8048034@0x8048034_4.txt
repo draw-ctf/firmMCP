@@ -1,0 +1,22 @@
+Variable: dword_8048034
+Address:  0x8048034
+Segment:  LOAD
+Size:     4 bytes
+--------------------
+
+Definition:
+LOAD:0x8048034 dd 6; Type: PHDR
+; Type: PHDR
+
+[*] Initial Data:
+    Hex: 06 00 00 00...
+    Str: .......
+
+
+[*] Usage Context:
+--------------------
+    Address: 0x804803c
+    Disasm:  dd offset dword_8048034; Virtual address
+
+[*] All References (Address only):
+    LOAD:0x8048034 DATA XREF: 0x804803c

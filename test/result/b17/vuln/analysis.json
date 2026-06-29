@@ -1,0 +1,11 @@
+{
+  "binary": "smallest",
+  "architecture": "amd64",
+  "vulnerability_type": "SROP",
+  "description": "Minimal binary with SROP exploitation",
+  "key_addresses": {
+    "syscall_ret": "0x00000000004000BE",
+    "start_addr": "0x00000000004000B0"
+  },
+  "difficulty": "expert"
+}

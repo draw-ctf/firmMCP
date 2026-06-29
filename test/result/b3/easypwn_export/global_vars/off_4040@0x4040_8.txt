@@ -1,0 +1,22 @@
+Variable: off_4040
+Address:  0x4040
+Segment:  .got.plt
+Size:     8 bytes
+--------------------
+
+Definition:
+.got.plt:0x4040 dq offset fgets
+
+[*] Initial Data:
+    Hex: C8 40 00 00 00 00 00 00...
+    Str: .@.........
+
+
+[*] Usage Context:
+--------------------
+    Function: .fgets (0x1080)
+    Xref:     0x1080
+    Disasm: jmp     cs:off_4040
+
+[*] All References (Address only):
+    .got.plt:0x4040 DATA XREF: .fgets+0x0

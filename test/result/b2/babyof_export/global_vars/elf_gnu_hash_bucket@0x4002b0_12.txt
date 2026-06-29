@@ -1,0 +1,14 @@
+Variable: elf_gnu_hash_bucket
+Address:  0x4002b0
+Segment:  LOAD
+Size:     12 bytes
+--------------------
+
+Definition:
+LOAD:0x4002b0 dd 6, 7, 0
+
+[*] Initial Data:
+    Hex: 06 00 00 00 07 00 00 00 00 00 00 00...
+    Str: ...............
+
+[*] All References (Address only):

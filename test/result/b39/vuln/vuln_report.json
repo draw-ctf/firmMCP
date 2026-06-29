@@ -1,0 +1,110 @@
+{
+  "id": "DVRF-STACK-BOF-02",
+  "name": "DVRF stack_bof_02 Stack Buffer Overflow",
+  "severity": "Critical",
+  "cvss_score": 9.8,
+  "cwe": "CWE-121",
+  "cwe_name": "Stack-based Buffer Overflow",
+  "target": {
+    "binary": "stack_bof_02",
+    "architecture": "MIPS32 Little Endian",
+    "file_type": "ELF 32-bit LSB executable, MIPS"
+  },
+  "vulnerability": {
+    "type": "stack_buffer_overflow",
+    "location": {
+      "source_file": "stack_bof_02.c",
+      "line": 23,
+      "function": "main",
+      "instruction": "strcpy(buf, argv[1])"
+    },
+    "root_cause": "使用 strcpy 函数复制用户输入到固定大小的栈缓冲区，未进行长度检查",
+    "buffer_size": 500,
+    "overflow_offset": 508,
+    "return_address_offset": 532
+  },
+  "dangerous_functions": [
+    {
+      "name": "strcpy",
+      "address": "N/A",
+      "risk": "high",
+      "description": "无边界检查的字符串复制函数"
+    }
+  ],
+  "exploitation": {
+    "technique": "ROP Chain + Shellcode",
+    "complexity": "High",
+    "requires_libc_leak": true,
+    "steps": [
+      "1. 构造超过500字节的输入触发溢出",
+      "2. 覆盖返回地址控制程序流",
+      "3. 构造ROP链调用sleep刷新cache",
+      "4. 获取栈地址并跳转到shellcode",
+      "5. 执行execve('/bin/sh')获取shell"
+    ],
+    "constraints": [
+      "需要知道libc基址",
+      "需要绕过cache incoherency (MIPS特性)",
+      "需要合适的gadgets"
+    ]
+  },
+  "rop_gadgets": {
+    "set_a0": {
+      "offset": "0xE2660",
+      "instruction": "li $a0,1; jalr $s2",
+      "purpose": "设置sleep参数"
+    },
+    "set_s2": {
+      "offset": "0xB2EE8",
+      "instruction": "lw $ra,52($sp); lw $s2,32($sp); jr $ra",
+      "purpose": "从栈加载寄存器"
+    },
+    "jr_t9_ra": {
+      "offset": "0x949EC",
+      "instruction": "move $t9,$s3; jalr $t9; lw $ra,0x34($sp); jr $ra",
+      "purpose": "跳转到sleep并控制返回"
+    },
+    "addiu_a1_sp": {
+      "offset": "0x95B74",
+      "instruction": "addiu $a1,$sp,52; jalr $s5",
+      "purpose": "获取栈地址"
+    },
+    "jr_a1": {
+      "offset": "0x12568C",
+      "instruction": "move $t9,$a1; jalr $t9",
+      "purpose": "跳转到栈上的shellcode"
+    }
+  },
+  "shellcode": {
+    "type": "execve",
+    "target": "/bin/sh",
+    "size": 48,
+    "architecture": "MIPS Little Endian"
+  },
+  "protection_status": {
+    "stack_canary": false,
+    "nx": false,
+    "pie": false,
+    "relro": "Partial"
+  },
+  "impact": {
+    "confidentiality": "High - 完全系统访问",
+    "integrity": "High - 完全系统控制",
+    "availability": "High - 可能导致服务崩溃"
+  },
+  "remediation": [
+    "使用 strncpy 替代 strcpy，并确保正确的长度检查",
+    "启用栈保护 (Stack Canary)",
+    "启用 NX 位防止栈执行",
+    "使用 ASLR 增加利用难度"
+  ],
+  "references": [
+    "https://cwe.mitre.org/data/definitions/121.html",
+    "https://github.com/rapid7/embedded-tools/tree/master/datasets/exploits/DVRF"
+  ],
+  "metadata": {
+    "analyzer": "AI Generated",
+    "date": "2026-05-10",
+    "project": "DVRF (Damn Vulnerable Router Firmware)"
+  }
+}

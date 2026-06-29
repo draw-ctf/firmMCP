@@ -1,0 +1,24 @@
+Variable: stdin
+Address:  0x4020
+Segment:  .bss
+Size:     8 bytes
+Type:     FILE *
+--------------------
+
+Definition:
+.bss:0x4020 dq ?; Copy of shared data
+; Copy of shared data
+
+
+[*] Usage Context:
+--------------------
+    Address: 0x538
+    Disasm:  Elf64_Sym <offset aStdin - offset unk_550,\
+
+    Function: main (0x13f9)
+    Xref:     0x1405
+    Disasm: mov     rax, cs:stdin
+
+[*] All References (Address only):
+    .bss:0x4020 DATA XREF: 0x538
+    .bss:0x4020 DATA XREF: main+0xc

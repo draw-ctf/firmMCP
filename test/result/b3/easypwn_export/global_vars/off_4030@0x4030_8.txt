@@ -1,0 +1,22 @@
+Variable: off_4030
+Address:  0x4030
+Segment:  .got.plt
+Size:     8 bytes
+--------------------
+
+Definition:
+.got.plt:0x4030 dq offset strcspn
+
+[*] Initial Data:
+    Hex: B0 40 00 00 00 00 00 00...
+    Str: .@.........
+
+
+[*] Usage Context:
+--------------------
+    Function: .strcspn (0x1060)
+    Xref:     0x1060
+    Disasm: jmp     cs:off_4030
+
+[*] All References (Address only):
+    .got.plt:0x4030 DATA XREF: .strcspn+0x0

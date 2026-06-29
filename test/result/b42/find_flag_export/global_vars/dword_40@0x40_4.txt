@@ -1,0 +1,22 @@
+Variable: dword_40
+Address:  0x40
+Segment:  LOAD
+Size:     4 bytes
+--------------------
+
+Definition:
+LOAD:0x40 dd 6; Type: PHDR
+; Type: PHDR
+
+[*] Initial Data:
+    Hex: 06 00 00 00...
+    Str: .......
+
+
+[*] Usage Context:
+--------------------
+    Address: 0x50
+    Disasm:  dq offset dword_40; Virtual address
+
+[*] All References (Address only):
+    LOAD:0x40 DATA XREF: 0x50

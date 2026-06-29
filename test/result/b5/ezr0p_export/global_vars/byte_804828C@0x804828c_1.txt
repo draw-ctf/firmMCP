@@ -1,0 +1,60 @@
+Variable: byte_804828C
+Address:  0x804828c
+Segment:  LOAD
+Size:     1 bytes
+--------------------
+
+Definition:
+LOAD:0x804828c db 0
+
+[*] Initial Data:
+    Hex: 00...
+    Str: ....
+
+
+[*] Usage Context:
+--------------------
+    Address: 0x80481ec
+    Disasm:  Elf32_Sym <offset aRead - offset byte_804828C, 0, 0, 12h, 0, 0>
+
+    Address: 0x80481fc
+    Disasm:  Elf32_Sym <offset aPuts - offset byte_804828C, 0, 0, 12h, 0, 0>
+
+    Address: 0x804820c
+    Disasm:  Elf32_Sym <offset aSystem - offset byte_804828C, 0, 0, 12h, 0, 0>
+
+    Address: 0x804821c
+    Disasm:  Elf32_Sym <offset aGmonStart - offset byte_804828C, 0, 0, 20h, 0, 0>
+
+    Address: 0x804822c
+    Disasm:  Elf32_Sym <offset aLibcStartMain - offset byte_804828C, 0, 0, 12h, 0, \
+
+    Address: 0x804823c
+    Disasm:  Elf32_Sym <offset aSetvbuf - offset byte_804828C, 0, 0, 12h, 0, 0>
+
+    Address: 0x804824c
+    Disasm:  Elf32_Sym <offset aStdout - offset byte_804828C, \
+
+    Address: 0x804825c
+    Disasm:  Elf32_Sym <offset aStderr - offset byte_804828C, \
+
+    Address: 0x804826c
+    Disasm:  Elf32_Sym <offset aIoStdinUsed - offset byte_804828C, \
+
+    Address: 0x804827c
+    Disasm:  Elf32_Sym <offset aStdin - offset byte_804828C, \
+
+    ... and 2 more references.
+[*] All References (Address only):
+    LOAD:0x804828c DATA XREF: 0x80481ec
+    LOAD:0x804828c DATA XREF: 0x80481fc
+    LOAD:0x804828c DATA XREF: 0x804820c
+    LOAD:0x804828c DATA XREF: 0x804821c
+    LOAD:0x804828c DATA XREF: 0x804822c
+    LOAD:0x804828c DATA XREF: 0x804823c
+    LOAD:0x804828c DATA XREF: 0x804824c
+    LOAD:0x804828c DATA XREF: 0x804825c
+    LOAD:0x804828c DATA XREF: 0x804826c
+    LOAD:0x804828c DATA XREF: 0x804827c
+    LOAD:0x804828c DATA XREF: 0x8048314
+    LOAD:0x804828c DATA XREF: 0x8048324

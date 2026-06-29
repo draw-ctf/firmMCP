@@ -1,0 +1,7 @@
+{
+  "binary": "GUESS",
+  "architecture": "amd64",
+  "vulnerability_type": "stack_smashing",
+  "description": "Leak canary or libc via stack smashing error",
+  "difficulty": "advanced"
+}

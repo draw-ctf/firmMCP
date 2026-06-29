@@ -1,0 +1,22 @@
+Variable: off_4050
+Address:  0x4050
+Segment:  .got.plt
+Size:     8 bytes
+--------------------
+
+Definition:
+.got.plt:0x4050 dq offset gets
+
+[*] Initial Data:
+    Hex: D8 40 00 00 00 00 00 00...
+    Str: .@.........
+
+
+[*] Usage Context:
+--------------------
+    Function: .gets (0x10a0)
+    Xref:     0x10a0
+    Disasm: jmp     cs:off_4050
+
+[*] All References (Address only):
+    .got.plt:0x4050 DATA XREF: .gets+0x0

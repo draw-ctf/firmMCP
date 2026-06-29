@@ -1,0 +1,7 @@
+{
+  "binary": "ret2libc",
+  "architecture": "i386",
+  "vulnerability_type": "ret2libc_leak",
+  "description": "Standard ret2libc with libc leak",
+  "difficulty": "intermediate"
+}

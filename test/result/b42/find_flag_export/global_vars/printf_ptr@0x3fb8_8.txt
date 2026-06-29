@@ -1,0 +1,22 @@
+Variable: printf_ptr
+Address:  0x3fb8
+Segment:  .got
+Size:     8 bytes
+--------------------
+
+Definition:
+.got:0x3fb8 dq offset printf
+
+[*] Initial Data:
+    Hex: 50 40 00 00 00 00 00 00...
+    Str: P@.........
+
+
+[*] Usage Context:
+--------------------
+    Function: .printf (0x1100)
+    Xref:     0x1104
+    Disasm: bnd jmp cs:printf_ptr
+
+[*] All References (Address only):
+    .got:0x3fb8 DATA XREF: .printf+0x4

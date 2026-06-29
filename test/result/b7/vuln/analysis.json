@@ -1,0 +1,47 @@
+{
+  "binary": "ret2text",
+  "file_type": "ELF 32-bit LSB executable, Intel i386",
+  "architecture": "i386",
+  "bits": 32,
+  "vulnerability_type": "stack_buffer_overflow",
+  "vulnerability_subtype": "ret2text",
+  "dangerous_functions": [
+    {
+      "name": "gets",
+      "location": "main",
+      "risk": "critical",
+      "description": "Reads unlimited input into 100-byte buffer"
+    }
+  ],
+  "buffer_details": {
+    "name": "buf",
+    "size": 100,
+    "type": "char array",
+    "location": "stack",
+    "stack_offset": "0x6c"
+  },
+  "offset": {
+    "buffer_to_ret": 112,
+    "calculation": "stack_offset(0x6c=108) + alignment(4) = 112"
+  },
+  "protection": {
+    "canary": false,
+    "nx": true,
+    "pie": false,
+    "relro": "partial"
+  },
+  "key_addresses": {
+    "secure": "0x080485fd",
+    "system_plt": "0x08048460",
+    "binsh_string": "0x08048720",
+    "main": "0x08048589"
+  },
+  "exploit_strategy": {
+    "type": "ret2text",
+    "description": "Return to secure() function which calls system(\"/bin/sh\")",
+    "payload_structure": "padding(112) + secure_addr(4)",
+    "alternative": "ret2libc: padding(112) + system_plt(4) + fake_ret(4) + binsh_addr(4)"
+  },
+  "difficulty": "beginner",
+  "source_available": true
+}

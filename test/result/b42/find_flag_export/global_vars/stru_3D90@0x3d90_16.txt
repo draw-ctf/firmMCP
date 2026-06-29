@@ -1,0 +1,26 @@
+Variable: stru_3D90
+Address:  0x3d90
+Segment:  LOAD
+Size:     16 bytes
+--------------------
+
+Definition:
+LOAD:0x3d90 Elf64_Dyn <1, 1>; DT_NEEDED libc.so.6
+; DT_NEEDED libc.so.6
+
+[*] Initial Data:
+    Hex: 01 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00...
+    Str: ...................
+
+
+[*] Usage Context:
+--------------------
+    Address: 0x1a0
+    Disasm:  dq offset stru_3D90; Virtual address
+
+    Address: 0x3f80
+    Disasm:  dq offset stru_3D90
+
+[*] All References (Address only):
+    LOAD:0x3d90 DATA XREF: 0x1a0
+    LOAD:0x3d90 DATA XREF: 0x3f80

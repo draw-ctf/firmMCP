@@ -1,0 +1,9 @@
+# Memory dump: 0x602080 - 0x6020b0
+# Segment: .bss
+#============================================================================
+
+# Address        | Hex Bytes                                       | ASCII
+#----------------------------------------------------------------------------
+0000000000602080 | FF FF FF FF FF FF FF FF  FF FF FF FF FF FF FF FF  | ................
+0000000000602090 | FF FF FF FF FF FF FF FF  FF FF FF FF FF FF FF FF  | ................
+00000000006020A0 | FF FF FF FF FF FF FF FF  FF FF FF FF FF FF FF FF  | ................

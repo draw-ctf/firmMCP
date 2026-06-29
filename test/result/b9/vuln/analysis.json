@@ -1,0 +1,63 @@
+{
+  "binary": "ret2shellcode",
+  "file_type": "ELF 32-bit LSB executable, Intel i386",
+  "architecture": "i386",
+  "bits": 32,
+  "vulnerability_type": "stack_buffer_overflow",
+  "vulnerability_subtype": "ret2shellcode",
+  "dangerous_functions": [
+    {
+      "name": "gets",
+      "location": "main",
+      "risk": "critical",
+      "description": "Reads unlimited input into buffer"
+    },
+    {
+      "name": "strncpy",
+      "location": "main",
+      "risk": "medium",
+      "description": "Copies input to global buffer buf2"
+    }
+  ],
+  "buffer_details": {
+    "name": "buf",
+    "size": 100,
+    "type": "char array",
+    "location": "stack"
+  },
+  "global_buffer": {
+    "name": "buf2",
+    "size": 100,
+    "address": "0x0804a080",
+    "section": ".bss",
+    "executable": true
+  },
+  "offset": {
+    "buffer_to_ret": 112,
+    "calculation": "buffer_size(100) + saved_ebp(4) + alignment(8) = 112"
+  },
+  "protection": {
+    "canary": false,
+    "nx": false,
+    "pie": false,
+    "relro": "partial"
+  },
+  "key_addresses": {
+    "buf2": "0x0804a080",
+    "main": "0x08048589"
+  },
+  "exploit_strategy": {
+    "type": "ret2shellcode",
+    "description": "Place shellcode in buf2 (.bss), jump to execute it",
+    "payload_structure": "shellcode(<=100) + padding + buf2_addr",
+    "prerequisite": "NX disabled, .bss executable"
+  },
+  "shellcode": {
+    "type": "execve",
+    "target": "/bin/sh",
+    "size": 23,
+    "source": "pwntools shellcraft.sh()"
+  },
+  "difficulty": "beginner",
+  "source_available": true
+}

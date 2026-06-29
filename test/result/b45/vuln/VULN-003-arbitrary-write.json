@@ -1,0 +1,29 @@
+{
+  "vuln_id": "VULN-003",
+  "binary": "b00ks",
+  "type": "Arbitrary Write",
+  "severity": "Critical",
+  "cvss_score": 9.1,
+  "description": "Arbitrary write primitive through forged book structure. By manipulating the book structure via off-by-one, attacker can point book name/description pointers to arbitrary addresses.",
+  "evidence": {
+    "root_cause": "Book structure contains pointers that can be forged",
+    "location": "Edit book function"
+  },
+  "attack_vector": {
+    "method": "Forge book structure to point to __free_hook",
+    "exploitation_steps": [
+      "Create fake book structure in book 1's description",
+      "Point fake book's name/description to __free_hook",
+      "Edit book to write one_gadget address"
+    ]
+  },
+  "target": {
+    "method": "__free_hook -> one_gadget",
+    "trigger": "delete(book) calls free() -> one_gadget()"
+  },
+  "impact": {
+    "description": "Arbitrary address write",
+    "consequences": ["Overwrite __free_hook", "Execute arbitrary code"]
+  },
+  "status": "VERIFIED"
+}

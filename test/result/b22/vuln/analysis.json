@@ -1,0 +1,8 @@
+{
+  "binary": "gets",
+  "architecture": "amd64",
+  "vulnerability_type": "partial_overwrite",
+  "description": "Overwrite only partial return address bytes",
+  "technique": "With PIE, only overwrite 1-2 lowest bytes",
+  "difficulty": "advanced"
+}

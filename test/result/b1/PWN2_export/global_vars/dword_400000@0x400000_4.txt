@@ -1,0 +1,22 @@
+Variable: dword_400000
+Address:  0x400000
+Segment:  LOAD
+Size:     4 bytes
+--------------------
+
+Definition:
+LOAD:0x400000 dd 464C457Fh; File format: \x7FELF
+; File format: \x7FELF
+
+[*] Initial Data:
+    Hex: 7F 45 4C 46...
+    Str: .ELF...
+
+
+[*] Usage Context:
+--------------------
+    Address: 0x4000c0
+    Disasm:  dq offset dword_400000; Virtual address
+
+[*] All References (Address only):
+    LOAD:0x400000 DATA XREF: 0x4000c0

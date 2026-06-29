@@ -1,0 +1,25 @@
+Variable: stderr@@GLIBC_2.2.5
+Address:  0x404080
+Segment:  .bss
+Size:     8 bytes
+Type:     FILE *
+--------------------
+
+Definition:
+.bss:0x404080 dq ?; Alternative name is 'stderr'
+; Alternative name is 'stderr'
+Copy of shared data
+
+
+[*] Usage Context:
+--------------------
+    Address: 0x4004a8
+    Disasm:  Elf64_Sym <offset aStderr - offset unk_4004C0,\
+
+    Function: main (0x4011e6)
+    Xref:     0x401216
+    Disasm: mov     rax, cs:stderr@@GLIBC_2_2_5
+
+[*] All References (Address only):
+    .bss:0x404080 DATA XREF: 0x4004a8
+    .bss:0x404080 DATA XREF: main+0x30

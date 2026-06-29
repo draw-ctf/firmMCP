@@ -1,0 +1,24 @@
+Variable: stdin
+Address:  0x601050
+Segment:  .bss
+Size:     8 bytes
+Type:     FILE *
+--------------------
+
+Definition:
+.bss:0x601050 dq ?; Copy of shared data
+; Copy of shared data
+
+
+[*] Usage Context:
+--------------------
+    Address: 0x400370
+    Disasm:  Elf64_Sym <offset aStdin - offset byte_4003A0,\
+
+    Function: main (0x40066b)
+    Xref:     0x40066f
+    Disasm: mov     rax, cs:stdin
+
+[*] All References (Address only):
+    .bss:0x601050 DATA XREF: 0x400370
+    .bss:0x601050 DATA XREF: main+0x4

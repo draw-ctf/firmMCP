@@ -1,0 +1,67 @@
+{
+  "id": "VULN-001",
+  "severity": "CRITICAL",
+  "cvss_score": 9.8,
+  "file": "easypwn",
+  "function": "check",
+  "address": "0x1254",
+  "line": 32,
+  "type": "stack_buffer_overflow",
+  "dangerous_func": "gets",
+  "evidence": "调用gets()函数读取用户输入到s1缓冲区(15字节)，无长度检查，可导致栈溢出覆盖返回地址",
+  "description": "check函数使用gets()读取用户输入到仅15字节的s1缓冲区，gets()不检查输入长度，攻击者可输入超长数据覆盖栈上的saved_rbp和return_address，实现任意代码执行",
+  "stack_layout": {
+    "buf": {
+      "offset": "rbp-0x29",
+      "size": 10,
+      "description": "从/dev/urandom读取的随机字节"
+    },
+    "s1": {
+      "offset": "rbp-0x1f",
+      "size": 15,
+      "description": "用户输入缓冲区(溢出点)"
+    },
+    "v3": {
+      "offset": "rbp-0x10",
+      "size": 8,
+      "description": "ssize_t read返回值"
+    },
+    "fd": {
+      "offset": "rbp-0x08",
+      "size": 4,
+      "description": "文件描述符"
+    },
+    "v5": {
+      "offset": "rbp-0x04",
+      "size": 4,
+      "description": "标志变量"
+    },
+    "saved_rbp": {
+      "offset": "rbp+0x00",
+      "size": 8,
+      "description": "保存的rbp"
+    },
+    "return_address": {
+      "offset": "rbp+0x08",
+      "size": 8,
+      "description": "返回地址(攻击目标)"
+    }
+  },
+  "exploitation": {
+    "padding_to_rbp": 31,
+    "saved_rbp_size": 8,
+    "total_padding": 39,
+    "target_function": "print_flag",
+    "target_address": "0x11d5"
+  },
+  "impact": [
+    "任意代码执行",
+    "获取flag内容",
+    "完全控制程序执行流"
+  ],
+  "cwe": "CWE-121: Stack-based Buffer Overflow",
+  "status": "TRUE_POSITIVE",
+  "verified": true,
+  "poc_available": true,
+  "poc_path": "poc/exploit.py"
+}

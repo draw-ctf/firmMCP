@@ -1,0 +1,20 @@
+{
+  "binary": "ret2libc3",
+  "architecture": "i386",
+  "vulnerability_type": "ret2libc_stage3",
+  "description": "Neither system nor /bin/sh known - must leak libc",
+  "offset": 112,
+  "key_addresses": {
+    "puts_plt": "0x08048460",
+    "puts_got": "0x0804a018",
+    "main": "0x0804862b",
+    "pop_ret": "0x0804843d"
+  },
+  "exploit_strategy": {
+    "type": "ret2libc_leak",
+    "stage1": "Leak puts@got using puts@plt",
+    "stage2": "Calculate libc base and find system/binsh",
+    "stage3": "Call system('/bin/sh')"
+  },
+  "difficulty": "intermediate"
+}

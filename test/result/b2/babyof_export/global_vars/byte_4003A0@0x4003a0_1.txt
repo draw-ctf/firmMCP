@@ -1,0 +1,57 @@
+Variable: byte_4003A0
+Address:  0x4003a0
+Segment:  LOAD
+Size:     1 bytes
+--------------------
+
+Definition:
+LOAD:0x4003a0 db 0
+
+[*] Initial Data:
+    Hex: 00...
+    Str: ....
+
+
+[*] Usage Context:
+--------------------
+    Address: 0x4002e0
+    Disasm:  Elf64_Sym <offset aPuts - offset byte_4003A0,\
+
+    Address: 0x4002f8
+    Disasm:  Elf64_Sym <offset aRead - offset byte_4003A0,\
+
+    Address: 0x400310
+    Disasm:  Elf64_Sym <offset aLibcStartMain - offset byte_4003A0,\
+
+    Address: 0x400328
+    Disasm:  Elf64_Sym <offset aGmonStart - offset byte_4003A0,\
+
+    Address: 0x400340
+    Disasm:  Elf64_Sym <offset aSetvbuf - offset byte_4003A0,\
+
+    Address: 0x400358
+    Disasm:  Elf64_Sym <offset aStdout - offset byte_4003A0,\
+
+    Address: 0x400370
+    Disasm:  Elf64_Sym <offset aStdin - offset byte_4003A0,\
+
+    Address: 0x400388
+    Disasm:  Elf64_Sym <offset aStderr - offset byte_4003A0,\
+
+    Address: 0x400410
+    Disasm:  Elf64_Verneed <1, 1, \
+
+    Address: 0x400420
+    Disasm:  Elf64_Vernaux <9691A75h, 0, 2, \
+
+[*] All References (Address only):
+    LOAD:0x4003a0 DATA XREF: 0x4002e0
+    LOAD:0x4003a0 DATA XREF: 0x4002f8
+    LOAD:0x4003a0 DATA XREF: 0x400310
+    LOAD:0x4003a0 DATA XREF: 0x400328
+    LOAD:0x4003a0 DATA XREF: 0x400340
+    LOAD:0x4003a0 DATA XREF: 0x400358
+    LOAD:0x4003a0 DATA XREF: 0x400370
+    LOAD:0x4003a0 DATA XREF: 0x400388
+    LOAD:0x4003a0 DATA XREF: 0x400410
+    LOAD:0x4003a0 DATA XREF: 0x400420

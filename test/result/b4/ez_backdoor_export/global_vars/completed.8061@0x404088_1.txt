@@ -1,0 +1,23 @@
+Variable: completed.8061
+Address:  0x404088
+Segment:  .bss
+Size:     1 bytes
+--------------------
+
+Definition:
+.bss:0x404088 db ?
+
+
+[*] Usage Context:
+--------------------
+    Function: __do_global_dtors_aux (0x401160)
+    Xref:     0x401164
+    Disasm: cmp     cs:completed_8061, 0
+
+    Function: __do_global_dtors_aux (0x401160)
+    Xref:     0x401176
+    Disasm: mov     cs:completed_8061, 1
+
+[*] All References (Address only):
+    .bss:0x404088 DATA XREF: __do_global_dtors_aux+0x4
+    .bss:0x404088 DATA XREF: __do_global_dtors_aux+0x16

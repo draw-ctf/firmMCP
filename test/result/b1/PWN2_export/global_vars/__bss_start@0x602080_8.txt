@@ -1,0 +1,48 @@
+Variable: __bss_start
+Address:  0x602080
+Segment:  .bss
+Size:     8 bytes
+Type:     FILE *
+--------------------
+
+Definition:
+.bss:0x602080 dq ?; Alternative name is '__TMC_END__'
+; Alternative name is '__TMC_END__'
+stdout@@GLIBC_2.2.5
+_edata
+Copy of shared data
+
+
+[*] Usage Context:
+--------------------
+    Address: 0x400400
+    Disasm:  Elf64_Sym <offset aStdout - offset byte_400448,\
+
+    Function: deregister_tm_clones (0x4007c0)
+    Xref:     0x4007c6
+    Disasm: sub     rax, offset __bss_start
+
+    Function: deregister_tm_clones (0x4007c0)
+    Xref:     0x4007e0
+    Disasm: mov     edi, offset __bss_start
+
+    Function: register_tm_clones (0x400800)
+    Xref:     0x400800
+    Disasm: mov     esi, offset __bss_start
+
+    Function: register_tm_clones (0x400800)
+    Xref:     0x400806
+    Disasm: sub     rsi, offset __bss_start
+
+    Function: init (0x4008a5)
+    Xref:     0x4008a9
+    Disasm: mov     rax, cs:__bss_start
+
+[*] All References (Address only):
+    .bss:0x602080 DATA XREF: 0x400400
+    .bss:0x602080 DATA XREF: deregister_tm_clones+0x6
+    .bss:0x602080 DATA XREF: deregister_tm_clones+0x20
+    .bss:0x602080 DATA XREF: register_tm_clones+0x0
+    .bss:0x602080 DATA XREF: register_tm_clones+0x6
+    .bss:0x602080 DATA XREF: register_tm_clones+0x2e
+    .bss:0x602080 DATA XREF: init+0x4

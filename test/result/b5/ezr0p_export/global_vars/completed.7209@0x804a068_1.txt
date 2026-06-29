@@ -1,0 +1,23 @@
+Variable: completed.7209
+Address:  0x804a068
+Segment:  .bss
+Size:     1 bytes
+--------------------
+
+Definition:
+.bss:0x804a068 db ?
+
+
+[*] Usage Context:
+--------------------
+    Function: __do_global_dtors_aux (0x80484c0)
+    Xref:     0x80484c0
+    Disasm: cmp     ds:completed_7209, 0
+
+    Function: __do_global_dtors_aux (0x80484c0)
+    Xref:     0x80484d4
+    Disasm: mov     ds:completed_7209, 1
+
+[*] All References (Address only):
+    .bss:0x804a068 DATA XREF: __do_global_dtors_aux+0x0
+    .bss:0x804a068 DATA XREF: __do_global_dtors_aux+0x14

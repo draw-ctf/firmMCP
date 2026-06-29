@@ -1,0 +1,22 @@
+Variable: off_602038
+Address:  0x602038
+Segment:  .got.plt
+Size:     8 bytes
+--------------------
+
+Definition:
+.got.plt:0x602038 dq offset __libc_start_main
+
+[*] Initial Data:
+    Hex: D8 20 60 00 00 00 00 00...
+    Str: . `........
+
+
+[*] Usage Context:
+--------------------
+    Function: .__libc_start_main (0x400710)
+    Xref:     0x400710
+    Disasm: jmp     cs:off_602038
+
+[*] All References (Address only):
+    .got.plt:0x602038 DATA XREF: .__libc_start_main+0x0

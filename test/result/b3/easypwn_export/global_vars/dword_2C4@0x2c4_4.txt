@@ -1,0 +1,22 @@
+Variable: dword_2C4
+Address:  0x2c4
+Segment:  LOAD
+Size:     4 bytes
+--------------------
+
+Definition:
+LOAD:0x2c4 dd 4; Name Size
+; Name Size
+
+[*] Initial Data:
+    Hex: 04 00 00 00...
+    Str: .......
+
+
+[*] Usage Context:
+--------------------
+    Address: 0x1d8
+    Disasm:  dq offset dword_2C4; Virtual address
+
+[*] All References (Address only):
+    LOAD:0x2c4 DATA XREF: 0x1d8

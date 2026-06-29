@@ -1,0 +1,22 @@
+Variable: off_602058
+Address:  0x602058
+Segment:  .got.plt
+Size:     8 bytes
+--------------------
+
+Definition:
+.got.plt:0x602058 dq offset fflush
+
+[*] Initial Data:
+    Hex: F8 20 60 00 00 00 00 00...
+    Str: . `........
+
+
+[*] Usage Context:
+--------------------
+    Function: .fflush (0x400750)
+    Xref:     0x400750
+    Disasm: jmp     cs:off_602058
+
+[*] All References (Address only):
+    .got.plt:0x602058 DATA XREF: .fflush+0x0

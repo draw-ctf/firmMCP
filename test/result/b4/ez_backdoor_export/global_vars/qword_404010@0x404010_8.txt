@@ -1,0 +1,22 @@
+Variable: qword_404010
+Address:  0x404010
+Segment:  .got.plt
+Size:     8 bytes
+--------------------
+
+Definition:
+.got.plt:0x404010 dq 0
+
+[*] Initial Data:
+    Hex: 00 00 00 00 00 00 00 00...
+    Str: ...........
+
+
+[*] Usage Context:
+--------------------
+    Function: sub_401020 (0x401020)
+    Xref:     0x401026
+    Disasm: bnd jmp cs:qword_404010
+
+[*] All References (Address only):
+    .got.plt:0x404010 DATA XREF: sub_401020+0x6

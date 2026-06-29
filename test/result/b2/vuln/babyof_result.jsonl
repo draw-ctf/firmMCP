@@ -1,0 +1,1 @@
+{"id": "VULN-001", "target": "babyof", "file": "babyof", "function": "vuln_func", "function_addr": "0x400632", "type": "buffer_overflow", "subtype": "stack_overflow", "severity": "Critical", "cvss": 9.8, "cwe": "CWE-121", "status": "TRUE_POSITIVE", "verified": true, "dangerous_func": "read", "evidence": "read(0, buffer, 0x100) 写入 0x40 (64字节) 栈缓冲区，溢出 192 字节"}

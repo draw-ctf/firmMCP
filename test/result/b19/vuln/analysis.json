@@ -1,0 +1,6 @@
+{
+  "binary": "smashes",
+  "architecture": "amd64",
+  "vulnerability_type": "stack_smashing",
+  "difficulty": "advanced"
+}

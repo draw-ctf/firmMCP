@@ -1,0 +1,22 @@
+Variable: __stack_chk_fail_ptr
+Address:  0x3fa0
+Segment:  .got
+Size:     8 bytes
+--------------------
+
+Definition:
+.got:0x3fa0 dq offset __stack_chk_fail
+
+[*] Initial Data:
+    Hex: 38 40 00 00 00 00 00 00...
+    Str: 8@.........
+
+
+[*] Usage Context:
+--------------------
+    Function: .__stack_chk_fail (0x10d0)
+    Xref:     0x10d4
+    Disasm: bnd jmp cs:__stack_chk_fail_ptr
+
+[*] All References (Address only):
+    .got:0x3fa0 DATA XREF: .__stack_chk_fail+0x4

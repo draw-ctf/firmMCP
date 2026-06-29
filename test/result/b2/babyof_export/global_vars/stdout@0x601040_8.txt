@@ -1,0 +1,46 @@
+Variable: stdout
+Address:  0x601040
+Segment:  .bss
+Size:     8 bytes
+Type:     FILE *
+--------------------
+
+Definition:
+.bss:0x601040 dq ?; Copy of shared data
+; Copy of shared data
+
+
+[*] Usage Context:
+--------------------
+    Address: 0x400358
+    Disasm:  Elf64_Sym <offset aStdout - offset byte_4003A0,\
+
+    Function: sub_400590 (0x400590)
+    Xref:     0x400590
+    Disasm: mov     eax, offset stdout
+
+    Function: sub_400590 (0x400590)
+    Xref:     0x400595
+    Disasm: cmp     rax, offset stdout
+
+    Function: sub_400630 (0x400630)
+    Xref:     0x4005c0
+    Disasm: mov     esi, offset stdout
+
+    Function: sub_400630 (0x400630)
+    Xref:     0x4005c5
+    Disasm: sub     rsi, offset stdout
+
+    Function: main (0x40066b)
+    Xref:     0x40068d
+    Disasm: mov     rax, cs:stdout
+
+[*] All References (Address only):
+    .bss:0x601040 DATA XREF: 0x400358
+    .bss:0x601040 DATA XREF: sub_400590+0x0
+    .bss:0x601040 DATA XREF: sub_400590+0x5
+    .bss:0x601040 DATA XREF: sub_400590+0x17
+    .bss:0x601040 DATA XREF: sub_400630+-0x70
+    .bss:0x601040 DATA XREF: sub_400630+-0x6b
+    .bss:0x601040 DATA XREF: sub_400630+-0x47
+    .bss:0x601040 DATA XREF: main+0x22

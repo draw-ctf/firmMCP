@@ -1,0 +1,22 @@
+Variable: setvbuf_ptr
+Address:  0x3fd0
+Segment:  .got
+Size:     8 bytes
+--------------------
+
+Definition:
+.got:0x3fd0 dq offset setvbuf
+
+[*] Initial Data:
+    Hex: 70 40 00 00 00 00 00 00...
+    Str: p@.........
+
+
+[*] Usage Context:
+--------------------
+    Function: .setvbuf (0x1130)
+    Xref:     0x1134
+    Disasm: bnd jmp cs:setvbuf_ptr
+
+[*] All References (Address only):
+    .got:0x3fd0 DATA XREF: .setvbuf+0x4

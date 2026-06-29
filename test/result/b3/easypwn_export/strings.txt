@@ -1,0 +1,29 @@
+# Strings exported from IDA
+# Format: address | length | type | string
+#================================================================================
+
+0x2a8 | 28 | ASCII | /lib64/ld-linux-x86-64.so.2
+0x4e6 | 6 | ASCII | fopen
+0x4f1 | 6 | ASCII | fgets
+0x4f7 | 8 | ASCII | strcspn
+0x504 | 7 | ASCII | stdout
+0x50b | 6 | ASCII | close
+0x511 | 15 | ASCII | __cxa_finalize
+0x520 | 7 | ASCII | setbuf
+0x527 | 7 | ASCII | strcmp
+0x52e | 18 | ASCII | __libc_start_main
+0x540 | 10 | ASCII | libc.so.6
+0x54a | 12 | ASCII | GLIBC_2.2.5
+0x556 | 28 | ASCII | _ITM_deregisterTMCloneTable
+0x572 | 15 | ASCII | __gmon_start__
+0x581 | 26 | ASCII | _ITM_registerTMCloneTable
+0x200a | 9 | ASCII | flag.txt
+0x2013 | 22 | ASCII | Cannot read flag.txt.
+0x202b | 13 | ASCII | /dev/urandom
+0x2038 | 27 | ASCII | Can't access /dev/urandom.
+0x2058 | 36 | ASCII | Data not received from /dev/urandom
+0x207c | 10 | ASCII | Password:
+0x2088 | 40 | ASCII | I swore that was the right password ...
+0x20b0 | 31 | ASCII | Guess I couldn't gaslight you!
+0x20d0 | 69 | ASCII | If I gaslight you enough, you won't be able to guess my password! :)
+0x21cf | 6 | ASCII | ;*3$"

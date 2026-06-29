@@ -1,0 +1,11 @@
+# Imports
+# Format: func-addr:func-name
+#============================================================
+
+
+# Module: .dynsym
+0x601070:puts@@GLIBC_2.2.5
+0x601078:read@@GLIBC_2.2.5
+0x601080:__libc_start_main@@GLIBC_2.2.5
+0x601088:setvbuf@@GLIBC_2.2.5
+0x601090:__gmon_start__

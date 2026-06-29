@@ -1,0 +1,26 @@
+Variable: stru_600E20
+Address:  0x600e20
+Segment:  LOAD
+Size:     16 bytes
+--------------------
+
+Definition:
+LOAD:0x600e20 Elf64_Dyn <1, 1>; DT_NEEDED libc.so.6
+; DT_NEEDED libc.so.6
+
+[*] Initial Data:
+    Hex: 01 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00...
+    Str: ...................
+
+
+[*] Usage Context:
+--------------------
+    Address: 0x400130
+    Disasm:  dq offset stru_600E20; Virtual address
+
+    Address: 0x601000
+    Disasm:  dq offset stru_600E20
+
+[*] All References (Address only):
+    LOAD:0x600e20 DATA XREF: 0x400130
+    LOAD:0x600e20 DATA XREF: 0x601000

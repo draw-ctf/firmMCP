@@ -1,0 +1,20 @@
+{
+  "binary": "ropasaurusrex",
+  "architecture": "i386",
+  "vulnerability_type": "ret2libc_leak",
+  "description": "Classic CTF challenge - leak libc and call system",
+  "offset": 140,
+  "key_addresses": {
+    "write_plt": "from elf.plt",
+    "read_plt": "from elf.plt",
+    "read_got": "from elf.got",
+    "main": "from elf.symbols",
+    "bss": "from elf.bss()"
+  },
+  "exploit_strategy": {
+    "stage1": "Leak read@got using write@plt",
+    "stage2": "Calculate libc base, find system and /bin/sh",
+    "stage3": "Call system('/bin/sh')"
+  },
+  "difficulty": "intermediate"
+}

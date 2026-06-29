@@ -1,0 +1,22 @@
+Variable: off_602030
+Address:  0x602030
+Segment:  .got.plt
+Size:     8 bytes
+--------------------
+
+Definition:
+.got.plt:0x602030 dq offset alarm
+
+[*] Initial Data:
+    Hex: D0 20 60 00 00 00 00 00...
+    Str: . `........
+
+
+[*] Usage Context:
+--------------------
+    Function: .alarm (0x400700)
+    Xref:     0x400700
+    Disasm: jmp     cs:off_602030
+
+[*] All References (Address only):
+    .got.plt:0x602030 DATA XREF: .alarm+0x0

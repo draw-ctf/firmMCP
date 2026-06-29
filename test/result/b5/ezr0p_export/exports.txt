@@ -1,0 +1,22 @@
+# Exports
+# Format: func-addr:func-name
+#============================================================
+
+0x8048650:__libc_csu_fini
+0x8048440:__x86.get_pc_thunk.bx
+0x804a040:stderr@@GLIBC_2.0
+0x804850b:init_func
+0x8048654:.term_proc
+0x804a024:__dso_handle
+0x804866c:_IO_stdin_used
+0x80485f0:__libc_csu_init
+0x804a060:stdin@@GLIBC_2.0
+0x8048410:_start
+0x8048668:_fp_hw
+0x804a080:buf
+0x804a064:stdout@@GLIBC_2.0
+0x80485bb:main
+0x804a028:__bss_start
+0x804837c:.init_proc
+0x8048554:dofunc
+0x804a020:__data_start

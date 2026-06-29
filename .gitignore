@@ -47,10 +47,10 @@ Thumbs.db
 
 # Large local datasets and extracted analysis artifacts
 /Dynamic_analysis/
-/MDB-MCP/
 /attachment/
-/test/
-/test_data/
 
 # Generated service volumes
 /mcp-in-action/mcp-rag/milvus-mcp-server/volumes/
+
+# Backups of nested repository metadata
+/.nested_git_backup/

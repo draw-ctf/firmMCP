@@ -1,0 +1,26 @@
+Variable: _DYNAMIC
+Address:  0x403e20
+Segment:  LOAD
+Size:     16 bytes
+--------------------
+
+Definition:
+LOAD:0x403e20 Elf64_Dyn <1, 1>; DT_NEEDED libc.so.6
+; DT_NEEDED libc.so.6
+
+[*] Initial Data:
+    Hex: 01 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00...
+    Str: ...................
+
+
+[*] Usage Context:
+--------------------
+    Address: 0x4001a0
+    Disasm:  dq offset _DYNAMIC; Virtual address
+
+    Address: 0x404000
+    Disasm:  dq offset _DYNAMIC
+
+[*] All References (Address only):
+    LOAD:0x403e20 DATA XREF: 0x4001a0
+    LOAD:0x403e20 DATA XREF: 0x404000

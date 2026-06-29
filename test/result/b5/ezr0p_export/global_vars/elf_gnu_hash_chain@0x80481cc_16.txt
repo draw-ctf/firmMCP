@@ -1,0 +1,14 @@
+Variable: elf_gnu_hash_chain
+Address:  0x80481cc
+Segment:  LOAD
+Size:     16 bytes
+--------------------
+
+Definition:
+LOAD:0x80481cc dd 1C8C1D29h, 1C8BF238h, 0C0E34BACh, 10615567h
+
+[*] Initial Data:
+    Hex: 29 1D 8C 1C 38 F2 8B 1C AC 4B E3 C0 67 55 61 10...
+    Str: )...8....K..gUa....
+
+[*] All References (Address only):

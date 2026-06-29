@@ -1,0 +1,27 @@
+Variable: __gmon_start___ptr
+Address:  0x8049ffc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x8049ffc dd offset __imp___gmon_start__
+
+[*] Initial Data:
+    Hex: 98 A1 04 08...
+    Str: .......
+
+
+[*] Usage Context:
+--------------------
+    Function: .init_proc (0x804837c)
+    Xref:     0x804838b
+    Disasm: mov     eax, ds:(__gmon_start___ptr - 804A000h)[ebx]
+
+    Function: __gmon_start__ (0x8048400)
+    Xref:     0x8048400
+    Disasm: jmp     ds:__gmon_start___ptr
+
+[*] All References (Address only):
+    .got:0x8049ffc DATA XREF: .init_proc+0xf
+    .got:0x8049ffc DATA XREF: __gmon_start__+0x0

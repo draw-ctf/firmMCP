@@ -1,0 +1,19 @@
+# Strings exported from IDA
+# Format: address | length | type | string
+#================================================================================
+
+0x8048154 | 19 | ASCII | /lib/ld-linux.so.2
+0x804828d | 10 | ASCII | libc.so.6
+0x8048297 | 15 | ASCII | _IO_stdin_used
+0x80482ab | 6 | ASCII | stdin
+0x80482b6 | 7 | ASCII | stdout
+0x80482bd | 7 | ASCII | stderr
+0x80482c4 | 7 | ASCII | system
+0x80482cb | 8 | ASCII | setvbuf
+0x80482d3 | 18 | ASCII | __libc_start_main
+0x80482e5 | 15 | ASCII | __gmon_start__
+0x80482f4 | 10 | ASCII | GLIBC_2.0
+0x8048670 | 39 | ASCII | echo welcome to xzctf,have a fan time\n
+0x8048697 | 25 | ASCII | please tell me your name
+0x80486b0 | 25 | ASCII | now it's your play time~
+0x804873f | 5 | ASCII | ;*2$"

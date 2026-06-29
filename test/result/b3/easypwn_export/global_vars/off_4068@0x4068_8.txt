@@ -1,0 +1,22 @@
+Variable: off_4068
+Address:  0x4068
+Segment:  .got.plt
+Size:     8 bytes
+--------------------
+
+Definition:
+.got.plt:0x4068 dq offset exit
+
+[*] Initial Data:
+    Hex: F0 40 00 00 00 00 00 00...
+    Str: .@.........
+
+
+[*] Usage Context:
+--------------------
+    Function: .exit (0x10d0)
+    Xref:     0x10d0
+    Disasm: jmp     cs:off_4068
+
+[*] All References (Address only):
+    .got.plt:0x4068 DATA XREF: .exit+0x0

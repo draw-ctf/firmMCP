@@ -1,0 +1,19 @@
+# Strings exported from IDA
+# Format: address | length | type | string
+#================================================================================
+
+0x400318 | 28 | ASCII | /lib64/ld-linux-x86-64.so.2
+0x4004c1 | 10 | ASCII | libc.so.6
+0x4004d0 | 6 | ASCII | stdin
+0x4004db | 7 | ASCII | stdout
+0x4004e2 | 7 | ASCII | stderr
+0x4004e9 | 7 | ASCII | system
+0x4004f0 | 7 | ASCII | setbuf
+0x4004f7 | 18 | ASCII | __libc_start_main
+0x400509 | 12 | ASCII | GLIBC_2.2.5
+0x400515 | 15 | ASCII | __gmon_start__
+0x402004 | 8 | ASCII | /bin/sh
+0x40200c | 22 | ASCII | Do you konw ret2text?
+0x402022 | 22 | ASCII | It's a easy challenge
+0x402038 | 12 | ASCII | You failed.
+0x4020f7 | 6 | ASCII | :*3$"

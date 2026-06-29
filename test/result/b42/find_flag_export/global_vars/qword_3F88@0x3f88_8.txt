@@ -1,0 +1,22 @@
+Variable: qword_3F88
+Address:  0x3f88
+Segment:  .got
+Size:     8 bytes
+--------------------
+
+Definition:
+.got:0x3f88 dq 0
+
+[*] Initial Data:
+    Hex: 00 00 00 00 00 00 00 00...
+    Str: ...........
+
+
+[*] Usage Context:
+--------------------
+    Function: sub_1020 (0x1020)
+    Xref:     0x1020
+    Disasm: push    cs:qword_3F88
+
+[*] All References (Address only):
+    .got:0x3f88 DATA XREF: sub_1020+0x0

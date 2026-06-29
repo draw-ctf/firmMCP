@@ -1,0 +1,22 @@
+Variable: off_404030
+Address:  0x404030
+Segment:  .got.plt
+Size:     8 bytes
+--------------------
+
+Definition:
+.got.plt:0x404030 dq offset read
+
+[*] Initial Data:
+    Hex: B0 40 40 00 00 00 00 00...
+    Str: .@@........
+
+
+[*] Usage Context:
+--------------------
+    Function: .read (0x4010a0)
+    Xref:     0x4010a4
+    Disasm: bnd jmp cs:off_404030
+
+[*] All References (Address only):
+    .got.plt:0x404030 DATA XREF: .read+0x4

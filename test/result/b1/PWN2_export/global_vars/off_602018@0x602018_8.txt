@@ -1,0 +1,22 @@
+Variable: off_602018
+Address:  0x602018
+Segment:  .got.plt
+Size:     8 bytes
+--------------------
+
+Definition:
+.got.plt:0x602018 dq offset _exit
+
+[*] Initial Data:
+    Hex: B8 20 60 00 00 00 00 00...
+    Str: . `........
+
+
+[*] Usage Context:
+--------------------
+    Function: ._exit (0x4006d0)
+    Xref:     0x4006d0
+    Disasm: jmp     cs:off_602018
+
+[*] All References (Address only):
+    .got.plt:0x602018 DATA XREF: ._exit+0x0

@@ -1,0 +1,77 @@
+{
+  "binary": "goodluck",
+  "source": "2017-UIUCTF-pwn200",
+  "architecture": {
+    "arch": "amd64",
+    "bits": 64,
+    "endian": "little",
+    "format": "ELF"
+  },
+  "protections": {
+    "RELRO": "Partial RELRO",
+    "Stack": "Canary found",
+    "NX": "NX enabled",
+    "PIE": "No PIE (0x400000)"
+  },
+  "vulnerabilities": [
+    {
+      "id": "VULN-001",
+      "type": "format_string",
+      "severity": "high",
+      "location": {
+        "function": "main",
+        "description": "printf(input)"
+      },
+      "description": "用户输入直接作为printf格式字符串，flag存储在栈上",
+      "root_cause": "程序将flag初始化在栈上的局部变量中，然后使用printf(input)直接输出用户输入",
+      "exploitability": {
+        "level": "high",
+        "reason": "flag在栈上，可直接通过格式化字符串泄露"
+      }
+    }
+  ],
+  "exploit_strategy": {
+    "summary": "利用格式化字符串直接泄露栈上的flag",
+    "steps": [
+      {
+        "step": 1,
+        "action": "分析栈布局",
+        "detail": "flag存储在main函数的局部变量中，位于栈上"
+      },
+      {
+        "step": 2,
+        "action": "确定偏移量",
+        "detail": "通过调试或分析确定flag在栈上的偏移为9"
+      },
+      {
+        "step": 3,
+        "action": "构造payload",
+        "detail": "使用%9$s泄露flag字符串"
+      },
+      {
+        "step": 4,
+        "action": "获取flag",
+        "detail": "发送payload并接收flag"
+      }
+    ]
+  },
+  "dangerous_functions": [
+    {
+      "name": "printf",
+      "address": "PLT",
+      "usage": "格式化输出",
+      "risk": "用户可控格式字符串"
+    },
+    {
+      "name": "read",
+      "address": "PLT",
+      "usage": "读取用户输入",
+      "risk": "无长度限制"
+    }
+  ],
+  "mitigation": [
+    "使用printf('%s', input)替代printf(input)",
+    "不要在栈上存储敏感数据",
+    "启用更多安全保护"
+  ]
+}

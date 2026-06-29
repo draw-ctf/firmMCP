@@ -1,0 +1,9 @@
+# Memory dump: 0x404060 - 0x404090
+# Segment: .bss
+#============================================================================
+
+# Address        | Hex Bytes                                       | ASCII
+#----------------------------------------------------------------------------
+0000000000404060 | FF FF FF FF FF FF FF FF  FF FF FF FF FF FF FF FF  | ................
+0000000000404070 | FF FF FF FF FF FF FF FF  FF FF FF FF FF FF FF FF  | ................
+0000000000404080 | FF FF FF FF FF FF FF FF  FF FF FF FF FF FF FF FF  | ................

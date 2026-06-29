@@ -1,0 +1,57 @@
+{
+  "pattern_id": "FMT-004",
+  "pattern_name": "盲注格式化字符串漏洞 - GOT劫持",
+  "category": "Format String Vulnerability",
+  "cwe": "CWE-134",
+  "description": "无二进制文件情况下，通过盲注技术利用格式化字符串漏洞",
+  "detection_patterns": [
+    "无限循环的printf(input)",
+    "无二进制文件提供",
+    "可多次发送payload"
+  ],
+  "exploit_patterns": [
+    {
+      "type": "blind_leak",
+      "payload_pattern": "%{width}$s + marker + p64(addr)",
+      "purpose": "盲注泄露任意地址内容",
+      "marker_usage": "STARTEND等标记用于识别泄露数据的边界"
+    },
+    {
+      "type": "binary_reconstruction",
+      "payload_pattern": "逐地址泄露程序内存",
+      "purpose": "重建部分二进制文件用于分析",
+      "range": "通常泄露代码段0x400000-0x401000"
+    },
+    {
+      "type": "libc_identification",
+      "payload_pattern": "泄露GOT表中的libc函数地址",
+      "purpose": "使用LibcSearcher确定libc版本",
+      "common_functions": "read, write, puts"
+    },
+    {
+      "type": "got_overwrite",
+      "payload_pattern": "fmtstr_payload(offset, {got: target}, write_size='short')",
+      "purpose": "使用short write避免payload过长",
+      "reason": "完整write可能因payload过长被截断"
+    }
+  ],
+  "blind_techniques": {
+    "offset_discovery": {
+      "method": "遍历%p偏移找到格式化字符串位置",
+      "start": "通常从偏移1开始",
+      "range": "64位程序通常在偏移6-20"
+    },
+    "null_byte_handling": {
+      "problem": "泄露遇到NULL字节会停止",
+      "solution": "逐字节泄露或使用多个payload"
+    },
+    "newline_handling": {
+      "problem": "payload包含换行符会被截断",
+      "solution": "避免使用0x0a，使用其他偏移"
+    }
+  },
+  "references": [
+    "https://ctf-wiki.org/pwn/linux/user-mode/fmtstr/",
+    "Blind Format String Attack Research"
+  ]
+}

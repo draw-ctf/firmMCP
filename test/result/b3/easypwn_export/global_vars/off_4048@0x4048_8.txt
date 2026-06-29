@@ -1,0 +1,22 @@
+Variable: off_4048
+Address:  0x4048
+Segment:  .got.plt
+Size:     8 bytes
+--------------------
+
+Definition:
+.got.plt:0x4048 dq offset strcmp
+
+[*] Initial Data:
+    Hex: D0 40 00 00 00 00 00 00...
+    Str: .@.........
+
+
+[*] Usage Context:
+--------------------
+    Function: .strcmp (0x1090)
+    Xref:     0x1090
+    Disasm: jmp     cs:off_4048
+
+[*] All References (Address only):
+    .got.plt:0x4048 DATA XREF: .strcmp+0x0

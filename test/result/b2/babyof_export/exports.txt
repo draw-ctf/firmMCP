@@ -1,0 +1,10 @@
+# Exports
+# Format: func-addr:func-name
+#============================================================
+
+0x601040:stdout
+0x601050:stdin
+0x601060:stderr
+0x4004f0:.init_proc
+0x400754:.term_proc
+0x400550:start

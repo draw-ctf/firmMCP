@@ -1,0 +1,16 @@
+# Strings exported from IDA
+# Format: address | length | type | string
+#================================================================================
+
+0x400238 | 28 | ASCII | /lib64/ld-linux-x86-64.so.2
+0x4003a1 | 10 | ASCII | libc.so.6
+0x4003b0 | 6 | ASCII | stdin
+0x4003bb | 7 | ASCII | stdout
+0x4003c2 | 7 | ASCII | stderr
+0x4003c9 | 8 | ASCII | setvbuf
+0x4003d1 | 18 | ASCII | __libc_start_main
+0x4003e3 | 12 | ASCII | GLIBC_2.2.5
+0x4003ef | 15 | ASCII | __gmon_start__
+0x400768 | 39 | ASCII | Do you know how to do buffer overflow?
+0x40078f | 15 | ASCII | I hope you win
+0x40085f | 6 | ASCII | ;*3$"

@@ -1,0 +1,28 @@
+{
+  "vuln_id": "VULN-004",
+  "binary": "hacknote",
+  "type": "Missing NULL Check After Free",
+  "severity": "Medium",
+  "cvss_score": 6.5,
+  "file": "hacknote.c",
+  "vulnerable_function": "del_note",
+  "function_addr": "0x08048804",
+  "description": "After freeing memory, the notelist[idx] pointer is not set to NULL, allowing double-free or use-after-free scenarios.",
+  "evidence": {
+    "source_code": {
+      "location": "hacknote.c:57-61",
+      "code": "if (notelist[idx]) {\n    free(notelist[idx]->content);\n    free(notelist[idx]);\n    puts(\"Success\");\n}\n// Missing: notelist[idx] = NULL;"
+    },
+    "expected_pattern": "free(ptr); ptr = NULL;",
+    "actual_behavior": "free(ptr); // ptr remains dangling"
+  },
+  "impact": {
+    "description": "Enables use-after-free exploitation",
+    "consequences": [
+      "Dangling pointer remains in notelist array",
+      "Subsequent operations use freed memory",
+      "Enables heap exploitation primitives"
+    ]
+  },
+  "status": "VERIFIED"
+}

@@ -1,0 +1,14 @@
+Variable: elf_gnu_hash_indexes
+Address:  0x3b0
+Segment:  LOAD
+Size:     8 bytes
+--------------------
+
+Definition:
+LOAD:0x3b0 dq 10018000A10000h
+
+[*] Initial Data:
+    Hex: 00 00 A1 00 80 01 10 00...
+    Str: ...........
+
+[*] All References (Address only):

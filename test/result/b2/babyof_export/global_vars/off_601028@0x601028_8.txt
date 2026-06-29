@@ -1,0 +1,22 @@
+Variable: off_601028
+Address:  0x601028
+Segment:  .got.plt
+Size:     8 bytes
+--------------------
+
+Definition:
+.got.plt:0x601028 dq offset setvbuf
+
+[*] Initial Data:
+    Hex: 88 10 60 00 00 00 00 00...
+    Str: ..`........
+
+
+[*] Usage Context:
+--------------------
+    Function: .setvbuf (0x400540)
+    Xref:     0x400540
+    Disasm: jmp     cs:off_601028
+
+[*] All References (Address only):
+    .got.plt:0x601028 DATA XREF: .setvbuf+0x0

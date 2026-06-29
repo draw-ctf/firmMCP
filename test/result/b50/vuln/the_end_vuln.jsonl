@@ -1,0 +1,63 @@
+{
+  "vuln_id": "VULN-001",
+  "binary": "the_end",
+  "type": "arbitrary_write",
+  "severity": "CRITICAL",
+  "arch": "x86-64",
+  "pie": true,
+  "relro": "Partial RELRO",
+  "stack_canary": false,
+  "nx": true,
+  "description": "任意地址写漏洞，允许攻击者修改libc中的_IO_2_1_stdout_虚表指针，实现代码执行",
+  "vulnerability_details": {
+    "location": "main function @ 0x8d0",
+    "root_cause": "程序允许用户进行5次任意地址写操作，每次可写1字节",
+    "trigger_flow": [
+      "1. 程序调用sleep(0)，泄露sleep()的GOT表地址",
+      "2. 程序关闭stdout和stderr",
+      "3. 循环5次：读取8字节地址，然后向该地址写入1字节",
+      "4. 程序调用exit(1337)退出"
+    ],
+    "exploitation_strategy": {
+      "method": "IO_FILE vtable hijacking",
+      "steps": [
+        "1. 从泄露的sleep地址计算libc基址",
+        "2. 定位stdout的vtable指针(_IO_2_1_stdout_->vtable)",
+        "3. 将vtable指针修改为指向libc内的fake vtable",
+        "4. 修改fake vtable中的__overflow指针为one_gadget",
+        "5. 当程序调用exit()时，会触发fflush(stdout)，调用__overflow，执行one_gadget"
+      ]
+    },
+    "constraints": {
+      "write_limit": "5次写入，每次1字节",
+      "no_shell_input": "stdout/stderr已关闭，无法直接交互",
+      "libc_version": "2.23 (无vtable检查)"
+    }
+  },
+  "functions": {
+    "main": {
+      "address": "0x8d0",
+      "operations": [
+        "sleep(0)",
+        "printf(\"here is a gift %p, good luck ;)\\n\", sleep@got)",
+        "fflush(stdout)",
+        "close(1) - stdout",
+        "close(2) - stderr",
+        "for i in range(5): read(0, &addr, 8); read(0, addr, 1)",
+        "exit(1337)"
+      ]
+    }
+  },
+  "libc_offsets": {
+    "libc-2.23.so": {
+      "sleep": "0xf44c0",
+      "one_gadget_1": "0xf02b0",
+      "one_gadget_2": "0xf02a4",
+      "stdout_vtable": "0x3c56f8",
+      "fake_vtable": "0x3c5588",
+      "target_addr": "0x3c55e0"
+    }
+  },
+  "status": "VERIFIED",
+  "poc_available": true
+}

@@ -1,0 +1,22 @@
+Variable: off_601020
+Address:  0x601020
+Segment:  .got.plt
+Size:     8 bytes
+--------------------
+
+Definition:
+.got.plt:0x601020 dq offset read
+
+[*] Initial Data:
+    Hex: 78 10 60 00 00 00 00 00...
+    Str: x.`........
+
+
+[*] Usage Context:
+--------------------
+    Function: .read (0x400530)
+    Xref:     0x400530
+    Disasm: jmp     cs:off_601020
+
+[*] All References (Address only):
+    .got.plt:0x601020 DATA XREF: .read+0x0

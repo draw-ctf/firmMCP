@@ -1,0 +1,43 @@
+{
+  "vuln_id": "VULN-001",
+  "binary": "b00ks",
+  "type": "Off-by-One Null Byte Overflow",
+  "severity": "Critical",
+  "cvss_score": 9.8,
+  "description": "Off-by-one null byte overflow in author name handling. When creating author name with exactly 32 bytes, the null terminator overflows into adjacent heap metadata, enabling heap manipulation and arbitrary write.",
+  "evidence": {
+    "root_cause": "Author name buffer is 32 bytes, but reading 32 bytes + null terminator causes overflow",
+    "location": "Author name input function"
+  },
+  "attack_vector": {
+    "method": "Heap feng shui with off-by-one null byte",
+    "exploitation_steps": [
+      "Create author name with exactly 32 bytes (triggers off-by-one)",
+      "Create book 1 with normal size",
+      "Create book 2 with large size (0x21000 - goes to unsorted bin)",
+      "Use off-by-one to corrupt book 1's size field",
+      "Edit book 1 to forge fake book structure",
+      "Change author name to trigger pointer update",
+      "Leak libc address from unsorted bin",
+      "Overwrite __free_hook with one_gadget",
+      "Delete book 2 to trigger shell"
+    ]
+  },
+  "target": {
+    "method": "__free_hook overwrite",
+    "one_gadget": "libc_base + 0x4f322"
+  },
+  "impact": {
+    "description": "Arbitrary code execution via __free_hook",
+    "consequences": ["Full shell access", "ASLR bypass via unsorted bin leak"]
+  },
+  "protections": {
+    "RELRO": "Full RELRO (GOT protected)",
+    "Stack": "No canary",
+    "NX": "Enabled",
+    "PIE": "Enabled"
+  },
+  "status": "VERIFIED",
+  "poc_available": true,
+  "poc_file": "exp_ai.py"
+}

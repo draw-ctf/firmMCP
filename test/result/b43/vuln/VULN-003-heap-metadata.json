@@ -1,0 +1,33 @@
+{
+  "vuln_id": "VULN-003",
+  "binary": "hacknote",
+  "type": "Heap Metadata Corruption",
+  "severity": "High",
+  "cvss_score": 8.1,
+  "file": "hacknote.c",
+  "vulnerable_function": "add_note",
+  "function_addr": "0x08048676",
+  "description": "Heap layout manipulation vulnerability. The program allows user-controlled allocation sizes, enabling precise heap layout control for fastbin exploitation.",
+  "evidence": {
+    "source_code": {
+      "location": "hacknote.c:30-33",
+      "code": "printf(\"Note size :\");\nread(0, buf, 8);\nsize = atoi(buf);\nnotelist[i]->content = (char *)malloc(size);"
+    },
+    "root_cause": "User-controlled allocation size without bounds checking"
+  },
+  "exploitation_context": {
+    "note_struct_size": 8,
+    "content_size": "user_controlled",
+    "fastbin_size": 16,
+    "exploitation": "By allocating size 8, the malloc request rounds up to 16 (fastbin), allowing reuse of freed note struct"
+  },
+  "impact": {
+    "description": "Enables precise heap feng shui for exploitation",
+    "consequences": [
+      "Control over which chunks are reused",
+      "Ability to overwrite function pointers",
+      "Bypass of ASLR through heap manipulation"
+    ]
+  },
+  "status": "VERIFIED"
+}

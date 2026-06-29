@@ -1,0 +1,14 @@
+Variable: elf_gnu_hash_indexes
+Address:  0x4003b0
+Segment:  LOAD
+Size:     8 bytes
+--------------------
+
+Definition:
+LOAD:0x4003b0 dq 210018000200100h
+
+[*] Initial Data:
+    Hex: 00 01 20 00 80 01 10 02...
+    Str: .. ........
+
+[*] All References (Address only):

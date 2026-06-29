@@ -1,0 +1,14 @@
+Variable: _GLOBAL_OFFSET_TABLE_
+Address:  0x404000
+Segment:  .got.plt
+Size:     8 bytes
+--------------------
+
+Definition:
+.got.plt:0x404000 dq offset _DYNAMIC
+
+[*] Initial Data:
+    Hex: 20 3E 40 00 00 00 00 00...
+    Str:  >@........
+
+[*] All References (Address only):

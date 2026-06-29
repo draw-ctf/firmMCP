@@ -1,0 +1,37 @@
+{
+  "id": "VULN-001",
+  "file": "ezr0p",
+  "function": "dofunc",
+  "address": "0x8048554",
+  "line": null,
+  "type": "stack_buffer_overflow",
+  "severity": "critical",
+  "dangerous_func": "read",
+  "evidence": "局部缓冲区buf[28]字节，但read读取0x30(48)字节，导致栈溢出，可覆盖返回地址",
+  "details": {
+    "buffer_size": 28,
+    "read_size": 48,
+    "overflow_bytes": 20,
+    "offset_to_ret": 32,
+    "can_bypass": ["saved_ebp", "return_address"]
+  },
+  "exploitation": {
+    "possible": true,
+    "method": "ROP",
+    "requirements": [
+      "无Stack Canary",
+      "无PIE",
+      "system@plt可调用"
+    ],
+    "payload_structure": {
+      "padding": 28,
+      "saved_ebp": 4,
+      "return_addr": "system@plt (0x80483d0)",
+      "fake_ret": "任意值",
+      "argument": "buf地址 (0x804a080) - 存储/bin/sh"
+    }
+  },
+  "status": "VERIFIED",
+  "poc_file": "exploit.py",
+  "impact": "未认证远程代码执行(RCE)"
+}

@@ -1,0 +1,32 @@
+Variable: _GLOBAL_OFFSET_TABLE_
+Address:  0x804a000
+Segment:  .got.plt
+Size:     4 bytes
+--------------------
+
+Definition:
+.got.plt:0x804a000 dd offset _DYNAMIC
+
+[*] Initial Data:
+    Hex: 14 9F 04 08...
+    Str: .......
+
+
+[*] Usage Context:
+--------------------
+    Function: .init_proc (0x804837c)
+    Xref:     0x8048385
+    Disasm: add     ebx, (offset _GLOBAL_OFFSET_TABLE_ - $)
+
+    Function: __libc_csu_init (0x80485f0)
+    Xref:     0x80485f9
+    Disasm: add     ebx, (offset _GLOBAL_OFFSET_TABLE_ - $)
+
+    Function: .term_proc (0x8048654)
+    Xref:     0x804865d
+    Disasm: add     ebx, (offset _GLOBAL_OFFSET_TABLE_ - $)
+
+[*] All References (Address only):
+    .got.plt:0x804a000 DATA XREF: .init_proc+0x9
+    .got.plt:0x804a000 DATA XREF: __libc_csu_init+0x9
+    .got.plt:0x804a000 DATA XREF: .term_proc+0x9

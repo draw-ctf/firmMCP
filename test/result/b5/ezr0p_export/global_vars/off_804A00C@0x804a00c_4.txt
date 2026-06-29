@@ -1,0 +1,22 @@
+Variable: off_804A00C
+Address:  0x804a00c
+Segment:  .got.plt
+Size:     4 bytes
+--------------------
+
+Definition:
+.got.plt:0x804a00c dd offset read
+
+[*] Initial Data:
+    Hex: 84 A1 04 08...
+    Str: .......
+
+
+[*] Usage Context:
+--------------------
+    Function: .read (0x80483b0)
+    Xref:     0x80483b0
+    Disasm: jmp     ds:off_804A00C
+
+[*] All References (Address only):
+    .got.plt:0x804a00c DATA XREF: .read+0x0

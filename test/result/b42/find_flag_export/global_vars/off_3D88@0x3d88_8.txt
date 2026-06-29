@@ -1,0 +1,22 @@
+Variable: off_3D88
+Address:  0x3d88
+Segment:  .fini_array
+Size:     8 bytes
+--------------------
+
+Definition:
+.fini_array:0x3d88 dq offset sub_11E0
+
+[*] Initial Data:
+    Hex: E0 11 00 00 00 00 00 00...
+    Str: ...........
+
+
+[*] Usage Context:
+--------------------
+    Function: init (0x1480)
+    Xref:     0x149d
+    Disasm: lea     rbp, off_3D88
+
+[*] All References (Address only):
+    .fini_array:0x3d88 DATA XREF: init+0x1d

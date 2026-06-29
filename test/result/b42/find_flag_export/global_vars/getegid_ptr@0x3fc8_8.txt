@@ -1,0 +1,22 @@
+Variable: getegid_ptr
+Address:  0x3fc8
+Segment:  .got
+Size:     8 bytes
+--------------------
+
+Definition:
+.got:0x3fc8 dq offset getegid
+
+[*] Initial Data:
+    Hex: 68 40 00 00 00 00 00 00...
+    Str: h@.........
+
+
+[*] Usage Context:
+--------------------
+    Function: .getegid (0x1120)
+    Xref:     0x1124
+    Disasm: bnd jmp cs:getegid_ptr
+
+[*] All References (Address only):
+    .got:0x3fc8 DATA XREF: .getegid+0x4

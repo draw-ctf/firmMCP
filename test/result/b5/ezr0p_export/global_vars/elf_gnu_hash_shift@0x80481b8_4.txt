@@ -1,0 +1,14 @@
+Variable: elf_gnu_hash_shift
+Address:  0x80481b8
+Segment:  LOAD
+Size:     4 bytes
+--------------------
+
+Definition:
+LOAD:0x80481b8 dd 5
+
+[*] Initial Data:
+    Hex: 05 00 00 00...
+    Str: .......
+
+[*] All References (Address only):

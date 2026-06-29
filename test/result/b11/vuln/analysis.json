@@ -1,0 +1,40 @@
+{
+  "binary": "ret2libc1",
+  "file_type": "ELF 32-bit LSB executable, Intel i386",
+  "architecture": "i386",
+  "bits": 32,
+  "vulnerability_type": "stack_buffer_overflow",
+  "vulnerability_subtype": "ret2libc_stage1",
+  "dangerous_functions": [
+    {
+      "name": "gets",
+      "location": "main",
+      "risk": "critical",
+      "description": "Reads unlimited input into buffer"
+    }
+  ],
+  "offset": {
+    "buffer_to_ret": 112,
+    "calculation": "buffer(100) + alignment + saved_ebp(4) = 112"
+  },
+  "protection": {
+    "canary": false,
+    "nx": true,
+    "pie": false,
+    "relro": "partial"
+  },
+  "key_addresses": {
+    "system_plt": "0x08048460",
+    "binsh_string": "0x08048720",
+    "exit_plt": "0x08048440"
+  },
+  "exploit_strategy": {
+    "type": "ret2libc",
+    "subtype": "known_addresses",
+    "description": "Call system(\"/bin/sh\") with known addresses",
+    "payload_structure": "padding(112) + system_plt(4) + fake_ret(4) + binsh_addr(4)",
+    "prerequisite": "system and /bin/sh addresses known"
+  },
+  "difficulty": "beginner",
+  "source_available": true
+}

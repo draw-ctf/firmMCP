@@ -1,0 +1,24 @@
+Variable: stderr
+Address:  0x601060
+Segment:  .bss
+Size:     8 bytes
+Type:     FILE *
+--------------------
+
+Definition:
+.bss:0x601060 dq ?; Copy of shared data
+; Copy of shared data
+
+
+[*] Usage Context:
+--------------------
+    Address: 0x400388
+    Disasm:  Elf64_Sym <offset aStderr - offset byte_4003A0,\
+
+    Function: main (0x40066b)
+    Xref:     0x4006ab
+    Disasm: mov     rax, cs:stderr
+
+[*] All References (Address only):
+    .bss:0x601060 DATA XREF: 0x400388
+    .bss:0x601060 DATA XREF: main+0x40

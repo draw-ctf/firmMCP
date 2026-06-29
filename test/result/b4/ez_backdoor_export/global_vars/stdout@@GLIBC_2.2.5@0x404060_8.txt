@@ -1,0 +1,25 @@
+Variable: stdout@@GLIBC_2.2.5
+Address:  0x404060
+Segment:  .bss
+Size:     8 bytes
+Type:     FILE *
+--------------------
+
+Definition:
+.bss:0x404060 dq ?; Alternative name is 'stdout'
+; Alternative name is 'stdout'
+Copy of shared data
+
+
+[*] Usage Context:
+--------------------
+    Address: 0x400478
+    Disasm:  Elf64_Sym <offset aStdout - offset unk_4004C0,\
+
+    Function: main (0x4011e6)
+    Xref:     0x401202
+    Disasm: mov     rax, cs:stdout@@GLIBC_2_2_5
+
+[*] All References (Address only):
+    .bss:0x404060 DATA XREF: 0x400478
+    .bss:0x404060 DATA XREF: main+0x1c

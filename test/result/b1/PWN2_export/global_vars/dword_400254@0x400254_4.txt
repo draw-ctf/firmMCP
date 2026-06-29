@@ -1,0 +1,22 @@
+Variable: dword_400254
+Address:  0x400254
+Segment:  LOAD
+Size:     4 bytes
+--------------------
+
+Definition:
+LOAD:0x400254 dd 4; Name Size
+; Name Size
+
+[*] Initial Data:
+    Hex: 04 00 00 00...
+    Str: .......
+
+
+[*] Usage Context:
+--------------------
+    Address: 0x400168
+    Disasm:  dq offset dword_400254; Virtual address
+
+[*] All References (Address only):
+    LOAD:0x400254 DATA XREF: 0x400168

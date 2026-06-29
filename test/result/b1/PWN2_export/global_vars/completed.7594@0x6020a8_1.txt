@@ -1,0 +1,23 @@
+Variable: completed.7594
+Address:  0x6020a8
+Segment:  .bss
+Size:     1 bytes
+--------------------
+
+Definition:
+.bss:0x6020a8 db ?
+
+
+[*] Usage Context:
+--------------------
+    Function: __do_global_dtors_aux (0x400840)
+    Xref:     0x400840
+    Disasm: cmp     cs:completed_7594, 0
+
+    Function: __do_global_dtors_aux (0x400840)
+    Xref:     0x400853
+    Disasm: mov     cs:completed_7594, 1
+
+[*] All References (Address only):
+    .bss:0x6020a8 DATA XREF: __do_global_dtors_aux+0x0
+    .bss:0x6020a8 DATA XREF: __do_global_dtors_aux+0x13

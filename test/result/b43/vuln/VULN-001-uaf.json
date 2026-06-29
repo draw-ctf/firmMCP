@@ -1,0 +1,63 @@
+{
+  "vuln_id": "VULN-001",
+  "binary": "hacknote",
+  "type": "Use-After-Free",
+  "severity": "Critical",
+  "cvss_score": 9.8,
+  "file": "hacknote.c",
+  "vulnerable_function": "del_note",
+  "function_addr": "0x08048804",
+  "description": "Use-After-Free vulnerability in del_note function. After freeing note structures, the pointer is not set to NULL, allowing use of dangling pointers.",
+  "evidence": {
+    "source_code": {
+      "location": "hacknote.c:57-61",
+      "code": "if (notelist[idx]) {\n    free(notelist[idx]->content);\n    free(notelist[idx]);\n    puts(\"Success\");\n}"
+    },
+    "assembly": {
+      "location": "del_note+0x80",
+      "instructions": [
+        "0x8048893: call free@plt",
+        "0x80488a5: push %eax",
+        "0x80488a8: call free@plt"
+      ]
+    },
+    "root_cause": "Pointer not nullified after free. notelist[idx] remains pointing to freed memory."
+  },
+  "attack_vector": {
+    "method": "Heap manipulation through fastbin",
+    "prerequisites": [
+      "Ability to add notes (choice 1)",
+      "Ability to delete notes (choice 2)",
+      "Ability to print notes (choice 3)"
+    ],
+    "exploitation_steps": [
+      "Add two notes with size 32 (allocates two note structs + two content buffers)",
+      "Delete note 0 (frees struct and content, adds to fastbin)",
+      "Delete note 1 (frees struct and content, adds to fastbin)",
+      "Add new note with size 8 (reuses freed chunk, overwrites function pointer)",
+      "Print note 0 (calls overwritten function pointer -> magic())"
+    ]
+  },
+  "impact": {
+    "description": "Arbitrary code execution leading to full system compromise",
+    "consequences": [
+      "Execute arbitrary code with program privileges",
+      "Read sensitive files (flag)",
+      "Potential privilege escalation"
+    ]
+  },
+  "mitigation": {
+    "immediate": [
+      "Set pointer to NULL after free: notelist[idx] = NULL;",
+      "Clear count variable appropriately"
+    ],
+    "long_term": [
+      "Use safe memory management practices",
+      "Implement double-free detection",
+      "Use memory sanitizers in development"
+    ]
+  },
+  "status": "VERIFIED",
+  "poc_available": true,
+  "poc_file": "exp.py"
+}

@@ -1,0 +1,7 @@
+{
+  "binary": "over.over",
+  "architecture": "amd64",
+  "vulnerability_type": "stack_pivot",
+  "description": "Pivot stack to controlled area",
+  "difficulty": "advanced"
+}

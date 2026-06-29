@@ -1,0 +1,36 @@
+{
+  "vuln_id": "VULN-002",
+  "binary": "hacknote",
+  "type": "Dangling Pointer",
+  "severity": "High",
+  "cvss_score": 7.5,
+  "file": "hacknote.c",
+  "vulnerable_function": "print_note",
+  "function_addr": "0x080488d5",
+  "description": "Dangling pointer usage in print_note function. The function checks if notelist[idx] exists but doesn't verify if the memory has been freed.",
+  "evidence": {
+    "source_code": {
+      "location": "hacknote.c:74-76",
+      "code": "if (notelist[idx]) {\n    notelist[idx]->printnote(notelist[idx]);\n}"
+    },
+    "assembly": {
+      "location": "print_note+0x45",
+      "instructions": [
+        "0x804891a: mov 0x804a070(,%eax,4),%eax",
+        "0x8048921: mov 0x0(%eax),%edx",
+        "0x8048924: call *%edx"
+      ]
+    },
+    "root_cause": "Pointer validity check only verifies non-null, not if memory is still allocated"
+  },
+  "related_vulnerability": "VULN-001",
+  "impact": {
+    "description": "Use of freed memory leading to code execution",
+    "consequences": [
+      "Call to arbitrary function pointer",
+      "Information disclosure",
+      "Code execution"
+    ]
+  },
+  "status": "VERIFIED"
+}

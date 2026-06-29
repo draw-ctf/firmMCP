@@ -1,0 +1,46 @@
+{
+  "binary": "stack_example",
+  "file_type": "ELF 32-bit LSB executable, Intel i386",
+  "architecture": "i386",
+  "bits": 32,
+  "vulnerability_type": "stack_buffer_overflow",
+  "vulnerability_subtype": "basic",
+  "dangerous_functions": [
+    {
+      "name": "gets",
+      "location": "vulnerable+0x9",
+      "risk": "critical",
+      "description": "Reads unlimited input into fixed-size buffer"
+    }
+  ],
+  "buffer_details": {
+    "name": "s",
+    "size": 12,
+    "type": "char array",
+    "location": "stack"
+  },
+  "offset": {
+    "buffer_to_ret": 16,
+    "buffer_size": 12,
+    "saved_ebp": 4,
+    "calculation": "buffer_size(12) + saved_ebp(4) = 16"
+  },
+  "protection": {
+    "canary": false,
+    "nx": true,
+    "pie": false,
+    "relro": "partial"
+  },
+  "key_addresses": {
+    "success": "0x0804843b",
+    "vulnerable": "0x08048456",
+    "main": "0x0804846b"
+  },
+  "exploit_strategy": {
+    "type": "ret2text",
+    "description": "Overwrite return address to jump to success() function",
+    "payload_structure": "padding(16) + success_addr(4)"
+  },
+  "difficulty": "beginner",
+  "source_available": true
+}

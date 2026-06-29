@@ -1,0 +1,22 @@
+Variable: off_600E18
+Address:  0x600e18
+Segment:  .fini_array
+Size:     8 bytes
+--------------------
+
+Definition:
+.fini_array:0x600e18 dq offset sub_400600
+
+[*] Initial Data:
+    Hex: 00 06 40 00 00 00 00 00...
+    Str: ..@........
+
+
+[*] Usage Context:
+--------------------
+    Function: init (0x4006e0)
+    Xref:     0x4006f3
+    Disasm: lea     rbp, off_600E18
+
+[*] All References (Address only):
+    .fini_array:0x600e18 DATA XREF: init+0x13

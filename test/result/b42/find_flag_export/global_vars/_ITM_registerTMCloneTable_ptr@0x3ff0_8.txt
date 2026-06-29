@@ -1,0 +1,22 @@
+Variable: _ITM_registerTMCloneTable_ptr
+Address:  0x3ff0
+Segment:  .got
+Size:     8 bytes
+--------------------
+
+Definition:
+.got:0x3ff0 dq offset _ITM_registerTMCloneTable
+
+[*] Initial Data:
+    Hex: 90 40 00 00 00 00 00 00...
+    Str: .@.........
+
+
+[*] Usage Context:
+--------------------
+    Function: sub_11A0 (0x11a0)
+    Xref:     0x11c4
+    Disasm: mov     rax, cs:_ITM_registerTMCloneTable_ptr
+
+[*] All References (Address only):
+    .got:0x3ff0 DATA XREF: sub_11A0+0x24

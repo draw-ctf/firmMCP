@@ -1,0 +1,30 @@
+{
+  "vuln_id": "VULN-001",
+  "binary": "pwn1_sctf_2016",
+  "type": "Stack Buffer Overflow (Character Expansion)",
+  "severity": "Critical",
+  "cvss_score": 9.8,
+  "description": "Stack buffer overflow in vuln() via fgets() with character replacement. 'I' is replaced with 'you', causing 3x expansion and overflow.",
+  "evidence": {
+    "vulnerable_function": "vuln",
+    "function_addr": "0x080491af",
+    "buffer_size": "0x3c (60 bytes)",
+    "expansion": "'I' -> 'you' (3x)"
+  },
+  "attack_vector": {
+    "method": "Use 'I' characters to expand payload",
+    "calculation": "20 'I' chars = 60 bytes after expansion",
+    "target": "get_flag function"
+  },
+  "impact": {
+    "description": "Read flag.txt",
+    "consequences": ["Flag disclosure"]
+  },
+  "protections": {
+    "RELRO": "Partial",
+    "Stack": "No canary",
+    "NX": "Enabled",
+    "PIE": "No PIE"
+  },
+  "status": "VERIFIED"
+}

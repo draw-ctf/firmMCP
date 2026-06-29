@@ -1,0 +1,22 @@
+Variable: qword_601010
+Address:  0x601010
+Segment:  .got.plt
+Size:     8 bytes
+--------------------
+
+Definition:
+.got.plt:0x601010 dq 0
+
+[*] Initial Data:
+    Hex: 00 00 00 00 00 00 00 00...
+    Str: ...........
+
+
+[*] Usage Context:
+--------------------
+    Function: sub_400510 (0x400510)
+    Xref:     0x400516
+    Disasm: jmp     cs:qword_601010
+
+[*] All References (Address only):
+    .got.plt:0x601010 DATA XREF: sub_400510+0x6

@@ -1,0 +1,36 @@
+Variable: x
+Address:  0x6020ac
+Segment:  .bss
+Size:     4 bytes
+--------------------
+
+Definition:
+.bss:0x6020ac dd ?
+
+
+[*] Usage Context:
+--------------------
+    Function: encrypt (0x4009a0)
+    Xref:     0x4009e7
+    Disasm: mov     eax, cs:x
+
+    Function: encrypt (0x4009a0)
+    Xref:     0x4009f8
+    Disasm: mov     eax, cs:x
+
+[*] All References (Address only):
+    .bss:0x6020ac DATA XREF: encrypt+0x47
+    .bss:0x6020ac DATA XREF: encrypt+0x58
+    .bss:0x6020ac DATA XREF: encrypt+0x69
+    .bss:0x6020ac DATA XREF: encrypt+0x6f
+    .bss:0x6020ac DATA XREF: encrypt+0x87
+    .bss:0x6020ac DATA XREF: encrypt+0x98
+    .bss:0x6020ac DATA XREF: encrypt+0xa9
+    .bss:0x6020ac DATA XREF: encrypt+0xaf
+    .bss:0x6020ac DATA XREF: encrypt+0xc7
+    .bss:0x6020ac DATA XREF: encrypt+0xd8
+    .bss:0x6020ac DATA XREF: encrypt+0xe9
+    .bss:0x6020ac DATA XREF: encrypt+0xef
+    .bss:0x6020ac DATA XREF: encrypt+0x105
+    .bss:0x6020ac DATA XREF: encrypt+0x10e
+    .bss:0x6020ac DATA XREF: encrypt+0x114

@@ -1,0 +1,66 @@
+Variable: byte_400448
+Address:  0x400448
+Segment:  LOAD
+Size:     1 bytes
+--------------------
+
+Definition:
+LOAD:0x400448 db 0
+
+[*] Initial Data:
+    Hex: 00...
+    Str: ....
+
+
+[*] Usage Context:
+--------------------
+    Address: 0x4002e0
+    Disasm:  Elf64_Sym <offset aExit - offset byte_400448,\
+
+    Address: 0x4002f8
+    Disasm:  Elf64_Sym <offset aPuts - offset byte_400448,\
+
+    Address: 0x400310
+    Disasm:  Elf64_Sym <offset aStrlen - offset byte_400448,\
+
+    Address: 0x400328
+    Disasm:  Elf64_Sym <offset aAlarm - offset byte_400448,\
+
+    Address: 0x400340
+    Disasm:  Elf64_Sym <offset aLibcStartMain - offset byte_400448,\
+
+    Address: 0x400358
+    Disasm:  Elf64_Sym <offset aGetchar - offset byte_400448,\
+
+    Address: 0x400370
+    Disasm:  Elf64_Sym <offset aSignal - offset byte_400448,\
+
+    Address: 0x400388
+    Disasm:  Elf64_Sym <offset aGmonStart - offset byte_400448,\
+
+    Address: 0x4003a0
+    Disasm:  Elf64_Sym <offset aGets - offset byte_400448,\
+
+    Address: 0x4003b8
+    Disasm:  Elf64_Sym <offset aFflush - offset byte_400448,\
+
+    ... and 8 more references.
+[*] All References (Address only):
+    LOAD:0x400448 DATA XREF: 0x4002e0
+    LOAD:0x400448 DATA XREF: 0x4002f8
+    LOAD:0x400448 DATA XREF: 0x400310
+    LOAD:0x400448 DATA XREF: 0x400328
+    LOAD:0x400448 DATA XREF: 0x400340
+    LOAD:0x400448 DATA XREF: 0x400358
+    LOAD:0x400448 DATA XREF: 0x400370
+    LOAD:0x400448 DATA XREF: 0x400388
+    LOAD:0x400448 DATA XREF: 0x4003a0
+    LOAD:0x400448 DATA XREF: 0x4003b8
+    LOAD:0x400448 DATA XREF: 0x4003d0
+    LOAD:0x400448 DATA XREF: 0x4003e8
+    LOAD:0x400448 DATA XREF: 0x400400
+    LOAD:0x400448 DATA XREF: 0x400418
+    LOAD:0x400448 DATA XREF: 0x400430
+    LOAD:0x400448 DATA XREF: 0x400508
+    LOAD:0x400448 DATA XREF: 0x400518
+    LOAD:0x400448 DATA XREF: 0x400528

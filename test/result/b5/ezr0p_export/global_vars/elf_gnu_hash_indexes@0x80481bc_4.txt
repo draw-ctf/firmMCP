@@ -1,0 +1,14 @@
+Variable: elf_gnu_hash_indexes
+Address:  0x80481bc
+Segment:  LOAD
+Size:     4 bytes
+--------------------
+
+Definition:
+LOAD:0x80481bc dd 22022B80h
+
+[*] Initial Data:
+    Hex: 80 2B 02 22...
+    Str: .+."...
+
+[*] All References (Address only):

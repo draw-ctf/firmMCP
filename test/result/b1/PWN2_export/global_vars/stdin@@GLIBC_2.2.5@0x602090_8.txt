@@ -1,0 +1,25 @@
+Variable: stdin@@GLIBC_2.2.5
+Address:  0x602090
+Segment:  .bss
+Size:     8 bytes
+Type:     FILE *
+--------------------
+
+Definition:
+.bss:0x602090 dq ?; Alternative name is 'stdin'
+; Alternative name is 'stdin'
+Copy of shared data
+
+
+[*] Usage Context:
+--------------------
+    Address: 0x400418
+    Disasm:  Elf64_Sym <offset aStdin - offset byte_400448,\
+
+    Function: init (0x4008a5)
+    Xref:     0x4008c7
+    Disasm: mov     rax, cs:stdin@@GLIBC_2_2_5
+
+[*] All References (Address only):
+    .bss:0x602090 DATA XREF: 0x400418
+    .bss:0x602090 DATA XREF: init+0x22

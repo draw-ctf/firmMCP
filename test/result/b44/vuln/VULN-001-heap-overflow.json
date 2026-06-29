@@ -1,0 +1,67 @@
+{
+  "vuln_id": "VULN-001",
+  "binary": "heapcreator",
+  "type": "Heap Overflow (Off-by-One)",
+  "severity": "Critical",
+  "cvss_score": 9.8,
+  "file": "heapcreator.c",
+  "vulnerable_function": "edit_heap",
+  "function_addr": "0x00400a74",
+  "description": "Off-by-one heap overflow vulnerability in edit_heap function. The read_input call reads size+1 bytes, allowing overflow into adjacent heap chunk's size field.",
+  "evidence": {
+    "source_code": {
+      "location": "heapcreator.c:74",
+      "code": "read_input(heaparray[idx]->content, heaparray[idx]->size+1);  // +1 causes overflow!"
+    },
+    "assembly": {
+      "location": "edit_heap+0x89",
+      "instructions": [
+        "mov heaparray[idx]->size, %rdx",
+        "add $0x1, %rdx",
+        "call read_input"
+      ]
+    },
+    "root_cause": "read_input reads size+1 bytes, overflowing into next chunk's metadata"
+  },
+  "attack_vector": {
+    "method": "Heap overflow to corrupt chunk size field",
+    "prerequisites": [
+      "Ability to create heaps (choice 1)",
+      "Ability to edit heaps (choice 2)",
+      "Ability to delete heaps (choice 4)"
+    ],
+    "exploitation_steps": [
+      "Create heap 0 with size 0x18 (chunk size 0x20)",
+      "Create heap 1 with size 0x10 (chunk size 0x20)",
+      "Edit heap 0 with overflow payload to modify heap 1's struct size to 0x41",
+      "Delete heap 1 (puts corrupted chunk into fastbin)",
+      "Create heap 1 with size 0x30 (reuses corrupted chunk)",
+      "Overwrite heap 1's content pointer to free@GOT",
+      "Show heap 1 to leak libc address",
+      "Edit heap 1 to write system@libc to free@GOT",
+      "Delete heap 0 (triggers system(\"/bin/sh\"))"
+    ]
+  },
+  "impact": {
+    "description": "Arbitrary code execution via GOT overwrite",
+    "consequences": [
+      "Libc address leak",
+      "GOT table overwrite",
+      "Full shell access"
+    ]
+  },
+  "mitigation": {
+    "immediate": [
+      "Remove +1 from read_input size parameter",
+      "Use exact size: read_input(heaparray[idx]->content, heaparray[idx]->size)"
+    ],
+    "long_term": [
+      "Bounds checking on all heap operations",
+      "Use safe memory functions",
+      "Enable Full RELRO to protect GOT"
+    ]
+  },
+  "status": "VERIFIED",
+  "poc_available": true,
+  "poc_file": "exp_ai.py"
+}

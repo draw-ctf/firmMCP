@@ -1,0 +1,22 @@
+Variable: off_602040
+Address:  0x602040
+Segment:  .got.plt
+Size:     8 bytes
+--------------------
+
+Definition:
+.got.plt:0x602040 dq offset getchar
+
+[*] Initial Data:
+    Hex: E0 20 60 00 00 00 00 00...
+    Str: . `........
+
+
+[*] Usage Context:
+--------------------
+    Function: .getchar (0x400720)
+    Xref:     0x400720
+    Disasm: jmp     cs:off_602040
+
+[*] All References (Address only):
+    .got.plt:0x602040 DATA XREF: .getchar+0x0

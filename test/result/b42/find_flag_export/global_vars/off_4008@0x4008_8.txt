@@ -1,0 +1,27 @@
+Variable: off_4008
+Address:  0x4008
+Segment:  .data
+Size:     8 bytes
+Type:     void *
+--------------------
+
+Definition:
+.data:0x4008 dq offset off_4008
+
+[*] Initial Data:
+    Hex: 08 40 00 00 00 00 00 00...
+    Str: .@.........
+
+
+[*] Usage Context:
+--------------------
+    Function: sub_11E0 (0x11e0)
+    Xref:     0x11fb
+    Disasm: mov     rdi, cs:off_4008; void *
+
+    Address: 0x4008
+    Disasm:  dq offset off_4008
+
+[*] All References (Address only):
+    .data:0x4008 DATA XREF: sub_11E0+0x1b
+    .data:0x4008 DATA XREF: 0x4008

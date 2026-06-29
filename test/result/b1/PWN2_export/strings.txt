@@ -1,0 +1,38 @@
+# Strings exported from IDA
+# Format: address | length | type | string
+#================================================================================
+
+0x400238 | 28 | ASCII | /lib64/ld-linux-x86-64.so.2
+0x400449 | 10 | ASCII | libc.so.6
+0x400458 | 7 | ASCII | fflush
+0x40045f | 15 | ASCII | __isoc99_scanf
+0x40046e | 7 | ASCII | signal
+0x40047a | 6 | ASCII | stdin
+0x400480 | 6 | ASCII | _exit
+0x400486 | 7 | ASCII | strlen
+0x40048d | 8 | ASCII | getchar
+0x400495 | 7 | ASCII | stdout
+0x40049c | 7 | ASCII | stderr
+0x4004a3 | 6 | ASCII | alarm
+0x4004a9 | 8 | ASCII | setvbuf
+0x4004b1 | 18 | ASCII | __libc_start_main
+0x4004c3 | 15 | ASCII | __gmon_start__
+0x4004d2 | 10 | ASCII | GLIBC_2.7
+0x4004dc | 12 | ASCII | GLIBC_2.2.5
+0x400ca8 | 8 | ASCII | Timeout
+0x400cb0 | 37 | ASCII | Input your Plaintext to be encrypted
+0x400cd5 | 11 | ASCII | Ciphertext
+0x400ce0 | 69 | ASCII | ====================================================================
+0x400d25 | 10 | ASCII | 1.Encrypt
+0x400d2f | 10 | ASCII | 2.Decrypt
+0x400d39 | 7 | ASCII | 3.Exit
+0x400d40 | 19 | ASCII | Input your choice!
+0x400d58 | 63 | ASCII | EEEEEEE                            hh      iii                
+0x400d98 | 63 | ASCII | EE      mm mm mmmm    aa aa   cccc hh          nn nnn    eee  
+0x400dd8 | 63 | ASCII | EEEEE   mmm  mm  mm  aa aaa cc     hhhhhh  iii nnn  nn ee   e 
+0x400e18 | 63 | ASCII | EE      mmm  mm  mm aa  aaa cc     hh   hh iii nn   nn eeeee  
+0x400e58 | 63 | ASCII | EEEEEEE mmm  mm  mm  aaa aa  ccccc hh   hh iii nn   nn  eeeee 
+0x400e98 | 36 | ASCII | Welcome to this Encryption machine\n
+0x400ec0 | 34 | ASCII | I think you can do it by yourself
+0x400ee7 | 17 | ASCII | Something Wrong!
+0x400fbf | 6 | ASCII | ;*3$"

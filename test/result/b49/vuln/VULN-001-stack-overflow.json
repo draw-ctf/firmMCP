@@ -1,0 +1,30 @@
+{
+  "vuln_id": "VULN-001",
+  "binary": "warmup_csaw_2016",
+  "type": "Stack Buffer Overflow",
+  "severity": "Critical",
+  "cvss_score": 9.8,
+  "description": "Stack buffer overflow in main() via gets(). Buffer is 0x40 bytes but gets() reads unlimited input.",
+  "evidence": {
+    "vulnerable_function": "main",
+    "function_addr": "0x0040061d",
+    "buffer_size": "0x40 (64 bytes)",
+    "dangerous_func": "gets@plt"
+  },
+  "attack_vector": {
+    "method": "Stack overflow to call system('cat flag.txt')",
+    "offset": "0x40 + 8 = 0x48 bytes",
+    "target": "system@plt with 'cat flag.txt' string"
+  },
+  "impact": {
+    "description": "Read flag.txt",
+    "consequences": ["Flag disclosure"]
+  },
+  "protections": {
+    "RELRO": "Partial",
+    "Stack": "No canary",
+    "NX": "Enabled (but RWX segments)",
+    "PIE": "No PIE"
+  },
+  "status": "VERIFIED"
+}

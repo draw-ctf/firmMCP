@@ -1,0 +1,14 @@
+Variable: elf_gnu_hash_nbuckets
+Address:  0x308
+Segment:  LOAD
+Size:     4 bytes
+--------------------
+
+Definition:
+LOAD:0x308 dd 2
+
+[*] Initial Data:
+    Hex: 02 00 00 00...
+    Str: .......
+
+[*] All References (Address only):

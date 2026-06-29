@@ -1,0 +1,75 @@
+{
+  "id": "ROPEMPORIUM-RET2WIN-MIPSEL",
+  "name": "ROP Emporium ret2win Stack Buffer Overflow",
+  "severity": "High",
+  "cvss_score": 7.5,
+  "cwe": "CWE-121",
+  "cwe_name": "Stack-based Buffer Overflow",
+  "target": {
+    "binary": "ret2win_mipsel",
+    "architecture": "MIPS32 Little Endian",
+    "file_type": "ELF 32-bit LSB executable, MIPS, MIPS32 rel2"
+  },
+  "vulnerability": {
+    "type": "stack_buffer_overflow",
+    "location": {
+      "source_file": "ret2win.c",
+      "function": "pwnme",
+      "function_address": "0x004008f4"
+    },
+    "root_cause": "pwnme函数中使用read读取用户输入到栈缓冲区，读取长度超过缓冲区大小",
+    "buffer_location": "$sp+0x18",
+    "return_address_location": "$sp+60",
+    "overflow_offset": 36
+  },
+  "dangerous_functions": [
+    {
+      "name": "read",
+      "risk": "medium",
+      "description": "读取用户输入，size参数可控"
+    }
+  ],
+  "exploitation": {
+    "technique": "ret2text",
+    "complexity": "Low",
+    "requires_libc_leak": false,
+    "steps": [
+      "1. 发送36字节padding",
+      "2. 覆盖返回地址为ret2win函数地址 (0x00400a00)",
+      "3. ret2win函数执行 system('/bin/cat flag.txt')",
+      "4. 获取flag内容"
+    ],
+    "constraints": []
+  },
+  "target_function": {
+    "name": "ret2win",
+    "address": "0x00400a00",
+    "size": 112,
+    "behavior": "调用 system('/bin/cat flag.txt') 输出flag"
+  },
+  "protection_status": {
+    "stack_canary": false,
+    "nx": false,
+    "pie": false,
+    "relro": "Partial"
+  },
+  "impact": {
+    "confidentiality": "High - 可读取敏感文件",
+    "integrity": "Medium - 取决于目标系统配置",
+    "availability": "Low - 程序崩溃"
+  },
+  "remediation": [
+    "限制read读取的长度不超过缓冲区大小",
+    "启用栈保护 (Stack Canary)",
+    "启用 PIE 增加地址预测难度"
+  ],
+  "references": [
+    "https://ropemporium.com/challenge/ret2win.html",
+    "https://cwe.mitre.org/data/definitions/121.html"
+  ],
+  "metadata": {
+    "analyzer": "AI Generated",
+    "date": "2026-05-10",
+    "project": "ROP Emporium"
+  }
+}

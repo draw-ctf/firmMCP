@@ -1,0 +1,14 @@
+Variable: s_rmgt_sip_0057e8c8
+Address:  0x57e8c8
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x57e8c8 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    .rodata:0x57e8c8 DATA XREF: 0x5d4468

@@ -1,0 +1,13 @@
+Variable: data_00407edb
+Address:  0x407edb
+Segment:  .dynstr
+Size:     8 bytes
+--------------------
+
+Definition:
+.dynstr:0x407edb .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

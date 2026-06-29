@@ -1,0 +1,23 @@
+Variable: PTR_url_gid_member_get_005d76ec
+Address:  0x5d76ec
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d76ec .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: urlgidlist_data (0x48289c)
+    Xref:     0x482918
+    Disasm: lw t9,-0x7734(gp)
+
+    Function: FUN_004826ec (0x4826ec)
+    Xref:     0x482768
+    Disasm: lw t9,-0x7734(gp)
+
+[*] All References (Address only):
+    .got:0x5d76ec DATA XREF: urlgidlist_data+0x7c
+    .got:0x5d76ec DATA XREF: FUN_004826ec+0x7c

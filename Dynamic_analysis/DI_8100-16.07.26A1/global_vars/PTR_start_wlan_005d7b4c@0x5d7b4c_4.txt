@@ -1,0 +1,23 @@
+Variable: PTR_start_wlan_005d7b4c
+Address:  0x5d7b4c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7b4c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x479200
+    Disasm: lw t9,-0x72d4(gp)
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x4797a8
+    Disasm: lw t9,-0x72d4(gp)
+
+[*] All References (Address only):
+    .got:0x5d7b4c DATA XREF: FUN_00478774+0xa8c
+    .got:0x5d7b4c DATA XREF: FUN_00478774+0x1034

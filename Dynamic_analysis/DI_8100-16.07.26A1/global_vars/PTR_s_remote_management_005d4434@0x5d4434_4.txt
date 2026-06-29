@@ -1,0 +1,18 @@
+Variable: PTR_s_remote_management_005d4434
+Address:  0x5d4434
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d4434 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: webgl_data (0x419354)
+    Xref:     0x419398
+    Disasm: lw v1,0x4(a2)
+
+[*] All References (Address only):
+    .data:0x5d4434 DATA XREF: webgl_data+0x44

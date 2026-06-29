@@ -1,0 +1,18 @@
+Variable: PTR_s_http_gname_en_005d4440
+Address:  0x5d4440
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d4440 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: webgl_data (0x419354)
+    Xref:     0x419394
+    Disasm: lw v0,0x0(a2)
+
+[*] All References (Address only):
+    .data:0x5d4440 DATA XREF: webgl_data+0x40

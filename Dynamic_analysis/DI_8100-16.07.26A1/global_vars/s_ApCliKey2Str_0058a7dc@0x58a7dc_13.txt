@@ -1,0 +1,19 @@
+Variable: s_ApCliKey2Str_0058a7dc
+Address:  0x58a7dc
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x58a7dc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047d688 (0x47d688)
+    Xref:     0x47d9b8
+    Disasm: _addiu a0,a0,-0x5824
+
+[*] All References (Address only):
+    .rodata:0x58a7dc DATA XREF: FUN_0047d688+0x330
+    .rodata:0x58a7dc DATA XREF: 0x5d4d1c

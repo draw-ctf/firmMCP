@@ -1,0 +1,18 @@
+Variable: PTR_base_network_nvarms_dhcp_005d7474
+Address:  0x5d7474
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7474 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: base_network_data (0x41b0f4)
+    Xref:     0x41b590
+    Disasm: lw a0,-0x79ac(gp)
+
+[*] All References (Address only):
+    .got:0x5d7474 DATA XREF: base_network_data+0x49c

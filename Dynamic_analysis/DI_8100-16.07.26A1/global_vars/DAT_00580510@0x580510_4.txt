@@ -1,0 +1,28 @@
+Variable: DAT_00580510
+Address:  0x580510
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x580510 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: menu_nat_more_data (0x423664)
+    Xref:     0x4236f4
+    Disasm: lw a0,0x4(v0)
+
+    Function: wansvpns_data (0x432a10)
+    Xref:     0x432a74
+    Disasm: lw a0,0x4(v0)
+
+    Function: menu_nat_data (0x421b44)
+    Xref:     0x421be0
+    Disasm: lw a0,0x4(v0)
+
+[*] All References (Address only):
+    .rodata:0x580510 DATA XREF: menu_nat_more_data+0x90
+    .rodata:0x580510 DATA XREF: wansvpns_data+0x64
+    .rodata:0x580510 DATA XREF: menu_nat_data+0x9c

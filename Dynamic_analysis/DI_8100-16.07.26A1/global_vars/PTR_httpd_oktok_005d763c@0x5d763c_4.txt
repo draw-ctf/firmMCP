@@ -1,0 +1,68 @@
+Variable: PTR_httpd_oktok_005d763c
+Address:  0x5d763c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d763c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_big_file (0x40e9d0)
+    Xref:     0x40ea50
+    Disasm: lw v0,-0x77e4(gp)
+
+    Function: httpd_send_big_file (0x40e9d0)
+    Xref:     0x40ecd8
+    Disasm: _lw v0,-0x77e4(gp)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40fd9c
+    Disasm: lw v0,-0x77e4(gp)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40fbcc
+    Disasm: lw v0,-0x77e4(gp)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40f9cc
+    Disasm: lw v0,-0x77e4(gp)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40f7ac
+    Disasm: lw v0,-0x77e4(gp)
+
+    Function: httpd_send_info (0x40dd80)
+    Xref:     0x40ddac
+    Disasm: lw v0,-0x77e4(gp)
+
+    Function: httpd_send_html_file (0x411afc)
+    Xref:     0x411b30
+    Disasm: lw v0,-0x77e4(gp)
+
+    Function: httpd_start (0x40ef18)
+    Xref:     0x40ef6c
+    Disasm: lw v0,-0x77e4(gp)
+
+    Function: httpd_send_mime_file (0x4117d8)
+    Xref:     0x41180c
+    Disasm: lw v0,-0x77e4(gp)
+
+    Function: FUN_0040f398 (0x40f398)
+    Xref:     0x40f3c4
+    Disasm: lw v0,-0x77e4(gp)
+
+[*] All References (Address only):
+    .got:0x5d763c DATA XREF: httpd_send_big_file+0x80
+    .got:0x5d763c DATA XREF: httpd_send_big_file+0x308
+    .got:0x5d763c DATA XREF: httpd_cgi_ret+0x7a8
+    .got:0x5d763c DATA XREF: httpd_cgi_ret+0x5d8
+    .got:0x5d763c DATA XREF: httpd_cgi_ret+0x3d8
+    .got:0x5d763c DATA XREF: httpd_cgi_ret+0x1b8
+    .got:0x5d763c DATA XREF: httpd_send_info+0x2c
+    .got:0x5d763c DATA XREF: httpd_send_html_file+0x34
+    .got:0x5d763c DATA XREF: httpd_start+0x54
+    .got:0x5d763c DATA XREF: httpd_send_mime_file+0x34
+    .got:0x5d763c DATA XREF: FUN_0040f398+0x2c

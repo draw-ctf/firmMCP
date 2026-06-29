@@ -1,0 +1,18 @@
+Variable: DAT_00585d60
+Address:  0x585d60
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x585d60 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: userinfo_data (0x44f3d4)
+    Xref:     0x44f6dc
+    Disasm: lw t0,0x14(v0)
+
+[*] All References (Address only):
+    .rodata:0x585d60 DATA XREF: userinfo_data+0x308

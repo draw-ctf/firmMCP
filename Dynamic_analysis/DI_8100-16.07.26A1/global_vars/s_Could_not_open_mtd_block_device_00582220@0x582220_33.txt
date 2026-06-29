@@ -1,0 +1,23 @@
+Variable: s_Could_not_open_mtd_block_device_00582220
+Address:  0x582220
+Segment:  .rodata
+Size:     33 bytes
+--------------------
+
+Definition:
+.rodata:0x582220 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: flash_Uboot_read (0x42d15c)
+    Xref:     0x42d344
+    Disasm: addiu a0,a0,0x2220
+
+    Function: flash_Kernel_read (0x42cb44)
+    Xref:     0x42cd2c
+    Disasm: addiu a0,a0,0x2220
+
+[*] All References (Address only):
+    .rodata:0x582220 DATA XREF: flash_Uboot_read+0x1e8
+    .rodata:0x582220 DATA XREF: flash_Kernel_read+0x1e8

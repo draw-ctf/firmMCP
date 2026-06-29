@@ -1,0 +1,18 @@
+Variable: s_WSC_ERROR_HASH_FAIL_0058a9e8
+Address:  0x58a9e8
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x58a9e8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: getWscStatusStr (0x47e1fc)
+    Xref:     0x47e314
+    Disasm: _addiu v0,v0,-0x5618
+
+[*] All References (Address only):
+    .rodata:0x58a9e8 DATA XREF: getWscStatusStr+0x118

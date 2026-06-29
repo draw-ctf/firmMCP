@@ -1,0 +1,18 @@
+Variable: PTR_DAT_005d4984
+Address:  0x5d4984
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d4984 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: user_list_down_asp (0x45ba98)
+    Xref:     0x45bc20
+    Disasm: lw a1,0x4984(v1)
+
+[*] All References (Address only):
+    .data:0x5d4984 DATA XREF: user_list_down_asp+0x188

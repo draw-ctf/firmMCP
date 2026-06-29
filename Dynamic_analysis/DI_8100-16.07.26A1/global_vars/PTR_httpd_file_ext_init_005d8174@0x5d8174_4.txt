@@ -1,0 +1,18 @@
+Variable: PTR_httpd_file_ext_init_005d8174
+Address:  0x5d8174
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8174 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: mem_init_fun (0x412ce4)
+    Xref:     0x412d3c
+    Disasm: lw t9,-0x6cac(gp)
+
+[*] All References (Address only):
+    .got:0x5d8174 DATA XREF: mem_init_fun+0x58

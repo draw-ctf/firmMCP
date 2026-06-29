@@ -1,0 +1,84 @@
+Variable: s_text/html_004859c8
+Address:  0x4859c8
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x4859c8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: notify_htm (0x44cc2c)
+    Xref:     0x44cd70
+    Disasm: move a1,s2
+
+    Function: notify_htm (0x44cc2c)
+    Xref:     0x44cd24
+    Disasm: move a1,s2
+
+    Function: httpd_find_type (0x40c4c0)
+    Xref:     0x40c530
+    Disasm: _lw v0,0x0(v0)
+
+    Function: auth_htm (0x44b8fc)
+    Xref:     0x44ba40
+    Disasm: move a1,s2
+
+    Function: auth_htm (0x44b8fc)
+    Xref:     0x44b9f4
+    Disasm: move a1,s2
+
+    Function: tgfile_htm (0x426964)
+    Xref:     0x426abc
+    Disasm: addiu a1,a1,0x59c8
+
+    Function: ddate_htm (0x44bdf0)
+    Xref:     0x44bf34
+    Disasm: move a1,s2
+
+    Function: ddate_htm (0x44bdf0)
+    Xref:     0x44bee8
+    Disasm: move a1,s2
+
+    Function: flow_warn_htm (0x44c198)
+    Xref:     0x44c2dc
+    Disasm: move a1,s2
+
+    Function: flow_warn_htm (0x44c198)
+    Xref:     0x44c290
+    Disasm: move a1,s2
+
+    Function: install_htm (0x44cd98)
+    Xref:     0x44cedc
+    Disasm: move a1,s2
+
+    Function: install_htm (0x44cd98)
+    Xref:     0x44ce90
+    Disasm: move a1,s2
+
+    Function: ddate_notify_htm (0x44c734)
+    Xref:     0x44c878
+    Disasm: move a1,s2
+
+    Function: ddate_notify_htm (0x44c734)
+    Xref:     0x44c82c
+    Disasm: move a1,s2
+
+[*] All References (Address only):
+    .rodata:0x4859c8 DATA XREF: notify_htm+0x144
+    .rodata:0x4859c8 DATA XREF: notify_htm+0xf8
+    .rodata:0x4859c8 DATA XREF: httpd_find_type+0x70
+    .rodata:0x4859c8 DATA XREF: auth_htm+0x144
+    .rodata:0x4859c8 DATA XREF: auth_htm+0xf8
+    .rodata:0x4859c8 DATA XREF: tgfile_htm+0x158
+    .rodata:0x4859c8 DATA XREF: ddate_htm+0x144
+    .rodata:0x4859c8 DATA XREF: ddate_htm+0xf8
+    .rodata:0x4859c8 DATA XREF: flow_warn_htm+0x144
+    .rodata:0x4859c8 DATA XREF: flow_warn_htm+0xf8
+    .rodata:0x4859c8 DATA XREF: install_htm+0x144
+    .rodata:0x4859c8 DATA XREF: install_htm+0xf8
+    .rodata:0x4859c8 DATA XREF: ddate_notify_htm+0x144
+    .rodata:0x4859c8 DATA XREF: ddate_notify_htm+0xf8
+    .rodata:0x4859c8 DATA XREF: 0x5d10c4

@@ -1,0 +1,18 @@
+Variable: s_www.wayos.net_005886dc
+Address:  0x5886dc
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x5886dc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wayos_guanggao_data (0x46a26c)
+    Xref:     0x46a36c
+    Disasm: sw v1,0x18(sp)
+
+[*] All References (Address only):
+    .rodata:0x5886dc DATA XREF: wayos_guanggao_data+0x100

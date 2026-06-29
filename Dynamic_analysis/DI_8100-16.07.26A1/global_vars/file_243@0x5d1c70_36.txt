@@ -1,0 +1,16 @@
+Variable: file_243
+Address:  0x5d1c70
+Segment:  .data
+Size:     36 bytes
+--------------------
+
+Definition:
+.data:0x5d1c70 .byte 36
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    .data:0x5d1c70 DATA XREF: 0x0
+    .data:0x5d1c70 DATA XREF: 0x5d71dc
+    .data:0x5d1c70 DATA XREF: 0x5d14dc

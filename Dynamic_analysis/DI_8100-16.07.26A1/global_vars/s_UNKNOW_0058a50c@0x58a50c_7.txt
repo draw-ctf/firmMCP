@@ -1,0 +1,23 @@
+Variable: s_UNKNOW_0058a50c
+Address:  0x58a50c
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x58a50c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: GetAuthMode (0x47be4c)
+    Xref:     0x47bee0
+    Disasm: _addiu v0,v0,-0x5af4
+
+    Function: GetEncryptType (0x47bb9c)
+    Xref:     0x47bbec
+    Disasm: _addiu v0,v0,-0x5af4
+
+[*] All References (Address only):
+    .rodata:0x58a50c DATA XREF: GetAuthMode+0x94
+    .rodata:0x58a50c DATA XREF: GetEncryptType+0x50

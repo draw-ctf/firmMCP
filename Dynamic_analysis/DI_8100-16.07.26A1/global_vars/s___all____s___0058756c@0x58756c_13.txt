@@ -1,0 +1,23 @@
+Variable: s_{"all":"%s"}_0058756c
+Address:  0x58756c
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x58756c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0046a910 (0x46a910)
+    Xref:     0x46a99c
+    Disasm: _addiu a1,a1,0x756c
+
+    Function: mail_firewall_data (0x45e328)
+    Xref:     0x45e370
+    Disasm: _addiu a1,a1,0x756c
+
+[*] All References (Address only):
+    .rodata:0x58756c DATA XREF: FUN_0046a910+0x8c
+    .rodata:0x58756c DATA XREF: mail_firewall_data+0x48

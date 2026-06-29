@@ -1,0 +1,33 @@
+Variable: s_ddate_htm_005854a8
+Address:  0x5854a8
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x5854a8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ddatefile_cgi (0x44c570)
+    Xref:     0x44c614
+    Disasm: addiu a0,a0,0x54a8
+
+    Function: ddatefile_cgi (0x44c570)
+    Xref:     0x44c728
+    Disasm: addiu a0,a0,0x54a8
+
+    Function: ddate_htm (0x44bdf0)
+    Xref:     0x44be24
+    Disasm: addiu a0,a0,0x54a8
+
+    Function: filegl_asp (0x44ca64)
+    Xref:     0x44cb68
+    Disasm: _addiu a1,a1,0x54a8
+
+[*] All References (Address only):
+    .rodata:0x5854a8 DATA XREF: ddatefile_cgi+0xa4
+    .rodata:0x5854a8 DATA XREF: ddatefile_cgi+0x1b8
+    .rodata:0x5854a8 DATA XREF: ddate_htm+0x34
+    .rodata:0x5854a8 DATA XREF: filegl_asp+0x104

@@ -1,0 +1,23 @@
+Variable: s_listen_0048796c
+Address:  0x48796c
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x48796c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_tggl_init (0x4128d0)
+    Xref:     0x412aa0
+    Disasm: _addiu a0,a0,0x796c
+
+    Function: httpd_sever_init (0x4126f0)
+    Xref:     0x4128c0
+    Disasm: _addiu a0,a0,0x796c
+
+[*] All References (Address only):
+    .rodata:0x48796c DATA XREF: httpd_tggl_init+0x1d0
+    .rodata:0x48796c DATA XREF: httpd_sever_init+0x1d0

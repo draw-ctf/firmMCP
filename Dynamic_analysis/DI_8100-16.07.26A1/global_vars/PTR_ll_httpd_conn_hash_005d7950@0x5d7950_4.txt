@@ -1,0 +1,28 @@
+Variable: PTR_ll_httpd_conn_hash_005d7950
+Address:  0x5d7950
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7950 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: __httpd_conn_find (0x41207c)
+    Xref:     0x412088
+    Disasm: lw v1,-0x74d0(gp)
+
+    Function: httpd_mem_init (0x4120d8)
+    Xref:     0x4120ec
+    Disasm: lw a0,-0x74d0(gp)
+
+    Function: __httpd_enter_hash (0x41211c)
+    Xref:     0x412128
+    Disasm: lw v0,-0x74d0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7950 DATA XREF: __httpd_conn_find+0xc
+    .got:0x5d7950 DATA XREF: httpd_mem_init+0x14
+    .got:0x5d7950 DATA XREF: __httpd_enter_hash+0xc

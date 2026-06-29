@@ -1,0 +1,18 @@
+Variable: s_jdauth_htm_00585580
+Address:  0x585580
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x585580 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: filegl_asp (0x44ca64)
+    Xref:     0x44cba0
+    Disasm: _addiu a1,a1,0x5580
+
+[*] All References (Address only):
+    .rodata:0x585580 DATA XREF: filegl_asp+0x13c

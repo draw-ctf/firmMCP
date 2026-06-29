@@ -1,0 +1,25 @@
+Variable: gl_httpd_tggl_port
+Address:  0x5cfb14
+Segment:  .data
+Size:     2 bytes
+--------------------
+
+Definition:
+.data:0x5cfb14 .byte 2
+
+
+[*] Usage Context:
+--------------------
+    Function: jhl_httpd_reset_user (0x413264)
+    Xref:     0x4132a0
+    Disasm: _sw v1,0x14(sp)
+
+    Function: main (0x413b14)
+    Xref:     0x413ca8
+    Disasm: lhu a1,0x0(v0)
+
+[*] All References (Address only):
+    .data:0x5cfb14 DATA XREF: 0x0
+    .data:0x5cfb14 DATA XREF: 0x5d7738
+    .data:0x5cfb14 DATA XREF: jhl_httpd_reset_user+0x3c
+    .data:0x5cfb14 DATA XREF: main+0x194

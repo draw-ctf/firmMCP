@@ -1,0 +1,58 @@
+Variable: PTR_LAB_005d6e58
+Address:  0x5d6e58
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6e58 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e74c
+    Disasm: _lw s2,-0x7fc8(gp)
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ec28
+    Disasm: lw s2,-0x7fc8(gp)
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ecc4
+    Disasm: lw s2,-0x7fc8(gp)
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ed10
+    Disasm: lw s2,-0x7fc8(gp)
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ebdc
+    Disasm: lw s2,-0x7fc8(gp)
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ea14
+    Disasm: lw s2,-0x7fc8(gp)
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e934
+    Disasm: lw s2,-0x7fc8(gp)
+
+    Function: show_ipsec_status (0x46c934)
+    Xref:     0x46cb10
+    Disasm: lw t9,-0x7fc8(gp)
+
+    Function: show_ipsec_status (0x46c934)
+    Xref:     0x46cf1c
+    Disasm: lw t9,-0x7fc8(gp)
+
+[*] All References (Address only):
+    .got:0x5d6e58 DATA XREF: FUN_0047e48c+0x2c0
+    .got:0x5d6e58 DATA XREF: FUN_0047e48c+0x79c
+    .got:0x5d6e58 DATA XREF: FUN_0047e48c+0x838
+    .got:0x5d6e58 DATA XREF: FUN_0047e48c+0x884
+    .got:0x5d6e58 DATA XREF: FUN_0047e48c+0x750
+    .got:0x5d6e58 DATA XREF: FUN_0047e48c+0x588
+    .got:0x5d6e58 DATA XREF: FUN_0047e48c+0x4a8
+    .got:0x5d6e58 DATA XREF: show_ipsec_status+0x1dc
+    .got:0x5d6e58 DATA XREF: show_ipsec_status+0x5e8

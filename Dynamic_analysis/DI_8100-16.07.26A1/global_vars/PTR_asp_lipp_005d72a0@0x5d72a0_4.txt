@@ -1,0 +1,23 @@
+Variable: PTR_asp_lipp_005d72a0
+Address:  0x5d72a0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d72a0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: dmz_data (0x421938)
+    Xref:     0x4219a8
+    Disasm: lw t9,-0x7b80(gp)
+
+    Function: nat_base_data (0x42127c)
+    Xref:     0x4212c4
+    Disasm: lw t9,-0x7b80(gp)
+
+[*] All References (Address only):
+    .got:0x5d72a0 DATA XREF: dmz_data+0x70
+    .got:0x5d72a0 DATA XREF: nat_base_data+0x48

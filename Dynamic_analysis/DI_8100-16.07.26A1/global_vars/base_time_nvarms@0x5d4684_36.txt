@@ -1,0 +1,30 @@
+Variable: base_time_nvarms
+Address:  0x5d4684
+Segment:  .data
+Size:     36 bytes
+--------------------
+
+Definition:
+.data:0x5d4684 .byte 36
+
+
+[*] Usage Context:
+--------------------
+    Function: shut_set_data (0x48323c)
+    Xref:     0x48339c
+    Disasm: lw a0,-0x6e88(gp)
+
+    Function: base_time_webset (0x41eac4)
+    Xref:     0x41eae0
+    Disasm: lw a1,-0x6e88(gp)
+
+    Function: base_time_data (0x41eb00)
+    Xref:     0x41ebb4
+    Disasm: lw a0,-0x6e88(gp)
+
+[*] All References (Address only):
+    .data:0x5d4684 DATA XREF: 0x0
+    .data:0x5d4684 DATA XREF: 0x5d7f98
+    .data:0x5d4684 DATA XREF: shut_set_data+0x160
+    .data:0x5d4684 DATA XREF: base_time_webset+0x1c
+    .data:0x5d4684 DATA XREF: base_time_data+0xb4

@@ -1,0 +1,23 @@
+Variable: PTR_restart8021XDaemon_005d7d4c
+Address:  0x5d7d4c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7d4c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e90c
+    Disasm: lw t9,-0x70d4(gp)
+
+    Function: conf8021x (0x477b58)
+    Xref:     0x477cb0
+    Disasm: lw t9,-0x70d4(gp)
+
+[*] All References (Address only):
+    .got:0x5d7d4c DATA XREF: FUN_0047e48c+0x480
+    .got:0x5d7d4c DATA XREF: conf8021x+0x158

@@ -1,0 +1,18 @@
+Variable: s_Maemo_00487070
+Address:  0x487070
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x487070 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d660
+    Disasm: _addiu a1,a1,0x7070
+
+[*] All References (Address only):
+    .rodata:0x487070 DATA XREF: check_client_is_or_not_mobile+0x1b8

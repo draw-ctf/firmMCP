@@ -1,0 +1,19 @@
+Variable: s_other_0057f698
+Address:  0x57f698
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x57f698 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mrcl_other_cgi (0x428274)
+    Xref:     0x428294
+    Disasm: _addiu a2,a2,-0x968
+
+[*] All References (Address only):
+    .rodata:0x57f698 DATA XREF: mrcl_other_cgi+0x20
+    .rodata:0x57f698 DATA XREF: 0x5d4624

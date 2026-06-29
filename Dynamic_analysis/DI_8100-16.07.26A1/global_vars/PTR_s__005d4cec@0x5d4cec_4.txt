@@ -1,0 +1,23 @@
+Variable: PTR_s__005d4cec
+Address:  0x5d4cec
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d4cec .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047ca14 (0x47ca14)
+    Xref:     0x47ca80
+    Disasm: lw v1,0x0(a2)
+
+    Function: FUN_0047ca14 (0x47ca14)
+    Xref:     0x47ca60
+    Disasm: addiu a2,a2,0x10
+
+[*] All References (Address only):
+    .data:0x5d4cec DATA XREF: FUN_0047ca14+0x6c
+    .data:0x5d4cec DATA XREF: FUN_0047ca14+0x4c

@@ -1,0 +1,18 @@
+Variable: switchdataD_00584720
+Address:  0x584720
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x584720 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x441a08
+    Disasm: lw a0,0x0(v0)
+
+[*] All References (Address only):
+    .rodata:0x584720 DATA XREF: restore_usb_cgi+0xab0

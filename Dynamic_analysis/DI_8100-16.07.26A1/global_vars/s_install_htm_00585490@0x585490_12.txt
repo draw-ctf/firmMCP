@@ -1,0 +1,33 @@
+Variable: s_install_htm_00585490
+Address:  0x585490
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x585490 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: installfile_cgi (0x44bc2c)
+    Xref:     0x44bcd0
+    Disasm: addiu a0,a0,0x5490
+
+    Function: installfile_cgi (0x44bc2c)
+    Xref:     0x44bde4
+    Disasm: addiu a0,a0,0x5490
+
+    Function: install_htm (0x44cd98)
+    Xref:     0x44cdcc
+    Disasm: addiu a0,a0,0x5490
+
+    Function: filegl_asp (0x44ca64)
+    Xref:     0x44cb84
+    Disasm: _addiu a1,a1,0x5490
+
+[*] All References (Address only):
+    .rodata:0x585490 DATA XREF: installfile_cgi+0xa4
+    .rodata:0x585490 DATA XREF: installfile_cgi+0x1b8
+    .rodata:0x585490 DATA XREF: install_htm+0x34
+    .rodata:0x585490 DATA XREF: filegl_asp+0x120

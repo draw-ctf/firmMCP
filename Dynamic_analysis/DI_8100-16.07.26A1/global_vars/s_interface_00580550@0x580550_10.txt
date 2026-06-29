@@ -1,0 +1,28 @@
+Variable: s_interface_00580550
+Address:  0x580550
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x580550 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: menu_nat_asp (0x4221bc)
+    Xref:     0x4222b4
+    Disasm: _addiu a1,a1,0x550
+
+    Function: menu_nat_more_asp (0x4241a4)
+    Xref:     0x4242f0
+    Disasm: _addiu a1,a1,0x550
+
+    Function: FUN_00422ae0 (0x422ae0)
+    Xref:     0x422c2c
+    Disasm: _addiu a1,a1,0x550
+
+[*] All References (Address only):
+    .rodata:0x580550 DATA XREF: menu_nat_asp+0xf8
+    .rodata:0x580550 DATA XREF: menu_nat_more_asp+0x14c
+    .rodata:0x580550 DATA XREF: FUN_00422ae0+0x14c

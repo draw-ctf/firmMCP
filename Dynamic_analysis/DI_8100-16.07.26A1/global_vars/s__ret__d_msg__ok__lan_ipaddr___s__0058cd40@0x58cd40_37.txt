@@ -1,0 +1,18 @@
+Variable: s_{ret:%d,msg:'ok',lan_ipaddr:'%s:_0058cd40
+Address:  0x58cd40
+Segment:  .rodata
+Size:     37 bytes
+--------------------
+
+Definition:
+.rodata:0x58cd40 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: shut_set_asp (0x4835f8)
+    Xref:     0x4838c8
+    Disasm: addiu a1,a1,-0x32c0
+
+[*] All References (Address only):
+    .rodata:0x58cd40 DATA XREF: shut_set_asp+0x2d0

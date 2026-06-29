@@ -1,0 +1,18 @@
+Variable: PTR_ident_webset_005d82c4
+Address:  0x5d82c4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d82c4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: base_network1_asp (0x41e374)
+    Xref:     0x41e408
+    Disasm: lw t9,-0x6b5c(gp)
+
+[*] All References (Address only):
+    .got:0x5d82c4 DATA XREF: base_network1_asp+0x94

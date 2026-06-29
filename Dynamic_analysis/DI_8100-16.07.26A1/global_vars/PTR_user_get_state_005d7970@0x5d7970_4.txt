@@ -1,0 +1,18 @@
+Variable: PTR_user_get_state_005d7970
+Address:  0x5d7970
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7970 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: user_data (0x449070)
+    Xref:     0x4490d0
+    Disasm: lw t9,-0x74b0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7970 DATA XREF: user_data+0x60

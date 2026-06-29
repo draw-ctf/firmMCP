@@ -1,0 +1,18 @@
+Variable: PTR_group_get_005d82e8
+Address:  0x5d82e8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d82e8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_004471bc (0x4471bc)
+    Xref:     0x447378
+    Disasm: lw t9,-0x6b38(gp)
+
+[*] All References (Address only):
+    .got:0x5d82e8 DATA XREF: FUN_004471bc+0x1bc

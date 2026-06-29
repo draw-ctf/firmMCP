@@ -1,0 +1,19 @@
+Variable: s_ovpn_usrlist_00580938
+Address:  0x580938
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x580938 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ovpn_data (0x425714)
+    Xref:     0x42576c
+    Disasm: sw a0,0x8(a3)
+
+[*] All References (Address only):
+    .rodata:0x580938 DATA XREF: ovpn_data+0x58
+    .rodata:0x580938 DATA XREF: 0x5d4554

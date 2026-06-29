@@ -1,0 +1,18 @@
+Variable: DAT_00586994
+Address:  0x586994
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x586994 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x457364
+    Disasm: lw a1,0x4(v0)
+
+[*] All References (Address only):
+    .rodata:0x586994 DATA XREF: usb_upload_do_rcv+0x10c

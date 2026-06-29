@@ -1,0 +1,18 @@
+Variable: s_"wan_mac":"%s"_,"wan_type":"%s",_0057e598
+Address:  0x57e598
+Segment:  .rodata
+Size:     150 bytes
+--------------------
+
+Definition:
+.rodata:0x57e598 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418cdc
+    Disasm: addiu a1,a1,-0x1a68
+
+[*] All References (Address only):
+    .rodata:0x57e598 DATA XREF: state_view_data+0x4fc

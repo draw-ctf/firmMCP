@@ -1,0 +1,38 @@
+Variable: s_undefined_0057fce8
+Address:  0x57fce8
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x57fce8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: jhl_web_save_parm (0x41b8e4)
+    Xref:     0x41b934
+    Disasm: addiu a1,a1,-0x318
+
+    Function: save_variables (0x42b95c)
+    Xref:     0x42ba94
+    Disasm: _addiu a1,s3,-0x318
+
+    Function: jhl_web_save_parms (0x41b77c)
+    Xref:     0x41b83c
+    Disasm: _addiu a1,s5,-0x318
+
+    Function: base_ident_asp (0x41e7e4)
+    Xref:     0x41e85c
+    Disasm: _addiu a1,a1,-0x318
+
+    Function: base_ident_asp (0x41e7e4)
+    Xref:     0x41e87c
+    Disasm: _addiu a1,a1,-0x318
+
+[*] All References (Address only):
+    .rodata:0x57fce8 DATA XREF: jhl_web_save_parm+0x50
+    .rodata:0x57fce8 DATA XREF: save_variables+0x138
+    .rodata:0x57fce8 DATA XREF: jhl_web_save_parms+0xc0
+    .rodata:0x57fce8 DATA XREF: base_ident_asp+0x78
+    .rodata:0x57fce8 DATA XREF: base_ident_asp+0x98

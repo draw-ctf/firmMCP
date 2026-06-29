@@ -1,0 +1,24 @@
+Variable: s_ovpn_mode_005808f4
+Address:  0x5808f4
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x5808f4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ovpn_state_data (0x425868)
+    Xref:     0x42589c
+    Disasm: _addiu a0,a0,0x8f4
+
+    Function: ovpn_data (0x425714)
+    Xref:     0x425764
+    Disasm: sw v0,0x0(a3)
+
+[*] All References (Address only):
+    .rodata:0x5808f4 DATA XREF: ovpn_state_data+0x34
+    .rodata:0x5808f4 DATA XREF: ovpn_data+0x50
+    .rodata:0x5808f4 DATA XREF: 0x5d453c

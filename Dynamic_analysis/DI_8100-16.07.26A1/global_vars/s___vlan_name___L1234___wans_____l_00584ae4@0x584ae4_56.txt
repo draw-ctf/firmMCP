@@ -1,0 +1,18 @@
+Variable: s_{"vlan_name":"L1234","wans":[{"l_00584ae4
+Address:  0x584ae4
+Segment:  .rodata
+Size:     56 bytes
+--------------------
+
+Definition:
+.rodata:0x584ae4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: portset_data (0x445708)
+    Xref:     0x44576c
+    Disasm: lw v0,0x0(a2)
+
+[*] All References (Address only):
+    .rodata:0x584ae4 DATA XREF: portset_data+0x64

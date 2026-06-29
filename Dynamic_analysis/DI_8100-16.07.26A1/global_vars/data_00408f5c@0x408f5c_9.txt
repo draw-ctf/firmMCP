@@ -1,0 +1,13 @@
+Variable: data_00408f5c
+Address:  0x408f5c
+Segment:  .dynstr
+Size:     9 bytes
+--------------------
+
+Definition:
+.dynstr:0x408f5c .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

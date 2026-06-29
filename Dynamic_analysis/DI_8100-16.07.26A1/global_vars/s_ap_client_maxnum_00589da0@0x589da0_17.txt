@@ -1,0 +1,23 @@
+Variable: s_ap_client_maxnum_00589da0
+Address:  0x589da0
+Segment:  .rodata
+Size:     17 bytes
+--------------------
+
+Definition:
+.rodata:0x589da0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: rtwl_base_data_buf (0x477594)
+    Xref:     0x477738
+    Disasm: _addiu a0,a0,-0x6260
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x478d98
+    Disasm: _addiu a0,a0,-0x6260
+
+[*] All References (Address only):
+    .rodata:0x589da0 DATA XREF: rtwl_base_data_buf+0x1a4
+    .rodata:0x589da0 DATA XREF: FUN_00478774+0x624

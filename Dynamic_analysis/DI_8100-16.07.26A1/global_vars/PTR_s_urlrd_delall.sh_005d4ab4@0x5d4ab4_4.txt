@@ -1,0 +1,18 @@
+Variable: PTR_s_urlrd_delall.sh_005d4ab4
+Address:  0x5d4ab4
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d4ab4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: urlrd_asp (0x465db8)
+    Xref:     0x466764
+    Disasm: lw a2,0x4ab4(a0)
+
+[*] All References (Address only):
+    .data:0x5d4ab4 DATA XREF: urlrd_asp+0x9ac

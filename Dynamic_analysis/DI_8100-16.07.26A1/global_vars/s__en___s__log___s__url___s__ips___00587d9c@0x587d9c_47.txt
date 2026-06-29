@@ -1,0 +1,18 @@
+Variable: s_{en:'%s',log:'%s',url:'%s',ips:'_00587d9c
+Address:  0x587d9c
+Segment:  .rodata
+Size:     47 bytes
+--------------------
+
+Definition:
+.rodata:0x587d9c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: homepage_push_data (0x4657e0)
+    Xref:     0x465894
+    Disasm: _addiu a1,a1,0x7d9c
+
+[*] All References (Address only):
+    .rodata:0x587d9c DATA XREF: homepage_push_data+0xb4

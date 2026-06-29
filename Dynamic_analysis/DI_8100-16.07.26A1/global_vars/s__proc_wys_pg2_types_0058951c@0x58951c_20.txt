@@ -1,0 +1,18 @@
+Variable: s_/proc/wys_pg2/types_0058951c
+Address:  0x58951c
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x58951c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: filter_data (0x4717b4)
+    Xref:     0x471934
+    Disasm: addiu a2,a2,-0x6ae4
+
+[*] All References (Address only):
+    .rodata:0x58951c DATA XREF: filter_data+0x180

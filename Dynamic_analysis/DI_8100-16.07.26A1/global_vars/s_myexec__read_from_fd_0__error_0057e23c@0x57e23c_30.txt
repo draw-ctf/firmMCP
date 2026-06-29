@@ -1,0 +1,18 @@
+Variable: s_myexec:_read_from_fd[0]_error_0057e23c
+Address:  0x57e23c
+Segment:  .rodata
+Size:     30 bytes
+--------------------
+
+Definition:
+.rodata:0x57e23c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00417080 (0x417080)
+    Xref:     0x417250
+    Disasm: _addiu a0,a0,-0x1dc4
+
+[*] All References (Address only):
+    .rodata:0x57e23c DATA XREF: FUN_00417080+0x1d0

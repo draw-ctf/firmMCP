@@ -1,0 +1,44 @@
+Variable: s_lan_netmask_0057e64c
+Address:  0x57e64c
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x57e64c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: shut_set_asp (0x4835f8)
+    Xref:     0x4836d4
+    Disasm: _addiu a1,s1,-0x19b4
+
+    Function: shut_set_asp (0x4835f8)
+    Xref:     0x48397c
+    Disasm: _addiu a0,s1,-0x19b4
+
+    Function: base_network1_asp (0x41e374)
+    Xref:     0x41e3e4
+    Disasm: _addiu a1,s1,-0x19b4
+
+    Function: base_network1_asp (0x41e374)
+    Xref:     0x41e6e0
+    Disasm: _addiu a0,s1,-0x19b4
+
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41bd24
+    Disasm: _addiu a1,a1,-0x19b4
+
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418e38
+    Disasm: _addiu a0,a0,-0x19b4
+
+[*] All References (Address only):
+    .rodata:0x57e64c DATA XREF: shut_set_asp+0xdc
+    .rodata:0x57e64c DATA XREF: shut_set_asp+0x384
+    .rodata:0x57e64c DATA XREF: base_network1_asp+0x70
+    .rodata:0x57e64c DATA XREF: base_network1_asp+0x36c
+    .rodata:0x57e64c DATA XREF: lan_webset+0x1c4
+    .rodata:0x57e64c DATA XREF: state_view_data+0x658
+    .rodata:0x57e64c DATA XREF: 0x5d456c

@@ -1,0 +1,19 @@
+Variable: s_menu_lst_00580238
+Address:  0x580238
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x580238 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042073c (0x42073c)
+    Xref:     0x420788
+    Disasm: sw v1,0x28(sp)
+
+[*] All References (Address only):
+    .rodata:0x580238 DATA XREF: FUN_0042073c+0x4c
+    .rodata:0x580238 DATA XREF: 0x5d44f8

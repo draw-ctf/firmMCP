@@ -1,0 +1,33 @@
+Variable: s_ipsec_l2tp_enable_00588c64
+Address:  0x588c64
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x588c64 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_net_asp (0x46c054)
+    Xref:     0x46c868
+    Disasm: _addiu a0,a0,-0x739c
+
+    Function: ipsec_l2tp_asp (0x46b954)
+    Xref:     0x46bb1c
+    Disasm: _addiu a0,a0,-0x739c
+
+    Function: ipsec_road_asp (0x46b17c)
+    Xref:     0x46b5e4
+    Disasm: _addiu a0,a0,-0x739c
+
+    Function: ipsec_l2tp_data (0x46b6c8)
+    Xref:     0x46b72c
+    Disasm: _addiu a0,a0,-0x739c
+
+[*] All References (Address only):
+    .rodata:0x588c64 DATA XREF: ipsec_net_asp+0x814
+    .rodata:0x588c64 DATA XREF: ipsec_l2tp_asp+0x1c8
+    .rodata:0x588c64 DATA XREF: ipsec_road_asp+0x468
+    .rodata:0x588c64 DATA XREF: ipsec_l2tp_data+0x64

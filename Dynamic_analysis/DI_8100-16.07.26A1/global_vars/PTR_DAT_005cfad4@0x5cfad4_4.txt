@@ -1,0 +1,23 @@
+Variable: PTR_DAT_005cfad4
+Address:  0x5cfad4
+Segment:  .data.rel.ro
+Size:     4 bytes
+--------------------
+
+Definition:
+.data.rel.ro:0x5cfad4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_road_asp (0x46b17c)
+    Xref:     0x46b5dc
+    Disasm: lw a1,0x0(v0)
+
+    Function: ipsec_road_asp (0x46b17c)
+    Xref:     0x46b5fc
+    Disasm: lw a1,0x0(v0)
+
+[*] All References (Address only):
+    .data.rel.ro:0x5cfad4 DATA XREF: ipsec_road_asp+0x460
+    .data.rel.ro:0x5cfad4 DATA XREF: ipsec_road_asp+0x480

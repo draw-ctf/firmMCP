@@ -1,0 +1,23 @@
+Variable: s_ioctl_->_RTPRIV_IOCTL_GSITESURVE_0058a640
+Address:  0x58a640
+Segment:  .rodata
+Size:     43 bytes
+--------------------
+
+Definition:
+.rodata:0x58a640 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: get_site_survey_data (0x47c1c4)
+    Xref:     0x47c534
+    Disasm: addiu a0,a0,-0x59c0
+
+    Function: get_site_survey_info (0x47cee8)
+    Xref:     0x47d304
+    Disasm: addiu a0,a0,-0x59c0
+
+[*] All References (Address only):
+    .rodata:0x58a640 DATA XREF: get_site_survey_data+0x370
+    .rodata:0x58a640 DATA XREF: get_site_survey_info+0x41c

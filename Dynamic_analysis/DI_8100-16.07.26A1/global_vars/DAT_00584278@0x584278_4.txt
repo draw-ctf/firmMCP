@@ -1,0 +1,18 @@
+Variable: DAT_00584278
+Address:  0x584278
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x584278 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: webcon_data (0x44084c)
+    Xref:     0x4408b8
+    Disasm: lw a0,0x4(v0)
+
+[*] All References (Address only):
+    .rodata:0x584278 DATA XREF: webcon_data+0x6c

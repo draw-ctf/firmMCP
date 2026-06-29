@@ -1,0 +1,24 @@
+Variable: s_HT_EXTCHA_00589bd4
+Address:  0x589bd4
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x589bd4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x4789b8
+    Disasm: _addiu a1,v0,-0x642c
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x478f54
+    Disasm: _addiu a0,v0,-0x642c
+
+[*] All References (Address only):
+    .rodata:0x589bd4 DATA XREF: FUN_00478774+0x244
+    .rodata:0x589bd4 DATA XREF: FUN_00478774+0x7e0
+    .rodata:0x589bd4 DATA XREF: 0x5d4c24

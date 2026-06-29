@@ -1,0 +1,23 @@
+Variable: s_wys_passwd=_0057e164
+Address:  0x57e164
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x57e164 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_user_auth_cookie (0x416810)
+    Xref:     0x416874
+    Disasm: addiu a1,a1,-0x1e9c
+
+    Function: httpd_conn_check_user (0x41660c)
+    Xref:     0x416750
+    Disasm: addiu a1,a1,-0x1e9c
+
+[*] All References (Address only):
+    .rodata:0x57e164 DATA XREF: httpd_user_auth_cookie+0x64
+    .rodata:0x57e164 DATA XREF: httpd_conn_check_user+0x144

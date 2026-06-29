@@ -1,0 +1,28 @@
+Variable: s_/etc/openvpn/ca.crt_00580b4c
+Address:  0x580b4c
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x580b4c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ca_crt_cgi (0x426250)
+    Xref:     0x42627c
+    Disasm: _addiu a1,s0,0xb4c
+
+    Function: ca_crt_cgi (0x426250)
+    Xref:     0x426284
+    Disasm: addiu a1,s0,0xb4c
+
+    Function: ca_crt (0x426230)
+    Xref:     0x42624c
+    Disasm: _addiu a1,a1,0xb4c
+
+[*] All References (Address only):
+    .rodata:0x580b4c DATA XREF: ca_crt_cgi+0x2c
+    .rodata:0x580b4c DATA XREF: ca_crt_cgi+0x34
+    .rodata:0x580b4c DATA XREF: ca_crt+0x1c

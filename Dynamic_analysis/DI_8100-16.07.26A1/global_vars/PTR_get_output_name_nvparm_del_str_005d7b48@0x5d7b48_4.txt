@@ -1,0 +1,18 @@
+Variable: PTR_get_output_name_nvparm_del_str_005d7b48
+Address:  0x5d7b48
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7b48 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: delete_all_default_mr (0x41d318)
+    Xref:     0x41d568
+    Disasm: lw t9,-0x72d8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7b48 DATA XREF: delete_all_default_mr+0x250

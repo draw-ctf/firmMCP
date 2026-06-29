@@ -1,0 +1,123 @@
+Variable: PTR_get_nvarms_005d8160
+Address:  0x5d8160
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8160 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: macset_data (0x420410)
+    Xref:     0x4204a8
+    Disasm: lw t9,-0x6cc0(gp)
+
+    Function: FUN_0047d4fc (0x47d4fc)
+    Xref:     0x47d5c4
+    Disasm: lw t9,-0x6cc0(gp)
+
+    Function: base_network_data (0x41b0f4)
+    Xref:     0x41b224
+    Disasm: _lw t9,-0x6cc0(gp)
+
+    Function: base_network_data (0x41b0f4)
+    Xref:     0x41b240
+    Disasm: _lw t9,-0x6cc0(gp)
+
+    Function: base_network_data (0x41b0f4)
+    Xref:     0x41b58c
+    Disasm: lw t9,-0x6cc0(gp)
+
+    Function: dmz_data (0x421938)
+    Xref:     0x4219e4
+    Disasm: lw t9,-0x6cc0(gp)
+
+    Function: tcgl_data (0x4201f4)
+    Xref:     0x420260
+    Disasm: lw t9,-0x6cc0(gp)
+
+    Function: rtwl_base_data_buf (0x477594)
+    Xref:     0x47762c
+    Disasm: lw t9,-0x6cc0(gp)
+
+    Function: mr_clips_data (0x428658)
+    Xref:     0x4286e4
+    Disasm: lw t9,-0x6cc0(gp)
+
+    Function: vpn_data (0x46aa40)
+    Xref:     0x46aa80
+    Disasm: lw t9,-0x6cc0(gp)
+
+    Function: vpn_data (0x46aa40)
+    Xref:     0x46aad0
+    Disasm: lw t9,-0x6cc0(gp)
+
+    Function: FUN_0047ca14 (0x47ca14)
+    Xref:     0x47caa8
+    Disasm: lw t9,-0x6cc0(gp)
+
+    Function: router_data (0x420e0c)
+    Xref:     0x420eb0
+    Disasm: lw t9,-0x6cc0(gp)
+
+    Function: shut_set_data (0x48323c)
+    Xref:     0x4832fc
+    Disasm: lw t9,-0x6cc0(gp)
+
+    Function: shut_set_data (0x48323c)
+    Xref:     0x483398
+    Disasm: lw t9,-0x6cc0(gp)
+
+    Function: base_ident_data (0x41e6ec)
+    Xref:     0x41e714
+    Disasm: lw t9,-0x6cc0(gp)
+
+    Function: webgl_data (0x419354)
+    Xref:     0x4193fc
+    Disasm: lw t9,-0x6cc0(gp)
+
+    Function: ovpn_data (0x425714)
+    Xref:     0x4257a0
+    Disasm: lw t9,-0x6cc0(gp)
+
+    Function: upnp_data_send (0x424b04)
+    Xref:     0x424b88
+    Disasm: lw t9,-0x6cc0(gp)
+
+    Function: base_time_data (0x41eb00)
+    Xref:     0x41ebb0
+    Disasm: lw t9,-0x6cc0(gp)
+
+    Function: FUN_0042073c (0x42073c)
+    Xref:     0x4207a8
+    Disasm: lw t9,-0x6cc0(gp)
+
+    Function: mrprot_data (0x462f80)
+    Xref:     0x4631a0
+    Disasm: lw t9,-0x6cc0(gp)
+
+[*] All References (Address only):
+    .got:0x5d8160 DATA XREF: macset_data+0x98
+    .got:0x5d8160 DATA XREF: FUN_0047d4fc+0xc8
+    .got:0x5d8160 DATA XREF: base_network_data+0x130
+    .got:0x5d8160 DATA XREF: base_network_data+0x14c
+    .got:0x5d8160 DATA XREF: base_network_data+0x498
+    .got:0x5d8160 DATA XREF: dmz_data+0xac
+    .got:0x5d8160 DATA XREF: tcgl_data+0x6c
+    .got:0x5d8160 DATA XREF: rtwl_base_data_buf+0x98
+    .got:0x5d8160 DATA XREF: mr_clips_data+0x8c
+    .got:0x5d8160 DATA XREF: vpn_data+0x40
+    .got:0x5d8160 DATA XREF: vpn_data+0x90
+    .got:0x5d8160 DATA XREF: FUN_0047ca14+0x94
+    .got:0x5d8160 DATA XREF: router_data+0xa4
+    .got:0x5d8160 DATA XREF: shut_set_data+0xc0
+    .got:0x5d8160 DATA XREF: shut_set_data+0x15c
+    .got:0x5d8160 DATA XREF: base_ident_data+0x28
+    .got:0x5d8160 DATA XREF: webgl_data+0xa8
+    .got:0x5d8160 DATA XREF: ovpn_data+0x8c
+    .got:0x5d8160 DATA XREF: upnp_data_send+0x84
+    .got:0x5d8160 DATA XREF: base_time_data+0xb0
+    .got:0x5d8160 DATA XREF: FUN_0042073c+0x6c
+    .got:0x5d8160 DATA XREF: mrprot_data+0x220

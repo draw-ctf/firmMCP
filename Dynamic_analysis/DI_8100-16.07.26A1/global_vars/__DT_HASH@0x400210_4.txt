@@ -1,0 +1,15 @@
+Variable: __DT_HASH
+Address:  0x400210
+Segment:  .hash
+Size:     4 bytes
+--------------------
+
+Definition:
+.hash:0x400210 .byte 4
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    .hash:0x400210 DATA XREF: 0xac
+    .hash:0x400210 DATA XREF: 0x400154

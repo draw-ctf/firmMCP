@@ -1,0 +1,23 @@
+Variable: DAT_005832b4
+Address:  0x5832b4
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x5832b4 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: hictlistxx2_data (0x434814)
+    Xref:     0x434ce0
+    Disasm: lw a1,0x32b4(v1)
+
+    Function: hixx_data (0x435d3c)
+    Xref:     0x43600c
+    Disasm: lw a1,0x32b4(v1)
+
+[*] All References (Address only):
+    .rodata:0x5832b4 DATA XREF: hictlistxx2_data+0x4cc
+    .rodata:0x5832b4 DATA XREF: hixx_data+0x2d0

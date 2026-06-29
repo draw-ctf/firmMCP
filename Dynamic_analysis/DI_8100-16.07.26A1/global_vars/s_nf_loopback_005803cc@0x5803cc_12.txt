@@ -1,0 +1,28 @@
+Variable: s_nf_loopback_005803cc
+Address:  0x5803cc
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x5803cc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: nat_base_data (0x42127c)
+    Xref:     0x42131c
+    Disasm: _addiu a0,a0,0x3cc
+
+    Function: FUN_00422ae0 (0x422ae0)
+    Xref:     0x422e58
+    Disasm: _addiu a1,s5,0x3cc
+
+    Function: FUN_00422ae0 (0x422ae0)
+    Xref:     0x422e8c
+    Disasm: addiu a0,s5,0x3cc
+
+[*] All References (Address only):
+    .rodata:0x5803cc DATA XREF: nat_base_data+0xa0
+    .rodata:0x5803cc DATA XREF: FUN_00422ae0+0x378
+    .rodata:0x5803cc DATA XREF: FUN_00422ae0+0x3ac

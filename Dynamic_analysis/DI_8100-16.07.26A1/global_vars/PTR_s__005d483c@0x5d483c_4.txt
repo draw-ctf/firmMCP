@@ -1,0 +1,18 @@
+Variable: PTR_s__005d483c
+Address:  0x5d483c
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d483c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: qos_time_data (0x4324f0)
+    Xref:     0x432524
+    Disasm: lw a2,0xc(v0)
+
+[*] All References (Address only):
+    .data:0x5d483c DATA XREF: qos_time_data+0x34

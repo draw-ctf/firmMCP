@@ -1,0 +1,48 @@
+Variable: PTR_FBR_MD5Update_005d7660
+Address:  0x5d7660
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7660 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_passwd_md5 (0x4150d0)
+    Xref:     0x415170
+    Disasm: lw t9,-0x77c0(gp)
+
+    Function: httpd_cgi_user_check (0x416954)
+    Xref:     0x416bc8
+    Disasm: lw t9,-0x77c0(gp)
+
+    Function: httpd_cgi_user_check_admin (0x416d14)
+    Xref:     0x416da0
+    Disasm: lw t9,-0x77c0(gp)
+
+    Function: httpd_user_check (0x415a08)
+    Xref:     0x415bd0
+    Disasm: lw t9,-0x77c0(gp)
+
+    Function: httpd_user_check_cookie (0x4162bc)
+    Xref:     0x41641c
+    Disasm: lw t9,-0x77c0(gp)
+
+    Function: httpd_send_realm_admin (0x415eb0)
+    Xref:     0x415f50
+    Disasm: lw t9,-0x77c0(gp)
+
+    Function: FBR_MD5Final (0x414fb0)
+    Xref:     0x415000
+    Disasm: lw t9,-0x77c0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7660 DATA XREF: httpd_passwd_md5+0xa0
+    .got:0x5d7660 DATA XREF: httpd_cgi_user_check+0x274
+    .got:0x5d7660 DATA XREF: httpd_cgi_user_check_admin+0x8c
+    .got:0x5d7660 DATA XREF: httpd_user_check+0x1c8
+    .got:0x5d7660 DATA XREF: httpd_user_check_cookie+0x160
+    .got:0x5d7660 DATA XREF: httpd_send_realm_admin+0xa0
+    .got:0x5d7660 DATA XREF: FBR_MD5Final+0x50

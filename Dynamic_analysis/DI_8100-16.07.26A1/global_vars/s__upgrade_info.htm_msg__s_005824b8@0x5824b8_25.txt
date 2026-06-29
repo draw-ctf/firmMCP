@@ -1,0 +1,33 @@
+Variable: s_/upgrade_info.htm?msg=%s_005824b8
+Address:  0x5824b8
+Segment:  .rodata
+Size:     25 bytes
+--------------------
+
+Definition:
+.rodata:0x5824b8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: defaults_asp (0x442850)
+    Xref:     0x44290c
+    Disasm: addiu a1,a1,0x24b8
+
+    Function: defaults_asp (0x442850)
+    Xref:     0x4428f4
+    Disasm: addiu a1,a1,0x24b8
+
+    Function: restore_cgi (0x442408)
+    Xref:     0x4425e0
+    Disasm: addiu a1,a1,0x24b8
+
+    Function: upfile_cgi (0x42da50)
+    Xref:     0x42e150
+    Disasm: addiu a1,a1,0x24b8
+
+[*] All References (Address only):
+    .rodata:0x5824b8 DATA XREF: defaults_asp+0xbc
+    .rodata:0x5824b8 DATA XREF: defaults_asp+0xa4
+    .rodata:0x5824b8 DATA XREF: restore_cgi+0x1d8
+    .rodata:0x5824b8 DATA XREF: upfile_cgi+0x700

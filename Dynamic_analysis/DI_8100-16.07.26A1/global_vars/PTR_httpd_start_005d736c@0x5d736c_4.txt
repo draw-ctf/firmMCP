@@ -1,0 +1,18 @@
+Variable: PTR_httpd_start_005d736c
+Address:  0x5d736c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d736c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_file (0x410c48)
+    Xref:     0x410d40
+    Disasm: lw t9,-0x7ab4(gp)
+
+[*] All References (Address only):
+    .got:0x5d736c DATA XREF: httpd_send_file+0xf8

@@ -1,0 +1,18 @@
+Variable: s_{enable:'%s'}_005833dc
+Address:  0x5833dc
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x5833dc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: hictlist_show_data (0x435704)
+    Xref:     0x43574c
+    Disasm: _addiu a1,a1,0x33dc
+
+[*] All References (Address only):
+    .rodata:0x5833dc DATA XREF: hictlist_show_data+0x48

@@ -1,0 +1,23 @@
+Variable: PTR_upnp_data_timeout_005d7d50
+Address:  0x5d7d50
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7d50 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: upnp_data_timeout (0x424d50)
+    Xref:     0x424e1c
+    Disasm: lw v1,-0x70d0(gp)
+
+    Function: upnp_data (0x424e4c)
+    Xref:     0x424f04
+    Disasm: lw t9,-0x70d0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7d50 DATA XREF: upnp_data_timeout+0xcc
+    .got:0x5d7d50 DATA XREF: upnp_data+0xb8

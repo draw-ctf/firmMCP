@@ -1,0 +1,23 @@
+Variable: PTR___webuser_alloc_005d7320
+Address:  0x5d7320
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7320 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0044447c (0x44447c)
+    Xref:     0x444564
+    Disasm: lw t9,-0x7b00(gp)
+
+    Function: FUN_004449d8 (0x4449d8)
+    Xref:     0x444f40
+    Disasm: lw t9,-0x7b00(gp)
+
+[*] All References (Address only):
+    .got:0x5d7320 DATA XREF: FUN_0044447c+0xe8
+    .got:0x5d7320 DATA XREF: FUN_004449d8+0x568

@@ -1,0 +1,18 @@
+Variable: s_"vlanid":"%d",_0057fc1c
+Address:  0x57fc1c
+Segment:  .rodata
+Size:     15 bytes
+--------------------
+
+Definition:
+.rodata:0x57fc1c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: base_network_data (0x41b0f4)
+    Xref:     0x41b4cc
+    Disasm: _addiu a1,a1,-0x3e4
+
+[*] All References (Address only):
+    .rodata:0x57fc1c DATA XREF: base_network_data+0x3d8

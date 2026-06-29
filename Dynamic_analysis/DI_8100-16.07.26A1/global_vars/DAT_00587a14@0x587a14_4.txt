@@ -1,0 +1,18 @@
+Variable: DAT_00587a14
+Address:  0x587a14
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x587a14 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: mrprot_data (0x462f80)
+    Xref:     0x463148
+    Disasm: lw a3,0x7a14(a0)
+
+[*] All References (Address only):
+    .rodata:0x587a14 DATA XREF: mrprot_data+0x1c8

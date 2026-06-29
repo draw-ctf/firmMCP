@@ -1,0 +1,23 @@
+Variable: s_pptpd[_005862a4
+Address:  0x5862a4
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x5862a4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: read_vpnmessage_file (0x453774)
+    Xref:     0x453820
+    Disasm: _addiu a1,s5,0x62a4
+
+    Function: read_vpnmessage_file (0x453774)
+    Xref:     0x4539a0
+    Disasm: _addiu a1,s5,0x62a4
+
+[*] All References (Address only):
+    .rodata:0x5862a4 DATA XREF: read_vpnmessage_file+0xac
+    .rodata:0x5862a4 DATA XREF: read_vpnmessage_file+0x22c

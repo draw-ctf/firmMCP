@@ -1,0 +1,23 @@
+Variable: s_pingFip_00583bc8
+Address:  0x583bc8
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x583bc8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043c814 (0x43c814)
+    Xref:     0x43c8a8
+    Disasm: _addiu a0,a0,0x3bc8
+
+    Function: FUN_0043c814 (0x43c814)
+    Xref:     0x43c9dc
+    Disasm: _addiu a0,a0,0x3bc8
+
+[*] All References (Address only):
+    .rodata:0x583bc8 DATA XREF: FUN_0043c814+0x94
+    .rodata:0x583bc8 DATA XREF: FUN_0043c814+0x1c8

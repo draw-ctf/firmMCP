@@ -1,0 +1,28 @@
+Variable: PTR_mask_addr_to_inet_005d7ba0
+Address:  0x5d7ba0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7ba0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_net_asp (0x46c054)
+    Xref:     0x46c548
+    Disasm: lw t9,-0x7280(gp)
+
+    Function: ipsec_net_asp (0x46c054)
+    Xref:     0x46c5c0
+    Disasm: lw t9,-0x7280(gp)
+
+    Function: ipsec_road_asp (0x46b17c)
+    Xref:     0x46b3b4
+    Disasm: lw t9,-0x7280(gp)
+
+[*] All References (Address only):
+    .got:0x5d7ba0 DATA XREF: ipsec_net_asp+0x4f4
+    .got:0x5d7ba0 DATA XREF: ipsec_net_asp+0x56c
+    .got:0x5d7ba0 DATA XREF: ipsec_road_asp+0x238

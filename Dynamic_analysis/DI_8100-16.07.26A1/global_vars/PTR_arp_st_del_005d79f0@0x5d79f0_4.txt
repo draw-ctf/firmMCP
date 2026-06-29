@@ -1,0 +1,23 @@
+Variable: PTR_arp_st_del_005d79f0
+Address:  0x5d79f0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d79f0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: arp_st_asp (0x43f658)
+    Xref:     0x43fadc
+    Disasm: lw t9,-0x7430(gp)
+
+    Function: arp_list_st_asp (0x4402f0)
+    Xref:     0x4406ec
+    Disasm: lw t9,-0x7430(gp)
+
+[*] All References (Address only):
+    .got:0x5d79f0 DATA XREF: arp_st_asp+0x484
+    .got:0x5d79f0 DATA XREF: arp_list_st_asp+0x3fc

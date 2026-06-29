@@ -1,0 +1,23 @@
+Variable: s_macfilter_00587928
+Address:  0x587928
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x587928 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: macfilter_asp (0x461538)
+    Xref:     0x461704
+    Disasm: sw v1,0xb4(sp)
+
+    Function: macfilter_asp (0x461538)
+    Xref:     0x46173c
+    Disasm: sw a0,0x9c(sp)
+
+[*] All References (Address only):
+    .rodata:0x587928 DATA XREF: macfilter_asp+0x1cc
+    .rodata:0x587928 DATA XREF: macfilter_asp+0x204

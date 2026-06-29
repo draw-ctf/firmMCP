@@ -1,0 +1,18 @@
+Variable: DAT_00582910
+Address:  0x582910
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x582910 .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: qos_data (0x42f880)
+    Xref:     0x42f908
+    Disasm: lbu a1,0x8(v0)
+
+[*] All References (Address only):
+    .rodata:0x582910 DATA XREF: qos_data+0x88

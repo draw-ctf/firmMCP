@@ -1,0 +1,18 @@
+Variable: PTR_fseek_005d79fc
+Address:  0x5d79fc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d79fc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_data_file (0x40d1f0)
+    Xref:     0x40d244
+    Disasm: lw t9,-0x7424(gp)
+
+[*] All References (Address only):
+    .got:0x5d79fc DATA XREF: httpd_send_data_file+0x54

@@ -1,0 +1,38 @@
+Variable: s_user_id_00583714
+Address:  0x583714
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x583714 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ddos_asp (0x43b484)
+    Xref:     0x43b524
+    Disasm: _addiu a1,a1,0x3714
+
+    Function: file_exten_asp (0x473d78)
+    Xref:     0x473e18
+    Disasm: _addiu a1,a1,0x3714
+
+    Function: xwgl_ref_asp (0x47598c)
+    Xref:     0x475a58
+    Disasm: _addiu a1,a1,0x3714
+
+    Function: web_post_asp (0x473628)
+    Xref:     0x4736c8
+    Disasm: _addiu a1,a1,0x3714
+
+    Function: ctxz_asp (0x439fa8)
+    Xref:     0x43a06c
+    Disasm: _addiu a1,a1,0x3714
+
+[*] All References (Address only):
+    .rodata:0x583714 DATA XREF: ddos_asp+0xa0
+    .rodata:0x583714 DATA XREF: file_exten_asp+0xa0
+    .rodata:0x583714 DATA XREF: xwgl_ref_asp+0xcc
+    .rodata:0x583714 DATA XREF: web_post_asp+0xa0
+    .rodata:0x583714 DATA XREF: ctxz_asp+0xc4

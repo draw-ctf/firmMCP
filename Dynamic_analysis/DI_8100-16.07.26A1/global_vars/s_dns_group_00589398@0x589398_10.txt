@@ -1,0 +1,53 @@
+Variable: s_dns_group_00589398
+Address:  0x589398
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x589398 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: dns_group_asp (0x46f484)
+    Xref:     0x46f5dc
+    Disasm: move a0,s7
+
+    Function: dns_group_asp (0x46f484)
+    Xref:     0x46f644
+    Disasm: move a0,s7
+
+    Function: dns_group_asp (0x46f484)
+    Xref:     0x46f6a4
+    Disasm: _move a0,s7
+
+    Function: dns_group_asp (0x46f484)
+    Xref:     0x46f8e0
+    Disasm: move a0,s7
+
+    Function: dns_group_asp (0x46f484)
+    Xref:     0x46f854
+    Disasm: _move a0,s7
+
+    Function: dns_group_asp (0x46f484)
+    Xref:     0x46f86c
+    Disasm: move a0,s7
+
+    Function: dns_member_get_file (0x47026c)
+    Xref:     0x4702e8
+    Disasm: _addiu a0,a0,-0x6c68
+
+    Function: dns_group_data (0x46f320)
+    Xref:     0x46f364
+    Disasm: _addiu a0,a0,-0x6c68
+
+[*] All References (Address only):
+    .rodata:0x589398 DATA XREF: dns_group_asp+0x158
+    .rodata:0x589398 DATA XREF: dns_group_asp+0x1c0
+    .rodata:0x589398 DATA XREF: dns_group_asp+0x220
+    .rodata:0x589398 DATA XREF: dns_group_asp+0x45c
+    .rodata:0x589398 DATA XREF: dns_group_asp+0x3d0
+    .rodata:0x589398 DATA XREF: dns_group_asp+0x3e8
+    .rodata:0x589398 DATA XREF: dns_member_get_file+0x7c
+    .rodata:0x589398 DATA XREF: dns_group_data+0x44

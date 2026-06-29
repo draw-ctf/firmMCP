@@ -1,0 +1,18 @@
+Variable: s_,"rzgl_localMac":"%d"_0058534c
+Address:  0x58534c
+Segment:  .rodata
+Size:     22 bytes
+--------------------
+
+Definition:
+.rodata:0x58534c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: rzgl_data (0x44a60c)
+    Xref:     0x44aaf4
+    Disasm: _addiu a1,a1,0x534c
+
+[*] All References (Address only):
+    .rodata:0x58534c DATA XREF: rzgl_data+0x4e8

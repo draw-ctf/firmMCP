@@ -1,0 +1,18 @@
+Variable: s_{i:'%s',m:'%02x:%02x:%02x:%02x:%_00585da8
+Address:  0x585da8
+Segment:  .rodata
+Size:     44 bytes
+--------------------
+
+Definition:
+.rodata:0x585da8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: dhcp_detect_list_data_send (0x44fab4)
+    Xref:     0x44fc00
+    Disasm: _addiu a2,s5,0x5da8
+
+[*] All References (Address only):
+    .rodata:0x585da8 DATA XREF: dhcp_detect_list_data_send+0x14c

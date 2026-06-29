@@ -1,0 +1,23 @@
+Variable: PTR_restart_yyxz_005d70e4
+Address:  0x5d70e4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d70e4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: yyxz_dlink_asp (0x4391b4)
+    Xref:     0x43936c
+    Disasm: lw t9,-0x7d3c(gp)
+
+    Function: ip_group_asp (0x439a18)
+    Xref:     0x439d10
+    Disasm: lw t9,-0x7d3c(gp)
+
+[*] All References (Address only):
+    .got:0x5d70e4 DATA XREF: yyxz_dlink_asp+0x1b8
+    .got:0x5d70e4 DATA XREF: ip_group_asp+0x2f8

@@ -1,0 +1,28 @@
+Variable: PTR_fork_005d777c
+Address:  0x5d777c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d777c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00417440 (0x417440)
+    Xref:     0x417484
+    Disasm: lw t9,-0x76a4(gp)
+
+    Function: FUN_00417080 (0x417080)
+    Xref:     0x4170d0
+    Disasm: lw t9,-0x76a4(gp)
+
+    Function: start_wan_reconn_parm (0x41bf98)
+    Xref:     0x41c018
+    Disasm: lw t9,-0x76a4(gp)
+
+[*] All References (Address only):
+    .got:0x5d777c DATA XREF: FUN_00417440+0x44
+    .got:0x5d777c DATA XREF: FUN_00417080+0x50
+    .got:0x5d777c DATA XREF: start_wan_reconn_parm+0x80

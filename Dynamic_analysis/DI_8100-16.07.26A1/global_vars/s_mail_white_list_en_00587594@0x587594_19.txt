@@ -1,0 +1,23 @@
+Variable: s_mail_white_list_en_00587594
+Address:  0x587594
+Segment:  .rodata
+Size:     19 bytes
+--------------------
+
+Definition:
+.rodata:0x587594 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0045e83c (0x45e83c)
+    Xref:     0x45ecc0
+    Disasm: _addiu a0,a0,0x7594
+
+    Function: mail_white_list_data (0x45e77c)
+    Xref:     0x45e7c4
+    Disasm: _addiu a0,a0,0x7594
+
+[*] All References (Address only):
+    .rodata:0x587594 DATA XREF: FUN_0045e83c+0x484
+    .rodata:0x587594 DATA XREF: mail_white_list_data+0x48

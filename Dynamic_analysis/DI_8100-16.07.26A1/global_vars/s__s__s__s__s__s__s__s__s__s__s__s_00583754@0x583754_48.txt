@@ -1,0 +1,28 @@
+Variable: s_%s<%s<%s<%s<%s<%s<%s<%s<%s<%s<%s_00583754
+Address:  0x583754
+Segment:  .rodata
+Size:     48 bytes
+--------------------
+
+Definition:
+.rodata:0x583754 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: pppoe_base_asp (0x446024)
+    Xref:     0x44645c
+    Disasm: addiu a1,a1,0x3754
+
+    Function: ddos_asp (0x43b484)
+    Xref:     0x43bfd0
+    Disasm: addiu a1,a1,0x3754
+
+    Function: ctxz_asp (0x439fa8)
+    Xref:     0x43a77c
+    Disasm: addiu a1,a1,0x3754
+
+[*] All References (Address only):
+    .rodata:0x583754 DATA XREF: pppoe_base_asp+0x438
+    .rodata:0x583754 DATA XREF: ddos_asp+0xb4c
+    .rodata:0x583754 DATA XREF: ctxz_asp+0x7d4

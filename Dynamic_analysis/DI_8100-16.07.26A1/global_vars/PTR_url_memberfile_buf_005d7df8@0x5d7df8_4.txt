@@ -1,0 +1,18 @@
+Variable: PTR_url_memberfile_buf_005d7df8
+Address:  0x5d7df8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7df8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: url_memberfile_cgi (0x481248)
+    Xref:     0x4812c8
+    Disasm: _lw t9,-0x7028(gp)
+
+[*] All References (Address only):
+    .got:0x5d7df8 DATA XREF: url_memberfile_cgi+0x80

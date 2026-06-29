@@ -1,0 +1,18 @@
+Variable: s_{ret:0,msg:'%s'}_005826dc
+Address:  0x5826dc
+Segment:  .rodata
+Size:     17 bytes
+--------------------
+
+Definition:
+.rodata:0x5826dc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: exec_wait_child_timeout (0x42e930)
+    Xref:     0x42e9f0
+    Disasm: addiu a1,a1,0x26dc
+
+[*] All References (Address only):
+    .rodata:0x5826dc DATA XREF: exec_wait_child_timeout+0xc0

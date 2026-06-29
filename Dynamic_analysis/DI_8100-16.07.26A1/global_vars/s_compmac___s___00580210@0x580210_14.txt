@@ -1,0 +1,18 @@
+Variable: s_compmac:'%s'}_00580210
+Address:  0x580210
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x580210 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: macset_data (0x420410)
+    Xref:     0x420558
+    Disasm: _addiu a1,a1,0x210
+
+[*] All References (Address only):
+    .rodata:0x580210 DATA XREF: macset_data+0x148

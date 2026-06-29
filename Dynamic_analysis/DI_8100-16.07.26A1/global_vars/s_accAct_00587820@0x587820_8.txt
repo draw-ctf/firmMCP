@@ -1,0 +1,23 @@
+Variable: s_accAct_00587820
+Address:  0x587820
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x587820 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: acc_data (0x460184)
+    Xref:     0x46020c
+    Disasm: _addiu a0,a0,0x7820
+
+    Function: acc_asp (0x460324)
+    Xref:     0x460b70
+    Disasm: _addiu a0,a0,0x7820
+
+[*] All References (Address only):
+    .rodata:0x587820 DATA XREF: acc_data+0x88
+    .rodata:0x587820 DATA XREF: acc_asp+0x84c

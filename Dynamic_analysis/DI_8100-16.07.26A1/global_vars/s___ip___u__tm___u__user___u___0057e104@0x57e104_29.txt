@@ -1,0 +1,18 @@
+Variable: s_{"ip":%u,"tm":%u,"user":%u},_0057e104
+Address:  0x57e104
+Segment:  .rodata
+Size:     29 bytes
+--------------------
+
+Definition:
+.rodata:0x57e104 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: weblogin_data (0x415860)
+    Xref:     0x415924
+    Disasm: _addiu a1,s5,-0x1efc
+
+[*] All References (Address only):
+    .rodata:0x57e104 DATA XREF: weblogin_data+0xc4

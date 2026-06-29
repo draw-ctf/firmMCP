@@ -1,0 +1,23 @@
+Variable: s_qos2Et03_0058298c
+Address:  0x58298c
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x58298c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043085c (0x43085c)
+    Xref:     0x430c90
+    Disasm: _addiu a0,v0,0x298c
+
+    Function: FUN_0043085c (0x43085c)
+    Xref:     0x431230
+    Disasm: _addiu a0,v1,0x298c
+
+[*] All References (Address only):
+    .rodata:0x58298c DATA XREF: FUN_0043085c+0x434
+    .rodata:0x58298c DATA XREF: FUN_0043085c+0x9d4

@@ -1,0 +1,23 @@
+Variable: PTR_spqos_asp_005d7d80
+Address:  0x5d7d80
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7d80 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: qos_baoz_asp (0x43837c)
+    Xref:     0x438390
+    Disasm: lw t9,-0x70a0(gp)
+
+    Function: qos_xianz_asp (0x437b74)
+    Xref:     0x437b88
+    Disasm: lw t9,-0x70a0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7d80 DATA XREF: qos_baoz_asp+0x14
+    .got:0x5d7d80 DATA XREF: qos_xianz_asp+0x14

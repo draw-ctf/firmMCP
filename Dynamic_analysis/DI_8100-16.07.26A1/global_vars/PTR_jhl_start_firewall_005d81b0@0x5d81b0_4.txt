@@ -1,0 +1,68 @@
+Variable: PTR_jhl_start_firewall_005d81b0
+Address:  0x5d81b0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d81b0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_webset (0x41c430)
+    Xref:     0x41ca90
+    Disasm: lw t9,-0x6c70(gp)
+
+    Function: FUN_00421594 (0x421594)
+    Xref:     0x4216f4
+    Disasm: lw t9,-0x6c70(gp)
+
+    Function: menu_nat_asp (0x4221bc)
+    Xref:     0x4225a8
+    Disasm: _lw t9,-0x6c70(gp)
+
+    Function: menu_nat_asp (0x4221bc)
+    Xref:     0x4225d4
+    Disasm: lw t9,-0x6c70(gp)
+
+    Function: menu_nat_more_asp (0x4241a4)
+    Xref:     0x424678
+    Disasm: _lw t9,-0x6c70(gp)
+
+    Function: menu_nat_more_asp (0x4241a4)
+    Xref:     0x4246a4
+    Disasm: lw t9,-0x6c70(gp)
+
+    Function: FUN_00422ae0 (0x422ae0)
+    Xref:     0x423188
+    Disasm: _lw t9,-0x6c70(gp)
+
+    Function: FUN_00422ae0 (0x422ae0)
+    Xref:     0x4231b8
+    Disasm: lw t9,-0x6c70(gp)
+
+    Function: FUN_00422ae0 (0x422ae0)
+    Xref:     0x423204
+    Disasm: lw t9,-0x6c70(gp)
+
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41bdcc
+    Disasm: lw t9,-0x6c70(gp)
+
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41be74
+    Disasm: _lw t9,-0x6c70(gp)
+
+[*] All References (Address only):
+    .got:0x5d81b0 DATA XREF: wan_webset+0x660
+    .got:0x5d81b0 DATA XREF: FUN_00421594+0x160
+    .got:0x5d81b0 DATA XREF: menu_nat_asp+0x3ec
+    .got:0x5d81b0 DATA XREF: menu_nat_asp+0x418
+    .got:0x5d81b0 DATA XREF: menu_nat_more_asp+0x4d4
+    .got:0x5d81b0 DATA XREF: menu_nat_more_asp+0x500
+    .got:0x5d81b0 DATA XREF: FUN_00422ae0+0x6a8
+    .got:0x5d81b0 DATA XREF: FUN_00422ae0+0x6d8
+    .got:0x5d81b0 DATA XREF: FUN_00422ae0+0x724
+    .got:0x5d81b0 DATA XREF: lan_webset+0x26c
+    .got:0x5d81b0 DATA XREF: lan_webset+0x314

@@ -1,0 +1,18 @@
+Variable: s_utype_00589078
+Address:  0x589078
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x589078 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: vpn_user_asp (0x46d6f0)
+    Xref:     0x46d7ac
+    Disasm: _addiu a1,a1,-0x6f88
+
+[*] All References (Address only):
+    .rodata:0x589078 DATA XREF: vpn_user_asp+0xbc

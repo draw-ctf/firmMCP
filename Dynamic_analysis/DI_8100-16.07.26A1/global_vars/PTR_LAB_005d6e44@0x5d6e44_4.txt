@@ -1,0 +1,63 @@
+Variable: PTR_LAB_005d6e44
+Address:  0x5d6e44
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6e44 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: _fini (0x485130)
+    Xref:     0x485160
+    Disasm: lw t9,-0x7fdc(gp)
+
+    Function: httpd_do_recv (0x4110e4)
+    Xref:     0x411304
+    Disasm: lw t9,-0x7fdc(gp)
+
+    Function: FBR_MD5Update (0x414e54)
+    Xref:     0x414ed8
+    Disasm: lw v0,-0x7fdc(gp)
+
+    Function: _init (0x40c24c)
+    Xref:     0x40c27c
+    Disasm: lw t9,-0x7fdc(gp)
+
+    Function: httpd_dowith_get (0x410e48)
+    Xref:     0x411010
+    Disasm: lw t9,-0x7fdc(gp)
+
+    Function: main (0x413b14)
+    Xref:     0x413b9c
+    Disasm: lw s0,-0x7fdc(gp)
+
+    Function: main (0x413b14)
+    Xref:     0x413bec
+    Disasm: lw a1,-0x7fdc(gp)
+
+    Function: main (0x413b14)
+    Xref:     0x413c18
+    Disasm: lw a1,-0x7fdc(gp)
+
+    Function: httpd_send_usb_file (0x410780)
+    Xref:     0x41091c
+    Disasm: lw t9,-0x7fdc(gp)
+
+    Function: FBR_MD5Final (0x414fb0)
+    Xref:     0x415064
+    Disasm: lw t9,-0x7fdc(gp)
+
+[*] All References (Address only):
+    .got:0x5d6e44 DATA XREF: _fini+0x30
+    .got:0x5d6e44 DATA XREF: httpd_do_recv+0x220
+    .got:0x5d6e44 DATA XREF: FBR_MD5Update+0x84
+    .got:0x5d6e44 DATA XREF: _init+0x30
+    .got:0x5d6e44 DATA XREF: httpd_dowith_get+0x1c8
+    .got:0x5d6e44 DATA XREF: main+0x88
+    .got:0x5d6e44 DATA XREF: main+0xd8
+    .got:0x5d6e44 DATA XREF: main+0x104
+    .got:0x5d6e44 DATA XREF: httpd_send_usb_file+0x19c
+    .got:0x5d6e44 DATA XREF: FBR_MD5Final+0xb4

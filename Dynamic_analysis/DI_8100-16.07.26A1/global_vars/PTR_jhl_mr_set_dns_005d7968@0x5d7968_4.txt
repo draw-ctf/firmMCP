@@ -1,0 +1,23 @@
+Variable: PTR_jhl_mr_set_dns_005d7968
+Address:  0x5d7968
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7968 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_webset (0x41c430)
+    Xref:     0x41c8cc
+    Disasm: lw t9,-0x74b8(gp)
+
+    Function: wan_webset (0x41c430)
+    Xref:     0x41ce58
+    Disasm: _lw t9,-0x74b8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7968 DATA XREF: wan_webset+0x49c
+    .got:0x5d7968 DATA XREF: wan_webset+0xa28

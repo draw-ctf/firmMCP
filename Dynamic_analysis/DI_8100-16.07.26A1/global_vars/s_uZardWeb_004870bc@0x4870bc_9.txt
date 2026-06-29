@@ -1,0 +1,18 @@
+Variable: s_uZardWeb_004870bc
+Address:  0x4870bc
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x4870bc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d75c
+    Disasm: _addiu a1,a1,0x70bc
+
+[*] All References (Address only):
+    .rodata:0x4870bc DATA XREF: check_client_is_or_not_mobile+0x2b4

@@ -1,0 +1,13 @@
+Variable: data_0040ac05
+Address:  0x40ac05
+Segment:  .dynstr
+Size:     15 bytes
+--------------------
+
+Definition:
+.dynstr:0x40ac05 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

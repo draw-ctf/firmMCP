@@ -1,0 +1,18 @@
+Variable: s_{"wans":[%s],"all":[%s],"ddns_sh_005800e8
+Address:  0x5800e8
+Segment:  .rodata
+Size:     41 bytes
+--------------------
+
+Definition:
+.rodata:0x5800e8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: base_ddns_data (0x41ec8c)
+    Xref:     0x41f46c
+    Disasm: addiu a1,a1,0xe8
+
+[*] All References (Address only):
+    .rodata:0x5800e8 DATA XREF: base_ddns_data+0x7e0

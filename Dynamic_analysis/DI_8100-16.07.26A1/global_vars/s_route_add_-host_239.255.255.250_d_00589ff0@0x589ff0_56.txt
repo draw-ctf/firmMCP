@@ -1,0 +1,18 @@
+Variable: s_route_add_-host_239.255.255.250_d_00589ff0
+Address:  0x589ff0
+Segment:  .rodata
+Size:     56 bytes
+--------------------
+
+Definition:
+.rodata:0x589ff0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: WPSRestart (0x478424)
+    Xref:     0x4785d0
+    Disasm: addiu a2,a2,-0x6010
+
+[*] All References (Address only):
+    .rodata:0x589ff0 DATA XREF: WPSRestart+0x1ac

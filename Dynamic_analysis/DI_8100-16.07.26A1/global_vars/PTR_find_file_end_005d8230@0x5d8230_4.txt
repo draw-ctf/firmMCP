@@ -1,0 +1,128 @@
+Variable: PTR_find_file_end_005d8230
+Address:  0x5d8230
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8230 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: restore_cgi (0x442408)
+    Xref:     0x44246c
+    Disasm: lw t9,-0x6bf0(gp)
+
+    Function: installfile_cgi (0x44bc2c)
+    Xref:     0x44bc90
+    Disasm: lw t9,-0x6bf0(gp)
+
+    Function: put_file_cgi (0x425cd4)
+    Xref:     0x425d44
+    Disasm: lw t9,-0x6bf0(gp)
+
+    Function: upgrade_filter_cgi (0x45f4d4)
+    Xref:     0x45f570
+    Disasm: lw t9,-0x6bf0(gp)
+
+    Function: tongguang_cgi (0x44ecf8)
+    Xref:     0x44ed5c
+    Disasm: lw t9,-0x6bf0(gp)
+
+    Function: ddate_notifyfile_cgi (0x44c8a0)
+    Xref:     0x44c904
+    Disasm: lw t9,-0x6bf0(gp)
+
+    Function: ddatefile_cgi (0x44c570)
+    Xref:     0x44c5d4
+    Disasm: lw t9,-0x6bf0(gp)
+
+    Function: FUN_004705c4 (0x4705c4)
+    Xref:     0x470618
+    Disasm: lw t9,-0x6bf0(gp)
+
+    Function: sq_cgi (0x4501f0)
+    Xref:     0x45025c
+    Disasm: lw t9,-0x6bf0(gp)
+
+    Function: FUN_004655e8 (0x4655e8)
+    Xref:     0x465650
+    Disasm: lw t9,-0x6bf0(gp)
+
+    Function: tgfile_cgi (0x42759c)
+    Xref:     0x427608
+    Disasm: lw t9,-0x6bf0(gp)
+
+    Function: FUN_00421594 (0x421594)
+    Xref:     0x421600
+    Disasm: lw t9,-0x6bf0(gp)
+
+    Function: upfile_cgi (0x42da50)
+    Xref:     0x42db08
+    Disasm: lw t9,-0x6bf0(gp)
+
+    Function: url_memberfile_cgi (0x481248)
+    Xref:     0x48129c
+    Disasm: lw t9,-0x6bf0(gp)
+
+    Function: webauthfile_cgi (0x44ba68)
+    Xref:     0x44bacc
+    Disasm: lw t9,-0x6bf0(gp)
+
+    Function: thd_memberfile_cgi (0x452a20)
+    Xref:     0x452ab0
+    Disasm: lw t9,-0x6bf0(gp)
+
+    Function: spqos_cgi (0x437620)
+    Xref:     0x437730
+    Disasm: lw t9,-0x6bf0(gp)
+
+    Function: FUN_0045cac8 (0x45cac8)
+    Xref:     0x45cbc8
+    Disasm: lw t9,-0x6bf0(gp)
+
+    Function: mrprot_cgi (0x462b10)
+    Xref:     0x462ba0
+    Disasm: lw t9,-0x6bf0(gp)
+
+    Function: flow_warn_file_cgi (0x44c304)
+    Xref:     0x44c368
+    Disasm: lw t9,-0x6bf0(gp)
+
+    Function: usersfile_cgi (0x4477d0)
+    Xref:     0x447860
+    Disasm: lw t9,-0x6bf0(gp)
+
+    Function: mrclfile_cgi (0x427bbc)
+    Xref:     0x427c38
+    Disasm: lw t9,-0x6bf0(gp)
+
+    Function: arpstsfile_cgi (0x43efb0)
+    Xref:     0x43f018
+    Disasm: lw t9,-0x6bf0(gp)
+
+[*] All References (Address only):
+    .got:0x5d8230 DATA XREF: restore_cgi+0x64
+    .got:0x5d8230 DATA XREF: installfile_cgi+0x64
+    .got:0x5d8230 DATA XREF: put_file_cgi+0x70
+    .got:0x5d8230 DATA XREF: upgrade_filter_cgi+0x9c
+    .got:0x5d8230 DATA XREF: tongguang_cgi+0x64
+    .got:0x5d8230 DATA XREF: ddate_notifyfile_cgi+0x64
+    .got:0x5d8230 DATA XREF: ddatefile_cgi+0x64
+    .got:0x5d8230 DATA XREF: FUN_004705c4+0x54
+    .got:0x5d8230 DATA XREF: sq_cgi+0x6c
+    .got:0x5d8230 DATA XREF: FUN_004655e8+0x68
+    .got:0x5d8230 DATA XREF: tgfile_cgi+0x6c
+    .got:0x5d8230 DATA XREF: FUN_00421594+0x6c
+    .got:0x5d8230 DATA XREF: upfile_cgi+0xb8
+    .got:0x5d8230 DATA XREF: url_memberfile_cgi+0x54
+    .got:0x5d8230 DATA XREF: webauthfile_cgi+0x64
+    .got:0x5d8230 DATA XREF: thd_memberfile_cgi+0x90
+    .got:0x5d8230 DATA XREF: spqos_cgi+0x110
+    .got:0x5d8230 DATA XREF: FUN_0045cac8+0x100
+    .got:0x5d8230 DATA XREF: mrprot_cgi+0x90
+    .got:0x5d8230 DATA XREF: flow_warn_file_cgi+0x64
+    .got:0x5d8230 DATA XREF: usersfile_cgi+0x90
+    .got:0x5d8230 DATA XREF: mrclfile_cgi+0x7c
+    .got:0x5d8230 DATA XREF: arpstsfile_cgi+0x68

@@ -1,0 +1,23 @@
+Variable: s_h323_enable_0057ff18
+Address:  0x57ff18
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x57ff18 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: base_ident_data (0x41e6ec)
+    Xref:     0x41e74c
+    Disasm: _addiu a0,a0,-0xe8
+
+    Function: base_ident_asp (0x41e7e4)
+    Xref:     0x41ea6c
+    Disasm: _addiu a0,a0,-0xe8
+
+[*] All References (Address only):
+    .rodata:0x57ff18 DATA XREF: base_ident_data+0x60
+    .rodata:0x57ff18 DATA XREF: base_ident_asp+0x288

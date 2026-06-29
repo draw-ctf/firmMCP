@@ -1,0 +1,43 @@
+Variable: s_ipsec_net_users_00588d5c
+Address:  0x588d5c
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x588d5c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_net_asp (0x46c054)
+    Xref:     0x46c400
+    Disasm: addiu a0,s4,-0x72a4
+
+    Function: ipsec_net_asp (0x46c054)
+    Xref:     0x46c5f0
+    Disasm: addiu a0,s4,-0x72a4
+
+    Function: ipsec_net_asp (0x46c054)
+    Xref:     0x46c64c
+    Disasm: addiu a0,s4,-0x72a4
+
+    Function: ipsec_net_asp (0x46c054)
+    Xref:     0x46c8c8
+    Disasm: addiu a0,s4,-0x72a4
+
+    Function: show_ipsec_status (0x46c934)
+    Xref:     0x46cd10
+    Disasm: _addiu a0,a0,-0x72a4
+
+    Function: ipsec_net_data (0x46bd2c)
+    Xref:     0x46bdbc
+    Disasm: _addiu a0,a0,-0x72a4
+
+[*] All References (Address only):
+    .rodata:0x588d5c DATA XREF: ipsec_net_asp+0x3ac
+    .rodata:0x588d5c DATA XREF: ipsec_net_asp+0x59c
+    .rodata:0x588d5c DATA XREF: ipsec_net_asp+0x5f8
+    .rodata:0x588d5c DATA XREF: ipsec_net_asp+0x874
+    .rodata:0x588d5c DATA XREF: show_ipsec_status+0x3dc
+    .rodata:0x588d5c DATA XREF: ipsec_net_data+0x90

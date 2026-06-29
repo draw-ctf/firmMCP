@@ -1,0 +1,33 @@
+Variable: PTR_close_socket_005d8308
+Address:  0x5d8308
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8308 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: __httpd_conn_all_close_socket (0x412208)
+    Xref:     0x41226c
+    Disasm: lw t9,-0x6b18(gp)
+
+    Function: httpd_conn_close (0x413624)
+    Xref:     0x413688
+    Disasm: lw t9,-0x6b18(gp)
+
+    Function: exit_clean (0x4122a8)
+    Xref:     0x4122dc
+    Disasm: lw t9,-0x6b18(gp)
+
+    Function: exit_clean (0x4122a8)
+    Xref:     0x4122fc
+    Disasm: lw t9,-0x6b18(gp)
+
+[*] All References (Address only):
+    .got:0x5d8308 DATA XREF: __httpd_conn_all_close_socket+0x64
+    .got:0x5d8308 DATA XREF: httpd_conn_close+0x64
+    .got:0x5d8308 DATA XREF: exit_clean+0x34
+    .got:0x5d8308 DATA XREF: exit_clean+0x54

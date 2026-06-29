@@ -1,0 +1,23 @@
+Variable: s_allow_ips_00487974
+Address:  0x487974
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x487974 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: webgl_asp (0x419514)
+    Xref:     0x419618
+    Disasm: _addiu a1,s3,0x7974
+
+    Function: webgl_asp (0x419514)
+    Xref:     0x419630
+    Disasm: _addiu a0,s3,0x7974
+
+[*] All References (Address only):
+    .rodata:0x487974 DATA XREF: webgl_asp+0x104
+    .rodata:0x487974 DATA XREF: webgl_asp+0x11c

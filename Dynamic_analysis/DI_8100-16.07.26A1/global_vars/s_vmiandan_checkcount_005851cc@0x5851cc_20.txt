@@ -1,0 +1,18 @@
+Variable: s_vmiandan_checkcount_005851cc
+Address:  0x5851cc
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x5851cc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: rzgl_data (0x44a60c)
+    Xref:     0x44aa24
+    Disasm: _addiu a0,a0,0x51cc
+
+[*] All References (Address only):
+    .rodata:0x5851cc DATA XREF: rzgl_data+0x418

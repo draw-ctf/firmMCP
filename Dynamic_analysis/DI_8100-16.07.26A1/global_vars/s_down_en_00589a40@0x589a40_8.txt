@@ -1,0 +1,18 @@
+Variable: s_down_en_00589a40
+Address:  0x589a40
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x589a40 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00476af4 (0x476af4)
+    Xref:     0x476b64
+    Disasm: _addiu a1,a1,-0x65c0
+
+[*] All References (Address only):
+    .rodata:0x589a40 DATA XREF: FUN_00476af4+0x70

@@ -1,0 +1,18 @@
+Variable: PTR_exec_wait_child_timeout_005d81c8
+Address:  0x5d81c8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d81c8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: exec_wait_child_timeout (0x42e930)
+    Xref:     0x42ea7c
+    Disasm: lw v1,-0x6c58(gp)
+
+[*] All References (Address only):
+    .got:0x5d81c8 DATA XREF: exec_wait_child_timeout+0x14c

@@ -1,0 +1,43 @@
+Variable: PTR_org_html_005d82c8
+Address:  0x5d82c8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d82c8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: ddate_org_html (0x426048)
+    Xref:     0x426058
+    Disasm: lw t9,-0x6b58(gp)
+
+    Function: notify_org_html (0x426064)
+    Xref:     0x426074
+    Disasm: lw t9,-0x6b58(gp)
+
+    Function: ddate_notify_org_html (0x42602c)
+    Xref:     0x42603c
+    Disasm: lw t9,-0x6b58(gp)
+
+    Function: FUN_004589c0 (0x4589c0)
+    Xref:     0x4589d0
+    Disasm: lw t9,-0x6b58(gp)
+
+    Function: auth_org_html (0x425fbc)
+    Xref:     0x425fcc
+    Disasm: lw t9,-0x6b58(gp)
+
+    Function: tg_org_html (0x425fa0)
+    Xref:     0x425fb0
+    Disasm: lw t9,-0x6b58(gp)
+
+[*] All References (Address only):
+    .got:0x5d82c8 DATA XREF: ddate_org_html+0x10
+    .got:0x5d82c8 DATA XREF: notify_org_html+0x10
+    .got:0x5d82c8 DATA XREF: ddate_notify_org_html+0x10
+    .got:0x5d82c8 DATA XREF: FUN_004589c0+0x10
+    .got:0x5d82c8 DATA XREF: auth_org_html+0x10
+    .got:0x5d82c8 DATA XREF: tg_org_html+0x10

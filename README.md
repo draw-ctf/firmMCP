@@ -8,6 +8,8 @@
 
 - `Static_analysis/`
   面向二进制与代码扫描的静态分析模块，包含规则、扫描器、MCP 服务端和 LLM 协同分析逻辑。
+- `Dynamic_analysis/`
+  固件动态分析与漏洞验证工作区，包含工作流配置、技能、样本固件分析结果与漏洞验证目录。
 - `GhidraMCP/`
   Ghidra MCP Bridge，对外提供反编译、函数浏览、交叉引用等能力。
 - `MDB-MCP/`
@@ -20,6 +22,8 @@
   二进制事实导出与分析相关的补丁版脚本。
 - `ida-scripts/`
   IDA 辅助脚本与导出逻辑。
+- `attachment/`
+  附加文档与项目说明材料。仓库当前保留文档类内容，超大压缩包已移出公开版本。
 - `test/`
   测试样本、分析产物、漏洞报告、导出结果和实验数据。
 - `test_data/`
@@ -30,8 +34,10 @@
 ```text
 firmMCP/
 ├── GhidraMCP/
+├── Dynamic_analysis/
 ├── MDB-MCP/
 ├── Static_analysis/
+├── attachment/
 ├── bintrace_facts_project_patched/
 ├── ida-scripts/
 ├── mcp-in-action/
@@ -59,18 +65,21 @@ cd firmMCP
 
 ## 当前仓库状态说明
 
-这不是完整的本地研究工作区镜像，而是清理后的可公开版本。为避免把本地敏感材料和大体积运行产物一并上传，仓库做了如下处理：
+这不是完整的本地研究工作区镜像，而是清理后的可公开版本。为避免把本地缓存、依赖目录和超大归档一并上传，仓库做了如下处理：
 
 - 已排除 `.env`、证书、私钥、数据库、本地缓存和运行卷
 - `MDB-MCP/` 已作为普通目录并入，不再保留嵌套 Git 元数据
+- `Dynamic_analysis/` 中的 `node_modules`、打包归档和大体积中间文件已移出公开版本
+- `attachment/` 中的 ZIP 打包文件已移出公开版本，仅保留文档材料
 - 根目录 `.gitignore` 已针对当前仓库结构做过清理
 
-## 未纳入仓库的目录
+## 未纳入仓库的内容
 
-以下目录目前仍未上传，原因是包含本地敏感信息、认证材料、解包结果或体积较大的中间数据：
+以下内容当前不在公开仓库中：
 
-- `Dynamic_analysis/`
-- `attachment/`
+- `attachment/` 下的大体积 ZIP 归档
+- `Dynamic_analysis/` 中的本地依赖缓存和打包归档
+- 本地备份目录 `/.public_backup/`
 
 ## 备注
 

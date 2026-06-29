@@ -1,0 +1,13 @@
+Variable: data_.shstrtab::0000003b
+Address:  0x3b
+Segment:  .shstrtab
+Size:     6 bytes
+--------------------
+
+Definition:
+.shstrtab:0x3b .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

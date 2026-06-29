@@ -1,0 +1,18 @@
+Variable: PTR_s_qos_dk_005d4830
+Address:  0x5d4830
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d4830 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: qos_time_data (0x4324f0)
+    Xref:     0x432520
+    Disasm: lw v1,0x4830(a1)
+
+[*] All References (Address only):
+    .data:0x5d4830 DATA XREF: qos_time_data+0x30

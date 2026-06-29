@@ -1,0 +1,18 @@
+Variable: s_Minimo_0048707c
+Address:  0x48707c
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x48707c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d698
+    Disasm: _addiu a1,a1,0x707c
+
+[*] All References (Address only):
+    .rodata:0x48707c DATA XREF: check_client_is_or_not_mobile+0x1f0

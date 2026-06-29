@@ -1,0 +1,13 @@
+Variable: data_00486bbc
+Address:  0x486bbc
+Segment:  .rodata
+Size:     40 bytes
+--------------------
+
+Definition:
+.rodata:0x486bbc .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

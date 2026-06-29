@@ -1,0 +1,23 @@
+Variable: s_l2tpd_stip_00588810
+Address:  0x588810
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x588810 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_l2tp_asp (0x46b954)
+    Xref:     0x46bbb0
+    Disasm: _addiu a0,a0,-0x77f0
+
+    Function: ipsec_l2tp_data (0x46b6c8)
+    Xref:     0x46b790
+    Disasm: _addiu a0,a0,-0x77f0
+
+[*] All References (Address only):
+    .rodata:0x588810 DATA XREF: ipsec_l2tp_asp+0x25c
+    .rodata:0x588810 DATA XREF: ipsec_l2tp_data+0xc8

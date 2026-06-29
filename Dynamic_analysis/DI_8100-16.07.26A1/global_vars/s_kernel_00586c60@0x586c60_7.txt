@@ -1,0 +1,18 @@
+Variable: s_kernel_00586c60
+Address:  0x586c60
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x586c60 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: export_read_sysmessage_file (0x459350)
+    Xref:     0x459544
+    Disasm: _addiu a1,s6,0x6c60
+
+[*] All References (Address only):
+    .rodata:0x586c60 DATA XREF: export_read_sysmessage_file+0x1f4

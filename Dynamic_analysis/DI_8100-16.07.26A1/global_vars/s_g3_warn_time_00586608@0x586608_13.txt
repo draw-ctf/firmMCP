@@ -1,0 +1,28 @@
+Variable: s_g3_warn_time_00586608
+Address:  0x586608
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x586608 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_3g_set (0x455c78)
+    Xref:     0x455da8
+    Disasm: _addiu a1,v0,0x6608
+
+    Function: wan_3g_set (0x455c78)
+    Xref:     0x455f2c
+    Disasm: _addiu a0,v0,0x6608
+
+    Function: wan_3g_data (0x4559e8)
+    Xref:     0x455b70
+    Disasm: _addiu a0,a0,0x6608
+
+[*] All References (Address only):
+    .rodata:0x586608 DATA XREF: wan_3g_set+0x130
+    .rodata:0x586608 DATA XREF: wan_3g_set+0x2b4
+    .rodata:0x586608 DATA XREF: wan_3g_data+0x188

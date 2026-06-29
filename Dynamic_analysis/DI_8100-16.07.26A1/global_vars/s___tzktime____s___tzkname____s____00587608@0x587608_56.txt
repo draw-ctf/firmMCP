@@ -1,0 +1,28 @@
+Variable: s_{"tzktime":"%s","tzkname":"%s","_00587608
+Address:  0x587608
+Segment:  .rodata
+Size:     56 bytes
+--------------------
+
+Definition:
+.rodata:0x587608 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: upgrade_filter_data (0x45ef0c)
+    Xref:     0x45efb4
+    Disasm: addiu a2,a2,0x7608
+
+    Function: upgrade_filter_data (0x45ef0c)
+    Xref:     0x45f154
+    Disasm: addiu a2,a2,0x7608
+
+    Function: upgrade_filter_data (0x45ef0c)
+    Xref:     0x45f064
+    Disasm: addiu a2,a2,0x7608
+
+[*] All References (Address only):
+    .rodata:0x587608 DATA XREF: upgrade_filter_data+0xa8
+    .rodata:0x587608 DATA XREF: upgrade_filter_data+0x248
+    .rodata:0x587608 DATA XREF: upgrade_filter_data+0x158

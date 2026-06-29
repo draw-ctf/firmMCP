@@ -1,0 +1,33 @@
+Variable: PTR_gl_httpd_user_en_005d72bc
+Address:  0x5d72bc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d72bc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_cgi_user_check (0x416954)
+    Xref:     0x416a54
+    Disasm: lw v0,-0x7b64(gp)
+
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x4130f8
+    Disasm: lw v1,-0x7b64(gp)
+
+    Function: httpd_user_check (0x415a08)
+    Xref:     0x415a8c
+    Disasm: lw v0,-0x7b64(gp)
+
+    Function: httpd_user_check_cookie (0x4162bc)
+    Xref:     0x416384
+    Disasm: lw v0,-0x7b64(gp)
+
+[*] All References (Address only):
+    .got:0x5d72bc DATA XREF: httpd_cgi_user_check+0x100
+    .got:0x5d72bc DATA XREF: set_jhttpd_info+0x38c
+    .got:0x5d72bc DATA XREF: httpd_user_check+0x84
+    .got:0x5d72bc DATA XREF: httpd_user_check_cookie+0xc8

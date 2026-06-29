@@ -1,0 +1,118 @@
+Variable: PTR_ioctl_005d8368
+Address:  0x5d8368
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8368 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: getIfMac (0x477460)
+    Xref:     0x4774dc
+    Disasm: lw t9,-0x6ab8(gp)
+
+    Function: FUN_0047dc64 (0x47dc64)
+    Xref:     0x47dcd8
+    Disasm: lw t9,-0x6ab8(gp)
+
+    Function: getWlanWdsInfo (0x47bc20)
+    Xref:     0x47bcbc
+    Disasm: lw t9,-0x6ab8(gp)
+
+    Function: flash_Uboot_read (0x42d15c)
+    Xref:     0x42d1c0
+    Disasm: lw t9,-0x6ab8(gp)
+
+    Function: getWscStatus (0x47dd48)
+    Xref:     0x47dda8
+    Disasm: lw t9,-0x6ab8(gp)
+
+    Function: flash_Kernel_write (0x42cd44)
+    Xref:     0x42cdb8
+    Disasm: lw t9,-0x6ab8(gp)
+
+    Function: flash_Kernel_write (0x42cd44)
+    Xref:     0x42cf20
+    Disasm: lw t9,-0x6ab8(gp)
+
+    Function: flash_Kernel_write (0x42cd44)
+    Xref:     0x42ce8c
+    Disasm: lw t9,-0x6ab8(gp)
+
+    Function: getWlanStaInfo2 (0x47b564)
+    Xref:     0x47b5d0
+    Disasm: lw t9,-0x6ab8(gp)
+
+    Function: get_site_survey_data (0x47c1c4)
+    Xref:     0x47c264
+    Disasm: lw t9,-0x6ab8(gp)
+
+    Function: getCurrentWscProfile (0x47ddf8)
+    Xref:     0x47de9c
+    Disasm: lw t9,-0x6ab8(gp)
+
+    Function: wifi_debug_conf (0x47b660)
+    Xref:     0x47b6c8
+    Disasm: lw t9,-0x6ab8(gp)
+
+    Function: getAPPIN (0x47dac4)
+    Xref:     0x47db24
+    Disasm: lw t9,-0x6ab8(gp)
+
+    Function: arp_getWlanStaInfo (0x47b2f4)
+    Xref:     0x47b390
+    Disasm: lw t9,-0x6ab8(gp)
+
+    Function: get_site_survey_info (0x47cee8)
+    Xref:     0x47cfa8
+    Disasm: lw t9,-0x6ab8(gp)
+
+    Function: getWscProfile (0x47dee8)
+    Xref:     0x47df4c
+    Disasm: lw t9,-0x6ab8(gp)
+
+    Function: getWlanClientStatus (0x47c758)
+    Xref:     0x47c7bc
+    Disasm: lw t9,-0x6ab8(gp)
+
+    Function: flash_Uboot_write (0x42d35c)
+    Xref:     0x42d3d4
+    Disasm: lw t9,-0x6ab8(gp)
+
+    Function: flash_Uboot_write (0x42d35c)
+    Xref:     0x42d424
+    Disasm: _lw t9,-0x6ab8(gp)
+
+    Function: flash_Uboot_write (0x42d35c)
+    Xref:     0x42d4bc
+    Disasm: lw t9,-0x6ab8(gp)
+
+    Function: flash_Kernel_read (0x42cb44)
+    Xref:     0x42cba8
+    Disasm: lw t9,-0x6ab8(gp)
+
+[*] All References (Address only):
+    .got:0x5d8368 DATA XREF: getIfMac+0x7c
+    .got:0x5d8368 DATA XREF: FUN_0047dc64+0x74
+    .got:0x5d8368 DATA XREF: getWlanWdsInfo+0x9c
+    .got:0x5d8368 DATA XREF: flash_Uboot_read+0x64
+    .got:0x5d8368 DATA XREF: getWscStatus+0x60
+    .got:0x5d8368 DATA XREF: flash_Kernel_write+0x74
+    .got:0x5d8368 DATA XREF: flash_Kernel_write+0x1dc
+    .got:0x5d8368 DATA XREF: flash_Kernel_write+0x148
+    .got:0x5d8368 DATA XREF: getWlanStaInfo2+0x6c
+    .got:0x5d8368 DATA XREF: get_site_survey_data+0xa0
+    .got:0x5d8368 DATA XREF: getCurrentWscProfile+0xa4
+    .got:0x5d8368 DATA XREF: wifi_debug_conf+0x68
+    .got:0x5d8368 DATA XREF: getAPPIN+0x60
+    .got:0x5d8368 DATA XREF: arp_getWlanStaInfo+0x9c
+    .got:0x5d8368 DATA XREF: get_site_survey_info+0xc0
+    .got:0x5d8368 DATA XREF: getWscProfile+0x64
+    .got:0x5d8368 DATA XREF: getWlanClientStatus+0x64
+    .got:0x5d8368 DATA XREF: flash_Uboot_write+0x78
+    .got:0x5d8368 DATA XREF: flash_Uboot_write+0xc8
+    .got:0x5d8368 DATA XREF: flash_Uboot_write+0x160
+    .got:0x5d8368 DATA XREF: flash_Kernel_read+0x64

@@ -1,0 +1,23 @@
+Variable: PTR_wayos_version_time_005d7e34
+Address:  0x5d7e34
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7e34 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042c45c (0x42c45c)
+    Xref:     0x42c4d0
+    Disasm: lw v0,-0x6fec(gp)
+
+    Function: dlink_index_data (0x48305c)
+    Xref:     0x4830e0
+    Disasm: lw v0,-0x6fec(gp)
+
+[*] All References (Address only):
+    .got:0x5d7e34 DATA XREF: FUN_0042c45c+0x74
+    .got:0x5d7e34 DATA XREF: dlink_index_data+0x84

@@ -1,0 +1,18 @@
+Variable: DAT_005807ec
+Address:  0x5807ec
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x5807ec .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: upnp_data_send (0x424b04)
+    Xref:     0x424c1c
+    Disasm: lw a2,0x8(v1)
+
+[*] All References (Address only):
+    .rodata:0x5807ec DATA XREF: upnp_data_send+0x118

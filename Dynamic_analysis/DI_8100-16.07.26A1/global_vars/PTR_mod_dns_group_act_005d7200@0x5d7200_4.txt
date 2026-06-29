@@ -1,0 +1,28 @@
+Variable: PTR_mod_dns_group_act_005d7200
+Address:  0x5d7200
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7200 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: ips_group_asp (0x470744)
+    Xref:     0x470bac
+    Disasm: lw t9,-0x7c20(gp)
+
+    Function: ips_group_asp (0x470744)
+    Xref:     0x470efc
+    Disasm: lw t9,-0x7c20(gp)
+
+    Function: ips_group_asp (0x470744)
+    Xref:     0x470dbc
+    Disasm: lw t9,-0x7c20(gp)
+
+[*] All References (Address only):
+    .got:0x5d7200 DATA XREF: ips_group_asp+0x468
+    .got:0x5d7200 DATA XREF: ips_group_asp+0x7b8
+    .got:0x5d7200 DATA XREF: ips_group_asp+0x678

@@ -1,0 +1,14 @@
+Variable: s_telnetd_remote_0057e8e0
+Address:  0x57e8e0
+Segment:  .rodata
+Size:     15 bytes
+--------------------
+
+Definition:
+.rodata:0x57e8e0 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    .rodata:0x57e8e0 DATA XREF: 0x5d4474

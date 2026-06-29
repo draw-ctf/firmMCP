@@ -1,0 +1,18 @@
+Variable: DAT_00585bfc
+Address:  0x585bfc
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x585bfc .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: userinfo_asp (0x44eebc)
+    Xref:     0x44f294
+    Disasm: lw a0,0x5bfc(v1)
+
+[*] All References (Address only):
+    .rodata:0x585bfc DATA XREF: userinfo_asp+0x3d8

@@ -1,0 +1,18 @@
+Variable: PTR_DAT_005d45bc
+Address:  0x5d45bc
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d45bc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: ovpn_def_asp (0x4264b0)
+    Xref:     0x4265c8
+    Disasm: lw a0,0x45bc(v1)
+
+[*] All References (Address only):
+    .data:0x5d45bc DATA XREF: ovpn_def_asp+0x118

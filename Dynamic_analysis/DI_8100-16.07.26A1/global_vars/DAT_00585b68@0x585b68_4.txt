@@ -1,0 +1,18 @@
+Variable: DAT_00585b68
+Address:  0x585b68
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x585b68 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: auth_asp (0x44e740)
+    Xref:     0x44e9a0
+    Disasm: lw v1,0x0(a2)
+
+[*] All References (Address only):
+    .rodata:0x585b68 DATA XREF: auth_asp+0x260

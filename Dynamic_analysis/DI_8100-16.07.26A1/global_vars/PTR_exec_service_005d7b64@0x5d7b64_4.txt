@@ -1,0 +1,48 @@
+Variable: PTR_exec_service_005d7b64
+Address:  0x5d7b64
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7b64 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: __restart_jhttpd_fun (0x42b868)
+    Xref:     0x42b874
+    Disasm: lw t9,-0x72bc(gp)
+
+    Function: wayos_guanggao_asp (0x46a438)
+    Xref:     0x46a518
+    Disasm: lw t9,-0x72bc(gp)
+
+    Function: thd_update_asp (0x4510b8)
+    Xref:     0x4511c0
+    Disasm: lw t9,-0x72bc(gp)
+
+    Function: mr_addr_update_asp (0x429590)
+    Xref:     0x4297d0
+    Disasm: lw t9,-0x72bc(gp)
+
+    Function: FUN_0046a6d0 (0x46a6d0)
+    Xref:     0x46a7c4
+    Disasm: lw t9,-0x72bc(gp)
+
+    Function: prepare_upgrade (0x42bfd0)
+    Xref:     0x42bff8
+    Disasm: lw t9,-0x72bc(gp)
+
+    Function: url_update_asp (0x482bbc)
+    Xref:     0x482cc4
+    Disasm: lw t9,-0x72bc(gp)
+
+[*] All References (Address only):
+    .got:0x5d7b64 DATA XREF: __restart_jhttpd_fun+0xc
+    .got:0x5d7b64 DATA XREF: wayos_guanggao_asp+0xe0
+    .got:0x5d7b64 DATA XREF: thd_update_asp+0x108
+    .got:0x5d7b64 DATA XREF: mr_addr_update_asp+0x240
+    .got:0x5d7b64 DATA XREF: FUN_0046a6d0+0xf4
+    .got:0x5d7b64 DATA XREF: prepare_upgrade+0x28
+    .got:0x5d7b64 DATA XREF: url_update_asp+0x108

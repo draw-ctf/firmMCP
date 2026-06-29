@@ -1,0 +1,23 @@
+Variable: s_ppp_passwd_0057f788
+Address:  0x57f788
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x57f788 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_webset (0x41c430)
+    Xref:     0x41cd40
+    Disasm: _addiu a1,a1,-0x878
+
+    Function: save_variables (0x42b95c)
+    Xref:     0x42be40
+    Disasm: _addiu a1,a2,-0x878
+
+[*] All References (Address only):
+    .rodata:0x57f788 DATA XREF: wan_webset+0x910
+    .rodata:0x57f788 DATA XREF: save_variables+0x4e4

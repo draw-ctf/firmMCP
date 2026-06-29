@@ -1,0 +1,24 @@
+Variable: s_HT_BW_00589bcc
+Address:  0x589bcc
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x589bcc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x47899c
+    Disasm: _addiu a1,v1,-0x6434
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x478e94
+    Disasm: _addiu a0,v0,-0x6434
+
+[*] All References (Address only):
+    .rodata:0x589bcc DATA XREF: FUN_00478774+0x228
+    .rodata:0x589bcc DATA XREF: FUN_00478774+0x720
+    .rodata:0x589bcc DATA XREF: 0x5d4c20

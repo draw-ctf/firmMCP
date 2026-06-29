@@ -1,0 +1,18 @@
+Variable: s_WPA-PSK_0058a888
+Address:  0x58a888
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x58a888 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: getWPSAuthMode (0x47dfbc)
+    Xref:     0x47e0d0
+    Disasm: _addiu a1,a1,-0x5778
+
+[*] All References (Address only):
+    .rodata:0x58a888 DATA XREF: getWPSAuthMode+0x114

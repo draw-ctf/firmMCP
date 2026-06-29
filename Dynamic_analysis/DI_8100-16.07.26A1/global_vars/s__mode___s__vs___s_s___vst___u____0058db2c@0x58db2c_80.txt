@@ -1,0 +1,18 @@
+Variable: s_{mode:'%s',vs:'%s%s'_,vst:'%u'_,_0058db2c
+Address:  0x58db2c
+Segment:  .rodata
+Size:     80 bytes
+--------------------
+
+Definition:
+.rodata:0x58db2c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: dlink_index_data (0x48305c)
+    Xref:     0x483148
+    Disasm: addiu a1,a1,-0x24d4
+
+[*] All References (Address only):
+    .rodata:0x58db2c DATA XREF: dlink_index_data+0xec

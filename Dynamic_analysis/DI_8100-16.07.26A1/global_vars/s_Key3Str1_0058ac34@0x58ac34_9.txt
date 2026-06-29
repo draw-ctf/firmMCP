@@ -1,0 +1,18 @@
+Variable: s_Key3Str1_0058ac34
+Address:  0x58ac34
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x58ac34 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ee24
+    Disasm: _addiu a1,a1,-0x53cc
+
+[*] All References (Address only):
+    .rodata:0x58ac34 DATA XREF: FUN_0047e48c+0x998

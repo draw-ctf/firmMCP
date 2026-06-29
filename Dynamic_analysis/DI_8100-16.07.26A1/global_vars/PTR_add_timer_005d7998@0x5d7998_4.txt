@@ -1,0 +1,113 @@
+Variable: PTR_add_timer_005d7998
+Address:  0x5d7998
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7998 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_conn_add (0x413438)
+    Xref:     0x41358c
+    Disasm: lw t9,-0x7488(gp)
+
+    Function: jhl_gl_restart_jhttpd (0x42b880)
+    Xref:     0x42b904
+    Disasm: lw t9,-0x7488(gp)
+
+    Function: upnp_data_timeout (0x424d50)
+    Xref:     0x424dcc
+    Disasm: lw t9,-0x7488(gp)
+
+    Function: upnp_data_timeout (0x424d50)
+    Xref:     0x424e20
+    Disasm: lw t9,-0x7488(gp)
+
+    Function: exec_wait_child_timeout (0x42e930)
+    Xref:     0x42ea80
+    Disasm: lw t9,-0x7488(gp)
+
+    Function: exec_service_timeout (0x4179dc)
+    Xref:     0x417be4
+    Disasm: lw t9,-0x7488(gp)
+
+    Function: upgrade_filter_timeout (0x459ddc)
+    Xref:     0x459e8c
+    Disasm: lw t9,-0x7488(gp)
+
+    Function: upgrade_filter_timeout (0x459ddc)
+    Xref:     0x459f90
+    Disasm: lw t9,-0x7488(gp)
+
+    Function: wan_line_detection_timeout (0x425188)
+    Xref:     0x4252bc
+    Disasm: lw t9,-0x7488(gp)
+
+    Function: wan_line_detection_timeout (0x425188)
+    Xref:     0x4253a8
+    Disasm: lw t9,-0x7488(gp)
+
+    Function: dhcp_detect_list_data_timeout (0x44fda4)
+    Xref:     0x44fdfc
+    Disasm: lw t9,-0x7488(gp)
+
+    Function: dhcp_detect_list_data_timeout (0x44fda4)
+    Xref:     0x44fe40
+    Disasm: lw t9,-0x7488(gp)
+
+    Function: httpd_conn_send_finish (0x413e2c)
+    Xref:     0x413f7c
+    Disasm: lw t9,-0x7488(gp)
+
+    Function: httpd_conn_send_finish (0x413e2c)
+    Xref:     0x4140a4
+    Disasm: lw t9,-0x7488(gp)
+
+    Function: jhl_gl_reset_timer (0x42b6a4)
+    Xref:     0x42b710
+    Disasm: lw t9,-0x7488(gp)
+
+    Function: upnp_ctrl_file_exists (0x424f18)
+    Xref:     0x424fdc
+    Disasm: lw t9,-0x7488(gp)
+
+    Function: jhl_gl_reboot_timer (0x42b73c)
+    Xref:     0x42b7a8
+    Disasm: lw t9,-0x7488(gp)
+
+    Function: jhl_gl_all_act_timer (0x42b7d4)
+    Xref:     0x42b83c
+    Disasm: lw t9,-0x7488(gp)
+
+    Function: webauth_data_timeout (0x44df98)
+    Xref:     0x44e06c
+    Disasm: lw t9,-0x7488(gp)
+
+    Function: webauth_data_timeout (0x44df98)
+    Xref:     0x44e0cc
+    Disasm: lw t9,-0x7488(gp)
+
+[*] All References (Address only):
+    .got:0x5d7998 DATA XREF: httpd_conn_add+0x154
+    .got:0x5d7998 DATA XREF: jhl_gl_restart_jhttpd+0x84
+    .got:0x5d7998 DATA XREF: upnp_data_timeout+0x7c
+    .got:0x5d7998 DATA XREF: upnp_data_timeout+0xd0
+    .got:0x5d7998 DATA XREF: exec_wait_child_timeout+0x150
+    .got:0x5d7998 DATA XREF: exec_service_timeout+0x208
+    .got:0x5d7998 DATA XREF: upgrade_filter_timeout+0xb0
+    .got:0x5d7998 DATA XREF: upgrade_filter_timeout+0x1b4
+    .got:0x5d7998 DATA XREF: wan_line_detection_timeout+0x134
+    .got:0x5d7998 DATA XREF: wan_line_detection_timeout+0x220
+    .got:0x5d7998 DATA XREF: dhcp_detect_list_data_timeout+0x58
+    .got:0x5d7998 DATA XREF: dhcp_detect_list_data_timeout+0x9c
+    .got:0x5d7998 DATA XREF: httpd_conn_send_finish+0x150
+    .got:0x5d7998 DATA XREF: httpd_conn_send_finish+0x278
+    .got:0x5d7998 DATA XREF: jhl_gl_reset_timer+0x6c
+    .got:0x5d7998 DATA XREF: upnp_ctrl_file_exists+0xc4
+    .got:0x5d7998 DATA XREF: jhl_gl_reboot_timer+0x6c
+    .got:0x5d7998 DATA XREF: jhl_gl_all_act_timer+0x68
+    .got:0x5d7998 DATA XREF: webauth_data_timeout+0xd4
+    .got:0x5d7998 DATA XREF: webauth_data_timeout+0x134

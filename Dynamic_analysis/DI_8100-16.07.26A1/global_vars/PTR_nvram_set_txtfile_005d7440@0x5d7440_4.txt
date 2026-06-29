@@ -1,0 +1,33 @@
+Variable: PTR_nvram_set_txtfile_005d7440
+Address:  0x5d7440
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7440 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: server_key_cgi (0x426430)
+    Xref:     0x426470
+    Disasm: lw t9,-0x79e0(gp)
+
+    Function: ca_crt_cgi (0x426250)
+    Xref:     0x426290
+    Disasm: lw t9,-0x79e0(gp)
+
+    Function: dh1024_pem_cgi (0x4262f0)
+    Xref:     0x426330
+    Disasm: lw t9,-0x79e0(gp)
+
+    Function: server_crt_cgi (0x426390)
+    Xref:     0x4263d0
+    Disasm: lw t9,-0x79e0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7440 DATA XREF: server_key_cgi+0x40
+    .got:0x5d7440 DATA XREF: ca_crt_cgi+0x40
+    .got:0x5d7440 DATA XREF: dh1024_pem_cgi+0x40
+    .got:0x5d7440 DATA XREF: server_crt_cgi+0x40

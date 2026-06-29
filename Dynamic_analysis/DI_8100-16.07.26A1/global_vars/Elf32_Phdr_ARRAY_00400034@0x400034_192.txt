@@ -1,0 +1,15 @@
+Variable: Elf32_Phdr_ARRAY_00400034
+Address:  0x400034
+Segment:  segment_3.1
+Size:     192 bytes
+--------------------
+
+Definition:
+segment_3.1:0x400034 .byte 192
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    segment_3.1:0x400034 DATA XREF: 0x40001c
+    segment_3.1:0x400034 DATA XREF: 0x40003c

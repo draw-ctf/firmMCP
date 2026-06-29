@@ -1,0 +1,18 @@
+Variable: PTR_s_Wds1Key_005d4cdc
+Address:  0x5d4cdc
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d4cdc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047ca14 (0x47ca14)
+    Xref:     0x47ca50
+    Disasm: lw v0,0x0(a2)
+
+[*] All References (Address only):
+    .data:0x5d4cdc DATA XREF: FUN_0047ca14+0x3c

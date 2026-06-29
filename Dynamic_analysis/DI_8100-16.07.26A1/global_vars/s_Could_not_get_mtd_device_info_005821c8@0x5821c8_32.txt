@@ -1,0 +1,38 @@
+Variable: s_Could_not_get_mtd_device_info_005821c8
+Address:  0x5821c8
+Segment:  .rodata
+Size:     32 bytes
+--------------------
+
+Definition:
+.rodata:0x5821c8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: flash_Uboot_read (0x42d15c)
+    Xref:     0x42d2d8
+    Disasm: addiu a0,a0,0x21c8
+
+    Function: flash_Kernel_write (0x42cd44)
+    Xref:     0x42d0cc
+    Disasm: addiu a0,a0,0x21c8
+
+    Function: flash_Uboot_write (0x42d35c)
+    Xref:     0x42d7ec
+    Disasm: addiu a0,s0,0x21c8
+
+    Function: flash_Uboot_write (0x42d35c)
+    Xref:     0x42d7fc
+    Disasm: lw v1,0x21c8(s0)
+
+    Function: flash_Kernel_read (0x42cb44)
+    Xref:     0x42ccc0
+    Disasm: addiu a0,a0,0x21c8
+
+[*] All References (Address only):
+    .rodata:0x5821c8 DATA XREF: flash_Uboot_read+0x17c
+    .rodata:0x5821c8 DATA XREF: flash_Kernel_write+0x388
+    .rodata:0x5821c8 DATA XREF: flash_Uboot_write+0x490
+    .rodata:0x5821c8 DATA XREF: flash_Uboot_write+0x4a0
+    .rodata:0x5821c8 DATA XREF: flash_Kernel_read+0x17c

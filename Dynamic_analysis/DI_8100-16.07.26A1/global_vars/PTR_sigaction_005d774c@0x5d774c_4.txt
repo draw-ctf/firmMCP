@@ -1,0 +1,18 @@
+Variable: PTR_sigaction_005d774c
+Address:  0x5d774c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d774c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: main (0x413b14)
+    Xref:     0x413b74
+    Disasm: lw t9,-0x76d4(gp)
+
+[*] All References (Address only):
+    .got:0x5d774c DATA XREF: main+0x60

@@ -1,0 +1,14 @@
+Variable: s_EncrypType=NONE_0058ad20
+Address:  0x58ad20
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x58ad20 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    .rodata:0x58ad20 DATA XREF: 0x5d4dcc

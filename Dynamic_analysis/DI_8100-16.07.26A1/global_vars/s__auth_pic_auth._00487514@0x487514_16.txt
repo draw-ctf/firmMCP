@@ -1,0 +1,18 @@
+Variable: s_/auth_pic/auth._00487514
+Address:  0x487514
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x487514 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_auth_pic_file (0x410534)
+    Xref:     0x410590
+    Disasm: _addiu a1,a1,0x7514
+
+[*] All References (Address only):
+    .rodata:0x487514 DATA XREF: httpd_send_auth_pic_file+0x5c

@@ -1,0 +1,13 @@
+Variable: data_0040a4f3
+Address:  0x40a4f3
+Segment:  .dynstr
+Size:     21 bytes
+--------------------
+
+Definition:
+.dynstr:0x40a4f3 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

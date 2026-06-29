@@ -1,0 +1,13 @@
+Variable: data_004856f8
+Address:  0x4856f8
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x4856f8 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

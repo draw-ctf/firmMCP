@@ -1,0 +1,18 @@
+Variable: DAT_0058b310
+Address:  0x58b310
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x58b310 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: url_group_asp (0x4801d0)
+    Xref:     0x4804cc
+    Disasm: lw a0,-0x4cf0(v1)
+
+[*] All References (Address only):
+    .rodata:0x58b310 DATA XREF: url_group_asp+0x2fc

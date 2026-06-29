@@ -1,0 +1,28 @@
+Variable: s_srv_path_00586068
+Address:  0x586068
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x586068 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: thd_update_asp (0x4510b8)
+    Xref:     0x451114
+    Disasm: _addiu a1,a1,0x6068
+
+    Function: FUN_0046a6d0 (0x46a6d0)
+    Xref:     0x46a72c
+    Disasm: _addiu a1,a1,0x6068
+
+    Function: url_update_asp (0x482bbc)
+    Xref:     0x482c18
+    Disasm: _addiu a1,a1,0x6068
+
+[*] All References (Address only):
+    .rodata:0x586068 DATA XREF: thd_update_asp+0x5c
+    .rodata:0x586068 DATA XREF: FUN_0046a6d0+0x5c
+    .rodata:0x586068 DATA XREF: url_update_asp+0x5c

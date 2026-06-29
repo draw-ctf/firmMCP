@@ -1,0 +1,18 @@
+Variable: s_"lan_mac":"%s"_,"lan_ip":"%s",_"_0057e664
+Address:  0x57e664
+Segment:  .rodata
+Size:     63 bytes
+--------------------
+
+Definition:
+.rodata:0x57e664 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418e94
+    Disasm: _addiu a1,a1,-0x199c
+
+[*] All References (Address only):
+    .rodata:0x57e664 DATA XREF: state_view_data+0x6b4

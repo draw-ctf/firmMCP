@@ -1,0 +1,23 @@
+Variable: PTR_user_get_file_005d7458
+Address:  0x5d7458
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7458 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: users_txt (0x447514)
+    Xref:     0x44756c
+    Disasm: lw t9,-0x79c8(gp)
+
+    Function: saveparm_usb_asp (0x440a60)
+    Xref:     0x440e84
+    Disasm: lw t9,-0x79c8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7458 DATA XREF: users_txt+0x58
+    .got:0x5d7458 DATA XREF: saveparm_usb_asp+0x424

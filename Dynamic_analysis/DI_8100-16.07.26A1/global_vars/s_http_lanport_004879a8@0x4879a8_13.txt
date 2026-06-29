@@ -1,0 +1,74 @@
+Variable: s_http_lanport_004879a8
+Address:  0x4879a8
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x4879a8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x412e24
+    Disasm: _addiu a0,a0,0x79a8
+
+    Function: webgl_asp (0x419514)
+    Xref:     0x419580
+    Disasm: _addiu a1,s0,0x79a8
+
+    Function: webgl_asp (0x419514)
+    Xref:     0x419598
+    Disasm: _addiu a0,s0,0x79a8
+
+    Function: shut_set_asp (0x4835f8)
+    Xref:     0x4838ac
+    Disasm: _addiu a0,a0,0x79a8
+
+    Function: reboot_bar_asp (0x442a3c)
+    Xref:     0x442a88
+    Disasm: _move a0,s1
+
+    Function: reboot_bar_asp (0x442a3c)
+    Xref:     0x442acc
+    Disasm: move a0,s1
+
+    Function: webgl_data (0x419354)
+    Xref:     0x4193a8
+    Disasm: sw v0,0x0(a3)
+
+    Function: usb_all_data (0x454f4c)
+    Xref:     0x455330
+    Disasm: _addiu a0,a0,0x79a8
+
+    Function: usb_all_data (0x454f4c)
+    Xref:     0x455180
+    Disasm: _addiu a0,a0,0x79a8
+
+    Function: base_network1_asp (0x41e374)
+    Xref:     0x41e5a4
+    Disasm: _addiu a0,a0,0x79a8
+
+    Function: FUN_00442bbc (0x442bbc)
+    Xref:     0x442c30
+    Disasm: _move a0,s1
+
+    Function: FUN_00442bbc (0x442bbc)
+    Xref:     0x442c74
+    Disasm: move a0,s1
+
+[*] All References (Address only):
+    .rodata:0x4879a8 DATA XREF: set_jhttpd_info+0xb8
+    .rodata:0x4879a8 DATA XREF: webgl_asp+0x6c
+    .rodata:0x4879a8 DATA XREF: webgl_asp+0x84
+    .rodata:0x4879a8 DATA XREF: shut_set_asp+0x2b4
+    .rodata:0x4879a8 DATA XREF: reboot_bar_asp+0x4c
+    .rodata:0x4879a8 DATA XREF: reboot_bar_asp+0x90
+    .rodata:0x4879a8 DATA XREF: webgl_data+0x54
+    .rodata:0x4879a8 DATA XREF: usb_all_data+0x3e4
+    .rodata:0x4879a8 DATA XREF: usb_all_data+0x234
+    .rodata:0x4879a8 DATA XREF: base_network1_asp+0x230
+    .rodata:0x4879a8 DATA XREF: FUN_00442bbc+0x74
+    .rodata:0x4879a8 DATA XREF: FUN_00442bbc+0xb8
+    .rodata:0x4879a8 DATA XREF: 0x5d4430

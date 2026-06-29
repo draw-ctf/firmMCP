@@ -1,0 +1,18 @@
+Variable: PTR_url_member_get_file_005d830c
+Address:  0x5d830c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d830c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: url_member_txt (0x481140)
+    Xref:     0x48117c
+    Disasm: lw t9,-0x6b14(gp)
+
+[*] All References (Address only):
+    .got:0x5d830c DATA XREF: url_member_txt+0x3c

@@ -1,0 +1,63 @@
+Variable: s_tzk_state_00586d04
+Address:  0x586d04
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x586d04 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: upgrade_filter_cgi (0x45f4d4)
+    Xref:     0x45f73c
+    Disasm: addiu a0,a0,0x6d04
+
+    Function: upgrade_filter_cgi (0x45f4d4)
+    Xref:     0x45f804
+    Disasm: addiu a0,a0,0x6d04
+
+    Function: upgrade_filter_timeout (0x459ddc)
+    Xref:     0x459e10
+    Disasm: _addiu a0,s1,0x6d04
+
+    Function: upgrade_filter_timeout (0x459ddc)
+    Xref:     0x459eac
+    Disasm: _addiu a0,s1,0x6d04
+
+    Function: upgrade_filter_timeout (0x459ddc)
+    Xref:     0x459fd4
+    Disasm: addiu a0,s1,0x6d04
+
+    Function: upgrade_filter_asp (0x45f20c)
+    Xref:     0x45f314
+    Disasm: addiu a0,s2,0x6d04
+
+    Function: upgrade_filter_asp (0x45f20c)
+    Xref:     0x45f390
+    Disasm: _addiu a0,s2,0x6d04
+
+    Function: upgrade_filter_auto_data (0x459ad4)
+    Xref:     0x459ba0
+    Disasm: _addiu a0,a0,0x6d04
+
+    Function: FUN_0045a2bc (0x45a2bc)
+    Xref:     0x45a38c
+    Disasm: _addiu a0,a0,0x6d04
+
+    Function: upgrade_filter_now_asp (0x459ff0)
+    Xref:     0x45a060
+    Disasm: addiu a0,a0,0x6d04
+
+[*] All References (Address only):
+    .rodata:0x586d04 DATA XREF: upgrade_filter_cgi+0x268
+    .rodata:0x586d04 DATA XREF: upgrade_filter_cgi+0x330
+    .rodata:0x586d04 DATA XREF: upgrade_filter_timeout+0x34
+    .rodata:0x586d04 DATA XREF: upgrade_filter_timeout+0xd0
+    .rodata:0x586d04 DATA XREF: upgrade_filter_timeout+0x1f8
+    .rodata:0x586d04 DATA XREF: upgrade_filter_asp+0x108
+    .rodata:0x586d04 DATA XREF: upgrade_filter_asp+0x184
+    .rodata:0x586d04 DATA XREF: upgrade_filter_auto_data+0xcc
+    .rodata:0x586d04 DATA XREF: FUN_0045a2bc+0xd0
+    .rodata:0x586d04 DATA XREF: upgrade_filter_now_asp+0x70

@@ -1,0 +1,18 @@
+Variable: s_Send_M2_0058ab04
+Address:  0x58ab04
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x58ab04 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: getWscStatusStr (0x47e1fc)
+    Xref:     0x47e3f8
+    Disasm: _addiu v0,v0,-0x54fc
+
+[*] All References (Address only):
+    .rodata:0x58ab04 DATA XREF: getWscStatusStr+0x1fc

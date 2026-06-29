@@ -1,0 +1,23 @@
+Variable: PTR_url_member_add_005d7b9c
+Address:  0x5d7b9c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7b9c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: url_member_asp (0x480a04)
+    Xref:     0x480ba8
+    Disasm: lw t9,-0x7284(gp)
+
+    Function: FUN_0045e3b4 (0x45e3b4)
+    Xref:     0x45e4d0
+    Disasm: lw t9,-0x7284(gp)
+
+[*] All References (Address only):
+    .got:0x5d7b9c DATA XREF: url_member_asp+0x1a4
+    .got:0x5d7b9c DATA XREF: FUN_0045e3b4+0x11c

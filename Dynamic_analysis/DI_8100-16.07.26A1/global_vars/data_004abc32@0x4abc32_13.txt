@@ -1,0 +1,13 @@
+Variable: data_004abc32
+Address:  0x4abc32
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x4abc32 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

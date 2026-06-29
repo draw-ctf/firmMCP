@@ -1,0 +1,23 @@
+Variable: PTR_fread_005d771c
+Address:  0x5d771c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d771c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_enable_write (0x40e5a4)
+    Xref:     0x40e674
+    Disasm: lw t9,-0x7704(gp)
+
+    Function: do_file (0x424a28)
+    Xref:     0x424a98
+    Disasm: lw t9,-0x7704(gp)
+
+[*] All References (Address only):
+    .got:0x5d771c DATA XREF: httpd_enable_write+0xd0
+    .got:0x5d771c DATA XREF: do_file+0x70

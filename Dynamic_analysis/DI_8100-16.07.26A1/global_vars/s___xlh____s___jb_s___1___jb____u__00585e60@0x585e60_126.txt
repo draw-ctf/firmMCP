@@ -1,0 +1,18 @@
+Variable: s_{"xlh":"%s","jb_s":"1","jb":"%u"_00585e60
+Address:  0x585e60
+Segment:  .rodata
+Size:     126 bytes
+--------------------
+
+Definition:
+.rodata:0x585e60 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: sq_file_get_fun (0x45005c)
+    Xref:     0x450154
+    Disasm: addiu a1,a1,0x5e60
+
+[*] All References (Address only):
+    .rodata:0x585e60 DATA XREF: sq_file_get_fun+0xf8

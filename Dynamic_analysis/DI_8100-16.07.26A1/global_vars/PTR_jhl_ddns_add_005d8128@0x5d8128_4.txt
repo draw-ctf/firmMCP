@@ -1,0 +1,18 @@
+Variable: PTR_jhl_ddns_add_005d8128
+Address:  0x5d8128
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8128 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: ddns_asp (0x41f82c)
+    Xref:     0x41fbcc
+    Disasm: lw t9,-0x6cf8(gp)
+
+[*] All References (Address only):
+    .got:0x5d8128 DATA XREF: ddns_asp+0x3a0

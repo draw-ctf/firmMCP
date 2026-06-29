@@ -1,0 +1,18 @@
+Variable: PTR_flash_get_sec_status_005d7884
+Address:  0x5d7884
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7884 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: sq_data (0x450718)
+    Xref:     0x4507cc
+    Disasm: lw t9,-0x759c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7884 DATA XREF: sq_data+0xb4

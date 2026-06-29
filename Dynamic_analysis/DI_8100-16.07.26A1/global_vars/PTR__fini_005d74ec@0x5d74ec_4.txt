@@ -1,0 +1,18 @@
+Variable: PTR__fini_005d74ec
+Address:  0x5d74ec
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d74ec .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: entry (0x40c2e0)
+    Xref:     0x40c318
+    Disasm: lw t0,-0x7934(gp)
+
+[*] All References (Address only):
+    .got:0x5d74ec DATA XREF: entry+0x38

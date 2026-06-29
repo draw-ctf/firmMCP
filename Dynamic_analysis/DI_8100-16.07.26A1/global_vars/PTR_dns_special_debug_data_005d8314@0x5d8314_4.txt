@@ -1,0 +1,18 @@
+Variable: PTR_dns_special_debug_data_005d8314
+Address:  0x5d8314
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8314 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043d58c (0x43d58c)
+    Xref:     0x43d6d0
+    Disasm: lw t9,-0x6b0c(gp)
+
+[*] All References (Address only):
+    .got:0x5d8314 DATA XREF: FUN_0043d58c+0x144

@@ -1,0 +1,18 @@
+Variable: s_{t:mac,v:%s}_00586fe4
+Address:  0x586fe4
+Segment:  .rodata
+Size:     15 bytes
+--------------------
+
+Definition:
+.rodata:0x586fe4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0045aadc (0x45aadc)
+    Xref:     0x45ae58
+    Disasm: _addiu a2,s7,0x6fe4
+
+[*] All References (Address only):
+    .rodata:0x586fe4 DATA XREF: FUN_0045aadc+0x37c

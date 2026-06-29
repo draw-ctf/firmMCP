@@ -1,0 +1,88 @@
+Variable: PTR_signal_005d78ec
+Address:  0x5d78ec
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d78ec .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: upfile_cgi (0x42da50)
+    Xref:     0x42de98
+    Disasm: lw t9,-0x7534(gp)
+
+    Function: upfile_cgi (0x42da50)
+    Xref:     0x42deb4
+    Disasm: lw t9,-0x7534(gp)
+
+    Function: upfile_cgi (0x42da50)
+    Xref:     0x42decc
+    Disasm: lw t9,-0x7534(gp)
+
+    Function: upfile_cgi (0x42da50)
+    Xref:     0x42dee0
+    Disasm: lw t9,-0x7534(gp)
+
+    Function: setTimer (0x47db74)
+    Xref:     0x47db90
+    Disasm: lw t9,-0x7534(gp)
+
+    Function: main (0x413b14)
+    Xref:     0x413bb0
+    Disasm: lw t9,-0x7534(gp)
+
+    Function: main (0x413b14)
+    Xref:     0x413bc4
+    Disasm: lw t9,-0x7534(gp)
+
+    Function: main (0x413b14)
+    Xref:     0x413bd8
+    Disasm: lw t9,-0x7534(gp)
+
+    Function: main (0x413b14)
+    Xref:     0x413bf0
+    Disasm: lw t9,-0x7534(gp)
+
+    Function: main (0x413b14)
+    Xref:     0x413c04
+    Disasm: lw t9,-0x7534(gp)
+
+    Function: main (0x413b14)
+    Xref:     0x413c1c
+    Disasm: lw t9,-0x7534(gp)
+
+    Function: main (0x413b14)
+    Xref:     0x413c2c
+    Disasm: lw t9,-0x7534(gp)
+
+    Function: main (0x413b14)
+    Xref:     0x413c44
+    Disasm: lw t9,-0x7534(gp)
+
+    Function: start_wan_reconn_parm (0x41bf98)
+    Xref:     0x41c160
+    Disasm: lw t9,-0x7534(gp)
+
+    Function: start_wan_reconn_parm (0x41bf98)
+    Xref:     0x41c1c0
+    Disasm: lw t9,-0x7534(gp)
+
+[*] All References (Address only):
+    .got:0x5d78ec DATA XREF: upfile_cgi+0x448
+    .got:0x5d78ec DATA XREF: upfile_cgi+0x464
+    .got:0x5d78ec DATA XREF: upfile_cgi+0x47c
+    .got:0x5d78ec DATA XREF: upfile_cgi+0x490
+    .got:0x5d78ec DATA XREF: setTimer+0x1c
+    .got:0x5d78ec DATA XREF: main+0x9c
+    .got:0x5d78ec DATA XREF: main+0xb0
+    .got:0x5d78ec DATA XREF: main+0xc4
+    .got:0x5d78ec DATA XREF: main+0xdc
+    .got:0x5d78ec DATA XREF: main+0xf0
+    .got:0x5d78ec DATA XREF: main+0x108
+    .got:0x5d78ec DATA XREF: main+0x118
+    .got:0x5d78ec DATA XREF: main+0x130
+    .got:0x5d78ec DATA XREF: start_wan_reconn_parm+0x1c8
+    .got:0x5d78ec DATA XREF: start_wan_reconn_parm+0x228

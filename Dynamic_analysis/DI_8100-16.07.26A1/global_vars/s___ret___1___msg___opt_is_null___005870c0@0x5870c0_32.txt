@@ -1,0 +1,18 @@
+Variable: s_{"ret":"1","msg":"opt_is_null"}_005870c0
+Address:  0x5870c0
+Segment:  .rodata
+Size:     32 bytes
+--------------------
+
+Definition:
+.rodata:0x5870c0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: user_list_down_asp (0x45ba98)
+    Xref:     0x45bc70
+    Disasm: lw a0,0x70c0(v1)
+
+[*] All References (Address only):
+    .rodata:0x5870c0 DATA XREF: user_list_down_asp+0x1d8

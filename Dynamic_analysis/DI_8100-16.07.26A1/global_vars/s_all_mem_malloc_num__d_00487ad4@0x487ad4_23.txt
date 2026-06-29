@@ -1,0 +1,18 @@
+Variable: s_all_mem_malloc_num:%d_00487ad4
+Address:  0x487ad4
+Segment:  .rodata
+Size:     23 bytes
+--------------------
+
+Definition:
+.rodata:0x487ad4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_004132b4 (0x4132b4)
+    Xref:     0x413324
+    Disasm: addiu a1,a1,0x7ad4
+
+[*] All References (Address only):
+    .rodata:0x487ad4 DATA XREF: FUN_004132b4+0x70

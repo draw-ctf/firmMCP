@@ -1,0 +1,18 @@
+Variable: s_3:_dir_malloc_failed_00487750
+Address:  0x487750
+Segment:  .rodata
+Size:     21 bytes
+--------------------
+
+Definition:
+.rodata:0x487750 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_usb_file (0x410780)
+    Xref:     0x410c3c
+    Disasm: _addiu a0,a0,0x7750
+
+[*] All References (Address only):
+    .rodata:0x487750 DATA XREF: httpd_send_usb_file+0x4bc

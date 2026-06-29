@@ -1,0 +1,28 @@
+Variable: PTR_httpd_get_parm_uncode_005d828c
+Address:  0x5d828c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d828c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: web_keyword_asp (0x472664)
+    Xref:     0x472840
+    Disasm: lw t9,-0x6b94(gp)
+
+    Function: web_keyword_asp (0x472664)
+    Xref:     0x472890
+    Disasm: lw t9,-0x6b94(gp)
+
+    Function: user_sms_asp (0x45c2ac)
+    Xref:     0x45c3a0
+    Disasm: lw t9,-0x6b94(gp)
+
+[*] All References (Address only):
+    .got:0x5d828c DATA XREF: web_keyword_asp+0x1dc
+    .got:0x5d828c DATA XREF: web_keyword_asp+0x22c
+    .got:0x5d828c DATA XREF: user_sms_asp+0xf4

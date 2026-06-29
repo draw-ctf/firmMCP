@@ -1,0 +1,18 @@
+Variable: s_/login.html?flag=0_0057fb20
+Address:  0x57fb20
+Segment:  .rodata
+Size:     19 bytes
+--------------------
+
+Definition:
+.rodata:0x57fb20 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: login_cgi (0x41a6f4)
+    Xref:     0x41a864
+    Disasm: _addiu a2,a2,-0x4e0
+
+[*] All References (Address only):
+    .rodata:0x57fb20 DATA XREF: login_cgi+0x170

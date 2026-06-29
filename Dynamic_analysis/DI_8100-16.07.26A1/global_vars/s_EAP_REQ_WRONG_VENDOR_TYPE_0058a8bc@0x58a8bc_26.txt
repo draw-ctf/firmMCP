@@ -1,0 +1,18 @@
+Variable: s_EAP_REQ_WRONG_VENDOR_TYPE_0058a8bc
+Address:  0x58a8bc
+Segment:  .rodata
+Size:     26 bytes
+--------------------
+
+Definition:
+.rodata:0x58a8bc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: getWscStatusStr (0x47e1fc)
+    Xref:     0x47e254
+    Disasm: _addiu v0,v0,-0x5744
+
+[*] All References (Address only):
+    .rodata:0x58a8bc DATA XREF: getWscStatusStr+0x58

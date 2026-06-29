@@ -1,0 +1,113 @@
+Variable: PTR_unlink_005d7860
+Address:  0x5d7860
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7860 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: restore_cgi (0x442408)
+    Xref:     0x44252c
+    Disasm: _lw t9,-0x75c0(gp)
+
+    Function: restore_cgi (0x442408)
+    Xref:     0x4426ac
+    Disasm: lw t9,-0x75c0(gp)
+
+    Function: restore_cgi (0x442408)
+    Xref:     0x44259c
+    Disasm: _lw t9,-0x75c0(gp)
+
+    Function: trace_data (0x42f08c)
+    Xref:     0x42f15c
+    Disasm: lw t9,-0x75c0(gp)
+
+    Function: wayosparm_cfg (0x4421c4)
+    Xref:     0x4422c8
+    Disasm: lw t9,-0x75c0(gp)
+
+    Function: wayosparm_cfg (0x4421c4)
+    Xref:     0x4422d8
+    Disasm: lw t9,-0x75c0(gp)
+
+    Function: wayosparm_cfg (0x4421c4)
+    Xref:     0x442348
+    Disasm: lw t9,-0x75c0(gp)
+
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x4573e0
+    Disasm: lw t9,-0x75c0(gp)
+
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x4574b8
+    Disasm: lw t9,-0x75c0(gp)
+
+    Function: upnp_data (0x424e4c)
+    Xref:     0x424e70
+    Disasm: lw t9,-0x75c0(gp)
+
+    Function: FUN_00427a64 (0x427a64)
+    Xref:     0x427ac4
+    Disasm: lw t9,-0x75c0(gp)
+
+    Function: saveparm_usb_asp (0x440a60)
+    Xref:     0x440d38
+    Disasm: lw t9,-0x75c0(gp)
+
+    Function: saveparm_usb_asp (0x440a60)
+    Xref:     0x440e58
+    Disasm: lw t9,-0x75c0(gp)
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x441580
+    Disasm: lw t9,-0x75c0(gp)
+
+    Function: ping_data (0x42eb1c)
+    Xref:     0x42ed04
+    Disasm: lw t9,-0x75c0(gp)
+
+    Function: upnp_data_send (0x424b04)
+    Xref:     0x424c64
+    Disasm: lw t9,-0x75c0(gp)
+
+    Function: wan_line_detection_asp (0x4253f0)
+    Xref:     0x4254b4
+    Disasm: lw t9,-0x75c0(gp)
+
+    Function: wan_line_detection_asp (0x4253f0)
+    Xref:     0x42552c
+    Disasm: lw t9,-0x75c0(gp)
+
+    Function: mrclfile_cgi (0x427bbc)
+    Xref:     0x427ce4
+    Disasm: lw t9,-0x75c0(gp)
+
+    Function: mrclfile_cgi (0x427bbc)
+    Xref:     0x427f10
+    Disasm: lw t9,-0x75c0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7860 DATA XREF: restore_cgi+0x124
+    .got:0x5d7860 DATA XREF: restore_cgi+0x2a4
+    .got:0x5d7860 DATA XREF: restore_cgi+0x194
+    .got:0x5d7860 DATA XREF: trace_data+0xd0
+    .got:0x5d7860 DATA XREF: wayosparm_cfg+0x104
+    .got:0x5d7860 DATA XREF: wayosparm_cfg+0x114
+    .got:0x5d7860 DATA XREF: wayosparm_cfg+0x184
+    .got:0x5d7860 DATA XREF: usb_upload_do_rcv+0x188
+    .got:0x5d7860 DATA XREF: usb_upload_do_rcv+0x260
+    .got:0x5d7860 DATA XREF: upnp_data+0x24
+    .got:0x5d7860 DATA XREF: FUN_00427a64+0x60
+    .got:0x5d7860 DATA XREF: saveparm_usb_asp+0x2d8
+    .got:0x5d7860 DATA XREF: saveparm_usb_asp+0x3f8
+    .got:0x5d7860 DATA XREF: restore_usb_cgi+0x628
+    .got:0x5d7860 DATA XREF: ping_data+0x1e8
+    .got:0x5d7860 DATA XREF: upnp_data_send+0x160
+    .got:0x5d7860 DATA XREF: wan_line_detection_asp+0xc4
+    .got:0x5d7860 DATA XREF: wan_line_detection_asp+0x13c
+    .got:0x5d7860 DATA XREF: mrclfile_cgi+0x128
+    .got:0x5d7860 DATA XREF: mrclfile_cgi+0x354

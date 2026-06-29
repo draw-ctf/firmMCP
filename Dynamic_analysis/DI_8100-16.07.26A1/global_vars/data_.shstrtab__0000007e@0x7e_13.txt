@@ -1,0 +1,13 @@
+Variable: data_.shstrtab::0000007e
+Address:  0x7e
+Segment:  .shstrtab
+Size:     13 bytes
+--------------------
+
+Definition:
+.shstrtab:0x7e .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

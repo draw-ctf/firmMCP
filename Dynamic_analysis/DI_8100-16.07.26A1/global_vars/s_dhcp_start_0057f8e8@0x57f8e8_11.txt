@@ -1,0 +1,24 @@
+Variable: s_dhcp_start_0057f8e8
+Address:  0x57f8e8
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x57f8e8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: base_network_data (0x41b0f4)
+    Xref:     0x41b50c
+    Disasm: _addiu a0,a0,-0x718
+
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41bbc8
+    Disasm: sw v1,0x4(a3)
+
+[*] All References (Address only):
+    .rodata:0x57f8e8 DATA XREF: base_network_data+0x418
+    .rodata:0x57f8e8 DATA XREF: lan_webset+0x68
+    .rodata:0x57f8e8 DATA XREF: 0x5d4494

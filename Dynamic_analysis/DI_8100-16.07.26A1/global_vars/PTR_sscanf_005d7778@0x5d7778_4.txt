@@ -1,0 +1,73 @@
+Variable: PTR_sscanf_005d7778
+Address:  0x5d7778
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7778 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0040c860 (0x40c860)
+    Xref:     0x40c8c0
+    Disasm: lw t9,-0x76a8(gp)
+
+    Function: FUN_0040c860 (0x40c860)
+    Xref:     0x40c90c
+    Disasm: lw t9,-0x76a8(gp)
+
+    Function: save_variables (0x42b95c)
+    Xref:     0x42bc2c
+    Disasm: lw t9,-0x76a8(gp)
+
+    Function: save_variables (0x42b95c)
+    Xref:     0x42bedc
+    Disasm: lw t9,-0x76a8(gp)
+
+    Function: get_client_info (0x417d2c)
+    Xref:     0x417dbc
+    Disasm: lw t9,-0x76a8(gp)
+
+    Function: FUN_0042c9bc (0x42c9bc)
+    Xref:     0x42ca34
+    Disasm: lw t9,-0x76a8(gp)
+
+    Function: get_usb_mount_dir (0x4691b8)
+    Xref:     0x4693bc
+    Disasm: lw t9,-0x76a8(gp)
+
+    Function: ct_destroy_asp (0x435a54)
+    Xref:     0x435b9c
+    Disasm: lw t9,-0x76a8(gp)
+
+    Function: asp_activeroutes (0x417e70)
+    Xref:     0x417f5c
+    Disasm: lw t9,-0x76a8(gp)
+
+    Function: timeconvert (0x4476f8)
+    Xref:     0x44772c
+    Disasm: lw t9,-0x76a8(gp)
+
+    Function: usb_all_data (0x454f4c)
+    Xref:     0x455140
+    Disasm: lw t9,-0x76a8(gp)
+
+    Function: usb_umount_asp (0x4553f8)
+    Xref:     0x455524
+    Disasm: lw t9,-0x76a8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7778 DATA XREF: FUN_0040c860+0x60
+    .got:0x5d7778 DATA XREF: FUN_0040c860+0xac
+    .got:0x5d7778 DATA XREF: save_variables+0x2d0
+    .got:0x5d7778 DATA XREF: save_variables+0x580
+    .got:0x5d7778 DATA XREF: get_client_info+0x90
+    .got:0x5d7778 DATA XREF: FUN_0042c9bc+0x78
+    .got:0x5d7778 DATA XREF: get_usb_mount_dir+0x204
+    .got:0x5d7778 DATA XREF: ct_destroy_asp+0x148
+    .got:0x5d7778 DATA XREF: asp_activeroutes+0xec
+    .got:0x5d7778 DATA XREF: timeconvert+0x34
+    .got:0x5d7778 DATA XREF: usb_all_data+0x1f4
+    .got:0x5d7778 DATA XREF: usb_umount_asp+0x12c

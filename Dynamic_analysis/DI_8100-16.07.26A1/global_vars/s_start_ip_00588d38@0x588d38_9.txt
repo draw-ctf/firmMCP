@@ -1,0 +1,18 @@
+Variable: s_start_ip_00588d38
+Address:  0x588d38
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x588d38 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_l2tp_asp (0x46b954)
+    Xref:     0x46ba90
+    Disasm: _addiu a1,a1,-0x72c8
+
+[*] All References (Address only):
+    .rodata:0x588d38 DATA XREF: ipsec_l2tp_asp+0x13c

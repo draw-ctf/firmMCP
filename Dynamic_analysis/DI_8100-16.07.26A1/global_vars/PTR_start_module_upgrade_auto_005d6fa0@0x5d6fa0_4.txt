@@ -1,0 +1,23 @@
+Variable: PTR_start_module_upgrade_auto_005d6fa0
+Address:  0x5d6fa0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6fa0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0045a0d0 (0x45a0d0)
+    Xref:     0x45a1c0
+    Disasm: lw t9,-0x7e80(gp)
+
+    Function: FUN_0045a0d0 (0x45a0d0)
+    Xref:     0x45a25c
+    Disasm: _lw t9,-0x7e80(gp)
+
+[*] All References (Address only):
+    .got:0x5d6fa0 DATA XREF: FUN_0045a0d0+0xf0
+    .got:0x5d6fa0 DATA XREF: FUN_0045a0d0+0x18c

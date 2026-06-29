@@ -1,0 +1,18 @@
+Variable: s_%s_%ld_<A_HREF='%s/%s'>%s</A><br_004876d4
+Address:  0x4876d4
+Segment:  .rodata
+Size:     40 bytes
+--------------------
+
+Definition:
+.rodata:0x4876d4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_usb_file (0x410780)
+    Xref:     0x410b00
+    Disasm: addiu a1,a1,0x76d4
+
+[*] All References (Address only):
+    .rodata:0x4876d4 DATA XREF: httpd_send_usb_file+0x380

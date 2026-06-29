@@ -1,0 +1,19 @@
+Variable: s_WscConfStatus=1_0058a038
+Address:  0x58a038
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x58a038 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: WPSRestart (0x478424)
+    Xref:     0x4786dc
+    Disasm: sw a3,0xbc(sp)
+
+[*] All References (Address only):
+    .rodata:0x58a038 DATA XREF: WPSRestart+0x2b8
+    .rodata:0x58a038 DATA XREF: 0x5d4cb0

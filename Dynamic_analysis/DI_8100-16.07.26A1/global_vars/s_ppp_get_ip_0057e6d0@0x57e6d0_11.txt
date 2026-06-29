@@ -1,0 +1,28 @@
+Variable: s_ppp_get_ip_0057e6d0
+Address:  0x57e6d0
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x57e6d0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: usb_3g_status_data (0x45621c)
+    Xref:     0x45644c
+    Disasm: _addiu a0,a0,-0x1930
+
+    Function: FUN_0041a3c4 (0x41a3c4)
+    Xref:     0x41a680
+    Disasm: _addiu a0,a0,-0x1930
+
+    Function: state_view_data (0x4187e0)
+    Xref:     0x419074
+    Disasm: _addiu a0,a0,-0x1930
+
+[*] All References (Address only):
+    .rodata:0x57e6d0 DATA XREF: usb_3g_status_data+0x230
+    .rodata:0x57e6d0 DATA XREF: FUN_0041a3c4+0x2bc
+    .rodata:0x57e6d0 DATA XREF: state_view_data+0x894

@@ -1,0 +1,53 @@
+Variable: s_vlan_name_00584b30
+Address:  0x584b30
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x584b30 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: shut_set_asp (0x4835f8)
+    Xref:     0x483634
+    Disasm: _addiu a1,s1,0x4b30
+
+    Function: shut_set_asp (0x4835f8)
+    Xref:     0x483650
+    Disasm: _addiu a0,s1,0x4b30
+
+    Function: shut_set_asp (0x4835f8)
+    Xref:     0x483674
+    Disasm: addiu a0,s1,0x4b30
+
+    Function: portset_asp (0x445a4c)
+    Xref:     0x445a80
+    Disasm: _addiu a1,s1,0x4b30
+
+    Function: portset_asp (0x445a4c)
+    Xref:     0x445a8c
+    Disasm: addiu a0,s1,0x4b30
+
+    Function: portset_asp (0x445a4c)
+    Xref:     0x445aa8
+    Disasm: addiu a0,s1,0x4b30
+
+    Function: shut_set_data (0x48323c)
+    Xref:     0x48343c
+    Disasm: _addiu a0,a0,0x4b30
+
+    Function: portset_data (0x445708)
+    Xref:     0x44583c
+    Disasm: _addiu a0,a0,0x4b30
+
+[*] All References (Address only):
+    .rodata:0x584b30 DATA XREF: shut_set_asp+0x3c
+    .rodata:0x584b30 DATA XREF: shut_set_asp+0x58
+    .rodata:0x584b30 DATA XREF: shut_set_asp+0x7c
+    .rodata:0x584b30 DATA XREF: portset_asp+0x34
+    .rodata:0x584b30 DATA XREF: portset_asp+0x40
+    .rodata:0x584b30 DATA XREF: portset_asp+0x5c
+    .rodata:0x584b30 DATA XREF: shut_set_data+0x200
+    .rodata:0x584b30 DATA XREF: portset_data+0x134

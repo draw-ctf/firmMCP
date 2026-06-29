@@ -1,0 +1,38 @@
+Variable: PTR_httpd_conn_epoll_write_005d77f0
+Address:  0x5d77f0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d77f0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_data_not_alloc (0x40d004)
+    Xref:     0x40d064
+    Disasm: lw t9,-0x7630(gp)
+
+    Function: httpd_send_data_const (0x40d11c)
+    Xref:     0x40d180
+    Disasm: lw t9,-0x7630(gp)
+
+    Function: httpd_send_data_file (0x40d1f0)
+    Xref:     0x40d274
+    Disasm: lw t9,-0x7630(gp)
+
+    Function: httpd_send_data (0x40ce38)
+    Xref:     0x40ce98
+    Disasm: lw t9,-0x7630(gp)
+
+    Function: httpd_send_data_alloc (0x40cef8)
+    Xref:     0x40cfc8
+    Disasm: lw t9,-0x7630(gp)
+
+[*] All References (Address only):
+    .got:0x5d77f0 DATA XREF: httpd_send_data_not_alloc+0x60
+    .got:0x5d77f0 DATA XREF: httpd_send_data_const+0x64
+    .got:0x5d77f0 DATA XREF: httpd_send_data_file+0x84
+    .got:0x5d77f0 DATA XREF: httpd_send_data+0x60
+    .got:0x5d77f0 DATA XREF: httpd_send_data_alloc+0xd0

@@ -1,0 +1,88 @@
+Variable: PTR_socket_005d7dfc
+Address:  0x5d7dfc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7dfc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: getIfMac (0x477460)
+    Xref:     0x477484
+    Disasm: lw t9,-0x7024(gp)
+
+    Function: FUN_0047dc64 (0x47dc64)
+    Xref:     0x47dc88
+    Disasm: lw t9,-0x7024(gp)
+
+    Function: getWlanWdsInfo (0x47bc20)
+    Xref:     0x47bc5c
+    Disasm: lw t9,-0x7024(gp)
+
+    Function: httpd_tggl_init (0x4128d0)
+    Xref:     0x412900
+    Disasm: lw t9,-0x7024(gp)
+
+    Function: getWscStatus (0x47dd48)
+    Xref:     0x47dd68
+    Disasm: lw t9,-0x7024(gp)
+
+    Function: getWlanStaInfo2 (0x47b564)
+    Xref:     0x47b588
+    Disasm: lw t9,-0x7024(gp)
+
+    Function: get_site_survey_data (0x47c1c4)
+    Xref:     0x47c200
+    Disasm: lw t9,-0x7024(gp)
+
+    Function: getCurrentWscProfile (0x47ddf8)
+    Xref:     0x47de20
+    Disasm: lw t9,-0x7024(gp)
+
+    Function: wifi_debug_conf (0x47b660)
+    Xref:     0x47b680
+    Disasm: lw t9,-0x7024(gp)
+
+    Function: getAPPIN (0x47dac4)
+    Xref:     0x47dae4
+    Disasm: lw t9,-0x7024(gp)
+
+    Function: arp_getWlanStaInfo (0x47b2f4)
+    Xref:     0x47b330
+    Disasm: lw t9,-0x7024(gp)
+
+    Function: httpd_sever_init (0x4126f0)
+    Xref:     0x412720
+    Disasm: lw t9,-0x7024(gp)
+
+    Function: get_site_survey_info (0x47cee8)
+    Xref:     0x47cf24
+    Disasm: lw t9,-0x7024(gp)
+
+    Function: getWscProfile (0x47dee8)
+    Xref:     0x47df0c
+    Disasm: lw t9,-0x7024(gp)
+
+    Function: getWlanClientStatus (0x47c758)
+    Xref:     0x47c774
+    Disasm: lw t9,-0x7024(gp)
+
+[*] All References (Address only):
+    .got:0x5d7dfc DATA XREF: getIfMac+0x24
+    .got:0x5d7dfc DATA XREF: FUN_0047dc64+0x24
+    .got:0x5d7dfc DATA XREF: getWlanWdsInfo+0x3c
+    .got:0x5d7dfc DATA XREF: httpd_tggl_init+0x30
+    .got:0x5d7dfc DATA XREF: getWscStatus+0x20
+    .got:0x5d7dfc DATA XREF: getWlanStaInfo2+0x24
+    .got:0x5d7dfc DATA XREF: get_site_survey_data+0x3c
+    .got:0x5d7dfc DATA XREF: getCurrentWscProfile+0x28
+    .got:0x5d7dfc DATA XREF: wifi_debug_conf+0x20
+    .got:0x5d7dfc DATA XREF: getAPPIN+0x20
+    .got:0x5d7dfc DATA XREF: arp_getWlanStaInfo+0x3c
+    .got:0x5d7dfc DATA XREF: httpd_sever_init+0x30
+    .got:0x5d7dfc DATA XREF: get_site_survey_info+0x3c
+    .got:0x5d7dfc DATA XREF: getWscProfile+0x24
+    .got:0x5d7dfc DATA XREF: getWlanClientStatus+0x1c

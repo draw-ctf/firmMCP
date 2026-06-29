@@ -1,0 +1,18 @@
+Variable: DAT_00582710
+Address:  0x582710
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x582710 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: ping_data (0x42eb1c)
+    Xref:     0x42ebf4
+    Disasm: lw a2,0xc(v0)
+
+[*] All References (Address only):
+    .rodata:0x582710 DATA XREF: ping_data+0xd8

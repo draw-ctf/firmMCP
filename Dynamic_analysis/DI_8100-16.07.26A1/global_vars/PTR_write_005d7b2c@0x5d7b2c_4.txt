@@ -1,0 +1,33 @@
+Variable: PTR_write_005d7b2c
+Address:  0x5d7b2c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7b2c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: flash_Kernel_write (0x42cd44)
+    Xref:     0x42cf44
+    Disasm: lw t9,-0x72f4(gp)
+
+    Function: flash_Kernel_write (0x42cd44)
+    Xref:     0x42cecc
+    Disasm: lw t9,-0x72f4(gp)
+
+    Function: flash_Uboot_write (0x42d35c)
+    Xref:     0x42d500
+    Disasm: lw t9,-0x72f4(gp)
+
+    Function: flash_Uboot_write (0x42d35c)
+    Xref:     0x42d5a4
+    Disasm: lw t9,-0x72f4(gp)
+
+[*] All References (Address only):
+    .got:0x5d7b2c DATA XREF: flash_Kernel_write+0x200
+    .got:0x5d7b2c DATA XREF: flash_Kernel_write+0x188
+    .got:0x5d7b2c DATA XREF: flash_Uboot_write+0x1a4
+    .got:0x5d7b2c DATA XREF: flash_Uboot_write+0x248

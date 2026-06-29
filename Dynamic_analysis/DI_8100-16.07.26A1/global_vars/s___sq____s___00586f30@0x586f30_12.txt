@@ -1,0 +1,18 @@
+Variable: s_{"sq":"%s"}_00586f30
+Address:  0x586f30
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x586f30 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0045aa48 (0x45aa48)
+    Xref:     0x45aa9c
+    Disasm: _addiu a2,a2,0x6f30
+
+[*] All References (Address only):
+    .rodata:0x586f30 DATA XREF: FUN_0045aa48+0x54

@@ -1,0 +1,18 @@
+Variable: PTR_s_wan_proto_005d4838
+Address:  0x5d4838
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d4838 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: qos_time_data (0x4324f0)
+    Xref:     0x43252c
+    Disasm: lw a1,0x8(v0)
+
+[*] All References (Address only):
+    .data:0x5d4838 DATA XREF: qos_time_data+0x3c

@@ -1,0 +1,18 @@
+Variable: PTR_usblogd_check_restart_005d82f0
+Address:  0x5d82f0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d82f0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_004696f8 (0x4696f8)
+    Xref:     0x469a2c
+    Disasm: lw t9,-0x6b30(gp)
+
+[*] All References (Address only):
+    .got:0x5d82f0 DATA XREF: FUN_004696f8+0x334

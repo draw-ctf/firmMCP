@@ -1,0 +1,18 @@
+Variable: s_,"auth_pic":"%d","usb":"%d","sms_005853f0
+Address:  0x5853f0
+Segment:  .rodata
+Size:     39 bytes
+--------------------
+
+Definition:
+.rodata:0x5853f0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: rzgl_data (0x44a60c)
+    Xref:     0x44ac34
+    Disasm: addiu a1,a1,0x53f0
+
+[*] All References (Address only):
+    .rodata:0x5853f0 DATA XREF: rzgl_data+0x628

@@ -1,0 +1,23 @@
+Variable: s_mem_gb2312_00589634
+Address:  0x589634
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x589634 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: web_keyword_asp (0x472664)
+    Xref:     0x472848
+    Disasm: _addiu a1,s0,-0x69cc
+
+    Function: web_keyword_asp (0x472664)
+    Xref:     0x472874
+    Disasm: addiu a1,s0,-0x69cc
+
+[*] All References (Address only):
+    .rodata:0x589634 DATA XREF: web_keyword_asp+0x1e4
+    .rodata:0x589634 DATA XREF: web_keyword_asp+0x210

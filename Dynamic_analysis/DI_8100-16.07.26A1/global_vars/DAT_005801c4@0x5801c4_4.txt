@@ -1,0 +1,18 @@
+Variable: DAT_005801c4
+Address:  0x5801c4
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x5801c4 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: ddns_asp (0x41f82c)
+    Xref:     0x41fdd4
+    Disasm: lw a3,0x10(v0)
+
+[*] All References (Address only):
+    .rodata:0x5801c4 DATA XREF: ddns_asp+0x5a8

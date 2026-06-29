@@ -1,0 +1,23 @@
+Variable: PTR_hictlist_show_data_005d7c10
+Address:  0x5d7c10
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7c10 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00435780 (0x435780)
+    Xref:     0x4357fc
+    Disasm: lw t9,-0x7210(gp)
+
+    Function: FUN_00435780 (0x435780)
+    Xref:     0x435890
+    Disasm: lw t9,-0x7210(gp)
+
+[*] All References (Address only):
+    .got:0x5d7c10 DATA XREF: FUN_00435780+0x7c
+    .got:0x5d7c10 DATA XREF: FUN_00435780+0x110

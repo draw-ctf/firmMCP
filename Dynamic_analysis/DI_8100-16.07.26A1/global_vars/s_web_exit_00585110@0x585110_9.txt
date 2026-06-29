@@ -1,0 +1,33 @@
+Variable: s_web_exit_00585110
+Address:  0x585110
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x585110 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b148
+    Disasm: _addiu a1,v0,0x5110
+
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b4c4
+    Disasm: _addiu a0,v0,0x5110
+
+    Function: rzgl_data (0x44a60c)
+    Xref:     0x44a894
+    Disasm: _addiu a0,a0,0x5110
+
+    Function: userinfo_data (0x44f3d4)
+    Xref:     0x44f60c
+    Disasm: _addiu a0,a0,0x5110
+
+[*] All References (Address only):
+    .rodata:0x585110 DATA XREF: rzgl_asp+0x148
+    .rodata:0x585110 DATA XREF: rzgl_asp+0x4c4
+    .rodata:0x585110 DATA XREF: rzgl_data+0x288
+    .rodata:0x585110 DATA XREF: userinfo_data+0x238

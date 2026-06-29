@@ -1,0 +1,23 @@
+Variable: s_action_p1_00580148
+Address:  0x580148
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x580148 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ddns_asp (0x41f82c)
+    Xref:     0x41f974
+    Disasm: _addiu a0,a0,0x148
+
+    Function: ddns_asp (0x41f82c)
+    Xref:     0x41fc08
+    Disasm: _addiu a0,a0,0x148
+
+[*] All References (Address only):
+    .rodata:0x580148 DATA XREF: ddns_asp+0x148
+    .rodata:0x580148 DATA XREF: ddns_asp+0x3dc

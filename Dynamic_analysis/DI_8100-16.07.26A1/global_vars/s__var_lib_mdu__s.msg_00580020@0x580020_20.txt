@@ -1,0 +1,18 @@
+Variable: s_/var/lib/mdu/%s.msg_00580020
+Address:  0x580020
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x580020 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: base_ddns_data (0x41ec8c)
+    Xref:     0x41f1a8
+    Disasm: _addiu a1,a1,0x20
+
+[*] All References (Address only):
+    .rodata:0x580020 DATA XREF: base_ddns_data+0x51c

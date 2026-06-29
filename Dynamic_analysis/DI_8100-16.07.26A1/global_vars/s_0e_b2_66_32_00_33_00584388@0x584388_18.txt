@@ -1,0 +1,14 @@
+Variable: s_0e:b2:66:32:00:33_00584388
+Address:  0x584388
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x584388 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    .rodata:0x584388 DATA XREF: 0x5d4908

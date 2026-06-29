@@ -1,0 +1,63 @@
+Variable: PTR_jhl_web_save_parm_005d74bc
+Address:  0x5d74bc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d74bc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41bbec
+    Disasm: lw t9,-0x7964(gp)
+
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41bc1c
+    Disasm: lw t9,-0x7964(gp)
+
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41bc3c
+    Disasm: lw t9,-0x7964(gp)
+
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41bc5c
+    Disasm: lw t9,-0x7964(gp)
+
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41bc7c
+    Disasm: lw t9,-0x7964(gp)
+
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41bcb8
+    Disasm: lw t9,-0x7964(gp)
+
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41bcd0
+    Disasm: lw t9,-0x7964(gp)
+
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41bcf4
+    Disasm: lw t9,-0x7964(gp)
+
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41bd18
+    Disasm: lw t9,-0x7964(gp)
+
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41be30
+    Disasm: lw t9,-0x7964(gp)
+
+[*] All References (Address only):
+    .got:0x5d74bc DATA XREF: lan_webset+0x8c
+    .got:0x5d74bc DATA XREF: lan_webset+0xbc
+    .got:0x5d74bc DATA XREF: lan_webset+0xdc
+    .got:0x5d74bc DATA XREF: lan_webset+0xfc
+    .got:0x5d74bc DATA XREF: lan_webset+0x11c
+    .got:0x5d74bc DATA XREF: lan_webset+0x158
+    .got:0x5d74bc DATA XREF: lan_webset+0x170
+    .got:0x5d74bc DATA XREF: lan_webset+0x194
+    .got:0x5d74bc DATA XREF: lan_webset+0x1b8
+    .got:0x5d74bc DATA XREF: lan_webset+0x2d0

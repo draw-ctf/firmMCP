@@ -1,0 +1,23 @@
+Variable: s_wan_redial_stop_0057fd1c
+Address:  0x57fd1c
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x57fd1c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_webset (0x41c430)
+    Xref:     0x41cb1c
+    Disasm: _addiu a0,a0,-0x2e4
+
+    Function: start_wan_reconn_parm (0x41bf98)
+    Xref:     0x41c1f0
+    Disasm: addiu a0,a0,-0x2e4
+
+[*] All References (Address only):
+    .rodata:0x57fd1c DATA XREF: wan_webset+0x6ec
+    .rodata:0x57fd1c DATA XREF: start_wan_reconn_parm+0x258

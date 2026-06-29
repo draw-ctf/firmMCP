@@ -1,0 +1,18 @@
+Variable: s_{"en":%s,"fx":"%s","ip":"%s","ty_00584a98
+Address:  0x584a98
+Segment:  .rodata
+Size:     63 bytes
+--------------------
+
+Definition:
+.rodata:0x584a98 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: jingx_data (0x445320)
+    Xref:     0x445420
+    Disasm: _addiu a1,a1,0x4a98
+
+[*] All References (Address only):
+    .rodata:0x584a98 DATA XREF: jingx_data+0x100

@@ -1,0 +1,23 @@
+Variable: PTR_httpd_user_check_005d7d64
+Address:  0x5d7d64
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7d64 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0041615c (0x41615c)
+    Xref:     0x416218
+    Disasm: _lw t9,-0x70bc(gp)
+
+    Function: httpd_conn_check_user (0x41660c)
+    Xref:     0x4166d8
+    Disasm: lw t9,-0x70bc(gp)
+
+[*] All References (Address only):
+    .got:0x5d7d64 DATA XREF: FUN_0041615c+0xbc
+    .got:0x5d7d64 DATA XREF: httpd_conn_check_user+0xcc

@@ -1,0 +1,18 @@
+Variable: s_WscSSID_0058ac0c
+Address:  0x58ac0c
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x58ac0c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e718
+    Disasm: _addiu a0,a0,-0x53f4
+
+[*] All References (Address only):
+    .rodata:0x58ac0c DATA XREF: FUN_0047e48c+0x28c

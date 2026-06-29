@@ -1,0 +1,18 @@
+Variable: PTR_httpd_cgi_ext_init_005d70b4
+Address:  0x5d70b4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d70b4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: mem_init_fun (0x412ce4)
+    Xref:     0x412d4c
+    Disasm: lw t9,-0x7d6c(gp)
+
+[*] All References (Address only):
+    .got:0x5d70b4 DATA XREF: mem_init_fun+0x68

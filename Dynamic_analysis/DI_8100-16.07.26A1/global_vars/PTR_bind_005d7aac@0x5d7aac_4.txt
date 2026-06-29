@@ -1,0 +1,43 @@
+Variable: PTR_bind_005d7aac
+Address:  0x5d7aac
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7aac .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_tggl_init (0x4128d0)
+    Xref:     0x4129a8
+    Disasm: lw t9,-0x7374(gp)
+
+    Function: httpd_tggl_init (0x4128d0)
+    Xref:     0x412a0c
+    Disasm: lw t9,-0x7374(gp)
+
+    Function: httpd_tggl_init (0x4128d0)
+    Xref:     0x412a34
+    Disasm: _lw t9,-0x7374(gp)
+
+    Function: httpd_sever_init (0x4126f0)
+    Xref:     0x4127c8
+    Disasm: lw t9,-0x7374(gp)
+
+    Function: httpd_sever_init (0x4126f0)
+    Xref:     0x41282c
+    Disasm: lw t9,-0x7374(gp)
+
+    Function: httpd_sever_init (0x4126f0)
+    Xref:     0x412854
+    Disasm: _lw t9,-0x7374(gp)
+
+[*] All References (Address only):
+    .got:0x5d7aac DATA XREF: httpd_tggl_init+0xd8
+    .got:0x5d7aac DATA XREF: httpd_tggl_init+0x13c
+    .got:0x5d7aac DATA XREF: httpd_tggl_init+0x164
+    .got:0x5d7aac DATA XREF: httpd_sever_init+0xd8
+    .got:0x5d7aac DATA XREF: httpd_sever_init+0x13c
+    .got:0x5d7aac DATA XREF: httpd_sever_init+0x164

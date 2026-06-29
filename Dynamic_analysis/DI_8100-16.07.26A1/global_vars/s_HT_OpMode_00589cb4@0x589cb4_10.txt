@@ -1,0 +1,24 @@
+Variable: s_HT_OpMode_00589cb4
+Address:  0x589cb4
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x589cb4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x479374
+    Disasm: _addiu a1,v0,-0x634c
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x479624
+    Disasm: _addiu a0,v0,-0x634c
+
+[*] All References (Address only):
+    .rodata:0x589cb4 DATA XREF: FUN_00478774+0xc00
+    .rodata:0x589cb4 DATA XREF: FUN_00478774+0xeb0
+    .rodata:0x589cb4 DATA XREF: 0x5d4c60

@@ -1,0 +1,23 @@
+Variable: PTR_get_iplist_str_005d7a0c
+Address:  0x5d7a0c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7a0c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: jhl_nat_more_del_wanip (0x423e60)
+    Xref:     0x424030
+    Disasm: lw t9,-0x7414(gp)
+
+    Function: jhl_nat_more_add_wanip (0x423af0)
+    Xref:     0x423cc0
+    Disasm: lw t9,-0x7414(gp)
+
+[*] All References (Address only):
+    .got:0x5d7a0c DATA XREF: jhl_nat_more_del_wanip+0x1d0
+    .got:0x5d7a0c DATA XREF: jhl_nat_more_add_wanip+0x1d0

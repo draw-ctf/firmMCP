@@ -1,0 +1,18 @@
+Variable: s_redirct_en_0058545c
+Address:  0x58545c
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x58545c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b228
+    Disasm: _addiu a1,a1,0x545c
+
+[*] All References (Address only):
+    .rodata:0x58545c DATA XREF: rzgl_asp+0x228

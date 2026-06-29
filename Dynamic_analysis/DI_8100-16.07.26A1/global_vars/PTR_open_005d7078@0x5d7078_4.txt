@@ -1,0 +1,43 @@
+Variable: PTR_open_005d7078
+Address:  0x5d7078
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7078 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: show_ipsec_status (0x46c934)
+    Xref:     0x46cab0
+    Disasm: lw t9,-0x7da8(gp)
+
+    Function: show_ipsec_status (0x46c934)
+    Xref:     0x46cb8c
+    Disasm: lw t9,-0x7da8(gp)
+
+    Function: show_ipsec_status (0x46c934)
+    Xref:     0x46cebc
+    Disasm: lw t9,-0x7da8(gp)
+
+    Function: FUN_0042c9bc (0x42c9bc)
+    Xref:     0x42ca90
+    Disasm: lw t9,-0x7da8(gp)
+
+    Function: FUN_0042c9bc (0x42c9bc)
+    Xref:     0x42cb2c
+    Disasm: lw t9,-0x7da8(gp)
+
+    Function: usb_3g_status_data (0x45621c)
+    Xref:     0x4562a4
+    Disasm: lw t9,-0x7da8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7078 DATA XREF: show_ipsec_status+0x17c
+    .got:0x5d7078 DATA XREF: show_ipsec_status+0x258
+    .got:0x5d7078 DATA XREF: show_ipsec_status+0x588
+    .got:0x5d7078 DATA XREF: FUN_0042c9bc+0xd4
+    .got:0x5d7078 DATA XREF: FUN_0042c9bc+0x170
+    .got:0x5d7078 DATA XREF: usb_3g_status_data+0x88

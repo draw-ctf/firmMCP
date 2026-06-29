@@ -1,0 +1,18 @@
+Variable: PTR_read_vpnmessage_file_005d8364
+Address:  0x5d8364
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8364 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: sys_log_data (0x453ef8)
+    Xref:     0x4544f8
+    Disasm: lw t9,-0x6abc(gp)
+
+[*] All References (Address only):
+    .got:0x5d8364 DATA XREF: sys_log_data+0x600

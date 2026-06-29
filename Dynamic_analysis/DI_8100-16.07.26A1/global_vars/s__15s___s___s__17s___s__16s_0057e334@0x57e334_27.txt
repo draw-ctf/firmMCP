@@ -1,0 +1,18 @@
+Variable: s_%15s_%*s_%*s_%17s_%*s_%16s_0057e334
+Address:  0x57e334
+Segment:  .rodata
+Size:     27 bytes
+--------------------
+
+Definition:
+.rodata:0x57e334 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: get_client_info (0x417d2c)
+    Xref:     0x417db8
+    Disasm: addiu a1,s2,-0x1ccc
+
+[*] All References (Address only):
+    .rodata:0x57e334 DATA XREF: get_client_info+0x8c

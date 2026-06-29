@@ -1,0 +1,28 @@
+Variable: s_logudp_port_00583cdc
+Address:  0x583cdc
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x583cdc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: dbsrv_asp (0x43d0c4)
+    Xref:     0x43d23c
+    Disasm: _move a0,s0
+
+    Function: dbsrv_asp (0x43d0c4)
+    Xref:     0x43d268
+    Disasm: move a0,s0
+
+    Function: dbsrv_data (0x43ce80)
+    Xref:     0x43cef8
+    Disasm: _addiu a0,a0,0x3cdc
+
+[*] All References (Address only):
+    .rodata:0x583cdc DATA XREF: dbsrv_asp+0x178
+    .rodata:0x583cdc DATA XREF: dbsrv_asp+0x1a4
+    .rodata:0x583cdc DATA XREF: dbsrv_data+0x78

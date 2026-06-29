@@ -1,0 +1,18 @@
+Variable: s_third_0048779c
+Address:  0x48779c
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x48779c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_dowith_get (0x410e48)
+    Xref:     0x410f80
+    Disasm: sw v1,0x3c(sp)
+
+[*] All References (Address only):
+    .rodata:0x48779c DATA XREF: httpd_dowith_get+0x138

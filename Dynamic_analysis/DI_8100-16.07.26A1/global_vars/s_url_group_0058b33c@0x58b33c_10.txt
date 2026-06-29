@@ -1,0 +1,53 @@
+Variable: s_url_group_0058b33c
+Address:  0x58b33c
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x58b33c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: url_group_data (0x480070)
+    Xref:     0x4800c0
+    Disasm: addiu a0,a0,-0x4cc4
+
+    Function: url_rule_data (0x481410)
+    Xref:     0x4814c8
+    Disasm: _addiu a0,a0,-0x4cc4
+
+    Function: url_group_asp (0x4801d0)
+    Xref:     0x4803c0
+    Disasm: addiu a0,a0,-0x4cc4
+
+    Function: url_group_asp (0x4801d0)
+    Xref:     0x480464
+    Disasm: addiu a0,a0,-0x4cc4
+
+    Function: url_member_asp (0x480a04)
+    Xref:     0x480e0c
+    Disasm: addiu a0,a0,-0x4cc4
+
+    Function: url_member_asp (0x480a04)
+    Xref:     0x480edc
+    Disasm: _addiu a0,a0,-0x4cc4
+
+    Function: url_member_get_file (0x480f48)
+    Xref:     0x480ffc
+    Disasm: _addiu a0,a0,-0x4cc4
+
+    Function: url_member_data (0x4807f0)
+    Xref:     0x48083c
+    Disasm: _addiu a0,a0,-0x4cc4
+
+[*] All References (Address only):
+    .rodata:0x58b33c DATA XREF: url_group_data+0x50
+    .rodata:0x58b33c DATA XREF: url_rule_data+0xb8
+    .rodata:0x58b33c DATA XREF: url_group_asp+0x1f0
+    .rodata:0x58b33c DATA XREF: url_group_asp+0x294
+    .rodata:0x58b33c DATA XREF: url_member_asp+0x408
+    .rodata:0x58b33c DATA XREF: url_member_asp+0x4d8
+    .rodata:0x58b33c DATA XREF: url_member_get_file+0xb4
+    .rodata:0x58b33c DATA XREF: url_member_data+0x4c

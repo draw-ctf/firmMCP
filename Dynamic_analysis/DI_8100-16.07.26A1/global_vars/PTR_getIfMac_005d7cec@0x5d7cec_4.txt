@@ -1,0 +1,18 @@
+Variable: PTR_getIfMac_005d7cec
+Address:  0x5d7cec
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7cec .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: rtwl_base_data_buf (0x477594)
+    Xref:     0x477668
+    Disasm: lw t9,-0x7134(gp)
+
+[*] All References (Address only):
+    .got:0x5d7cec DATA XREF: rtwl_base_data_buf+0xd4

@@ -1,0 +1,23 @@
+Variable: s_echo_"%s_=_%s"_>_/etc/smbusers_00487a14
+Address:  0x487a14
+Segment:  .rodata
+Size:     31 bytes
+--------------------
+
+Definition:
+.rodata:0x487a14 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x412f2c
+    Disasm: _addiu a1,a1,0x7a14
+
+    Function: usb_paswd_asp (0x455754)
+    Xref:     0x4558ec
+    Disasm: _addiu a1,a1,0x7a14
+
+[*] All References (Address only):
+    .rodata:0x487a14 DATA XREF: set_jhttpd_info+0x1c0
+    .rodata:0x487a14 DATA XREF: usb_paswd_asp+0x198

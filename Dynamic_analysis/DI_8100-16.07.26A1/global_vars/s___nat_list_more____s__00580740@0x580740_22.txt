@@ -1,0 +1,18 @@
+Variable: s_,"nat_list_more":"%s"_00580740
+Address:  0x580740
+Segment:  .rodata
+Size:     22 bytes
+--------------------
+
+Definition:
+.rodata:0x580740 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: menu_nat_more_data (0x423664)
+    Xref:     0x423824
+    Disasm: _addiu a1,a1,0x740
+
+[*] All References (Address only):
+    .rodata:0x580740 DATA XREF: menu_nat_more_data+0x1c0

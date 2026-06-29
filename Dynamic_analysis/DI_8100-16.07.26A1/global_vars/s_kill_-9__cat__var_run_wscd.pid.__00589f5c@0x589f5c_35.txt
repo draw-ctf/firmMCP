@@ -1,0 +1,18 @@
+Variable: s_kill_-9_`cat_/var/run/wscd.pid.%_00589f5c
+Address:  0x589f5c
+Segment:  .rodata
+Size:     35 bytes
+--------------------
+
+Definition:
+.rodata:0x589f5c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: WPSRestart (0x478424)
+    Xref:     0x47847c
+    Disasm: addiu a1,a1,-0x60a4
+
+[*] All References (Address only):
+    .rodata:0x589f5c DATA XREF: WPSRestart+0x58

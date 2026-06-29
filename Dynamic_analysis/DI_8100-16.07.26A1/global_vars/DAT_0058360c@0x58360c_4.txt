@@ -1,0 +1,33 @@
+Variable: DAT_0058360c
+Address:  0x58360c
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x58360c .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00438cd8 (0x438cd8)
+    Xref:     0x438e98
+    Disasm: _addiu a0,a0,0x360c
+
+    Function: yyxz_dlink_asp (0x4391b4)
+    Xref:     0x4393f4
+    Disasm: lw a0,0x360c(a1)
+
+    Function: yyxz_data (0x438b64)
+    Xref:     0x438bc8
+    Disasm: addiu a3,v1,0x360c
+
+    Function: yyxz_data (0x438b64)
+    Xref:     0x438c54
+    Disasm: lw v1,0x360c(v1)
+
+[*] All References (Address only):
+    .rodata:0x58360c DATA XREF: FUN_00438cd8+0x1c0
+    .rodata:0x58360c DATA XREF: yyxz_dlink_asp+0x240
+    .rodata:0x58360c DATA XREF: yyxz_data+0x64
+    .rodata:0x58360c DATA XREF: yyxz_data+0xf0

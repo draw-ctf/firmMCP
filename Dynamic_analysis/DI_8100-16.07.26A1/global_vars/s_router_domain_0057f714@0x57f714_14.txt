@@ -1,0 +1,48 @@
+Variable: s_router_domain_0057f714
+Address:  0x57f714
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x57f714 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ident_webset (0x41b9d0)
+    Xref:     0x41ba08
+    Disasm: _addiu a0,s1,-0x8ec
+
+    Function: ident_webset (0x41b9d0)
+    Xref:     0x41ba48
+    Disasm: addiu a0,s1,-0x8ec
+
+    Function: ident_webset (0x41b9d0)
+    Xref:     0x41ba98
+    Disasm: sw v1,0x1c(sp)
+
+    Function: ident_webset (0x41b9d0)
+    Xref:     0x41bb0c
+    Disasm: sw v1,0x1c(sp)
+
+    Function: base_ident_asp (0x41e7e4)
+    Xref:     0x41e8ac
+    Disasm: _addiu a0,s1,-0x8ec
+
+    Function: base_ident_asp (0x41e7e4)
+    Xref:     0x41e8f4
+    Disasm: _addiu a0,s1,-0x8ec
+
+    Function: base_ident_asp (0x41e7e4)
+    Xref:     0x41e928
+    Disasm: sw v1,0x41c(sp)
+
+[*] All References (Address only):
+    .rodata:0x57f714 DATA XREF: ident_webset+0x38
+    .rodata:0x57f714 DATA XREF: ident_webset+0x78
+    .rodata:0x57f714 DATA XREF: ident_webset+0xc8
+    .rodata:0x57f714 DATA XREF: ident_webset+0x13c
+    .rodata:0x57f714 DATA XREF: base_ident_asp+0xc8
+    .rodata:0x57f714 DATA XREF: base_ident_asp+0x110
+    .rodata:0x57f714 DATA XREF: base_ident_asp+0x144

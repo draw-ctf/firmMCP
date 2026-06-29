@@ -1,0 +1,18 @@
+Variable: s_{"enable":"%s","time":"%s","disp_00581528
+Address:  0x581528
+Segment:  .rodata
+Size:     42 bytes
+--------------------
+
+Definition:
+.rodata:0x581528 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: auto_reboot_data (0x42a098)
+    Xref:     0x42a120
+    Disasm: addiu a1,a1,0x1528
+
+[*] All References (Address only):
+    .rodata:0x581528 DATA XREF: auto_reboot_data+0x88

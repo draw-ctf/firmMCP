@@ -1,0 +1,13 @@
+Variable: data_004099c2
+Address:  0x4099c2
+Segment:  .dynstr
+Size:     24 bytes
+--------------------
+
+Definition:
+.dynstr:0x4099c2 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

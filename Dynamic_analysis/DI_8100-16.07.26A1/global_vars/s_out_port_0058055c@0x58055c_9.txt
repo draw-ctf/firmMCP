@@ -1,0 +1,23 @@
+Variable: s_out_port_0058055c
+Address:  0x58055c
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x58055c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: menu_nat_asp (0x4221bc)
+    Xref:     0x4222d0
+    Disasm: _addiu a1,a1,0x55c
+
+    Function: FUN_00422ae0 (0x422ae0)
+    Xref:     0x422bbc
+    Disasm: _addiu a1,a1,0x55c
+
+[*] All References (Address only):
+    .rodata:0x58055c DATA XREF: menu_nat_asp+0x114
+    .rodata:0x58055c DATA XREF: FUN_00422ae0+0xdc

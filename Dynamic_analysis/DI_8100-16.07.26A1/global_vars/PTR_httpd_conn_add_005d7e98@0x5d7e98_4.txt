@@ -1,0 +1,33 @@
+Variable: PTR_httpd_conn_add_005d7e98
+Address:  0x5d7e98
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7e98 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_poll (0x413864)
+    Xref:     0x413920
+    Disasm: lw t9,-0x6f88(gp)
+
+    Function: httpd_poll (0x413864)
+    Xref:     0x413974
+    Disasm: lw t9,-0x6f88(gp)
+
+    Function: httpd_poll (0x413864)
+    Xref:     0x413a88
+    Disasm: lw t9,-0x6f88(gp)
+
+    Function: httpd_poll (0x413864)
+    Xref:     0x413ad8
+    Disasm: lw t9,-0x6f88(gp)
+
+[*] All References (Address only):
+    .got:0x5d7e98 DATA XREF: httpd_poll+0xbc
+    .got:0x5d7e98 DATA XREF: httpd_poll+0x110
+    .got:0x5d7e98 DATA XREF: httpd_poll+0x224
+    .got:0x5d7e98 DATA XREF: httpd_poll+0x274

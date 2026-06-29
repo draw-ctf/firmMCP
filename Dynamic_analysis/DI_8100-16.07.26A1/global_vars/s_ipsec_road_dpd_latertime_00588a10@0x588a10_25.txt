@@ -1,0 +1,23 @@
+Variable: s_ipsec_road_dpd_latertime_00588a10
+Address:  0x588a10
+Segment:  .rodata
+Size:     25 bytes
+--------------------
+
+Definition:
+.rodata:0x588a10 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_road_data (0x46ad50)
+    Xref:     0x46b008
+    Disasm: _addiu a0,a0,-0x75f0
+
+    Function: ipsec_road_asp (0x46b17c)
+    Xref:     0x46b58c
+    Disasm: _addiu a0,a0,-0x75f0
+
+[*] All References (Address only):
+    .rodata:0x588a10 DATA XREF: ipsec_road_data+0x2b8
+    .rodata:0x588a10 DATA XREF: ipsec_road_asp+0x410

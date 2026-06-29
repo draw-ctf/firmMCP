@@ -1,0 +1,18 @@
+Variable: DAT_0058918c
+Address:  0x58918c
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x58918c .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: vpn_client_data (0x46e188)
+    Xref:     0x46e230
+    Disasm: lw a0,-0x6e74(v1)
+
+[*] All References (Address only):
+    .rodata:0x58918c DATA XREF: vpn_client_data+0xa8

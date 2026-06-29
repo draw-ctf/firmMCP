@@ -1,0 +1,28 @@
+Variable: PTR_dns_url_add_005d7fe4
+Address:  0x5d7fe4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7fe4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: ident_webset (0x41b9d0)
+    Xref:     0x41ba68
+    Disasm: lw t9,-0x6e3c(gp)
+
+    Function: dns_url_asp (0x45da7c)
+    Xref:     0x45db64
+    Disasm: _lw t9,-0x6e3c(gp)
+
+    Function: base_ident_asp (0x41e7e4)
+    Xref:     0x41e90c
+    Disasm: _lw t9,-0x6e3c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7fe4 DATA XREF: ident_webset+0x98
+    .got:0x5d7fe4 DATA XREF: dns_url_asp+0xe8
+    .got:0x5d7fe4 DATA XREF: base_ident_asp+0x128

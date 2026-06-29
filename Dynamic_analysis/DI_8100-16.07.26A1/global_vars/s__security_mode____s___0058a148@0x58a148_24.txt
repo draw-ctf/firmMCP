@@ -1,0 +1,18 @@
+Variable: s_"security_mode":"%s",_0058a148
+Address:  0x58a148
+Segment:  .rodata
+Size:     24 bytes
+--------------------
+
+Definition:
+.rodata:0x58a148 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x479f68
+    Disasm: _addiu a1,a1,-0x5eb8
+
+[*] All References (Address only):
+    .rodata:0x58a148 DATA XREF: rtwl_security_buf+0x16c

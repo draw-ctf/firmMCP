@@ -1,0 +1,23 @@
+Variable: PTR_webuser_list_005d4954
+Address:  0x5d4954
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d4954 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0044447c (0x44447c)
+    Xref:     0x4445a4
+    Disasm: sw s0,0x4(v1)
+
+    Function: FUN_004449d8 (0x4449d8)
+    Xref:     0x444f7c
+    Disasm: sw s1,0x4(v0)
+
+[*] All References (Address only):
+    .data:0x5d4954 DATA XREF: FUN_0044447c+0x128
+    .data:0x5d4954 DATA XREF: FUN_004449d8+0x5a4

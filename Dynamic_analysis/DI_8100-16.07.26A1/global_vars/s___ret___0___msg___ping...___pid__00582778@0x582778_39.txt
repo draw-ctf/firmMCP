@@ -1,0 +1,18 @@
+Variable: s_{"ret":"0","msg":"ping...","pid"_00582778
+Address:  0x582778
+Segment:  .rodata
+Size:     39 bytes
+--------------------
+
+Definition:
+.rodata:0x582778 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ping_asp (0x42ed4c)
+    Xref:     0x42ef58
+    Disasm: _addiu a1,a1,0x2778
+
+[*] All References (Address only):
+    .rodata:0x582778 DATA XREF: ping_asp+0x20c

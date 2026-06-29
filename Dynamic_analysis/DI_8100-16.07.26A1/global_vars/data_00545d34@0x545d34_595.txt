@@ -1,0 +1,13 @@
+Variable: data_00545d34
+Address:  0x545d34
+Segment:  .rodata
+Size:     595 bytes
+--------------------
+
+Definition:
+.rodata:0x545d34 .byte 595
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

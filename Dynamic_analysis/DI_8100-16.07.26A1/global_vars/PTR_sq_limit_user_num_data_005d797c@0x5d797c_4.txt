@@ -1,0 +1,18 @@
+Variable: PTR_sq_limit_user_num_data_005d797c
+Address:  0x5d797c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d797c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043c600 (0x43c600)
+    Xref:     0x43c68c
+    Disasm: lw t9,-0x74a4(gp)
+
+[*] All References (Address only):
+    .got:0x5d797c DATA XREF: FUN_0043c600+0x8c

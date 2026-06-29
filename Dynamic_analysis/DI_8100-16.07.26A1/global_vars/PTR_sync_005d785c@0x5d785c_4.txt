@@ -1,0 +1,43 @@
+Variable: PTR_sync_005d785c
+Address:  0x5d785c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d785c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_release_caches (0x41202c)
+    Xref:     0x412044
+    Disasm: lw t9,-0x75c4(gp)
+
+    Function: httpd_release_caches (0x41202c)
+    Xref:     0x412054
+    Disasm: lw t9,-0x75c4(gp)
+
+    Function: upfile_cgi (0x42da50)
+    Xref:     0x42df40
+    Disasm: lw t9,-0x75c4(gp)
+
+    Function: upfile_cgi (0x42da50)
+    Xref:     0x42dff0
+    Disasm: lw t9,-0x75c4(gp)
+
+    Function: saveparm_usb_asp (0x440a60)
+    Xref:     0x440bb4
+    Disasm: lw t9,-0x75c4(gp)
+
+    Function: prepare_upgrade (0x42bfd0)
+    Xref:     0x42c068
+    Disasm: lw t9,-0x75c4(gp)
+
+[*] All References (Address only):
+    .got:0x5d785c DATA XREF: httpd_release_caches+0x18
+    .got:0x5d785c DATA XREF: httpd_release_caches+0x28
+    .got:0x5d785c DATA XREF: upfile_cgi+0x4f0
+    .got:0x5d785c DATA XREF: upfile_cgi+0x5a0
+    .got:0x5d785c DATA XREF: saveparm_usb_asp+0x154
+    .got:0x5d785c DATA XREF: prepare_upgrade+0x98

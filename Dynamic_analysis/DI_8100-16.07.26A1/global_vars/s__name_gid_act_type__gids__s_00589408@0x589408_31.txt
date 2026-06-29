@@ -1,0 +1,18 @@
+Variable: s_#name|gid|act|type<_gids:%s_00589408
+Address:  0x589408
+Segment:  .rodata
+Size:     31 bytes
+--------------------
+
+Definition:
+.rodata:0x589408 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: dns_member_get_file (0x47026c)
+    Xref:     0x470304
+    Disasm: _addiu a1,a1,-0x6bf8
+
+[*] All References (Address only):
+    .rodata:0x589408 DATA XREF: dns_member_get_file+0x98

@@ -1,0 +1,18 @@
+Variable: s_malloc(%d);err!_004872f4
+Address:  0x4872f4
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x4872f4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_continue (0x40e2e4)
+    Xref:     0x40e548
+    Disasm: addiu a1,a1,0x72f4
+
+[*] All References (Address only):
+    .rodata:0x4872f4 DATA XREF: httpd_send_continue+0x264

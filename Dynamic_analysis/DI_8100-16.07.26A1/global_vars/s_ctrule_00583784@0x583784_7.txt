@@ -1,0 +1,23 @@
+Variable: s_ctrule_00583784
+Address:  0x583784
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x583784 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ddos_asp (0x43b484)
+    Xref:     0x43c0a0
+    Disasm: sw v1,0x2274(s0)
+
+    Function: ctxz_asp (0x439fa8)
+    Xref:     0x43a854
+    Disasm: sw v1,0x226c(s0)
+
+[*] All References (Address only):
+    .rodata:0x583784 DATA XREF: ddos_asp+0xc1c
+    .rodata:0x583784 DATA XREF: ctxz_asp+0x8ac

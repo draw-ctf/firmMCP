@@ -1,0 +1,18 @@
+Variable: PTR_user_get_ddate_005d767c
+Address:  0x5d767c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d767c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: user_ddate_data (0x44c4c8)
+    Xref:     0x44c50c
+    Disasm: lw t9,-0x77a4(gp)
+
+[*] All References (Address only):
+    .got:0x5d767c DATA XREF: user_ddate_data+0x44

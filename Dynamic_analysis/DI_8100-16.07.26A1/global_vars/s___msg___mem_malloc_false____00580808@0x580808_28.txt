@@ -1,0 +1,18 @@
+Variable: s_{"msg":"mem_malloc_false!"}_00580808
+Address:  0x580808
+Segment:  .rodata
+Size:     28 bytes
+--------------------
+
+Definition:
+.rodata:0x580808 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: upnp_data_send (0x424b04)
+    Xref:     0x424ce4
+    Disasm: lw a1,0x808(v1)
+
+[*] All References (Address only):
+    .rodata:0x580808 DATA XREF: upnp_data_send+0x1e0

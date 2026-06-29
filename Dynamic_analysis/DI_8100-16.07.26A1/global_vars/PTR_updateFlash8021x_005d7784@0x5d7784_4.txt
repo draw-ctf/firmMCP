@@ -1,0 +1,18 @@
+Variable: PTR_updateFlash8021x_005d7784
+Address:  0x5d7784
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7784 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: conf8021x (0x477b58)
+    Xref:     0x477c98
+    Disasm: lw t9,-0x769c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7784 DATA XREF: conf8021x+0x140

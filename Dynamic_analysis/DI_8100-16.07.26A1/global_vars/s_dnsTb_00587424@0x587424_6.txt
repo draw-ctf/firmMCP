@@ -1,0 +1,18 @@
+Variable: s_dnsTb_00587424
+Address:  0x587424
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x587424 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: dns_tebie_data (0x45cd80)
+    Xref:     0x45cdd0
+    Disasm: _addiu a0,a0,0x7424
+
+[*] All References (Address only):
+    .rodata:0x587424 DATA XREF: dns_tebie_data+0x50

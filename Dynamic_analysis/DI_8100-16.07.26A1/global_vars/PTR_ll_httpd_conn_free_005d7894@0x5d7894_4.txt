@@ -1,0 +1,18 @@
+Variable: PTR_ll_httpd_conn_free_005d7894
+Address:  0x5d7894
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7894 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_mem_init (0x4120d8)
+    Xref:     0x4120e4
+    Disasm: lw v0,-0x758c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7894 DATA XREF: httpd_mem_init+0xc

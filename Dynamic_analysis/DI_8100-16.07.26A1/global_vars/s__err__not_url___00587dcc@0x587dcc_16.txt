@@ -1,0 +1,18 @@
+Variable: s_{err:'not_url'}_00587dcc
+Address:  0x587dcc
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x587dcc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00465938 (0x465938)
+    Xref:     0x465c1c
+    Disasm: lw a0,0x7dcc(v1)
+
+[*] All References (Address only):
+    .rodata:0x587dcc DATA XREF: FUN_00465938+0x2e4

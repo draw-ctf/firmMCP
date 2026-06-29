@@ -1,0 +1,18 @@
+Variable: PTR_flash_Kernel_read_005d706c
+Address:  0x5d706c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d706c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: upfile_cgi (0x42da50)
+    Xref:     0x42df94
+    Disasm: lw t9,-0x7db4(gp)
+
+[*] All References (Address only):
+    .got:0x5d706c DATA XREF: upfile_cgi+0x544

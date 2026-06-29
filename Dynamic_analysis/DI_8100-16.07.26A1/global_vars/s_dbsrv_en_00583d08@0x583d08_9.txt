@@ -1,0 +1,28 @@
+Variable: s_dbsrv_en_00583d08
+Address:  0x583d08
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x583d08 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: dbsrv_asp (0x43d0c4)
+    Xref:     0x43d3bc
+    Disasm: _move a0,s0
+
+    Function: dbsrv_asp (0x43d0c4)
+    Xref:     0x43d3e4
+    Disasm: move a0,s0
+
+    Function: dbsrv_data (0x43ce80)
+    Xref:     0x43cf34
+    Disasm: _addiu a0,a0,0x3d08
+
+[*] All References (Address only):
+    .rodata:0x583d08 DATA XREF: dbsrv_asp+0x2f8
+    .rodata:0x583d08 DATA XREF: dbsrv_asp+0x320
+    .rodata:0x583d08 DATA XREF: dbsrv_data+0xb4

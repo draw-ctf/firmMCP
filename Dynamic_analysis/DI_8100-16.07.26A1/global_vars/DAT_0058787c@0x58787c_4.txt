@@ -1,0 +1,18 @@
+Variable: DAT_0058787c
+Address:  0x58787c
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x58787c .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: acc_asp (0x460324)
+    Xref:     0x460a7c
+    Disasm: lw a0,0x787c(v1)
+
+[*] All References (Address only):
+    .rodata:0x58787c DATA XREF: acc_asp+0x758

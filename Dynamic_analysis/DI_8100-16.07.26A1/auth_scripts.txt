@@ -1,0 +1,310 @@
+# D-Link DI-8100 Firmware v16.07.26A1 - jhttpd Authentication Scripts
+# Binary: jhttpd (MIPS architecture)
+# Generated: 2026-03-24
+
+================================================================================
+Authentication Functions Summary
+================================================================================
+
+Core Authentication Functions:
+- httpd_check_user      : Main auth check (0x40dfd4)
+- auth_asp             : Auth page handler (0x44e740)
+- auth_data            : Auth data handler (0x4e148)
+- login_cgi            : Login CGI handler (0x41a6f4)
+- httpd_cgi_user_check : CGI user verification (0x416954)
+- httpd_cgi_user_check_admin : CGI admin verification (0x416d14)
+- httpd_user_auth_cookie : Cookie-based auth (0x416810)
+
+================================================================================
+Function: httpd_check_user (0x40dfd4)
+================================================================================
+
+Purpose: Main authentication checker for HTTP requests
+
+Location: DI_8100-16.07.26A1/decompile/httpd_check_user@0040dfd4.c
+
+Pseudo-code:
+```
+uint httpd_check_user(int param_1, uint param_2)
+{
+  // param_1: HTTP request structure
+  // param_2: Required auth level
+
+  // If no auth required flag is set, return based on param_2
+  if (*(int *)(param_1 + 0x19244) != 0) {
+    return (uint)(param_2 != 0);
+  }
+
+  // If required level < 2, allow (guest level)
+  if (param_2 < 2) {
+    return 0;  // Allow
+  }
+
+  // Check if client is mobile AND has valid auth cookie
+  if ((*(char *)(param_1 + 0x1b) != '\x01') || 
+      (*(int *)(param_1 + 0x192c0) < (int)param_2)) {
+    if (httpd_user_auth_cookie() != 0) {
+      return 0xffffffff;  // Deny (but send login page)
+    }
+  }
+
+  // Check user's auth level against required level
+  iVar1 = *(int *)(param_1 + 0x192c0);
+  if ((int)param_2 <= iVar1) {
+    return 0;  // Allow
+  }
+
+  // If request is for .asp/.cgi/.data/.php/.xml, send appropriate error
+  // Otherwise send empty HTML
+  if (has_extension) {
+    if (*(int *)(param_1 + 0x192c0) == 2) {
+      httpd_send_info(param_1, "{}", 0);  // Return empty JSON for user level
+    } else {
+      httpd_send_info(param_1, "{\"perm_err\":\"%s\"}", &DAT_00487218);
+    }
+  } else {
+    if (iVar1 == 2) {
+      httpd_send_info(param_1, "<html>...</html>", 0);
+    }
+  }
+  return 0xffffffff;  // Deny
+}
+```
+
+Auth Level Map:
+- 0: No auth required (public files)
+- 1: Guest
+- 2: User
+- 3+: Admin
+
+Key Memory Offsets (param_1 structure):
+- +0x19244: No auth required flag
+- +0x192c0: User's actual auth level
+- +0x1b: Mobile client flag
+- +0x1c: Request URL
+
+================================================================================
+Function: auth_asp (0x44e740)
+================================================================================
+
+Purpose: Authentication page handler (/auth.asp)
+
+Location: DI_8100-16.07.26A1/decompile/auth_asp@0044e740.c
+
+Flow:
+1. Get "user" parameter from request
+2. Get "password" parameter from request
+3. If either missing, return error: {"ret":1,"msg":"not user or password err"}
+4. Call jianhl_order_opt_fun() to verify credentials
+5. If client is mobile, use jianhl_order_opt_fun() for mobile auth
+6. On success, set session and return redirect
+7. On failure, return error message
+
+Key Parameters:
+- user: Username from query parameter
+- password: Password from query parameter
+
+Return Values:
+- {"ret":1,"msg":"not user or password err"}: Missing credentials
+- {"ret":1,"msg":"password err"}: Invalid credentials
+- {"ret":0,"msg":"ok"}: Success
+
+================================================================================
+Function: login_cgi (0x41a6f4)
+================================================================================
+
+Purpose: Login CGI handler (/login.cgi)
+
+Location: DI_8100-16.07.26A1/decompile/login_cgi@0041a6f4.c
+
+Flow:
+1. Get "user" and "password" parameters from request
+2. Call httpd_cgi_user_check() to verify credentials
+3. If result < 0:
+   - If -1: Try httpd_cgi_user_check_admin() for admin login
+   - If 0: Redirect to /login.html?flag=0 (login failed)
+4. If result > 0 (success):
+   - Set cookie flag (0x1000)
+   - Redirect to index.htm?_<timestamp>
+5. If admin check succeeds:
+   - Redirect to /login.html?flag2=<value>
+
+Key Parameters:
+- user: Username
+- password: Password
+
+Return:
+- Success: <html><script>window.open('index.htm?_1234567890','_self');</script></html>
+- Failure: <html><script>window.open('/login.html?flag=0','_self');</script></html>
+
+================================================================================
+Function: httpd_cgi_user_check (0x416954)
+================================================================================
+
+Purpose: Verify user credentials
+
+This function:
+1. Takes username, password, and output buffer
+2. Looks up user in NVRAM or internal storage
+3. Verifies password (MD5 or plaintext depending on config)
+4. Returns auth level (0=failed, 1=user, 2+=admin)
+
+Related Variables:
+- gl_httpd_admin: Admin username (usually "admin")
+- gl_httpd_adminpwd: Admin password
+- gl_httpd_user: Regular user account
+- gl_httpd_password: Regular user password
+- gl_httpd_guest_user: Guest account
+- gl_httpd_guest_user_en: Guest account enable flag
+
+================================================================================
+Function: httpd_cgi_user_check_admin (0x416d14)
+================================================================================
+
+Purpose: Verify admin credentials specifically
+
+This function:
+1. Takes no parameters (uses global/admin fixed credentials)
+2. Checks against admin account in NVRAM
+3. Returns admin session if valid
+
+This is a simplified check that may bypass normal credential verification.
+
+================================================================================
+Function: httpd_user_auth_cookie (0x416810)
+================================================================================
+
+Purpose: Cookie-based authentication verification
+
+This function:
+1. Reads "auth" cookie from HTTP request
+2. Verifies cookie signature/timestamp
+3. Returns 1 if valid, 0 if invalid
+
+Cookie format (inferred):
+- Contains: user:timestamp:signature
+- Signature: MD5 of user+timestamp+secret
+
+================================================================================
+Authentication Bypass Points
+================================================================================
+
+1. Mobile Client Bypass:
+   - If client is identified as mobile (check_client_is_or_not_mobile)
+   - Auth check may be relaxed
+   - Location: auth_asp line 80-84
+
+2. Extension-based Auth Relaxation:
+   - If URL doesn't end in .asp/.cgi/.data/.php/.xml
+   - User level (level 2) gets empty HTML instead of proper error
+   - Location: httpd_check_user line 35-40
+
+3. Guest Level Bypass:
+   - Any request with auth level < 2 (guest or public)
+   - Allowed without authentication
+   - Location: httpd_check_user line 18-20
+
+4. No-Auth Flag:
+   - If flag at offset 0x19244 is set
+   - Authentication is skipped entirely
+   - Location: httpd_check_user line 15-17
+
+================================================================================
+Default Credentials (from NVRAM/defaults)
+================================================================================
+
+Common D-Link default credentials (stored in NVRAM):
+- admin:admin
+- admin:password
+- user:user
+
+Note: Actual credentials stored in:
+- gl_httpd_admin / gl_httpd_adminpwd (admin)
+- gl_httpd_user / gl_httpd_password (user)
+- gl_httpd_guest_user / gl_httpd_guest_user_en (guest)
+
+================================================================================
+Auth-Related NVRAM Variables
+================================================================================
+
+gl_httpd_admin          - Admin username
+gl_httpd_adminpwd       - Admin password (MD5)
+gl_httpd_adminpwd_md5   - Admin password MD5
+gl_httpd_admin_en      - Admin login enabled (1=yes)
+gl_httpd_user           - User username
+gl_httpd_password       - User password (MD5)
+gl_httpd_password_md5  - User password MD5
+gl_httpd_user_en       - User login enabled (1=yes)
+gl_httpd_guest_user     - Guest username
+gl_httpd_guest_user_en  - Guest login enabled (1=yes)
+gl_httpd_high_admin     - High-level admin username
+gl_httpd_high_adminpwd  - High-level admin password
+gl_httpd_high_admin_en - High admin enabled (1=yes)
+gl_httpd_high_adminpwd_md5 - High admin MD5
+
+================================================================================
+Session Management
+================================================================================
+
+Session Cookie:
+- Name: auth
+- Format: <user>:<timestamp>:<md5_signature>
+- Lifetime: Configurable via NVRAM
+
+Session Storage:
+- In-memory session table
+- Indexed by IP address + user
+- Timeout: Default 600 seconds
+
+================================================================================
+Code Locations Summary
+================================================================================
+
+Auth Check Functions:
+- httpd_check_user         0x40dfd4  - Main auth checker
+- httpd_user_check         0x416954  - CGI user check
+- httpd_user_check_admin   0x416d14  - CGI admin check
+- httpd_user_auth_cookie   0x416810  - Cookie verification
+
+Login Handlers:
+- auth_asp                 0x44e740  - /auth.asp handler
+- login_cgi                0x41a6f4  - /login.cgi handler
+- auth_data                0x4e148   - /auth.data handler
+- auth_htm                 0x4b8fc   - Auth HTML templates
+
+Session Management:
+- jhl_user_login_init      - Initialize login
+- jhl_user_login_save      - Save login session
+- jhl_user_login_add       - Add new session
+- user_login_list         - List active sessions
+- user_login_num          - Session count
+- jhl_httpd_reset_user    - Reset user session
+
+Helper Functions:
+- httpd_send_login_html    - Send login page
+- httpd_send_realm_admin   - Send admin realm
+- httpd_send_auth_pic_file - Send auth picture
+
+================================================================================
+Potential Vulnerabilities
+================================================================================
+
+1. Weak Credential Storage:
+   - Passwords stored as MD5 (weak hashing)
+   - No salt used
+
+2. Mobile Client Bypass:
+   - auth_asp() has special mobile handling
+   - Could allow bypass of auth checks
+
+3. Extension-based Auth Relaxation:
+   - Non-standard extensions get less protection
+   - May expose sensitive data
+
+4. Cookie Signature:
+   - MD5-based signature (vulnerable to collision)
+   - Timestamp may not be validated properly
+
+5. Default Credentials:
+   - Admin:admin often enabled by default
+   - Easy target for attackers

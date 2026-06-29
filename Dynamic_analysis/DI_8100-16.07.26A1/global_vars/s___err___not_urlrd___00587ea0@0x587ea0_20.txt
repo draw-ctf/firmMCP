@@ -1,0 +1,18 @@
+Variable: s_{"err":"not_urlrd"}_00587ea0
+Address:  0x587ea0
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x587ea0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: urlrd_asp (0x465db8)
+    Xref:     0x466340
+    Disasm: lw a0,0x7ea0(v1)
+
+[*] All References (Address only):
+    .rodata:0x587ea0 DATA XREF: urlrd_asp+0x588

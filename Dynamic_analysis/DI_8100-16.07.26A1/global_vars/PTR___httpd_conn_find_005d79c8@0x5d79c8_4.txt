@@ -1,0 +1,18 @@
+Variable: PTR___httpd_conn_find_005d79c8
+Address:  0x5d79c8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d79c8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_poll (0x413864)
+    Xref:     0x4139d4
+    Disasm: _lw t9,-0x7458(gp)
+
+[*] All References (Address only):
+    .got:0x5d79c8 DATA XREF: httpd_poll+0x170

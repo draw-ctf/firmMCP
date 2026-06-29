@@ -1,0 +1,13 @@
+Variable: data_005d6f10
+Address:  0x5d6f10
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6f10 .ptr 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

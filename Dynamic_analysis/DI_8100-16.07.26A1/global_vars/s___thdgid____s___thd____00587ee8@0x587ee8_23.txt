@@ -1,0 +1,23 @@
+Variable: s_{"thdgid":"%s","thd":"_00587ee8
+Address:  0x587ee8
+Segment:  .rodata
+Size:     23 bytes
+--------------------
+
+Definition:
+.rodata:0x587ee8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: thdname_list_data (0x467988)
+    Xref:     0x467a94
+    Disasm: _addiu a1,a1,0x7ee8
+
+    Function: nthdlist_data (0x466fb4)
+    Xref:     0x4670bc
+    Disasm: _addiu a1,a1,0x7ee8
+
+[*] All References (Address only):
+    .rodata:0x587ee8 DATA XREF: thdname_list_data+0x10c
+    .rodata:0x587ee8 DATA XREF: nthdlist_data+0x108

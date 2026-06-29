@@ -1,0 +1,13 @@
+Variable: data_00568dbc
+Address:  0x568dbc
+Segment:  .rodata
+Size:     1143 bytes
+--------------------
+
+Definition:
+.rodata:0x568dbc .byte 1143
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

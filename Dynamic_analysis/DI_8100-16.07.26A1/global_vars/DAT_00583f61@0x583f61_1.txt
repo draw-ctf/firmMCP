@@ -1,0 +1,18 @@
+Variable: DAT_00583f61
+Address:  0x583f61
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x583f61 .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: arp_st_getfile (0x43ebd0)
+    Xref:     0x43ecf0
+    Disasm: lbu a2,0xd(a2)
+
+[*] All References (Address only):
+    .rodata:0x583f61 DATA XREF: arp_st_getfile+0x120

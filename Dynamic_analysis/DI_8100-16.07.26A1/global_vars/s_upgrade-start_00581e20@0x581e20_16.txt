@@ -1,0 +1,18 @@
+Variable: s_upgrade-start_00581e20
+Address:  0x581e20
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x581e20 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: prepare_upgrade (0x42bfd0)
+    Xref:     0x42c004
+    Disasm: _addiu a0,a0,0x1e20
+
+[*] All References (Address only):
+    .rodata:0x581e20 DATA XREF: prepare_upgrade+0x34

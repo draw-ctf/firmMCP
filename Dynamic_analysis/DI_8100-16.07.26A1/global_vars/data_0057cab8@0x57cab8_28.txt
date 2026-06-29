@@ -1,0 +1,13 @@
+Variable: data_0057cab8
+Address:  0x57cab8
+Segment:  .rodata
+Size:     28 bytes
+--------------------
+
+Definition:
+.rodata:0x57cab8 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

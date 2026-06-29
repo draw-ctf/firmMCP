@@ -1,0 +1,18 @@
+Variable: s_{I:%s,M:%s,d:%s_00583f94
+Address:  0x583f94
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x583f94 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: arp_st_getfile (0x43ebd0)
+    Xref:     0x43edf0
+    Disasm: _addiu a1,v0,0x3f94
+
+[*] All References (Address only):
+    .rodata:0x583f94 DATA XREF: arp_st_getfile+0x220

@@ -1,0 +1,18 @@
+Variable: s_hotelname_00581b10
+Address:  0x581b10
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x581b10 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042abdc (0x42abdc)
+    Xref:     0x42ac38
+    Disasm: _addiu a1,a1,0x1b10
+
+[*] All References (Address only):
+    .rodata:0x581b10 DATA XREF: FUN_0042abdc+0x5c

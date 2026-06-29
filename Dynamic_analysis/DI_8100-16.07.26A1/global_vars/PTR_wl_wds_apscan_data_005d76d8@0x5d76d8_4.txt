@@ -1,0 +1,18 @@
+Variable: PTR_wl_wds_apscan_data_005d76d8
+Address:  0x5d76d8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d76d8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047d460 (0x47d460)
+    Xref:     0x47d4dc
+    Disasm: lw t9,-0x7748(gp)
+
+[*] All References (Address only):
+    .got:0x5d76d8 DATA XREF: FUN_0047d460+0x7c

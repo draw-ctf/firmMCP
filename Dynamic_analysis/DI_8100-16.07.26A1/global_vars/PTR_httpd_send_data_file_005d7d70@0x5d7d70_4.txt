@@ -1,0 +1,18 @@
+Variable: PTR_httpd_send_data_file_005d7d70
+Address:  0x5d7d70
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7d70 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_big_file (0x40e9d0)
+    Xref:     0x40ebf0
+    Disasm: lw t9,-0x70b0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7d70 DATA XREF: httpd_send_big_file+0x220

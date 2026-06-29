@@ -1,0 +1,23 @@
+Variable: s_/tmp/restoreXXXXXX_00584510
+Address:  0x584510
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x584510 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: restore_cgi (0x442408)
+    Xref:     0x4424b8
+    Disasm: lw a0,0x4510(v1)
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x441500
+    Disasm: lw a0,0x4510(v1)
+
+[*] All References (Address only):
+    .rodata:0x584510 DATA XREF: restore_cgi+0xb0
+    .rodata:0x584510 DATA XREF: restore_usb_cgi+0x5a8

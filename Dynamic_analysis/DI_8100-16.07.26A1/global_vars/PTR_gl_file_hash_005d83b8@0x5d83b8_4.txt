@@ -1,0 +1,23 @@
+Variable: PTR_gl_file_hash_005d83b8
+Address:  0x5d83b8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d83b8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_file_init (0x40dc98)
+    Xref:     0x40dcd8
+    Disasm: lw s3,-0x6a68(gp)
+
+    Function: httpd_get_file (0x40d7b4)
+    Xref:     0x40d7d4
+    Disasm: lw v0,-0x6a68(gp)
+
+[*] All References (Address only):
+    .got:0x5d83b8 DATA XREF: httpd_file_init+0x40
+    .got:0x5d83b8 DATA XREF: httpd_get_file+0x20

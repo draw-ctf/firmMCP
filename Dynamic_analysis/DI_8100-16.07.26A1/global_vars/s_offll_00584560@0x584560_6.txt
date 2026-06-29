@@ -1,0 +1,23 @@
+Variable: s_offll_00584560
+Address:  0x584560
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x584560 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x441e00
+    Disasm: addiu a1,a1,0x4560
+
+    Function: usersfile_cgi (0x4477d0)
+    Xref:     0x447ca0
+    Disasm: _addiu a1,a1,0x4560
+
+[*] All References (Address only):
+    .rodata:0x584560 DATA XREF: restore_usb_cgi+0xea8
+    .rodata:0x584560 DATA XREF: usersfile_cgi+0x4d0

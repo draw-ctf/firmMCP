@@ -1,0 +1,133 @@
+Variable: PTR_DAT_005d6e38
+Address:  0x5d6e38
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6e38 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0040c410 (0x40c410)
+    Xref:     0x40c438
+    Disasm: lw a1,-0x7fe8(gp)
+
+    Function: wan_webset (0x41c430)
+    Xref:     0x41c4c8
+    Disasm: lw v0,-0x7fe8(gp)
+
+    Function: wan_webset (0x41c430)
+    Xref:     0x41cacc
+    Disasm: lw v1,-0x7fe8(gp)
+
+    Function: FUN_0047dc28 (0x47dc28)
+    Xref:     0x47dc58
+    Disasm: lw v0,-0x7fe8(gp)
+
+    Function: WPSRestart (0x478424)
+    Xref:     0x478690
+    Disasm: lw v0,-0x7fe8(gp)
+
+    Function: WPSRestart (0x478424)
+    Xref:     0x478730
+    Disasm: lw v1,-0x7fe8(gp)
+
+    Function: WPSRestart (0x478424)
+    Xref:     0x478738
+    Disasm: lw v0,-0x7fe8(gp)
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e4c4
+    Disasm: lw s2,-0x7fe8(gp)
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e4f8
+    Disasm: _lw a1,-0x7fe8(gp)
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e670
+    Disasm: lw v0,-0x7fe8(gp)
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e618
+    Disasm: lw v0,-0x7fe8(gp)
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e54c
+    Disasm: lw v0,-0x7fe8(gp)
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e560
+    Disasm: lw v0,-0x7fe8(gp)
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e574
+    Disasm: lw v0,-0x7fe8(gp)
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e5d0
+    Disasm: lw v1,-0x7fe8(gp)
+
+    Function: FUN_0043e264 (0x43e264)
+    Xref:     0x43e2a8
+    Disasm: lw s2,-0x7fe8(gp)
+
+    Function: FUN_0043e264 (0x43e264)
+    Xref:     0x43e31c
+    Disasm: lw v1,-0x7fe8(gp)
+
+    Function: FUN_0040c340 (0x40c340)
+    Xref:     0x40c358
+    Disasm: lw v0,-0x7fe8(gp)
+
+    Function: FUN_0040c340 (0x40c340)
+    Xref:     0x40c3f0
+    Disasm: lw at,-0x7fe8(gp)
+
+    Function: main (0x413b14)
+    Xref:     0x413cc8
+    Disasm: lw s0,-0x7fe8(gp)
+
+    Function: get_auth_mode (0x47bf30)
+    Xref:     0x47bf58
+    Disasm: lw s2,-0x7fe8(gp)
+
+    Function: WPSSingleTriggerHandler (0x47effc)
+    Xref:     0x47f014
+    Disasm: lw v0,-0x7fe8(gp)
+
+    Function: start_wan_reconn_parm (0x41bf98)
+    Xref:     0x41bfd4
+    Disasm: lw v0,-0x7fe8(gp)
+
+    Function: start_wan_reconn_parm (0x41bf98)
+    Xref:     0x41c148
+    Disasm: lw s8,-0x7fe8(gp)
+
+[*] All References (Address only):
+    .got:0x5d6e38 DATA XREF: FUN_0040c410+0x28
+    .got:0x5d6e38 DATA XREF: wan_webset+0x98
+    .got:0x5d6e38 DATA XREF: wan_webset+0x69c
+    .got:0x5d6e38 DATA XREF: FUN_0047dc28+0x30
+    .got:0x5d6e38 DATA XREF: WPSRestart+0x26c
+    .got:0x5d6e38 DATA XREF: WPSRestart+0x30c
+    .got:0x5d6e38 DATA XREF: WPSRestart+0x314
+    .got:0x5d6e38 DATA XREF: FUN_0047e48c+0x38
+    .got:0x5d6e38 DATA XREF: FUN_0047e48c+0x6c
+    .got:0x5d6e38 DATA XREF: FUN_0047e48c+0x1e4
+    .got:0x5d6e38 DATA XREF: FUN_0047e48c+0x18c
+    .got:0x5d6e38 DATA XREF: FUN_0047e48c+0xc0
+    .got:0x5d6e38 DATA XREF: FUN_0047e48c+0xd4
+    .got:0x5d6e38 DATA XREF: FUN_0047e48c+0xe8
+    .got:0x5d6e38 DATA XREF: FUN_0047e48c+0x144
+    .got:0x5d6e38 DATA XREF: FUN_0043e264+0x44
+    .got:0x5d6e38 DATA XREF: FUN_0043e264+0xb8
+    .got:0x5d6e38 DATA XREF: FUN_0040c340+0x18
+    .got:0x5d6e38 DATA XREF: FUN_0040c340+0xb0
+    .got:0x5d6e38 DATA XREF: main+0x1b4
+    .got:0x5d6e38 DATA XREF: get_auth_mode+0x28
+    .got:0x5d6e38 DATA XREF: WPSSingleTriggerHandler+0x18
+    .got:0x5d6e38 DATA XREF: start_wan_reconn_parm+0x3c
+    .got:0x5d6e38 DATA XREF: start_wan_reconn_parm+0x1b0

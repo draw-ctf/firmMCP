@@ -1,0 +1,24 @@
+Variable: s_NoForwardingBTNBSSID_00589b90
+Address:  0x589b90
+Segment:  .rodata
+Size:     24 bytes
+--------------------
+
+Definition:
+.rodata:0x589b90 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x4788f8
+    Disasm: _addiu a1,v0,-0x6470
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x4791b4
+    Disasm: _addiu a0,v1,-0x6470
+
+[*] All References (Address only):
+    .rodata:0x589b90 DATA XREF: FUN_00478774+0x184
+    .rodata:0x589b90 DATA XREF: FUN_00478774+0xa40
+    .rodata:0x589b90 DATA XREF: 0x5d4c10

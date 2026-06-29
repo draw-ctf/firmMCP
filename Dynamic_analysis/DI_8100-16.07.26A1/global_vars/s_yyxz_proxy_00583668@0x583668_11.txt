@@ -1,0 +1,19 @@
+Variable: s_yyxz_proxy_00583668
+Address:  0x583668
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x583668 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: restart_yyxz (0x438f70)
+    Xref:     0x438fe4
+    Disasm: sw a2,0x17cc(sp)
+
+[*] All References (Address only):
+    .rodata:0x583668 DATA XREF: restart_yyxz+0x74
+    .rodata:0x583668 DATA XREF: 0x5d4854

@@ -1,0 +1,24 @@
+Variable: s_DtimPeriod_00589c78
+Address:  0x589c78
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x589c78 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x4792cc
+    Disasm: _addiu a1,v0,-0x6388
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x47956c
+    Disasm: _addiu a0,v0,-0x6388
+
+[*] All References (Address only):
+    .rodata:0x589c78 DATA XREF: FUN_00478774+0xb58
+    .rodata:0x589c78 DATA XREF: FUN_00478774+0xdf8
+    .rodata:0x589c78 DATA XREF: 0x5d4c4c

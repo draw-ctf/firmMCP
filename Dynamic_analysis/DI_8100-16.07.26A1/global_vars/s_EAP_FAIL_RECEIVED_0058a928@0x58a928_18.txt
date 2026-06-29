@@ -1,0 +1,18 @@
+Variable: s_EAP_FAIL_RECEIVED_0058a928
+Address:  0x58a928
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x58a928 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: getWscStatusStr (0x47e1fc)
+    Xref:     0x47e290
+    Disasm: _addiu v0,v0,-0x56d8
+
+[*] All References (Address only):
+    .rodata:0x58a928 DATA XREF: getWscStatusStr+0x94

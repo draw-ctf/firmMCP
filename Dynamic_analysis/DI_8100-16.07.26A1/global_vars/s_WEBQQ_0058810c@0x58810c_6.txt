@@ -1,0 +1,23 @@
+Variable: s_WEBQQ_0058810c
+Address:  0x58810c
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x58810c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: chk_qq_data (0x467e1c)
+    Xref:     0x467f24
+    Disasm: addiu a1,s4,-0x7ef4
+
+    Function: chk_qq_data (0x467e1c)
+    Xref:     0x467f9c
+    Disasm: addiu a1,s4,-0x7ef4
+
+[*] All References (Address only):
+    .rodata:0x58810c DATA XREF: chk_qq_data+0x108
+    .rodata:0x58810c DATA XREF: chk_qq_data+0x180

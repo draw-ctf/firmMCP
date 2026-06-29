@@ -1,0 +1,23 @@
+Variable: s_yyxz_%s_00583614
+Address:  0x583614
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x583614 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: yyxz_dlink_asp (0x4391b4)
+    Xref:     0x439234
+    Disasm: addiu a1,a1,0x3614
+
+    Function: yyxz_data (0x438b64)
+    Xref:     0x438bcc
+    Disasm: addiu a1,a1,0x3614
+
+[*] All References (Address only):
+    .rodata:0x583614 DATA XREF: yyxz_dlink_asp+0x80
+    .rodata:0x583614 DATA XREF: yyxz_data+0x68

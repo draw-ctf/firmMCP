@@ -1,0 +1,43 @@
+Variable: PTR_ip_get_duolan_005d796c
+Address:  0x5d796c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d796c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: jhl_nat_onebyone_add_iface (0x421cd4)
+    Xref:     0x421ed8
+    Disasm: lw t9,-0x74b4(gp)
+
+    Function: jhl_nat_more_add_iface (0x423900)
+    Xref:     0x423964
+    Disasm: lw t9,-0x74b4(gp)
+
+    Function: jhl_nat_more_del_iface (0x4239f8)
+    Xref:     0x423a5c
+    Disasm: lw t9,-0x74b4(gp)
+
+    Function: jhl_nat_more_del_wanip (0x423e60)
+    Xref:     0x42413c
+    Disasm: lw t9,-0x74b4(gp)
+
+    Function: jhl_nat_more_add_wanip (0x423af0)
+    Xref:     0x423df4
+    Disasm: lw t9,-0x74b4(gp)
+
+    Function: jhl_nat_onebyone_del_iface (0x421f44)
+    Xref:     0x422150
+    Disasm: lw t9,-0x74b4(gp)
+
+[*] All References (Address only):
+    .got:0x5d796c DATA XREF: jhl_nat_onebyone_add_iface+0x204
+    .got:0x5d796c DATA XREF: jhl_nat_more_add_iface+0x64
+    .got:0x5d796c DATA XREF: jhl_nat_more_del_iface+0x64
+    .got:0x5d796c DATA XREF: jhl_nat_more_del_wanip+0x2dc
+    .got:0x5d796c DATA XREF: jhl_nat_more_add_wanip+0x304
+    .got:0x5d796c DATA XREF: jhl_nat_onebyone_del_iface+0x20c

@@ -1,0 +1,34 @@
+Variable: s_upnp_enable_005807bc
+Address:  0x5807bc
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x5807bc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: upnp_ctrl_asp (0x425000)
+    Xref:     0x425034
+    Disasm: _addiu a0,a0,0x7bc
+
+    Function: upnp_data (0x424e4c)
+    Xref:     0x424e8c
+    Disasm: _addiu a0,a0,0x7bc
+
+    Function: upnp_data_send (0x424b04)
+    Xref:     0x424b5c
+    Disasm: sw a1,0x68(sp)
+
+    Function: upnp_data_send (0x424b04)
+    Xref:     0x424b40
+    Disasm: lw a1,0x4528(v1)
+
+[*] All References (Address only):
+    .rodata:0x5807bc DATA XREF: upnp_ctrl_asp+0x34
+    .rodata:0x5807bc DATA XREF: upnp_data+0x40
+    .rodata:0x5807bc DATA XREF: upnp_data_send+0x58
+    .rodata:0x5807bc DATA XREF: upnp_data_send+0x3c
+    .rodata:0x5807bc DATA XREF: 0x5d4528

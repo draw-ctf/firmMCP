@@ -1,0 +1,24 @@
+Variable: s_HT_PROTECT_00589d40
+Address:  0x589d40
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x589d40 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x4794a8
+    Disasm: _addiu a1,v1,-0x62c0
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x479770
+    Disasm: _addiu a0,v0,-0x62c0
+
+[*] All References (Address only):
+    .rodata:0x589d40 DATA XREF: FUN_00478774+0xd34
+    .rodata:0x589d40 DATA XREF: FUN_00478774+0xffc
+    .rodata:0x589d40 DATA XREF: 0x5d4c90

@@ -1,0 +1,23 @@
+Variable: s_wan%d_ifname_005846d8
+Address:  0x5846d8
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x5846d8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00442e58 (0x442e58)
+    Xref:     0x44320c
+    Disasm: _addiu a1,s8,0x46d8
+
+    Function: FUN_00442e58 (0x442e58)
+    Xref:     0x443328
+    Disasm: addiu a1,s8,0x46d8
+
+[*] All References (Address only):
+    .rodata:0x5846d8 DATA XREF: FUN_00442e58+0x3b4
+    .rodata:0x5846d8 DATA XREF: FUN_00442e58+0x4d0

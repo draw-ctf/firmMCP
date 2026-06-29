@@ -1,0 +1,18 @@
+Variable: switchdataD_005872c0
+Address:  0x5872c0
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x5872c0 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: usersfile_cgi (0x4477d0)
+    Xref:     0x447b78
+    Disasm: lw a0,0x0(v0)
+
+[*] All References (Address only):
+    .rodata:0x5872c0 DATA XREF: usersfile_cgi+0x3a8

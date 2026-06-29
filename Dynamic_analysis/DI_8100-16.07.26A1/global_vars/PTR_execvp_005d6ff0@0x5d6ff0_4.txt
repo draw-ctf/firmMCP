@@ -1,0 +1,23 @@
+Variable: PTR_execvp_005d6ff0
+Address:  0x5d6ff0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6ff0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00417440 (0x417440)
+    Xref:     0x4174e8
+    Disasm: lw t9,-0x7e30(gp)
+
+    Function: FUN_00417080 (0x417080)
+    Xref:     0x41712c
+    Disasm: lw t9,-0x7e30(gp)
+
+[*] All References (Address only):
+    .got:0x5d6ff0 DATA XREF: FUN_00417440+0xa8
+    .got:0x5d6ff0 DATA XREF: FUN_00417080+0xac

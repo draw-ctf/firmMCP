@@ -1,0 +1,13 @@
+Variable: data_0052af3c
+Address:  0x52af3c
+Segment:  .rodata
+Size:     3820 bytes
+--------------------
+
+Definition:
+.rodata:0x52af3c .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

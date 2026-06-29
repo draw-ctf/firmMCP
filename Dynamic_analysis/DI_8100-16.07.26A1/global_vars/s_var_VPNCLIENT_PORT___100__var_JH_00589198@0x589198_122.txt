@@ -1,0 +1,18 @@
+Variable: s_var_VPNCLIENT_PORT_=_100;_var_JH_00589198
+Address:  0x589198
+Segment:  .rodata
+Size:     122 bytes
+--------------------
+
+Definition:
+.rodata:0x589198 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: public3_js (0x46ea04)
+    Xref:     0x46eac4
+    Disasm: addiu a1,a1,-0x6e68
+
+[*] All References (Address only):
+    .rodata:0x589198 DATA XREF: public3_js+0xc0

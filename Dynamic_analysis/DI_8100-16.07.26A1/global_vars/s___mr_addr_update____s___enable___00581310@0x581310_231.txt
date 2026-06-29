@@ -1,0 +1,18 @@
+Variable: s_{"mr_addr_update":"%s","enable":_00581310
+Address:  0x581310
+Segment:  .rodata
+Size:     231 bytes
+--------------------
+
+Definition:
+.rodata:0x581310 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mr_addr_update_data (0x42932c)
+    Xref:     0x4294a8
+    Disasm: addiu a1,a1,0x1310
+
+[*] All References (Address only):
+    .rodata:0x581310 DATA XREF: mr_addr_update_data+0x17c

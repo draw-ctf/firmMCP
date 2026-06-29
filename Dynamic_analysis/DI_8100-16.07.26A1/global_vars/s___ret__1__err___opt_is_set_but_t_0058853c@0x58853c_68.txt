@@ -1,0 +1,18 @@
+Variable: s_{"ret":1,"err":"opt_is_set_but_t_0058853c
+Address:  0x58853c
+Segment:  .rodata
+Size:     68 bytes
+--------------------
+
+Definition:
+.rodata:0x58853c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_004696f8 (0x4696f8)
+    Xref:     0x469ba4
+    Disasm: lw v0,0x0(a2)
+
+[*] All References (Address only):
+    .rodata:0x58853c DATA XREF: FUN_004696f8+0x4ac

@@ -1,0 +1,18 @@
+Variable: s_newap_text_%d_00589e24
+Address:  0x589e24
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x589e24 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: AccessPolicyHandle (0x4779fc)
+    Xref:     0x477ab4
+    Disasm: _addiu a1,a1,-0x61dc
+
+[*] All References (Address only):
+    .rodata:0x589e24 DATA XREF: AccessPolicyHandle+0xb8

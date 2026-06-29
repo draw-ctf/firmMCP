@@ -1,0 +1,33 @@
+Variable: PTR_dbsrv_en_all_005d83ac
+Address:  0x5d83ac
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d83ac .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: dbsrv_asp (0x43d0c4)
+    Xref:     0x43d298
+    Disasm: lw v0,-0x6a74(gp)
+
+    Function: dbsrv_asp (0x43d0c4)
+    Xref:     0x43d304
+    Disasm: lw s7,-0x6a74(gp)
+
+    Function: dbsrv_asp (0x43d0c4)
+    Xref:     0x43d374
+    Disasm: lw s1,-0x6a74(gp)
+
+    Function: dbsrv_data (0x43ce80)
+    Xref:     0x43cfc8
+    Disasm: lw v0,-0x6a74(gp)
+
+[*] All References (Address only):
+    .got:0x5d83ac DATA XREF: dbsrv_asp+0x1d4
+    .got:0x5d83ac DATA XREF: dbsrv_asp+0x240
+    .got:0x5d83ac DATA XREF: dbsrv_asp+0x2b0
+    .got:0x5d83ac DATA XREF: dbsrv_data+0x148

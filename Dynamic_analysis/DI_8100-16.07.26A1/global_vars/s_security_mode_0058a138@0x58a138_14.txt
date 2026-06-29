@@ -1,0 +1,63 @@
+Variable: s_security_mode_0058a138
+Address:  0x58a138
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x58a138 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e784
+    Disasm: _addiu a0,s3,-0x5ec8
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e818
+    Disasm: addiu a0,s3,-0x5ec8
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ec58
+    Disasm: _addiu a0,s3,-0x5ec8
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ed88
+    Disasm: _addiu a0,s3,-0x5ec8
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ecf4
+    Disasm: _addiu a0,s3,-0x5ec8
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ed40
+    Disasm: _addiu a0,s3,-0x5ec8
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ec0c
+    Disasm: _addiu a0,s3,-0x5ec8
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ea44
+    Disasm: _addiu a0,s3,-0x5ec8
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e964
+    Disasm: _addiu a0,s3,-0x5ec8
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x479f3c
+    Disasm: _addiu a0,a0,-0x5ec8
+
+[*] All References (Address only):
+    .rodata:0x58a138 DATA XREF: FUN_0047e48c+0x2f8
+    .rodata:0x58a138 DATA XREF: FUN_0047e48c+0x38c
+    .rodata:0x58a138 DATA XREF: FUN_0047e48c+0x7cc
+    .rodata:0x58a138 DATA XREF: FUN_0047e48c+0x8fc
+    .rodata:0x58a138 DATA XREF: FUN_0047e48c+0x868
+    .rodata:0x58a138 DATA XREF: FUN_0047e48c+0x8b4
+    .rodata:0x58a138 DATA XREF: FUN_0047e48c+0x780
+    .rodata:0x58a138 DATA XREF: FUN_0047e48c+0x5b8
+    .rodata:0x58a138 DATA XREF: FUN_0047e48c+0x4d8
+    .rodata:0x58a138 DATA XREF: rtwl_security_buf+0x140

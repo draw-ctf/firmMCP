@@ -1,0 +1,33 @@
+Variable: DAT_00589090
+Address:  0x589090
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x589090 .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: get_vpn_state (0x46dcdc)
+    Xref:     0x46dd38
+    Disasm: lbu a1,0x8(v0)
+
+    Function: asp_dns (0x41857c)
+    Xref:     0x4185dc
+    Disasm: lbu a1,-0x6f70(v1)
+
+    Function: get_wans_data (0x4322b4)
+    Xref:     0x43231c
+    Disasm: lbu a0,-0x6f70(a2)
+
+    Function: asp_jhl_dns (0x4186ac)
+    Xref:     0x418710
+    Disasm: lbu a1,-0x6f70(v1)
+
+[*] All References (Address only):
+    .rodata:0x589090 DATA XREF: get_vpn_state+0x5c
+    .rodata:0x589090 DATA XREF: asp_dns+0x60
+    .rodata:0x589090 DATA XREF: get_wans_data+0x68
+    .rodata:0x589090 DATA XREF: asp_jhl_dns+0x64

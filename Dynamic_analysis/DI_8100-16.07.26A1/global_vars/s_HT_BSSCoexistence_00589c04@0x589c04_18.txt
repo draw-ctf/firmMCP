@@ -1,0 +1,24 @@
+Variable: s_HT_BSSCoexistence_00589c04
+Address:  0x589c04
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x589c04 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x47892c
+    Disasm: _addiu a1,v1,-0x63fc
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x478edc
+    Disasm: _addiu a0,v0,-0x63fc
+
+[*] All References (Address only):
+    .rodata:0x589c04 DATA XREF: FUN_00478774+0x1b8
+    .rodata:0x589c04 DATA XREF: FUN_00478774+0x768
+    .rodata:0x589c04 DATA XREF: 0x5d4c30

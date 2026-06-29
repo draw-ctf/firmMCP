@@ -1,0 +1,18 @@
+Variable: s_ipsec_debug_00584a34
+Address:  0x584a34
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x584a34 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: sys_log_data (0x453ef8)
+    Xref:     0x454314
+    Disasm: _addiu a1,a1,0x4a34
+
+[*] All References (Address only):
+    .rodata:0x584a34 DATA XREF: sys_log_data+0x41c

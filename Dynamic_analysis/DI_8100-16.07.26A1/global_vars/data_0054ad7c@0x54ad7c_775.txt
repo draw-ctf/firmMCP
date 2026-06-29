@@ -1,0 +1,13 @@
+Variable: data_0054ad7c
+Address:  0x54ad7c
+Segment:  .rodata
+Size:     775 bytes
+--------------------
+
+Definition:
+.rodata:0x54ad7c .byte 775
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

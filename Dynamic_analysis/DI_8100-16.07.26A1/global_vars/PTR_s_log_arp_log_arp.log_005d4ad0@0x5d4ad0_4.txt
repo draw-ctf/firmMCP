@@ -1,0 +1,18 @@
+Variable: PTR_s_log/arp_log/arp.log_005d4ad0
+Address:  0x5d4ad0
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d4ad0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00469444 (0x469444)
+    Xref:     0x4694ec
+    Disasm: lw v1,0x4(a2)
+
+[*] All References (Address only):
+    .data:0x5d4ad0 DATA XREF: FUN_00469444+0xa8

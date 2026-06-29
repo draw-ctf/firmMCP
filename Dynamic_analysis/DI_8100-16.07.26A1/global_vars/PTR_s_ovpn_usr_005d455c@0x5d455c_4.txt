@@ -1,0 +1,23 @@
+Variable: PTR_s_ovpn_usr_005d455c
+Address:  0x5d455c
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d455c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: ovpn_data (0x425714)
+    Xref:     0x42577c
+    Disasm: lw v0,0x0(a2)
+
+    Function: ovpn_data (0x425714)
+    Xref:     0x425760
+    Disasm: addiu a2,a2,0x10
+
+[*] All References (Address only):
+    .data:0x5d455c DATA XREF: ovpn_data+0x68
+    .data:0x5d455c DATA XREF: ovpn_data+0x4c

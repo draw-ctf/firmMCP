@@ -1,0 +1,18 @@
+Variable: PTR_revise_mbss_value_005d7bb4
+Address:  0x5d7bb4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7bb4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x4791c0
+    Disasm: lw t9,-0x726c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7bb4 DATA XREF: FUN_00478774+0xa4c

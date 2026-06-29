@@ -1,0 +1,28 @@
+Variable: s_ddate_005848d0
+Address:  0x5848d0
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x5848d0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: msg_asp (0x443920)
+    Xref:     0x4439b8
+    Disasm: _addiu a1,a1,0x48d0
+
+    Function: msg_data (0x443a48)
+    Xref:     0x443ac0
+    Disasm: _addiu a1,a1,0x48d0
+
+    Function: user_asp (0x44923c)
+    Xref:     0x44936c
+    Disasm: _addiu a1,a1,0x48d0
+
+[*] All References (Address only):
+    .rodata:0x5848d0 DATA XREF: msg_asp+0x98
+    .rodata:0x5848d0 DATA XREF: msg_data+0x78
+    .rodata:0x5848d0 DATA XREF: user_asp+0x130

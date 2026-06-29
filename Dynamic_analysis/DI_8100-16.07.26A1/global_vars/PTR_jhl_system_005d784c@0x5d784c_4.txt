@@ -1,0 +1,83 @@
+Variable: PTR_jhl_system_005d784c
+Address:  0x5d784c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d784c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: WPSRestart (0x478424)
+    Xref:     0x47848c
+    Disasm: lw t9,-0x75d4(gp)
+
+    Function: WPSRestart (0x478424)
+    Xref:     0x4784bc
+    Disasm: lw t9,-0x75d4(gp)
+
+    Function: WPSRestart (0x478424)
+    Xref:     0x478584
+    Disasm: lw t9,-0x75d4(gp)
+
+    Function: WPSRestart (0x478424)
+    Xref:     0x4785e8
+    Disasm: lw t9,-0x75d4(gp)
+
+    Function: WPSRestart (0x478424)
+    Xref:     0x478704
+    Disasm: lw t9,-0x75d4(gp)
+
+    Function: show_ipsec_status (0x46c934)
+    Xref:     0x46ca8c
+    Disasm: lw t9,-0x75d4(gp)
+
+    Function: show_ipsec_status (0x46c934)
+    Xref:     0x46cb78
+    Disasm: lw t9,-0x75d4(gp)
+
+    Function: show_ipsec_status (0x46c934)
+    Xref:     0x46cd1c
+    Disasm: lw t9,-0x75d4(gp)
+
+    Function: show_ipsec_status (0x46c934)
+    Xref:     0x46ce78
+    Disasm: lw t9,-0x75d4(gp)
+
+    Function: get_usb_mount_dir (0x4691b8)
+    Xref:     0x469280
+    Disasm: lw t9,-0x75d4(gp)
+
+    Function: usb_all_data (0x454f4c)
+    Xref:     0x455010
+    Disasm: lw t9,-0x75d4(gp)
+
+    Function: usb_umount_asp (0x4553f8)
+    Xref:     0x4554a0
+    Disasm: lw t9,-0x75d4(gp)
+
+    Function: FUN_0042e3f8 (0x42e3f8)
+    Xref:     0x42e490
+    Disasm: lw t9,-0x75d4(gp)
+
+    Function: upgrade_filter_now_asp (0x459ff0)
+    Xref:     0x45a08c
+    Disasm: lw t9,-0x75d4(gp)
+
+[*] All References (Address only):
+    .got:0x5d784c DATA XREF: WPSRestart+0x68
+    .got:0x5d784c DATA XREF: WPSRestart+0x98
+    .got:0x5d784c DATA XREF: WPSRestart+0x160
+    .got:0x5d784c DATA XREF: WPSRestart+0x1c4
+    .got:0x5d784c DATA XREF: WPSRestart+0x2e0
+    .got:0x5d784c DATA XREF: show_ipsec_status+0x158
+    .got:0x5d784c DATA XREF: show_ipsec_status+0x244
+    .got:0x5d784c DATA XREF: show_ipsec_status+0x3e8
+    .got:0x5d784c DATA XREF: show_ipsec_status+0x544
+    .got:0x5d784c DATA XREF: get_usb_mount_dir+0xc8
+    .got:0x5d784c DATA XREF: usb_all_data+0xc4
+    .got:0x5d784c DATA XREF: usb_umount_asp+0xa8
+    .got:0x5d784c DATA XREF: FUN_0042e3f8+0x98
+    .got:0x5d784c DATA XREF: upgrade_filter_now_asp+0x9c

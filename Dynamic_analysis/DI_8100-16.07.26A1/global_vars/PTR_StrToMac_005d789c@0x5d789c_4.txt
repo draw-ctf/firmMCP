@@ -1,0 +1,48 @@
+Variable: PTR_StrToMac_005d789c
+Address:  0x5d789c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d789c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0044447c (0x44447c)
+    Xref:     0x444670
+    Disasm: lw t9,-0x7584(gp)
+
+    Function: FUN_004449d8 (0x4449d8)
+    Xref:     0x444bc0
+    Disasm: lw t9,-0x7584(gp)
+
+    Function: arp_st_asp (0x43f658)
+    Xref:     0x43f828
+    Disasm: _lw t9,-0x7584(gp)
+
+    Function: user_asp (0x44923c)
+    Xref:     0x4495bc
+    Disasm: lw t9,-0x7584(gp)
+
+    Function: arp_list_st_asp (0x4402f0)
+    Xref:     0x440440
+    Disasm: _lw t9,-0x7584(gp)
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x442158
+    Disasm: lw t9,-0x7584(gp)
+
+    Function: usersfile_cgi (0x4477d0)
+    Xref:     0x4480d4
+    Disasm: lw t9,-0x7584(gp)
+
+[*] All References (Address only):
+    .got:0x5d789c DATA XREF: FUN_0044447c+0x1f4
+    .got:0x5d789c DATA XREF: FUN_004449d8+0x1e8
+    .got:0x5d789c DATA XREF: arp_st_asp+0x1d0
+    .got:0x5d789c DATA XREF: user_asp+0x380
+    .got:0x5d789c DATA XREF: arp_list_st_asp+0x150
+    .got:0x5d789c DATA XREF: restore_usb_cgi+0x1200
+    .got:0x5d789c DATA XREF: usersfile_cgi+0x904

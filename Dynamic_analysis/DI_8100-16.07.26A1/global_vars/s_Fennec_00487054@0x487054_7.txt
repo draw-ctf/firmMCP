@@ -1,0 +1,18 @@
+Variable: s_Fennec_00487054
+Address:  0x487054
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x487054 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d60c
+    Disasm: _addiu a1,a1,0x7054
+
+[*] All References (Address only):
+    .rodata:0x487054 DATA XREF: check_client_is_or_not_mobile+0x164

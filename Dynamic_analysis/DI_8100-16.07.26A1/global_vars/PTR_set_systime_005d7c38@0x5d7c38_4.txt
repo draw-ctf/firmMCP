@@ -1,0 +1,28 @@
+Variable: PTR_set_systime_005d7c38
+Address:  0x5d7c38
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7c38 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042c45c (0x42c45c)
+    Xref:     0x42c5b4
+    Disasm: lw t9,-0x71e8(gp)
+
+    Function: dlink_index_data (0x48305c)
+    Xref:     0x4831bc
+    Disasm: lw t9,-0x71e8(gp)
+
+    Function: base_exec_service_asp (0x41fe9c)
+    Xref:     0x420000
+    Disasm: lw t9,-0x71e8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7c38 DATA XREF: FUN_0042c45c+0x158
+    .got:0x5d7c38 DATA XREF: dlink_index_data+0x160
+    .got:0x5d7c38 DATA XREF: base_exec_service_asp+0x164

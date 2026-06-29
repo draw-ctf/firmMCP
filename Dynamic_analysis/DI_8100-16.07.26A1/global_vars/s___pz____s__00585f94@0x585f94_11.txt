@@ -1,0 +1,18 @@
+Variable: s_,"pz":"%s"_00585f94
+Address:  0x585f94
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x585f94 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: sq_data (0x450718)
+    Xref:     0x45096c
+    Disasm: _addiu a1,a1,0x5f94
+
+[*] All References (Address only):
+    .rodata:0x585f94 DATA XREF: sq_data+0x254

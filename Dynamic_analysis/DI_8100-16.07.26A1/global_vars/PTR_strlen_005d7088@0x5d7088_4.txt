@@ -1,0 +1,288 @@
+Variable: PTR_strlen_005d7088
+Address:  0x5d7088
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7088 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b384
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: httpd_do_wwwparm (0x40d83c)
+    Xref:     0x40db3c
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: wan_webset (0x41c430)
+    Xref:     0x41cd9c
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: notify_htm (0x44cc2c)
+    Xref:     0x44cca4
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: __hi_msg_add (0x4434d0)
+    Xref:     0x443514
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: auth_htm (0x44b8fc)
+    Xref:     0x44b974
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: trace_data (0x42f08c)
+    Xref:     0x42f1c0
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: __auth_check_card_pwd (0x44e4bc)
+    Xref:     0x44e4e8
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: __auth_check_card_pwd (0x44e4bc)
+    Xref:     0x44e518
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: save_variables (0x42b95c)
+    Xref:     0x42bac0
+    Disasm: _lw t9,-0x7d98(gp)
+
+    Function: save_variables (0x42b95c)
+    Xref:     0x42be64
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: FUN_0041615c (0x41615c)
+    Xref:     0x4161c8
+    Disasm: _lw t9,-0x7d98(gp)
+
+    Function: asp_dns (0x41857c)
+    Xref:     0x418608
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: FUN_00443d78 (0x443d78)
+    Xref:     0x443dbc
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: tgfile_htm (0x426964)
+    Xref:     0x4269f8
+    Disasm: _lw t9,-0x7d98(gp)
+
+    Function: getWlanStaInfo2 (0x47b564)
+    Xref:     0x47b610
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: httpd_send_realm (0x415d38)
+    Xref:     0x415e28
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: show_ipsec_status (0x46c934)
+    Xref:     0x46cda0
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: show_ipsec_status (0x46c934)
+    Xref:     0x46ce8c
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: getinfo (0x42e1fc)
+    Xref:     0x42e240
+    Disasm: _lw t9,-0x7d98(gp)
+
+    Function: sq_cgi (0x4501f0)
+    Xref:     0x45027c
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: ddate_htm (0x44bdf0)
+    Xref:     0x44be68
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: FUN_004655e8 (0x4655e8)
+    Xref:     0x465688
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40f6fc
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: flow_warn_htm (0x44c198)
+    Xref:     0x44c210
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: install_htm (0x44cd98)
+    Xref:     0x44ce10
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: urlrd_asp (0x465db8)
+    Xref:     0x466910
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: urlrd_asp (0x465db8)
+    Xref:     0x466874
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: FUN_0043e264 (0x43e264)
+    Xref:     0x43e2a0
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: saveparm_usb_asp (0x440a60)
+    Xref:     0x440dd4
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: wakeup_asp (0x42f61c)
+    Xref:     0x42f678
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: httpd_conn_check_user (0x41660c)
+    Xref:     0x416678
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: pppoe_client_send_msg (0x456e30)
+    Xref:     0x456ec4
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: spqos_cgi (0x437620)
+    Xref:     0x437800
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: FUN_0045aadc (0x45aadc)
+    Xref:     0x45acf8
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: FUN_0045aadc (0x45aadc)
+    Xref:     0x45ae20
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: FUN_0045aadc (0x45aadc)
+    Xref:     0x45af48
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: FUN_0045aadc (0x45aadc)
+    Xref:     0x45b070
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: httpd_send_referer (0x40d2e4)
+    Xref:     0x40d334
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: httpd_send_realm_admin (0x415eb0)
+    Xref:     0x4160d4
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: asp_jhl_dns (0x4186ac)
+    Xref:     0x41873c
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: FUN_00449ea0 (0x449ea0)
+    Xref:     0x44a1a0
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: FUN_00449ea0 (0x449ea0)
+    Xref:     0x44a1dc
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: FUN_00449ea0 (0x449ea0)
+    Xref:     0x44a3f4
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: FUN_00449ea0 (0x449ea0)
+    Xref:     0x44a448
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: FUN_00449ea0 (0x449ea0)
+    Xref:     0x44a4d8
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: FUN_00449ea0 (0x449ea0)
+    Xref:     0x44a52c
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: FUN_00449ea0 (0x449ea0)
+    Xref:     0x44a0a8
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: ping_data (0x42eb1c)
+    Xref:     0x42ec40
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: delete_all_default_mr (0x41d318)
+    Xref:     0x41d3fc
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: ddate_notify_htm (0x44c734)
+    Xref:     0x44c7ac
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: tgfiles_buf (0x426b98)
+    Xref:     0x426c0c
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: httpd_send_usb_file (0x410780)
+    Xref:     0x410820
+    Disasm: lw t9,-0x7d98(gp)
+
+    Function: mrclfile_cgi (0x427bbc)
+    Xref:     0x427c70
+    Disasm: _lw t9,-0x7d98(gp)
+
+    Function: filter_data (0x4717b4)
+    Xref:     0x4719ec
+    Disasm: lw t9,-0x7d98(gp)
+
+[*] All References (Address only):
+    .got:0x5d7088 DATA XREF: rzgl_asp+0x384
+    .got:0x5d7088 DATA XREF: httpd_do_wwwparm+0x300
+    .got:0x5d7088 DATA XREF: wan_webset+0x96c
+    .got:0x5d7088 DATA XREF: notify_htm+0x78
+    .got:0x5d7088 DATA XREF: __hi_msg_add+0x44
+    .got:0x5d7088 DATA XREF: auth_htm+0x78
+    .got:0x5d7088 DATA XREF: trace_data+0x134
+    .got:0x5d7088 DATA XREF: __auth_check_card_pwd+0x2c
+    .got:0x5d7088 DATA XREF: __auth_check_card_pwd+0x5c
+    .got:0x5d7088 DATA XREF: save_variables+0x164
+    .got:0x5d7088 DATA XREF: save_variables+0x508
+    .got:0x5d7088 DATA XREF: FUN_0041615c+0x6c
+    .got:0x5d7088 DATA XREF: asp_dns+0x8c
+    .got:0x5d7088 DATA XREF: FUN_00443d78+0x44
+    .got:0x5d7088 DATA XREF: tgfile_htm+0x94
+    .got:0x5d7088 DATA XREF: getWlanStaInfo2+0xac
+    .got:0x5d7088 DATA XREF: httpd_send_realm+0xf0
+    .got:0x5d7088 DATA XREF: show_ipsec_status+0x46c
+    .got:0x5d7088 DATA XREF: show_ipsec_status+0x558
+    .got:0x5d7088 DATA XREF: getinfo+0x44
+    .got:0x5d7088 DATA XREF: sq_cgi+0x8c
+    .got:0x5d7088 DATA XREF: ddate_htm+0x78
+    .got:0x5d7088 DATA XREF: FUN_004655e8+0xa0
+    .got:0x5d7088 DATA XREF: httpd_cgi_ret+0x108
+    .got:0x5d7088 DATA XREF: flow_warn_htm+0x78
+    .got:0x5d7088 DATA XREF: install_htm+0x78
+    .got:0x5d7088 DATA XREF: urlrd_asp+0xb58
+    .got:0x5d7088 DATA XREF: urlrd_asp+0xabc
+    .got:0x5d7088 DATA XREF: FUN_0043e264+0x3c
+    .got:0x5d7088 DATA XREF: saveparm_usb_asp+0x374
+    .got:0x5d7088 DATA XREF: wakeup_asp+0x5c
+    .got:0x5d7088 DATA XREF: httpd_conn_check_user+0x6c
+    .got:0x5d7088 DATA XREF: pppoe_client_send_msg+0x94
+    .got:0x5d7088 DATA XREF: spqos_cgi+0x1e0
+    .got:0x5d7088 DATA XREF: FUN_0045aadc+0x21c
+    .got:0x5d7088 DATA XREF: FUN_0045aadc+0x344
+    .got:0x5d7088 DATA XREF: FUN_0045aadc+0x46c
+    .got:0x5d7088 DATA XREF: FUN_0045aadc+0x594
+    .got:0x5d7088 DATA XREF: httpd_send_referer+0x50
+    .got:0x5d7088 DATA XREF: httpd_send_realm_admin+0x224
+    .got:0x5d7088 DATA XREF: asp_jhl_dns+0x90
+    .got:0x5d7088 DATA XREF: FUN_00449ea0+0x300
+    .got:0x5d7088 DATA XREF: FUN_00449ea0+0x33c
+    .got:0x5d7088 DATA XREF: FUN_00449ea0+0x554
+    .got:0x5d7088 DATA XREF: FUN_00449ea0+0x5a8
+    .got:0x5d7088 DATA XREF: FUN_00449ea0+0x638
+    .got:0x5d7088 DATA XREF: FUN_00449ea0+0x68c
+    .got:0x5d7088 DATA XREF: FUN_00449ea0+0x208
+    .got:0x5d7088 DATA XREF: ping_data+0x124
+    .got:0x5d7088 DATA XREF: delete_all_default_mr+0xe4
+    .got:0x5d7088 DATA XREF: ddate_notify_htm+0x78
+    .got:0x5d7088 DATA XREF: tgfiles_buf+0x74
+    .got:0x5d7088 DATA XREF: httpd_send_usb_file+0xa0
+    .got:0x5d7088 DATA XREF: mrclfile_cgi+0xb4
+    .got:0x5d7088 DATA XREF: filter_data+0x238

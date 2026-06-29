@@ -1,0 +1,18 @@
+Variable: s_chktm_00584cf0
+Address:  0x584cf0
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x584cf0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: pppoe_base_asp (0x446024)
+    Xref:     0x446104
+    Disasm: _addiu a1,a1,0x4cf0
+
+[*] All References (Address only):
+    .rodata:0x584cf0 DATA XREF: pppoe_base_asp+0xe0

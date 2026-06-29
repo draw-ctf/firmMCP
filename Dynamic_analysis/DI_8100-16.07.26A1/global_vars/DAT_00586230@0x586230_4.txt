@@ -1,0 +1,23 @@
+Variable: DAT_00586230
+Address:  0x586230
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x586230 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: sys_log_asp (0x45356c)
+    Xref:     0x453614
+    Disasm: lw a1,0x6230(v1)
+
+    Function: sys_log_data (0x453ef8)
+    Xref:     0x454394
+    Disasm: lw a1,0x6230(v1)
+
+[*] All References (Address only):
+    .rodata:0x586230 DATA XREF: sys_log_asp+0xa8
+    .rodata:0x586230 DATA XREF: sys_log_data+0x49c

@@ -1,0 +1,18 @@
+Variable: DAT_0058a11c
+Address:  0x58a11c
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x58a11c .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x479e74
+    Disasm: lw v1,-0x5ee4(v0)
+
+[*] All References (Address only):
+    .rodata:0x58a11c DATA XREF: rtwl_security_buf+0x78

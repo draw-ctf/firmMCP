@@ -1,0 +1,43 @@
+Variable: PTR_jhl_web_save_parms_005d8014
+Address:  0x5d8014
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8014 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: ident_webset (0x41b9d0)
+    Xref:     0x41ba2c
+    Disasm: lw t9,-0x6e0c(gp)
+
+    Function: base_time_webset (0x41eac4)
+    Xref:     0x41eadc
+    Disasm: lw t9,-0x6e0c(gp)
+
+    Function: vpn_asp (0x46ab7c)
+    Xref:     0x46ab9c
+    Disasm: lw t9,-0x6e0c(gp)
+
+    Function: vpn_asp (0x46ab7c)
+    Xref:     0x46abc0
+    Disasm: lw t9,-0x6e0c(gp)
+
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41bd54
+    Disasm: lw t9,-0x6e0c(gp)
+
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41be08
+    Disasm: lw t9,-0x6e0c(gp)
+
+[*] All References (Address only):
+    .got:0x5d8014 DATA XREF: ident_webset+0x5c
+    .got:0x5d8014 DATA XREF: base_time_webset+0x18
+    .got:0x5d8014 DATA XREF: vpn_asp+0x20
+    .got:0x5d8014 DATA XREF: vpn_asp+0x44
+    .got:0x5d8014 DATA XREF: lan_webset+0x1f4
+    .got:0x5d8014 DATA XREF: lan_webset+0x2a8

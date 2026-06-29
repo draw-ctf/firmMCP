@@ -1,0 +1,88 @@
+Variable: PTR_sq_file_get_max_wan_005d826c
+Address:  0x5d826c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d826c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: sq_file_get_fun (0x45005c)
+    Xref:     0x4500d0
+    Disasm: _lw t9,-0x6bb4(gp)
+
+    Function: wan_3g_set (0x455c78)
+    Xref:     0x456114
+    Disasm: lw t9,-0x6bb4(gp)
+
+    Function: FUN_00432c30 (0x432c30)
+    Xref:     0x432c6c
+    Disasm: lw t9,-0x6bb4(gp)
+
+    Function: qos_restart_asp (0x4314e4)
+    Xref:     0x43157c
+    Disasm: lw t9,-0x6bb4(gp)
+
+    Function: base_ddns_data (0x41ec8c)
+    Xref:     0x41ed30
+    Disasm: lw t9,-0x6bb4(gp)
+
+    Function: qos_data (0x42f880)
+    Xref:     0x42f8d8
+    Disasm: lw t9,-0x6bb4(gp)
+
+    Function: get_wan_nvarms (0x41a8a4)
+    Xref:     0x41a8e0
+    Disasm: lw t9,-0x6bb4(gp)
+
+    Function: mr_data (0x463d58)
+    Xref:     0x463db0
+    Disasm: lw t9,-0x6bb4(gp)
+
+    Function: ipsec_net_data (0x46bd2c)
+    Xref:     0x46bd68
+    Disasm: lw t9,-0x6bb4(gp)
+
+    Function: get_wans_data (0x4322b4)
+    Xref:     0x4322f0
+    Disasm: lw t9,-0x6bb4(gp)
+
+    Function: FUN_00419aa0 (0x419aa0)
+    Xref:     0x419adc
+    Disasm: lw t9,-0x6bb4(gp)
+
+    Function: sq_data (0x450718)
+    Xref:     0x4508c4
+    Disasm: lw t9,-0x6bb4(gp)
+
+    Function: FUN_0041a3c4 (0x41a3c4)
+    Xref:     0x41a400
+    Disasm: lw t9,-0x6bb4(gp)
+
+    Function: state_view_data (0x4187e0)
+    Xref:     0x41881c
+    Disasm: lw t9,-0x6bb4(gp)
+
+    Function: start_wan_reconn_parm (0x41bf98)
+    Xref:     0x41c038
+    Disasm: _lw t9,-0x6bb4(gp)
+
+[*] All References (Address only):
+    .got:0x5d826c DATA XREF: sq_file_get_fun+0x74
+    .got:0x5d826c DATA XREF: wan_3g_set+0x49c
+    .got:0x5d826c DATA XREF: FUN_00432c30+0x3c
+    .got:0x5d826c DATA XREF: qos_restart_asp+0x98
+    .got:0x5d826c DATA XREF: base_ddns_data+0xa4
+    .got:0x5d826c DATA XREF: qos_data+0x58
+    .got:0x5d826c DATA XREF: get_wan_nvarms+0x3c
+    .got:0x5d826c DATA XREF: mr_data+0x58
+    .got:0x5d826c DATA XREF: ipsec_net_data+0x3c
+    .got:0x5d826c DATA XREF: get_wans_data+0x3c
+    .got:0x5d826c DATA XREF: FUN_00419aa0+0x3c
+    .got:0x5d826c DATA XREF: sq_data+0x1ac
+    .got:0x5d826c DATA XREF: FUN_0041a3c4+0x3c
+    .got:0x5d826c DATA XREF: state_view_data+0x3c
+    .got:0x5d826c DATA XREF: start_wan_reconn_parm+0xa0

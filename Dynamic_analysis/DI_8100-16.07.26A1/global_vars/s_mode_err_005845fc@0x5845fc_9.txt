@@ -1,0 +1,18 @@
+Variable: s_mode_err_005845fc
+Address:  0x5845fc
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x5845fc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: defaults_asp (0x442850)
+    Xref:     0x4428bc
+    Disasm: addiu a2,a2,0x45fc
+
+[*] All References (Address only):
+    .rodata:0x5845fc DATA XREF: defaults_asp+0x6c

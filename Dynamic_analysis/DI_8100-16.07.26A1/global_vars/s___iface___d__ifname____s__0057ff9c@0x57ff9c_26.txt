@@ -1,0 +1,18 @@
+Variable: s_{"iface":%d,"ifname":"%s"_0057ff9c
+Address:  0x57ff9c
+Segment:  .rodata
+Size:     26 bytes
+--------------------
+
+Definition:
+.rodata:0x57ff9c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: base_ddns_data (0x41ec8c)
+    Xref:     0x41eef0
+    Disasm: addiu a1,a1,-0x64
+
+[*] All References (Address only):
+    .rodata:0x57ff9c DATA XREF: base_ddns_data+0x264

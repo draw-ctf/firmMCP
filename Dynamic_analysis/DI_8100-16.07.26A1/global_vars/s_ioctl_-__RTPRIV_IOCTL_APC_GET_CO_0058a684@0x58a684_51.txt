@@ -1,0 +1,18 @@
+Variable: s_ioctl_->_RTPRIV_IOCTL_APC_GET_CO_0058a684
+Address:  0x58a684
+Segment:  .rodata
+Size:     51 bytes
+--------------------
+
+Definition:
+.rodata:0x58a684 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: getWlanClientStatus (0x47c758)
+    Xref:     0x47c80c
+    Disasm: addiu a0,a0,-0x597c
+
+[*] All References (Address only):
+    .rodata:0x58a684 DATA XREF: getWlanClientStatus+0xb4

@@ -1,0 +1,28 @@
+Variable: DAT_00584130
+Address:  0x584130
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x584130 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: arp_st_asp (0x43f658)
+    Xref:     0x43fb64
+    Disasm: lw a1,0x4(v0)
+
+    Function: user_asp (0x44923c)
+    Xref:     0x449a04
+    Disasm: lw a1,0x4(v0)
+
+    Function: arp_list_st_asp (0x4402f0)
+    Xref:     0x44046c
+    Disasm: lw a1,0x4(v0)
+
+[*] All References (Address only):
+    .rodata:0x584130 DATA XREF: arp_st_asp+0x50c
+    .rodata:0x584130 DATA XREF: user_asp+0x7c8
+    .rodata:0x584130 DATA XREF: arp_list_st_asp+0x17c

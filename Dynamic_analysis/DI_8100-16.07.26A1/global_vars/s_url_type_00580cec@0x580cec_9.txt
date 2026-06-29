@@ -1,0 +1,18 @@
+Variable: s_url_type_00580cec
+Address:  0x580cec
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x580cec .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: tggl_asp (0x426ee4)
+    Xref:     0x426fa4
+    Disasm: _addiu a1,a1,0xcec
+
+[*] All References (Address only):
+    .rodata:0x580cec DATA XREF: tggl_asp+0xc0

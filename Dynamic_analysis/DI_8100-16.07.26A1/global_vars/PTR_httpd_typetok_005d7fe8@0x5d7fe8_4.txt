@@ -1,0 +1,18 @@
+Variable: PTR_httpd_typetok_005d7fe8
+Address:  0x5d7fe8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7fe8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_start (0x40ef18)
+    Xref:     0x40f02c
+    Disasm: lw v0,-0x6e38(gp)
+
+[*] All References (Address only):
+    .got:0x5d7fe8 DATA XREF: httpd_start+0x114

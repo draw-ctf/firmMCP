@@ -1,0 +1,18 @@
+Variable: s_def_mac_00585f18
+Address:  0x585f18
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x585f18 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00450508 (0x450508)
+    Xref:     0x450548
+    Disasm: _addiu a1,a1,0x5f18
+
+[*] All References (Address only):
+    .rodata:0x585f18 DATA XREF: FUN_00450508+0x40

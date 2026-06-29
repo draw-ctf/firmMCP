@@ -1,0 +1,23 @@
+Variable: PTR_random_005d8320
+Address:  0x5d8320
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8320 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: auth_data (0x44e148)
+    Xref:     0x44e270
+    Disasm: lw t9,-0x6b00(gp)
+
+    Function: auth_data (0x44e148)
+    Xref:     0x44e290
+    Disasm: lw t9,-0x6b00(gp)
+
+[*] All References (Address only):
+    .got:0x5d8320 DATA XREF: auth_data+0x128
+    .got:0x5d8320 DATA XREF: auth_data+0x148

@@ -1,0 +1,13 @@
+Variable: data_00580dba
+Address:  0x580dba
+Segment:  .rodata
+Size:     78 bytes
+--------------------
+
+Definition:
+.rodata:0x580dba .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

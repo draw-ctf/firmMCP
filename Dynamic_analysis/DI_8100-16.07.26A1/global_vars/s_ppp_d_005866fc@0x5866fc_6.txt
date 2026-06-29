@@ -1,0 +1,18 @@
+Variable: s_ppp%d_005866fc
+Address:  0x5866fc
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x5866fc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_3g_set (0x455c78)
+    Xref:     0x455f84
+    Disasm: addiu a1,a1,0x66fc
+
+[*] All References (Address only):
+    .rodata:0x5866fc DATA XREF: wan_3g_set+0x30c

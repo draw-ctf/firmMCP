@@ -1,0 +1,13 @@
+Variable: data_004b909e
+Address:  0x4b909e
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x4b909e .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

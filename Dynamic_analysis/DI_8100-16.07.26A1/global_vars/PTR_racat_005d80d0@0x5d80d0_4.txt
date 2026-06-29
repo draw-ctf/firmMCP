@@ -1,0 +1,123 @@
+Variable: PTR_racat_005d80d0
+Address:  0x5d80d0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d80d0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e77c
+    Disasm: lw t9,-0x6d50(gp)
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e81c
+    Disasm: lw t9,-0x6d50(gp)
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ec50
+    Disasm: lw t9,-0x6d50(gp)
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ed80
+    Disasm: lw t9,-0x6d50(gp)
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ecec
+    Disasm: lw t9,-0x6d50(gp)
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ed38
+    Disasm: lw t9,-0x6d50(gp)
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ec04
+    Disasm: lw t9,-0x6d50(gp)
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ea3c
+    Disasm: lw t9,-0x6d50(gp)
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e95c
+    Disasm: lw t9,-0x6d50(gp)
+
+    Function: confWEP (0x477d64)
+    Xref:     0x477f5c
+    Disasm: lw t9,-0x6d50(gp)
+
+    Function: confWEP (0x477d64)
+    Xref:     0x477f88
+    Disasm: lw t9,-0x6d50(gp)
+
+    Function: confWEP (0x477d64)
+    Xref:     0x477fb4
+    Disasm: lw t9,-0x6d50(gp)
+
+    Function: confWEP (0x477d64)
+    Xref:     0x477fe0
+    Disasm: lw t9,-0x6d50(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x479ea8
+    Disasm: lw t9,-0x6d50(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x479f30
+    Disasm: lw t9,-0x6d50(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a0e8
+    Disasm: lw t9,-0x6d50(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a1b8
+    Disasm: lw t9,-0x6d50(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a288
+    Disasm: lw t9,-0x6d50(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a358
+    Disasm: lw t9,-0x6d50(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a3ac
+    Disasm: lw t9,-0x6d50(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a774
+    Disasm: lw t9,-0x6d50(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a7c8
+    Disasm: lw t9,-0x6d50(gp)
+
+[*] All References (Address only):
+    .got:0x5d80d0 DATA XREF: FUN_0047e48c+0x2f0
+    .got:0x5d80d0 DATA XREF: FUN_0047e48c+0x390
+    .got:0x5d80d0 DATA XREF: FUN_0047e48c+0x7c4
+    .got:0x5d80d0 DATA XREF: FUN_0047e48c+0x8f4
+    .got:0x5d80d0 DATA XREF: FUN_0047e48c+0x860
+    .got:0x5d80d0 DATA XREF: FUN_0047e48c+0x8ac
+    .got:0x5d80d0 DATA XREF: FUN_0047e48c+0x778
+    .got:0x5d80d0 DATA XREF: FUN_0047e48c+0x5b0
+    .got:0x5d80d0 DATA XREF: FUN_0047e48c+0x4d0
+    .got:0x5d80d0 DATA XREF: confWEP+0x1f8
+    .got:0x5d80d0 DATA XREF: confWEP+0x224
+    .got:0x5d80d0 DATA XREF: confWEP+0x250
+    .got:0x5d80d0 DATA XREF: confWEP+0x27c
+    .got:0x5d80d0 DATA XREF: rtwl_security_buf+0xac
+    .got:0x5d80d0 DATA XREF: rtwl_security_buf+0x134
+    .got:0x5d80d0 DATA XREF: rtwl_security_buf+0x2ec
+    .got:0x5d80d0 DATA XREF: rtwl_security_buf+0x3bc
+    .got:0x5d80d0 DATA XREF: rtwl_security_buf+0x48c
+    .got:0x5d80d0 DATA XREF: rtwl_security_buf+0x55c
+    .got:0x5d80d0 DATA XREF: rtwl_security_buf+0x5b0
+    .got:0x5d80d0 DATA XREF: rtwl_security_buf+0x978
+    .got:0x5d80d0 DATA XREF: rtwl_security_buf+0x9cc

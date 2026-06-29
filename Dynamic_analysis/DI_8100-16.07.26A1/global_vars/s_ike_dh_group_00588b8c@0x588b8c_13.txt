@@ -1,0 +1,23 @@
+Variable: s_ike_dh_group_00588b8c
+Address:  0x588b8c
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x588b8c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_net_asp (0x46c054)
+    Xref:     0x46c1f0
+    Disasm: _addiu a1,a1,-0x7474
+
+    Function: ipsec_road_asp (0x46b17c)
+    Xref:     0x46b274
+    Disasm: _addiu a1,a1,-0x7474
+
+[*] All References (Address only):
+    .rodata:0x588b8c DATA XREF: ipsec_net_asp+0x19c
+    .rodata:0x588b8c DATA XREF: ipsec_road_asp+0xf8

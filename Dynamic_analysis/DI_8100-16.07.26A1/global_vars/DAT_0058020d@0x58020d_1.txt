@@ -1,0 +1,88 @@
+Variable: DAT_0058020d
+Address:  0x58020d
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x58020d .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: macset_data (0x420410)
+    Xref:     0x4204e0
+    Disasm: lbu v0,0x1(t2)
+
+    Function: qos_time_data (0x4324f0)
+    Xref:     0x4325a4
+    Disasm: lbu v0,0x1(v0)
+
+    Function: dmz_data (0x421938)
+    Xref:     0x4219ec
+    Disasm: lbu v1,0x1(v0)
+
+    Function: tcgl_data (0x4201f4)
+    Xref:     0x42028c
+    Disasm: lbu v0,0x1(t1)
+
+    Function: rtwl_base_data_buf (0x477594)
+    Xref:     0x477634
+    Disasm: lbu v1,0x1(v0)
+
+    Function: vpn_client_data (0x46e188)
+    Xref:     0x46e204
+    Disasm: lbu v0,0x1(t1)
+
+    Function: mr_clips_data (0x428658)
+    Xref:     0x4286f4
+    Disasm: lbu v1,0x1(v0)
+
+    Function: vpn_data (0x46aa40)
+    Xref:     0x46aab0
+    Disasm: lbu v0,0x1(t2)
+
+    Function: usb_3g_status_data (0x45621c)
+    Xref:     0x456308
+    Disasm: lbu a0,0x1(v0)
+
+    Function: usb_3g_status_data (0x45621c)
+    Xref:     0x4563fc
+    Disasm: lbu a0,0x1(v0)
+
+    Function: FUN_0047ca14 (0x47ca14)
+    Xref:     0x47cab8
+    Disasm: lbu v1,0x1(v0)
+
+    Function: vpn_state_data (0x46e698)
+    Xref:     0x46e710
+    Disasm: lbu v0,0x1(t1)
+
+    Function: ovpn_data (0x425714)
+    Xref:     0x4257b0
+    Disasm: lbu v1,0x1(v0)
+
+    Function: upnp_data_send (0x424b04)
+    Xref:     0x424b98
+    Disasm: lbu v1,0x1(v0)
+
+    Function: FUN_0042073c (0x42073c)
+    Xref:     0x4207d4
+    Disasm: lbu v0,0x1(t1)
+
+[*] All References (Address only):
+    .rodata:0x58020d DATA XREF: macset_data+0xd0
+    .rodata:0x58020d DATA XREF: qos_time_data+0xb4
+    .rodata:0x58020d DATA XREF: dmz_data+0xb4
+    .rodata:0x58020d DATA XREF: tcgl_data+0x98
+    .rodata:0x58020d DATA XREF: rtwl_base_data_buf+0xa0
+    .rodata:0x58020d DATA XREF: vpn_client_data+0x7c
+    .rodata:0x58020d DATA XREF: mr_clips_data+0x9c
+    .rodata:0x58020d DATA XREF: vpn_data+0x70
+    .rodata:0x58020d DATA XREF: usb_3g_status_data+0xec
+    .rodata:0x58020d DATA XREF: usb_3g_status_data+0x1e0
+    .rodata:0x58020d DATA XREF: FUN_0047ca14+0xa4
+    .rodata:0x58020d DATA XREF: vpn_state_data+0x78
+    .rodata:0x58020d DATA XREF: ovpn_data+0x9c
+    .rodata:0x58020d DATA XREF: upnp_data_send+0x94
+    .rodata:0x58020d DATA XREF: FUN_0042073c+0x98

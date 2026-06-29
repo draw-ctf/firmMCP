@@ -1,0 +1,78 @@
+Variable: PTR_getNthValueSafe_005d7f8c
+Address:  0x5d7f8c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7f8c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x479f90
+    Disasm: lw t9,-0x6e94(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a008
+    Disasm: lw t9,-0x6e94(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a084
+    Disasm: lw t9,-0x6e94(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a154
+    Disasm: lw t9,-0x6e94(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a224
+    Disasm: lw t9,-0x6e94(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a2f4
+    Disasm: lw t9,-0x6e94(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a428
+    Disasm: lw t9,-0x6e94(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a4a4
+    Disasm: lw t9,-0x6e94(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a520
+    Disasm: lw t9,-0x6e94(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a59c
+    Disasm: lw t9,-0x6e94(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a618
+    Disasm: lw t9,-0x6e94(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a694
+    Disasm: lw t9,-0x6e94(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a710
+    Disasm: lw t9,-0x6e94(gp)
+
+[*] All References (Address only):
+    .got:0x5d7f8c DATA XREF: rtwl_security_buf+0x194
+    .got:0x5d7f8c DATA XREF: rtwl_security_buf+0x20c
+    .got:0x5d7f8c DATA XREF: rtwl_security_buf+0x288
+    .got:0x5d7f8c DATA XREF: rtwl_security_buf+0x358
+    .got:0x5d7f8c DATA XREF: rtwl_security_buf+0x428
+    .got:0x5d7f8c DATA XREF: rtwl_security_buf+0x4f8
+    .got:0x5d7f8c DATA XREF: rtwl_security_buf+0x62c
+    .got:0x5d7f8c DATA XREF: rtwl_security_buf+0x6a8
+    .got:0x5d7f8c DATA XREF: rtwl_security_buf+0x724
+    .got:0x5d7f8c DATA XREF: rtwl_security_buf+0x7a0
+    .got:0x5d7f8c DATA XREF: rtwl_security_buf+0x81c
+    .got:0x5d7f8c DATA XREF: rtwl_security_buf+0x898
+    .got:0x5d7f8c DATA XREF: rtwl_security_buf+0x914

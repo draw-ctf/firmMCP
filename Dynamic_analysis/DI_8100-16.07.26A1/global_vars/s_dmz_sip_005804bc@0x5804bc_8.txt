@@ -1,0 +1,19 @@
+Variable: s_dmz_sip_005804bc
+Address:  0x5804bc
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x5804bc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: dmz_data (0x421938)
+    Xref:     0x421988
+    Disasm: sw v1,0x70(sp)
+
+[*] All References (Address only):
+    .rodata:0x5804bc DATA XREF: dmz_data+0x50
+    .rodata:0x5804bc DATA XREF: 0x5d451c

@@ -1,0 +1,28 @@
+Variable: s_Too_many_bytes:_%d_>_%d_bytes_00582284
+Address:  0x582284
+Segment:  .rodata
+Size:     31 bytes
+--------------------
+
+Definition:
+.rodata:0x582284 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: flash_Kernel_write (0x42cd44)
+    Xref:     0x42d0e8
+    Disasm: addiu a1,a1,0x2284
+
+    Function: flash_Uboot_write (0x42d35c)
+    Xref:     0x42d888
+    Disasm: addiu a1,s0,0x2284
+
+    Function: flash_Uboot_write (0x42d35c)
+    Xref:     0x42d8a4
+    Disasm: addiu a1,s0,0x2284
+
+[*] All References (Address only):
+    .rodata:0x582284 DATA XREF: flash_Kernel_write+0x3a4
+    .rodata:0x582284 DATA XREF: flash_Uboot_write+0x52c
+    .rodata:0x582284 DATA XREF: flash_Uboot_write+0x548

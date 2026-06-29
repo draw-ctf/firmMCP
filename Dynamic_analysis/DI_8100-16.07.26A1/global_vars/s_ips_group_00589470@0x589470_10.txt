@@ -1,0 +1,54 @@
+Variable: s_ips_group_00589470
+Address:  0x589470
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x589470 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ips_group_asp (0x470744)
+    Xref:     0x470ae0
+    Disasm: lw a0,0x0(v0)
+
+    Function: ips_group_asp (0x470744)
+    Xref:     0x470be4
+    Disasm: lw a0,0x0(v0)
+
+    Function: ips_group_asp (0x470744)
+    Xref:     0x470c1c
+    Disasm: _lw a1,0x0(v1)
+
+    Function: ips_group_asp (0x470744)
+    Xref:     0x470e18
+    Disasm: lw a0,0x0(v0)
+
+    Function: ips_group_asp (0x470744)
+    Xref:     0x470e90
+    Disasm: lw a0,0x0(v1)
+
+    Function: ips_group_asp (0x470744)
+    Xref:     0x470d2c
+    Disasm: lw a0,0x0(v0)
+
+    Function: ips_group_asp (0x470744)
+    Xref:     0x470d54
+    Disasm: lw a0,0x0(v1)
+
+    Function: ips_group_data (0x470728)
+    Xref:     0x470740
+    Disasm: _addiu a1,a1,-0x6b90
+
+[*] All References (Address only):
+    .rodata:0x589470 DATA XREF: ips_group_asp+0x39c
+    .rodata:0x589470 DATA XREF: ips_group_asp+0x4a0
+    .rodata:0x589470 DATA XREF: ips_group_asp+0x4d8
+    .rodata:0x589470 DATA XREF: ips_group_asp+0x6d4
+    .rodata:0x589470 DATA XREF: ips_group_asp+0x74c
+    .rodata:0x589470 DATA XREF: ips_group_asp+0x5e8
+    .rodata:0x589470 DATA XREF: ips_group_asp+0x610
+    .rodata:0x589470 DATA XREF: ips_group_data+0x18
+    .rodata:0x589470 DATA XREF: 0x5cfadc

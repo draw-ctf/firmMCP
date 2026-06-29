@@ -1,0 +1,18 @@
+Variable: PTR_s_/usr/openvpn/server.key_005d45c4
+Address:  0x5d45c4
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d45c4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: ovpn_def_asp (0x4264b0)
+    Xref:     0x4265d0
+    Disasm: lw v1,0x8(v0)
+
+[*] All References (Address only):
+    .data:0x5d45c4 DATA XREF: ovpn_def_asp+0x120

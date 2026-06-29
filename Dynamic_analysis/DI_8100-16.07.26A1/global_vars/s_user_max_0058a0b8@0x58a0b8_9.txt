@@ -1,0 +1,18 @@
+Variable: s_user_max_0058a0b8
+Address:  0x58a0b8
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x58a0b8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x478a44
+    Disasm: _addiu a1,a1,-0x5f48
+
+[*] All References (Address only):
+    .rodata:0x58a0b8 DATA XREF: FUN_00478774+0x2d0

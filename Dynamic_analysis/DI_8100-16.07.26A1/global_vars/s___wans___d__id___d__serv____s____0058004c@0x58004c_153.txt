@@ -1,0 +1,18 @@
+Variable: s_{"wans":%d,"id":%d,"serv":"%s","_0058004c
+Address:  0x58004c
+Segment:  .rodata
+Size:     153 bytes
+--------------------
+
+Definition:
+.rodata:0x58004c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: base_ddns_data (0x41ec8c)
+    Xref:     0x41f3e0
+    Disasm: addiu a1,a1,0x4c
+
+[*] All References (Address only):
+    .rodata:0x58004c DATA XREF: base_ddns_data+0x754

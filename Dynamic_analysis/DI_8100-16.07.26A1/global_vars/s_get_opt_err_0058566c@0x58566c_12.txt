@@ -1,0 +1,18 @@
+Variable: s_get_opt_err_0058566c
+Address:  0x58566c
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x58566c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: errinfo_htm (0x44d234)
+    Xref:     0x44d588
+    Disasm: lw v1,0x566c(v0)
+
+[*] All References (Address only):
+    .rodata:0x58566c DATA XREF: errinfo_htm+0x354

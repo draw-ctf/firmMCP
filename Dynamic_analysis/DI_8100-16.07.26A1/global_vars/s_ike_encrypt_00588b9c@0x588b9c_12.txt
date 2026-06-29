@@ -1,0 +1,23 @@
+Variable: s_ike_encrypt_00588b9c
+Address:  0x588b9c
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x588b9c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_net_asp (0x46c054)
+    Xref:     0x46c20c
+    Disasm: _addiu a1,a1,-0x7464
+
+    Function: ipsec_road_asp (0x46b17c)
+    Xref:     0x46b290
+    Disasm: _addiu a1,a1,-0x7464
+
+[*] All References (Address only):
+    .rodata:0x588b9c DATA XREF: ipsec_net_asp+0x1b8
+    .rodata:0x588b9c DATA XREF: ipsec_road_asp+0x114

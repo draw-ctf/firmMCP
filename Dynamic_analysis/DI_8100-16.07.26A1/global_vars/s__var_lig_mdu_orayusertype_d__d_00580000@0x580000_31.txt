@@ -1,0 +1,289 @@
+Variable: s_/var/lig/mdu/orayusertype%d_%d_00580000
+Address:  0x580000
+Segment:  .rodata
+Size:     31 bytes
+--------------------
+
+Definition:
+.rodata:0x580000 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: thdctlist_data (0x468c54)
+    Xref:     0x468f38
+    Disasm: lw a2,-0x7fd4(gp)
+
+    Function: thdctlist_data (0x468c54)
+    Xref:     0x4691ac
+    Disasm: _lw a2,-0x7fd4(gp)
+
+    Function: port_mode_data (0x42987c)
+    Xref:     0x429958
+    Disasm: _lw a3,-0x7fd4(gp)
+
+    Function: wan_3g_set (0x455c78)
+    Xref:     0x455f38
+    Disasm: _lw a0,-0x7fd4(gp)
+
+    Function: user_data (0x449070)
+    Xref:     0x4490f4
+    Disasm: lw a1,-0x7fd4(gp)
+
+    Function: hictlistxx2_data (0x434814)
+    Xref:     0x434b08
+    Disasm: lw a2,-0x7fd4(gp)
+
+    Function: hictlistxx2_data (0x434814)
+    Xref:     0x434d6c
+    Disasm: _lw a2,-0x7fd4(gp)
+
+    Function: macset_data (0x420410)
+    Xref:     0x420544
+    Disasm: lw a3,-0x7fd4(gp)
+
+    Function: dnsc_list_data (0x45f834)
+    Xref:     0x45fa7c
+    Disasm: lw a2,-0x7fd4(gp)
+
+    Function: dnsc_list_data (0x45f834)
+    Xref:     0x45fbf8
+    Disasm: _lw a2,-0x7fd4(gp)
+
+    Function: qqlist_data (0x4360cc)
+    Xref:     0x436220
+    Disasm: lw a2,-0x7fd4(gp)
+
+    Function: base_network_data (0x41b0f4)
+    Xref:     0x41b1ec
+    Disasm: lw a2,-0x7fd4(gp)
+
+    Function: FUN_0042b08c (0x42b08c)
+    Xref:     0x42b46c
+    Disasm: lw a3,-0x7fd4(gp)
+
+    Function: base_ddns_data (0x41ec8c)
+    Xref:     0x41f0f0
+    Disasm: lw a2,-0x7fd4(gp)
+
+    Function: base_ddns_data (0x41ec8c)
+    Xref:     0x41f16c
+    Disasm: addiu a1,a1,0x0
+
+    Function: qos_asp (0x42fc90)
+    Xref:     0x430488
+    Disasm: _lw a1,-0x7fd4(gp)
+
+    Function: dns_member_asp (0x46fcb4)
+    Xref:     0x46ff48
+    Disasm: lw a3,-0x7fd4(gp)
+
+    Function: get_wan_nvarms (0x41a8a4)
+    Xref:     0x41a948
+    Disasm: _lw a3,-0x7fd4(gp)
+
+    Function: save_variables (0x42b95c)
+    Xref:     0x42bc28
+    Disasm: _lw a1,-0x7fd4(gp)
+
+    Function: save_variables (0x42b95c)
+    Xref:     0x42bd40
+    Disasm: _lw a2,-0x7fd4(gp)
+
+    Function: save_variables (0x42b95c)
+    Xref:     0x42be30
+    Disasm: lw a2,-0x7fd4(gp)
+
+    Function: hictlistxx_data (0x434d78)
+    Xref:     0x435074
+    Disasm: lw a2,-0x7fd4(gp)
+
+    Function: hictlistxx_data (0x434d78)
+    Xref:     0x4352dc
+    Disasm: _lw a2,-0x7fd4(gp)
+
+    Function: exec_wait_child_timeout (0x42e930)
+    Xref:     0x42e9b4
+    Disasm: lw a3,-0x7fd4(gp)
+
+    Function: ipsec_net_data (0x46bd2c)
+    Xref:     0x46bf2c
+    Disasm: lw a2,-0x7fd4(gp)
+
+    Function: asp_time (0x418128)
+    Xref:     0x418160
+    Disasm: lw a1,-0x7fd4(gp)
+
+    Function: thdname_list_data (0x467988)
+    Xref:     0x467c24
+    Disasm: lw a3,-0x7fd4(gp)
+
+    Function: FUN_00442e58 (0x442e58)
+    Xref:     0x442f48
+    Disasm: _lw a2,-0x7fd4(gp)
+
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x457a6c
+    Disasm: lw a2,-0x7fd4(gp)
+
+    Function: jhl_nat_more_del_wanip (0x423e60)
+    Xref:     0x42409c
+    Disasm: bne v0,zero,0x00423f50
+
+    Function: upgrade_filter_asp (0x45f20c)
+    Xref:     0x45f3b0
+    Disasm: _lw a0,-0x7fd4(gp)
+
+    Function: web_user_data (0x448230)
+    Xref:     0x448314
+    Disasm: lw a1,-0x7fd4(gp)
+
+    Function: web_user_data (0x448230)
+    Xref:     0x448618
+    Disasm: lw a2,-0x7fd4(gp)
+
+    Function: web_user_data (0x448230)
+    Xref:     0x448610
+    Disasm: _lw a2,-0x7fd4(gp)
+
+    Function: FUN_0045aadc (0x45aadc)
+    Xref:     0x45af40
+    Disasm: _lw a2,-0x7fd4(gp)
+
+    Function: FUN_0045aadc (0x45aadc)
+    Xref:     0x45ae18
+    Disasm: _lw a2,-0x7fd4(gp)
+
+    Function: FUN_0045aadc (0x45aadc)
+    Xref:     0x45acf0
+    Disasm: _lw a2,-0x7fd4(gp)
+
+    Function: hictlist_data (0x4342fc)
+    Xref:     0x43459c
+    Disasm: lw a2,-0x7fd4(gp)
+
+    Function: hictlist_data (0x4342fc)
+    Xref:     0x434808
+    Disasm: _lw a2,-0x7fd4(gp)
+
+    Function: shibie_id_data (0x4352e8)
+    Xref:     0x4354d8
+    Disasm: lw a2,-0x7fd4(gp)
+
+    Function: shibie_id_data (0x4352e8)
+    Xref:     0x4356f0
+    Disasm: _lw a2,-0x7fd4(gp)
+
+    Function: FUN_00448694 (0x448694)
+    Xref:     0x44873c
+    Disasm: lw a1,-0x7fd4(gp)
+
+    Function: FUN_00448694 (0x448694)
+    Xref:     0x448848
+    Disasm: lw a2,-0x7fd4(gp)
+
+    Function: FUN_00448694 (0x448694)
+    Xref:     0x448964
+    Disasm: _lw a2,-0x7fd4(gp)
+
+    Function: hilist_data (0x433e80)
+    Xref:     0x433f58
+    Disasm: lw a1,-0x7fd4(gp)
+
+    Function: arp_list_data (0x43fe80)
+    Xref:     0x440278
+    Disasm: lw a1,-0x7fd4(gp)
+
+    Function: change_user_speed (0x449ab8)
+    Xref:     0x449c4c
+    Disasm: lw a3,-0x7fd4(gp)
+
+    Function: change_user_speed (0x449ab8)
+    Xref:     0x449c84
+    Disasm: lw a3,-0x7fd4(gp)
+
+    Function: sq_data (0x450718)
+    Xref:     0x45077c
+    Disasm: lw a3,-0x7fd4(gp)
+
+    Function: dhcp_list_data (0x44f73c)
+    Xref:     0x44f834
+    Disasm: lw a1,-0x7fd4(gp)
+
+    Function: arp_st_getfile (0x43ebd0)
+    Xref:     0x43ee00
+    Disasm: lw a2,-0x7fd4(gp)
+
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418848
+    Disasm: lw a3,-0x7fd4(gp)
+
+    Function: nthdlist_data (0x466fb4)
+    Xref:     0x467294
+    Disasm: lw a3,-0x7fd4(gp)
+
+    Function: pppoe_list_data (0x4467b4)
+    Xref:     0x446898
+    Disasm: lw a2,-0x7fd4(gp)
+
+    Function: pppoe_list_data (0x4467b4)
+    Xref:     0x446af0
+    Disasm: _lw a2,-0x7fd4(gp)
+
+[*] All References (Address only):
+    .rodata:0x580000 DATA XREF: 0x5d6e4c
+    .rodata:0x580000 DATA XREF: thdctlist_data+0x2e4
+    .rodata:0x580000 DATA XREF: thdctlist_data+0x558
+    .rodata:0x580000 DATA XREF: port_mode_data+0xdc
+    .rodata:0x580000 DATA XREF: wan_3g_set+0x2c0
+    .rodata:0x580000 DATA XREF: user_data+0x84
+    .rodata:0x580000 DATA XREF: hictlistxx2_data+0x2f4
+    .rodata:0x580000 DATA XREF: hictlistxx2_data+0x558
+    .rodata:0x580000 DATA XREF: macset_data+0x134
+    .rodata:0x580000 DATA XREF: dnsc_list_data+0x248
+    .rodata:0x580000 DATA XREF: dnsc_list_data+0x3c4
+    .rodata:0x580000 DATA XREF: qqlist_data+0x154
+    .rodata:0x580000 DATA XREF: base_network_data+0xf8
+    .rodata:0x580000 DATA XREF: FUN_0042b08c+0x3e0
+    .rodata:0x580000 DATA XREF: base_ddns_data+0x464
+    .rodata:0x580000 DATA XREF: base_ddns_data+0x4e0
+    .rodata:0x580000 DATA XREF: qos_asp+0x7f8
+    .rodata:0x580000 DATA XREF: dns_member_asp+0x294
+    .rodata:0x580000 DATA XREF: get_wan_nvarms+0xa4
+    .rodata:0x580000 DATA XREF: save_variables+0x2cc
+    .rodata:0x580000 DATA XREF: save_variables+0x3e4
+    .rodata:0x580000 DATA XREF: save_variables+0x4d4
+    .rodata:0x580000 DATA XREF: hictlistxx_data+0x2fc
+    .rodata:0x580000 DATA XREF: hictlistxx_data+0x564
+    .rodata:0x580000 DATA XREF: exec_wait_child_timeout+0x84
+    .rodata:0x580000 DATA XREF: ipsec_net_data+0x200
+    .rodata:0x580000 DATA XREF: asp_time+0x38
+    .rodata:0x580000 DATA XREF: thdname_list_data+0x29c
+    .rodata:0x580000 DATA XREF: FUN_00442e58+0xf0
+    .rodata:0x580000 DATA XREF: usb_upload_do_rcv+0x814
+    .rodata:0x580000 DATA XREF: jhl_nat_more_del_wanip+0x23c
+    .rodata:0x580000 DATA XREF: upgrade_filter_asp+0x1a4
+    .rodata:0x580000 DATA XREF: web_user_data+0xe4
+    .rodata:0x580000 DATA XREF: web_user_data+0x3e8
+    .rodata:0x580000 DATA XREF: web_user_data+0x3e0
+    .rodata:0x580000 DATA XREF: FUN_0045aadc+0x464
+    .rodata:0x580000 DATA XREF: FUN_0045aadc+0x33c
+    .rodata:0x580000 DATA XREF: FUN_0045aadc+0x214
+    .rodata:0x580000 DATA XREF: hictlist_data+0x2a0
+    .rodata:0x580000 DATA XREF: hictlist_data+0x50c
+    .rodata:0x580000 DATA XREF: shibie_id_data+0x1f0
+    .rodata:0x580000 DATA XREF: shibie_id_data+0x408
+    .rodata:0x580000 DATA XREF: FUN_00448694+0xa8
+    .rodata:0x580000 DATA XREF: FUN_00448694+0x1b4
+    .rodata:0x580000 DATA XREF: FUN_00448694+0x2d0
+    .rodata:0x580000 DATA XREF: hilist_data+0xd8
+    .rodata:0x580000 DATA XREF: arp_list_data+0x3f8
+    .rodata:0x580000 DATA XREF: change_user_speed+0x194
+    .rodata:0x580000 DATA XREF: change_user_speed+0x1cc
+    .rodata:0x580000 DATA XREF: sq_data+0x64
+    .rodata:0x580000 DATA XREF: dhcp_list_data+0xf8
+    .rodata:0x580000 DATA XREF: arp_st_getfile+0x230
+    .rodata:0x580000 DATA XREF: state_view_data+0x68
+    .rodata:0x580000 DATA XREF: nthdlist_data+0x2e0
+    .rodata:0x580000 DATA XREF: pppoe_list_data+0xe4
+    .rodata:0x580000 DATA XREF: pppoe_list_data+0x33c

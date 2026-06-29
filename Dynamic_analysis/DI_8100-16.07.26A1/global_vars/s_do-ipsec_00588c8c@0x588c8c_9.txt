@@ -1,0 +1,28 @@
+Variable: s_do-ipsec_00588c8c
+Address:  0x588c8c
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x588c8c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_net_asp (0x46c054)
+    Xref:     0x46c67c
+    Disasm: _addiu a0,a0,-0x7374
+
+    Function: ipsec_l2tp_asp (0x46b954)
+    Xref:     0x46bcb0
+    Disasm: _addiu a0,a0,-0x7374
+
+    Function: ipsec_road_asp (0x46b17c)
+    Xref:     0x46b630
+    Disasm: _addiu a0,a0,-0x7374
+
+[*] All References (Address only):
+    .rodata:0x588c8c DATA XREF: ipsec_net_asp+0x628
+    .rodata:0x588c8c DATA XREF: ipsec_l2tp_asp+0x35c
+    .rodata:0x588c8c DATA XREF: ipsec_road_asp+0x4b4

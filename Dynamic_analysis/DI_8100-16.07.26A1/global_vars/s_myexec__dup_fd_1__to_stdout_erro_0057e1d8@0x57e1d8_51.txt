@@ -1,0 +1,23 @@
+Variable: s_myexec:_dup_fd[1]_to_stdout_erro_0057e1d8
+Address:  0x57e1d8
+Segment:  .rodata
+Size:     51 bytes
+--------------------
+
+Definition:
+.rodata:0x57e1d8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00417440 (0x417440)
+    Xref:     0x4174d8
+    Disasm: _addiu a0,a0,-0x1e28
+
+    Function: FUN_00417080 (0x417080)
+    Xref:     0x417124
+    Disasm: _addiu a0,a0,-0x1e28
+
+[*] All References (Address only):
+    .rodata:0x57e1d8 DATA XREF: FUN_00417440+0x98
+    .rodata:0x57e1d8 DATA XREF: FUN_00417080+0xa4

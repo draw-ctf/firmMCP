@@ -1,0 +1,18 @@
+Variable: s_"lan_ipaddr":"%s",_0057fc80
+Address:  0x57fc80
+Segment:  .rodata
+Size:     19 bytes
+--------------------
+
+Definition:
+.rodata:0x57fc80 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: base_network_data (0x41b0f4)
+    Xref:     0x41b5d8
+    Disasm: _addiu a1,a1,-0x380
+
+[*] All References (Address only):
+    .rodata:0x57fc80 DATA XREF: base_network_data+0x4e4

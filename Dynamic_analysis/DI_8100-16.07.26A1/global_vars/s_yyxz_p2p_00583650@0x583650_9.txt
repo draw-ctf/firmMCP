@@ -1,0 +1,24 @@
+Variable: s_yyxz_p2p_00583650
+Address:  0x583650
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x583650 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: restart_yyxz (0x438f70)
+    Xref:     0x438fec
+    Disasm: sw v1,0x17c4(sp)
+
+    Function: restart_yyxz (0x438f70)
+    Xref:     0x439054
+    Disasm: _lw a0,0x17a8(v0)
+
+[*] All References (Address only):
+    .rodata:0x583650 DATA XREF: restart_yyxz+0x7c
+    .rodata:0x583650 DATA XREF: restart_yyxz+0xe4
+    .rodata:0x583650 DATA XREF: 0x5d484c

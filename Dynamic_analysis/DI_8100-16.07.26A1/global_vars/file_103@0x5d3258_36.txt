@@ -1,0 +1,16 @@
+Variable: file_103
+Address:  0x5d3258
+Segment:  .data
+Size:     36 bytes
+--------------------
+
+Definition:
+.data:0x5d3258 .byte 36
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    .data:0x5d3258 DATA XREF: 0x0
+    .data:0x5d3258 DATA XREF: 0x5d7b5c
+    .data:0x5d3258 DATA XREF: 0x5d12ac

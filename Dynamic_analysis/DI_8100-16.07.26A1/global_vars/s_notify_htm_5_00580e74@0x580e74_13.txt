@@ -1,0 +1,18 @@
+Variable: s_notify_htm_5_00580e74
+Address:  0x580e74
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x580e74 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: tgfile5_cgi (0x427828)
+    Xref:     0x427840
+    Disasm: _addiu a1,a1,0xe74
+
+[*] All References (Address only):
+    .rodata:0x580e74 DATA XREF: tgfile5_cgi+0x18

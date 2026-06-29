@@ -1,0 +1,18 @@
+Variable: s_],"sys_type":"%d"_00584b1c
+Address:  0x584b1c
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x584b1c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: portset_data (0x445708)
+    Xref:     0x4457cc
+    Disasm: addiu a1,a1,0x4b1c
+
+[*] All References (Address only):
+    .rodata:0x584b1c DATA XREF: portset_data+0xc4

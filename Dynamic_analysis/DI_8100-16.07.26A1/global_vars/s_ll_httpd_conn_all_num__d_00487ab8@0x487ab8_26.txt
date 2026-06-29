@@ -1,0 +1,18 @@
+Variable: s_ll_httpd_conn_all_num:%d_00487ab8
+Address:  0x487ab8
+Segment:  .rodata
+Size:     26 bytes
+--------------------
+
+Definition:
+.rodata:0x487ab8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_004132b4 (0x4132b4)
+    Xref:     0x413304
+    Disasm: _addiu a1,a1,0x7ab8
+
+[*] All References (Address only):
+    .rodata:0x487ab8 DATA XREF: FUN_004132b4+0x50

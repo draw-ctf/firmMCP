@@ -1,0 +1,18 @@
+Variable: DAT_005805c8
+Address:  0x5805c8
+Segment:  .rodata
+Size:     2 bytes
+--------------------
+
+Definition:
+.rodata:0x5805c8 .byte 2
+
+
+[*] Usage Context:
+--------------------
+    Function: menu_nat_asp (0x4221bc)
+    Xref:     0x4228d8
+    Disasm: lhu t0,0x14(v0)
+
+[*] All References (Address only):
+    .rodata:0x5805c8 DATA XREF: menu_nat_asp+0x71c

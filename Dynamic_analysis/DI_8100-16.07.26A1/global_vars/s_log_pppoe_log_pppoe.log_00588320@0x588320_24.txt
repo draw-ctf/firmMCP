@@ -1,0 +1,14 @@
+Variable: s_log/pppoe_log/pppoe.log_00588320
+Address:  0x588320
+Segment:  .rodata
+Size:     24 bytes
+--------------------
+
+Definition:
+.rodata:0x588320 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    .rodata:0x588320 DATA XREF: 0x5d4ae8

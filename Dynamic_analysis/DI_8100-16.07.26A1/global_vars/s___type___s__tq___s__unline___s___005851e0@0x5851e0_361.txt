@@ -1,0 +1,18 @@
+Variable: s_{"type":%s,"tq":%s,"unline":%s,"_005851e0
+Address:  0x5851e0
+Segment:  .rodata
+Size:     361 bytes
+--------------------
+
+Definition:
+.rodata:0x5851e0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: rzgl_data (0x44a60c)
+    Xref:     0x44aacc
+    Disasm: addiu a1,a1,0x51e0
+
+[*] All References (Address only):
+    .rodata:0x5851e0 DATA XREF: rzgl_data+0x4c0

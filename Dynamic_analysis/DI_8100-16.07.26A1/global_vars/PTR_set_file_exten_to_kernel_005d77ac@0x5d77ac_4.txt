@@ -1,0 +1,28 @@
+Variable: PTR_set_file_exten_to_kernel_005d77ac
+Address:  0x5d77ac
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d77ac .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: file_exten_asp (0x473d78)
+    Xref:     0x474000
+    Disasm: lw t9,-0x7674(gp)
+
+    Function: file_exten_asp (0x473d78)
+    Xref:     0x474328
+    Disasm: lw t9,-0x7674(gp)
+
+    Function: file_exten_asp (0x473d78)
+    Xref:     0x47426c
+    Disasm: lw t9,-0x7674(gp)
+
+[*] All References (Address only):
+    .got:0x5d77ac DATA XREF: file_exten_asp+0x288
+    .got:0x5d77ac DATA XREF: file_exten_asp+0x5b0
+    .got:0x5d77ac DATA XREF: file_exten_asp+0x4f4

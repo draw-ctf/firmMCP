@@ -1,0 +1,18 @@
+Variable: s_unline_00585434
+Address:  0x585434
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x585434 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b0d8
+    Disasm: _addiu a1,a1,0x5434
+
+[*] All References (Address only):
+    .rodata:0x585434 DATA XREF: rzgl_asp+0xd8

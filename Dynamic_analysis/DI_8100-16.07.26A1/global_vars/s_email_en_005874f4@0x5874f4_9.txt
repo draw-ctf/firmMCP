@@ -1,0 +1,28 @@
+Variable: s_email_en_005874f4
+Address:  0x5874f4
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x5874f4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mail_filter_data (0x45e0d8)
+    Xref:     0x45e10c
+    Disasm: _addiu a0,a0,0x74f4
+
+    Function: mail_filter_asp (0x45e1cc)
+    Xref:     0x45e210
+    Disasm: _addiu a1,s3,0x74f4
+
+    Function: mail_filter_asp (0x45e1cc)
+    Xref:     0x45e250
+    Disasm: addiu a0,s3,0x74f4
+
+[*] All References (Address only):
+    .rodata:0x5874f4 DATA XREF: mail_filter_data+0x34
+    .rodata:0x5874f4 DATA XREF: mail_filter_asp+0x44
+    .rodata:0x5874f4 DATA XREF: mail_filter_asp+0x84

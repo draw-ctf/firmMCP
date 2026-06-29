@@ -1,0 +1,28 @@
+Variable: s_mr_addr_update_en_00581240
+Address:  0x581240
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x581240 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mr_addr_update_asp (0x429590)
+    Xref:     0x42966c
+    Disasm: _move a0,s5
+
+    Function: mr_addr_update_asp (0x429590)
+    Xref:     0x429828
+    Disasm: move a0,s5
+
+    Function: mr_addr_update_data (0x42932c)
+    Xref:     0x429390
+    Disasm: _addiu a0,a0,0x1240
+
+[*] All References (Address only):
+    .rodata:0x581240 DATA XREF: mr_addr_update_asp+0xdc
+    .rodata:0x581240 DATA XREF: mr_addr_update_asp+0x298
+    .rodata:0x581240 DATA XREF: mr_addr_update_data+0x64

@@ -1,0 +1,18 @@
+Variable: PTR_ddos_fy_black_list_005d76c8
+Address:  0x5d76c8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d76c8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043ac34 (0x43ac34)
+    Xref:     0x43ad70
+    Disasm: lw t9,-0x7758(gp)
+
+[*] All References (Address only):
+    .got:0x5d76c8 DATA XREF: FUN_0043ac34+0x13c

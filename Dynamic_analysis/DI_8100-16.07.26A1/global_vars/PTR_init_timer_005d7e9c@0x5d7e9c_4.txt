@@ -1,0 +1,18 @@
+Variable: PTR_init_timer_005d7e9c
+Address:  0x5d7e9c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7e9c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: __httpd_conn_m_alloc (0x4133b4)
+    Xref:     0x41340c
+    Disasm: lw t9,-0x6f84(gp)
+
+[*] All References (Address only):
+    .got:0x5d7e9c DATA XREF: __httpd_conn_m_alloc+0x58

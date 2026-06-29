@@ -1,0 +1,133 @@
+Variable: PTR_fgets_005d8088
+Address:  0x5d8088
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8088 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: export_ipsec_file (0x45904c)
+    Xref:     0x4590b0
+    Disasm: lw t9,-0x6d98(gp)
+
+    Function: read_error_by_ipsec_file (0x453c68)
+    Xref:     0x453ce4
+    Disasm: lw t9,-0x6d98(gp)
+
+    Function: export_read_log_file_pg2 (0x458cb8)
+    Xref:     0x458d2c
+    Disasm: lw t9,-0x6d98(gp)
+
+    Function: export_read_log_file_pg2 (0x458cb8)
+    Xref:     0x458de8
+    Disasm: lw t9,-0x6d98(gp)
+
+    Function: get_client_info (0x417d2c)
+    Xref:     0x417d9c
+    Disasm: lw t9,-0x6d98(gp)
+
+    Function: rj_read_log_file (0x42c184)
+    Xref:     0x42c214
+    Disasm: _lw t9,-0x6d98(gp)
+
+    Function: FUN_0042c9bc (0x42c9bc)
+    Xref:     0x42ca14
+    Disasm: lw t9,-0x6d98(gp)
+
+    Function: get_usb_mount_dir (0x4691b8)
+    Xref:     0x4692c0
+    Disasm: lw t9,-0x6d98(gp)
+
+    Function: get_usb_mount_dir (0x4691b8)
+    Xref:     0x469314
+    Disasm: lw t9,-0x6d98(gp)
+
+    Function: read_ipsec_file (0x453a54)
+    Xref:     0x453ab8
+    Disasm: lw t9,-0x6d98(gp)
+
+    Function: asp_activeroutes (0x417e70)
+    Xref:     0x417f3c
+    Disasm: lw t9,-0x6d98(gp)
+
+    Function: asp_activeroutes (0x417e70)
+    Xref:     0x417fb0
+    Disasm: _lw t9,-0x6d98(gp)
+
+    Function: asp_activeroutes (0x417e70)
+    Xref:     0x418050
+    Disasm: lw t9,-0x6d98(gp)
+
+    Function: export_read_sysmessage_file (0x459350)
+    Xref:     0x4593c8
+    Disasm: _lw t9,-0x6d98(gp)
+
+    Function: usb_all_data (0x454f4c)
+    Xref:     0x455044
+    Disasm: lw t9,-0x6d98(gp)
+
+    Function: usb_all_data (0x454f4c)
+    Xref:     0x455098
+    Disasm: lw t9,-0x6d98(gp)
+
+    Function: read_vpnmessage_file (0x453774)
+    Xref:     0x4537dc
+    Disasm: _lw t9,-0x6d98(gp)
+
+    Function: export_read_log_file (0x458f08)
+    Xref:     0x458f64
+    Disasm: lw t9,-0x6d98(gp)
+
+    Function: export_read_log_file (0x458f08)
+    Xref:     0x458ff4
+    Disasm: lw t9,-0x6d98(gp)
+
+    Function: usb_umount_asp (0x4553f8)
+    Xref:     0x4554d4
+    Disasm: lw t9,-0x6d98(gp)
+
+    Function: usb_umount_asp (0x4553f8)
+    Xref:     0x455594
+    Disasm: lw t9,-0x6d98(gp)
+
+    Function: read_export_sysmessage_file (0x469be8)
+    Xref:     0x469c48
+    Disasm: _lw t9,-0x6d98(gp)
+
+    Function: filter_data (0x4717b4)
+    Xref:     0x4719ac
+    Disasm: lw t9,-0x6d98(gp)
+
+    Function: filter_data (0x4717b4)
+    Xref:     0x471a80
+    Disasm: lw t9,-0x6d98(gp)
+
+[*] All References (Address only):
+    .got:0x5d8088 DATA XREF: export_ipsec_file+0x64
+    .got:0x5d8088 DATA XREF: read_error_by_ipsec_file+0x7c
+    .got:0x5d8088 DATA XREF: export_read_log_file_pg2+0x74
+    .got:0x5d8088 DATA XREF: export_read_log_file_pg2+0x130
+    .got:0x5d8088 DATA XREF: get_client_info+0x70
+    .got:0x5d8088 DATA XREF: rj_read_log_file+0x90
+    .got:0x5d8088 DATA XREF: FUN_0042c9bc+0x58
+    .got:0x5d8088 DATA XREF: get_usb_mount_dir+0x108
+    .got:0x5d8088 DATA XREF: get_usb_mount_dir+0x15c
+    .got:0x5d8088 DATA XREF: read_ipsec_file+0x64
+    .got:0x5d8088 DATA XREF: asp_activeroutes+0xcc
+    .got:0x5d8088 DATA XREF: asp_activeroutes+0x140
+    .got:0x5d8088 DATA XREF: asp_activeroutes+0x1e0
+    .got:0x5d8088 DATA XREF: export_read_sysmessage_file+0x78
+    .got:0x5d8088 DATA XREF: usb_all_data+0xf8
+    .got:0x5d8088 DATA XREF: usb_all_data+0x14c
+    .got:0x5d8088 DATA XREF: read_vpnmessage_file+0x68
+    .got:0x5d8088 DATA XREF: export_read_log_file+0x5c
+    .got:0x5d8088 DATA XREF: export_read_log_file+0xec
+    .got:0x5d8088 DATA XREF: usb_umount_asp+0xdc
+    .got:0x5d8088 DATA XREF: usb_umount_asp+0x19c
+    .got:0x5d8088 DATA XREF: read_export_sysmessage_file+0x60
+    .got:0x5d8088 DATA XREF: filter_data+0x1f8
+    .got:0x5d8088 DATA XREF: filter_data+0x2cc

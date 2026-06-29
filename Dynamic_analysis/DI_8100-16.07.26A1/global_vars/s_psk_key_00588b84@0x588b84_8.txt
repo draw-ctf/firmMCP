@@ -1,0 +1,28 @@
+Variable: s_psk_key_00588b84
+Address:  0x588b84
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x588b84 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_net_asp (0x46c054)
+    Xref:     0x46c1bc
+    Disasm: _addiu a1,a1,-0x747c
+
+    Function: ipsec_l2tp_asp (0x46b954)
+    Xref:     0x46ba74
+    Disasm: _addiu a1,a1,-0x747c
+
+    Function: ipsec_road_asp (0x46b17c)
+    Xref:     0x46b23c
+    Disasm: _addiu a1,a1,-0x747c
+
+[*] All References (Address only):
+    .rodata:0x588b84 DATA XREF: ipsec_net_asp+0x168
+    .rodata:0x588b84 DATA XREF: ipsec_l2tp_asp+0x120
+    .rodata:0x588b84 DATA XREF: ipsec_road_asp+0xc0

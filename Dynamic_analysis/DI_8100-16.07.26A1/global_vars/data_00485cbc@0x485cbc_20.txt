@@ -1,0 +1,13 @@
+Variable: data_00485cbc
+Address:  0x485cbc
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x485cbc .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

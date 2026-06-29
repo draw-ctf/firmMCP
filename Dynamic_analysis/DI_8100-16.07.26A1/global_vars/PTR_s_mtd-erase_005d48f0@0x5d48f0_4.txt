@@ -1,0 +1,18 @@
+Variable: PTR_s_mtd-erase_005d48f0
+Address:  0x5d48f0
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d48f0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: defaults_asp_timer_fun (0x4426c0)
+    Xref:     0x442748
+    Disasm: lw v0,0x48f0(v1)
+
+[*] All References (Address only):
+    .data:0x5d48f0 DATA XREF: defaults_asp_timer_fun+0x88

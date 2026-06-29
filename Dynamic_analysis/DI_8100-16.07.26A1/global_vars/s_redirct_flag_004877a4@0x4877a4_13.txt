@@ -1,0 +1,18 @@
+Variable: s_redirct_flag_004877a4
+Address:  0x4877a4
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x4877a4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_dowith_get (0x410e48)
+    Xref:     0x410f88
+    Disasm: sw v0,0x40(sp)
+
+[*] All References (Address only):
+    .rodata:0x4877a4 DATA XREF: httpd_dowith_get+0x140

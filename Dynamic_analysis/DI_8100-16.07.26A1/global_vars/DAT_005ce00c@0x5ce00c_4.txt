@@ -1,0 +1,19 @@
+Variable: DAT_005ce00c
+Address:  0x5ce00c
+Segment:  .dtors
+Size:     4 bytes
+--------------------
+
+Definition:
+.dtors:0x5ce00c .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0040c340 (0x40c340)
+    Xref:     0x40c3ac
+    Disasm: lw t9,0x0(v0)
+
+[*] All References (Address only):
+    .dtors:0x5ce00c DATA XREF: FUN_0040c340+0x6c
+    .dtors:0x5ce00c DATA XREF: 0x5cfb00

@@ -1,0 +1,18 @@
+Variable: s_shibie_get_all.sh_0058979c
+Address:  0x58979c
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x58979c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: shibie_enable_data (0x4746f4)
+    Xref:     0x474814
+    Disasm: sw v0,-0x7000(t0)
+
+[*] All References (Address only):
+    .rodata:0x58979c DATA XREF: shibie_enable_data+0x120

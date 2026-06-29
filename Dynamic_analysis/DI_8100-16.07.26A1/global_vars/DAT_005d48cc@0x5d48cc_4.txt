@@ -1,0 +1,18 @@
+Variable: DAT_005d48cc
+Address:  0x5d48cc
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d48cc .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: saveparm_usb_asp (0x440a60)
+    Xref:     0x440c40
+    Disasm: lw t2,0xc(v0)
+
+[*] All References (Address only):
+    .data:0x5d48cc DATA XREF: saveparm_usb_asp+0x1e0

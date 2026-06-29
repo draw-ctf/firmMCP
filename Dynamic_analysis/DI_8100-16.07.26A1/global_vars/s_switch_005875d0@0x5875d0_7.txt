@@ -1,0 +1,18 @@
+Variable: s_switch_005875d0
+Address:  0x5875d0
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x5875d0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0045e83c (0x45e83c)
+    Xref:     0x45ec90
+    Disasm: sw v1,0x240c(a1)
+
+[*] All References (Address only):
+    .rodata:0x5875d0 DATA XREF: FUN_0045e83c+0x454

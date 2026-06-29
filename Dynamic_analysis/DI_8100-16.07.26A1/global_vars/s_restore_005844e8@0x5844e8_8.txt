@@ -1,0 +1,19 @@
+Variable: s_restore_005844e8
+Address:  0x5844e8
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x5844e8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x441184
+    Disasm: sw a0,0x154(sp)
+
+[*] All References (Address only):
+    .rodata:0x5844e8 DATA XREF: restore_usb_cgi+0x22c
+    .rodata:0x5844e8 DATA XREF: 0x5d48d4

@@ -1,0 +1,33 @@
+Variable: PTR_gl_reset_timer_005d7bd8
+Address:  0x5d7bd8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7bd8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: jhl_gl_restart_jhttpd (0x42b880)
+    Xref:     0x42b8a0
+    Disasm: lw s0,-0x7248(gp)
+
+    Function: jhl_gl_reset_timer (0x42b6a4)
+    Xref:     0x42b6c4
+    Disasm: lw s0,-0x7248(gp)
+
+    Function: jhl_gl_reboot_timer (0x42b73c)
+    Xref:     0x42b75c
+    Disasm: lw s0,-0x7248(gp)
+
+    Function: jhl_gl_all_act_timer (0x42b7d4)
+    Xref:     0x42b7f4
+    Disasm: lw s0,-0x7248(gp)
+
+[*] All References (Address only):
+    .got:0x5d7bd8 DATA XREF: jhl_gl_restart_jhttpd+0x20
+    .got:0x5d7bd8 DATA XREF: jhl_gl_reset_timer+0x20
+    .got:0x5d7bd8 DATA XREF: jhl_gl_reboot_timer+0x20
+    .got:0x5d7bd8 DATA XREF: jhl_gl_all_act_timer+0x20

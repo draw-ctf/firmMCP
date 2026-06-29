@@ -1,0 +1,18 @@
+Variable: PTR_index_title_005d7cf0
+Address:  0x5d7cf0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7cf0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042c45c (0x42c45c)
+    Xref:     0x42c504
+    Disasm: lw a0,-0x7130(gp)
+
+[*] All References (Address only):
+    .got:0x5d7cf0 DATA XREF: FUN_0042c45c+0xa8

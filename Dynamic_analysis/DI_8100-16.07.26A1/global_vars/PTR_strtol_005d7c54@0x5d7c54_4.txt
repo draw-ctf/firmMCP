@@ -1,0 +1,18 @@
+Variable: PTR_strtol_005d7c54
+Address:  0x5d7c54
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7c54 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: save_variables (0x42b95c)
+    Xref:     0x42bd94
+    Disasm: lw t9,-0x71cc(gp)
+
+[*] All References (Address only):
+    .got:0x5d7c54 DATA XREF: save_variables+0x438

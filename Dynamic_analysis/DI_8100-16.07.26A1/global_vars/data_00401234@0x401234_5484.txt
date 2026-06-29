@@ -1,0 +1,13 @@
+Variable: data_00401234
+Address:  0x401234
+Segment:  .hash
+Size:     5484 bytes
+--------------------
+
+Definition:
+.hash:0x401234 .byte 5484
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

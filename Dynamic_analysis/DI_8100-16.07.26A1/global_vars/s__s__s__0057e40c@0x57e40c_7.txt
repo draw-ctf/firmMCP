@@ -1,0 +1,18 @@
+Variable: s_%s'%s'_0057e40c
+Address:  0x57e40c
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x57e40c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: asp_dns (0x41857c)
+    Xref:     0x41864c
+    Disasm: _addiu a1,s7,-0x1bf4
+
+[*] All References (Address only):
+    .rodata:0x57e40c DATA XREF: asp_dns+0xd0

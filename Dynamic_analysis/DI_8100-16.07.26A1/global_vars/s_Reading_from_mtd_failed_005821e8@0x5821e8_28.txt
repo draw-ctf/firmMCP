@@ -1,0 +1,38 @@
+Variable: s_Reading_from_mtd_failed_005821e8
+Address:  0x5821e8
+Segment:  .rodata
+Size:     28 bytes
+--------------------
+
+Definition:
+.rodata:0x5821e8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: flash_Uboot_read (0x42d15c)
+    Xref:     0x42d2f8
+    Disasm: addiu a0,a0,0x21e8
+
+    Function: flash_Kernel_write (0x42cd44)
+    Xref:     0x42d08c
+    Disasm: addiu a0,a0,0x21e8
+
+    Function: flash_Uboot_write (0x42d35c)
+    Xref:     0x42d6a8
+    Disasm: addiu a0,s0,0x21e8
+
+    Function: flash_Uboot_write (0x42d35c)
+    Xref:     0x42d6b8
+    Disasm: lw v1,0x21e8(s0)
+
+    Function: flash_Kernel_read (0x42cb44)
+    Xref:     0x42cce0
+    Disasm: addiu a0,a0,0x21e8
+
+[*] All References (Address only):
+    .rodata:0x5821e8 DATA XREF: flash_Uboot_read+0x19c
+    .rodata:0x5821e8 DATA XREF: flash_Kernel_write+0x348
+    .rodata:0x5821e8 DATA XREF: flash_Uboot_write+0x34c
+    .rodata:0x5821e8 DATA XREF: flash_Uboot_write+0x35c
+    .rodata:0x5821e8 DATA XREF: flash_Kernel_read+0x19c

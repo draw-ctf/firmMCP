@@ -1,0 +1,23 @@
+Variable: PTR_thd_update_data_005d7d00
+Address:  0x5d7d00
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7d00 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: thd_update_asp (0x4510b8)
+    Xref:     0x4511e8
+    Disasm: lw t9,-0x7120(gp)
+
+    Function: thd_update_asp (0x4510b8)
+    Xref:     0x45122c
+    Disasm: lw t9,-0x7120(gp)
+
+[*] All References (Address only):
+    .got:0x5d7d00 DATA XREF: thd_update_asp+0x130
+    .got:0x5d7d00 DATA XREF: thd_update_asp+0x174

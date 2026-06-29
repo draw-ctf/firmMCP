@@ -1,0 +1,18 @@
+Variable: PTR_s_dhcp_dns0_005d44a8
+Address:  0x5d44a8
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d44a8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41bbb8
+    Disasm: lw a0,0x8(a2)
+
+[*] All References (Address only):
+    .data:0x5d44a8 DATA XREF: lan_webset+0x58

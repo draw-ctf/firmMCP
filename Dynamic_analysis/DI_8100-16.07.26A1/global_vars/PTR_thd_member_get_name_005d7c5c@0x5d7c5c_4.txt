@@ -1,0 +1,28 @@
+Variable: PTR_thd_member_get_name_005d7c5c
+Address:  0x5d7c5c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7c5c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: thdinfo_list_data (0x4674c8)
+    Xref:     0x4676b4
+    Disasm: lw t9,-0x71c4(gp)
+
+    Function: thdname_list_data (0x467988)
+    Xref:     0x467aa4
+    Disasm: lw t9,-0x71c4(gp)
+
+    Function: nthdlist_data (0x466fb4)
+    Xref:     0x4670cc
+    Disasm: lw t9,-0x71c4(gp)
+
+[*] All References (Address only):
+    .got:0x5d7c5c DATA XREF: thdinfo_list_data+0x1ec
+    .got:0x5d7c5c DATA XREF: thdname_list_data+0x11c
+    .got:0x5d7c5c DATA XREF: nthdlist_data+0x118

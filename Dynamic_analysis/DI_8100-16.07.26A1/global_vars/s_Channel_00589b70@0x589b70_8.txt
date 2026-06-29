@@ -1,0 +1,35 @@
+Variable: s_Channel_00589b70
+Address:  0x589b70
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x589b70 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047d688 (0x47d688)
+    Xref:     0x47d6f0
+    Disasm: _addiu a1,v0,-0x6490
+
+    Function: FUN_0047d688 (0x47d688)
+    Xref:     0x47d8e0
+    Disasm: _addiu a0,v0,-0x6490
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x478964
+    Disasm: _addiu a1,v1,-0x6490
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x478efc
+    Disasm: _addiu a0,v0,-0x6490
+
+[*] All References (Address only):
+    .rodata:0x589b70 DATA XREF: FUN_0047d688+0x68
+    .rodata:0x589b70 DATA XREF: FUN_0047d688+0x258
+    .rodata:0x589b70 DATA XREF: FUN_00478774+0x1f0
+    .rodata:0x589b70 DATA XREF: FUN_00478774+0x788
+    .rodata:0x589b70 DATA XREF: 0x5d4c04
+    .rodata:0x589b70 DATA XREF: 0x5d4d30

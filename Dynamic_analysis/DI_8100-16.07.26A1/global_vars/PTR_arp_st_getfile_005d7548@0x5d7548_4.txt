@@ -1,0 +1,23 @@
+Variable: PTR_arp_st_getfile_005d7548
+Address:  0x5d7548
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7548 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: saveparm_usb_asp (0x440a60)
+    Xref:     0x440d64
+    Disasm: lw t9,-0x78d8(gp)
+
+    Function: arpsts_txt (0x43eea8)
+    Xref:     0x43eee4
+    Disasm: lw t9,-0x78d8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7548 DATA XREF: saveparm_usb_asp+0x304
+    .got:0x5d7548 DATA XREF: arpsts_txt+0x3c

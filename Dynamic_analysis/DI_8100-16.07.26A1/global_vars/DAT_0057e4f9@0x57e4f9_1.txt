@@ -1,0 +1,28 @@
+Variable: DAT_0057e4f9
+Address:  0x57e4f9
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x57e4f9 .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: get_wan_nvarms (0x41a8a4)
+    Xref:     0x41a914
+    Disasm: lbu a2,0x9(v0)
+
+    Function: get_vpn_nvarms (0x46dad0)
+    Xref:     0x46db28
+    Disasm: lbu a3,0x9(v0)
+
+    Function: state_view_data (0x4187e0)
+    Xref:     0x41898c
+    Disasm: lbu a1,0x9(a0)
+
+[*] All References (Address only):
+    .rodata:0x57e4f9 DATA XREF: get_wan_nvarms+0x70
+    .rodata:0x57e4f9 DATA XREF: get_vpn_nvarms+0x58
+    .rodata:0x57e4f9 DATA XREF: state_view_data+0x1ac

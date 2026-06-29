@@ -1,0 +1,18 @@
+Variable: PTR_read_error_by_ipsec_file_005d7d08
+Address:  0x5d7d08
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7d08 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: sys_log_data (0x453ef8)
+    Xref:     0x454008
+    Disasm: _lw t9,-0x7118(gp)
+
+[*] All References (Address only):
+    .got:0x5d7d08 DATA XREF: sys_log_data+0x110

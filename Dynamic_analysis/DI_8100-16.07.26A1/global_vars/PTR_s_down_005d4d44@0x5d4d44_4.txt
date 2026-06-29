@@ -1,0 +1,18 @@
+Variable: PTR_s_down_005d4d44
+Address:  0x5d4d44
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d4d44 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e890
+    Disasm: lw a2,0x8(v0)
+
+[*] All References (Address only):
+    .data:0x5d4d44 DATA XREF: FUN_0047e48c+0x404

@@ -1,0 +1,283 @@
+Variable: PTR_jianhl_order_opt_fun_005d8140
+Address:  0x5d8140
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8140 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: sq_file_get_fun (0x45005c)
+    Xref:     0x4500a4
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: thdctlist_data (0x468c54)
+    Xref:     0x468d78
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: namedown_set (0x44b854)
+    Xref:     0x44b8c8
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: hictlistxx2_data (0x434814)
+    Xref:     0x4348f8
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: find_mac_asp (0x43fc08)
+    Xref:     0x43fcfc
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: FUN_00432c30 (0x432c30)
+    Xref:     0x432fa8
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: dnsc_list_data (0x45f834)
+    Xref:     0x45f938
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: user_get_state (0x448c34)
+    Xref:     0x448d48
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: qqlist_data (0x4360cc)
+    Xref:     0x43613c
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: wanll_tu_data (0x4330cc)
+    Xref:     0x433178
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: thdinfo_list_data (0x4674c8)
+    Xref:     0x4675b0
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: group_get (0x44708c)
+    Xref:     0x4470ec
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: hi_block_asp (0x4358b8)
+    Xref:     0x435998
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: hictlistxx_data (0x434d78)
+    Xref:     0x434e38
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: hixx_data (0x435d3c)
+    Xref:     0x435dec
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: arp_st_get (0x43e9fc)
+    Xref:     0x43ea5c
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: ipdown_set (0x44819c)
+    Xref:     0x4481e4
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: thdname_list_data (0x467988)
+    Xref:     0x467a3c
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: jhl_shibie_module_get_state (0x46e980)
+    Xref:     0x46e9c0
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: ct_destroy_asp (0x435a54)
+    Xref:     0x435bb4
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: pppoe_client_send_msg (0x456e30)
+    Xref:     0x456f08
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: web_user_data (0x448230)
+    Xref:     0x4482ec
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: web_user_data (0x448230)
+    Xref:     0x448538
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: errinfo_htm (0x44d234)
+    Xref:     0x44d2e0
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: errinfo_htm (0x44d234)
+    Xref:     0x44d388
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: hictlist_data (0x4342fc)
+    Xref:     0x4343bc
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: xwgl_get_node_data (0x4752f4)
+    Xref:     0x475370
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: shibie_id_data (0x4352e8)
+    Xref:     0x4353a4
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: FUN_00448694 (0x448694)
+    Xref:     0x44870c
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: hilist_data (0x433e80)
+    Xref:     0x433f34
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: hilist_data (0x433e80)
+    Xref:     0x43422c
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: arp_list_data (0x43fe80)
+    Xref:     0x43fef0
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: change_user_speed (0x449ab8)
+    Xref:     0x449b38
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: userinfo_asp (0x44eebc)
+    Xref:     0x44f090
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: tg_url_get (0x4266b4)
+    Xref:     0x426714
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: dhcp_detect_list_data_send (0x44fab4)
+    Xref:     0x44fb38
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: ddos_fy_black_list (0x43aaac)
+    Xref:     0x43ab2c
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: group_del (0x446f50)
+    Xref:     0x446f98
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: auth_asp (0x44e740)
+    Xref:     0x44e860
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: auth_asp (0x44e740)
+    Xref:     0x44e8ac
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: url_member_get_file (0x480f48)
+    Xref:     0x480fa8
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: dns_acc_get (0x45cf7c)
+    Xref:     0x45cffc
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: dhcp_list_data (0x44f73c)
+    Xref:     0x44f820
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: sq_file_del_fun (0x44ffd8)
+    Xref:     0x450018
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: arp_st_getfile (0x43ebd0)
+    Xref:     0x43ec34
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: userinfo_data (0x44f3d4)
+    Xref:     0x44f4c8
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: thd_member_get_by_gid (0x4517f0)
+    Xref:     0x451854
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: group_add (0x446fe4)
+    Xref:     0x447058
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: webauth_data_timeout (0x44df98)
+    Xref:     0x44e004
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: find_hs_mac (0x45a78c)
+    Xref:     0x45a7e4
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: nthdlist_data (0x466fb4)
+    Xref:     0x467058
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: pppoe_list_data (0x4467b4)
+    Xref:     0x446848
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: sys_runinfo_get (0x43dfa0)
+    Xref:     0x43dfe8
+    Disasm: lw t9,-0x6ce0(gp)
+
+    Function: pppoe_opt (0x446ba4)
+    Xref:     0x446bf4
+    Disasm: lw t9,-0x6ce0(gp)
+
+[*] All References (Address only):
+    .got:0x5d8140 DATA XREF: sq_file_get_fun+0x48
+    .got:0x5d8140 DATA XREF: thdctlist_data+0x124
+    .got:0x5d8140 DATA XREF: namedown_set+0x74
+    .got:0x5d8140 DATA XREF: hictlistxx2_data+0xe4
+    .got:0x5d8140 DATA XREF: find_mac_asp+0xf4
+    .got:0x5d8140 DATA XREF: FUN_00432c30+0x378
+    .got:0x5d8140 DATA XREF: dnsc_list_data+0x104
+    .got:0x5d8140 DATA XREF: user_get_state+0x114
+    .got:0x5d8140 DATA XREF: qqlist_data+0x70
+    .got:0x5d8140 DATA XREF: wanll_tu_data+0xac
+    .got:0x5d8140 DATA XREF: thdinfo_list_data+0xe8
+    .got:0x5d8140 DATA XREF: group_get+0x60
+    .got:0x5d8140 DATA XREF: hi_block_asp+0xe0
+    .got:0x5d8140 DATA XREF: hictlistxx_data+0xc0
+    .got:0x5d8140 DATA XREF: hixx_data+0xb0
+    .got:0x5d8140 DATA XREF: arp_st_get+0x60
+    .got:0x5d8140 DATA XREF: ipdown_set+0x48
+    .got:0x5d8140 DATA XREF: thdname_list_data+0xb4
+    .got:0x5d8140 DATA XREF: jhl_shibie_module_get_state+0x40
+    .got:0x5d8140 DATA XREF: ct_destroy_asp+0x160
+    .got:0x5d8140 DATA XREF: pppoe_client_send_msg+0xd8
+    .got:0x5d8140 DATA XREF: web_user_data+0xbc
+    .got:0x5d8140 DATA XREF: web_user_data+0x308
+    .got:0x5d8140 DATA XREF: errinfo_htm+0xac
+    .got:0x5d8140 DATA XREF: errinfo_htm+0x154
+    .got:0x5d8140 DATA XREF: hictlist_data+0xc0
+    .got:0x5d8140 DATA XREF: xwgl_get_node_data+0x7c
+    .got:0x5d8140 DATA XREF: shibie_id_data+0xbc
+    .got:0x5d8140 DATA XREF: FUN_00448694+0x78
+    .got:0x5d8140 DATA XREF: hilist_data+0xb4
+    .got:0x5d8140 DATA XREF: hilist_data+0x3ac
+    .got:0x5d8140 DATA XREF: arp_list_data+0x70
+    .got:0x5d8140 DATA XREF: change_user_speed+0x80
+    .got:0x5d8140 DATA XREF: userinfo_asp+0x1d4
+    .got:0x5d8140 DATA XREF: tg_url_get+0x60
+    .got:0x5d8140 DATA XREF: dhcp_detect_list_data_send+0x84
+    .got:0x5d8140 DATA XREF: ddos_fy_black_list+0x80
+    .got:0x5d8140 DATA XREF: group_del+0x48
+    .got:0x5d8140 DATA XREF: auth_asp+0x120
+    .got:0x5d8140 DATA XREF: auth_asp+0x16c
+    .got:0x5d8140 DATA XREF: url_member_get_file+0x60
+    .got:0x5d8140 DATA XREF: dns_acc_get+0x80
+    .got:0x5d8140 DATA XREF: dhcp_list_data+0xe4
+    .got:0x5d8140 DATA XREF: sq_file_del_fun+0x40
+    .got:0x5d8140 DATA XREF: arp_st_getfile+0x64
+    .got:0x5d8140 DATA XREF: userinfo_data+0xf4
+    .got:0x5d8140 DATA XREF: thd_member_get_by_gid+0x64
+    .got:0x5d8140 DATA XREF: group_add+0x74
+    .got:0x5d8140 DATA XREF: webauth_data_timeout+0x6c
+    .got:0x5d8140 DATA XREF: find_hs_mac+0x58
+    .got:0x5d8140 DATA XREF: nthdlist_data+0xa4
+    .got:0x5d8140 DATA XREF: pppoe_list_data+0x94
+    .got:0x5d8140 DATA XREF: sys_runinfo_get+0x48
+    .got:0x5d8140 DATA XREF: pppoe_opt+0x50

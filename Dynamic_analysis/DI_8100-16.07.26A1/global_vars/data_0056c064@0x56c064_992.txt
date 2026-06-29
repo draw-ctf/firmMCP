@@ -1,0 +1,13 @@
+Variable: data_0056c064
+Address:  0x56c064
+Segment:  .rodata
+Size:     992 bytes
+--------------------
+
+Definition:
+.rodata:0x56c064 .byte 992
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

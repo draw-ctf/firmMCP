@@ -1,0 +1,43 @@
+Variable: DAT_0057fc00
+Address:  0x57fc00
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x57fc00 .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: base_network_data (0x41b0f4)
+    Xref:     0x41b364
+    Disasm: lbu a3,0xc(v1)
+
+    Function: asp_dns (0x41857c)
+    Xref:     0x41863c
+    Disasm: movn a2,v1,s2
+
+    Function: asp_activeroutes (0x417e70)
+    Xref:     0x418018
+    Disasm: addiu a2,v0,-0x400
+
+    Function: asp_jhl_dns (0x4186ac)
+    Xref:     0x418770
+    Disasm: movn a2,v1,s2
+
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418dd8
+    Disasm: lbu a1,-0x400(v1)
+
+    Function: mrprot_data (0x462f80)
+    Xref:     0x4631ac
+    Disasm: lbu a1,-0x400(v1)
+
+[*] All References (Address only):
+    .rodata:0x57fc00 DATA XREF: base_network_data+0x270
+    .rodata:0x57fc00 DATA XREF: asp_dns+0xc0
+    .rodata:0x57fc00 DATA XREF: asp_activeroutes+0x1a8
+    .rodata:0x57fc00 DATA XREF: asp_jhl_dns+0xc4
+    .rodata:0x57fc00 DATA XREF: state_view_data+0x5f8
+    .rodata:0x57fc00 DATA XREF: mrprot_data+0x22c

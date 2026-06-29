@@ -1,0 +1,18 @@
+Variable: s_pppoe/web_00584e68
+Address:  0x584e68
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x584e68 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: usersfile_cgi (0x4477d0)
+    Xref:     0x44817c
+    Disasm: _addiu a1,a1,0x4e68
+
+[*] All References (Address only):
+    .rodata:0x584e68 DATA XREF: usersfile_cgi+0x9ac

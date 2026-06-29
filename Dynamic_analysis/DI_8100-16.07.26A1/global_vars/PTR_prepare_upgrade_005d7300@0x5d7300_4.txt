@@ -1,0 +1,33 @@
+Variable: PTR_prepare_upgrade_005d7300
+Address:  0x5d7300
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7300 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: restore_cgi (0x442408)
+    Xref:     0x44262c
+    Disasm: lw t9,-0x7b20(gp)
+
+    Function: upfile_cgi (0x42da50)
+    Xref:     0x42def0
+    Disasm: lw t9,-0x7b20(gp)
+
+    Function: defaults_asp_timer_fun (0x4426c0)
+    Xref:     0x4426dc
+    Disasm: lw t9,-0x7b20(gp)
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x441058
+    Disasm: lw t9,-0x7b20(gp)
+
+[*] All References (Address only):
+    .got:0x5d7300 DATA XREF: restore_cgi+0x224
+    .got:0x5d7300 DATA XREF: upfile_cgi+0x4a0
+    .got:0x5d7300 DATA XREF: defaults_asp_timer_fun+0x1c
+    .got:0x5d7300 DATA XREF: restore_usb_cgi+0x100

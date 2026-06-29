@@ -1,0 +1,28 @@
+Variable: PTR_httpd_Accept_Ranges_005d7414
+Address:  0x5d7414
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7414 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_big_file (0x40e9d0)
+    Xref:     0x40ea74
+    Disasm: lw v0,-0x7a0c(gp)
+
+    Function: httpd_send_html_file (0x411afc)
+    Xref:     0x411b94
+    Disasm: lw v0,-0x7a0c(gp)
+
+    Function: httpd_send_mime_file (0x4117d8)
+    Xref:     0x411870
+    Disasm: lw v0,-0x7a0c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7414 DATA XREF: httpd_send_big_file+0xa4
+    .got:0x5d7414 DATA XREF: httpd_send_html_file+0x98
+    .got:0x5d7414 DATA XREF: httpd_send_mime_file+0x98

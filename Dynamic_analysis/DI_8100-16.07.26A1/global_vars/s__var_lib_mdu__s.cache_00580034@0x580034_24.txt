@@ -1,0 +1,18 @@
+Variable: s_/var/lib/mdu/%s.cache_00580034
+Address:  0x580034
+Segment:  .rodata
+Size:     24 bytes
+--------------------
+
+Definition:
+.rodata:0x580034 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: base_ddns_data (0x41ec8c)
+    Xref:     0x41f23c
+    Disasm: _addiu a1,a1,0x34
+
+[*] All References (Address only):
+    .rodata:0x580034 DATA XREF: base_ddns_data+0x5b0

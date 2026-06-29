@@ -1,0 +1,18 @@
+Variable: PTR_arp_list_data_005d77ec
+Address:  0x5d77ec
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d77ec .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: arp_list_st_asp (0x4402f0)
+    Xref:     0x4405f8
+    Disasm: lw t9,-0x7634(gp)
+
+[*] All References (Address only):
+    .got:0x5d77ec DATA XREF: arp_list_st_asp+0x308

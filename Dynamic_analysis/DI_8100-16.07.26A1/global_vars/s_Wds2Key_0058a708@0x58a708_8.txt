@@ -1,0 +1,29 @@
+Variable: s_Wds2Key_0058a708
+Address:  0x58a708
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x58a708 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047ca14 (0x47ca14)
+    Xref:     0x47ca68
+    Disasm: sw v1,0x4(a3)
+
+    Function: FUN_0047cbd0 (0x47cbd0)
+    Xref:     0x47cca8
+    Disasm: _addiu a1,v0,-0x58f8
+
+    Function: FUN_0047cbd0 (0x47cbd0)
+    Xref:     0x47ce64
+    Disasm: _addiu a0,v1,-0x58f8
+
+[*] All References (Address only):
+    .rodata:0x58a708 DATA XREF: FUN_0047ca14+0x54
+    .rodata:0x58a708 DATA XREF: FUN_0047cbd0+0xd8
+    .rodata:0x58a708 DATA XREF: FUN_0047cbd0+0x294
+    .rodata:0x58a708 DATA XREF: 0x5d4ce0

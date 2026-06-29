@@ -1,0 +1,23 @@
+Variable: s_times_00580d00
+Address:  0x580d00
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x580d00 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mr_asp (0x464530)
+    Xref:     0x465248
+    Disasm: _addiu a1,v1,0xd00
+
+    Function: tggl_asp (0x426ee4)
+    Xref:     0x427014
+    Disasm: _addiu a1,a1,0xd00
+
+[*] All References (Address only):
+    .rodata:0x580d00 DATA XREF: mr_asp+0xd18
+    .rodata:0x580d00 DATA XREF: tggl_asp+0x130

@@ -1,0 +1,38 @@
+Variable: PTR_NetworkTypeInUseSanity_005d72b4
+Address:  0x5d72b4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d72b4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: get_site_survey_data (0x47c1c4)
+    Xref:     0x47c310
+    Disasm: lw t9,-0x7b6c(gp)
+
+    Function: get_site_survey_data (0x47c1c4)
+    Xref:     0x47c490
+    Disasm: _lw t9,-0x7b6c(gp)
+
+    Function: get_site_survey_data (0x47c1c4)
+    Xref:     0x47c430
+    Disasm: _lw t9,-0x7b6c(gp)
+
+    Function: get_site_survey_data (0x47c1c4)
+    Xref:     0x47c468
+    Disasm: _lw t9,-0x7b6c(gp)
+
+    Function: get_site_survey_info (0x47cee8)
+    Xref:     0x47d09c
+    Disasm: lw t9,-0x7b6c(gp)
+
+[*] All References (Address only):
+    .got:0x5d72b4 DATA XREF: get_site_survey_data+0x14c
+    .got:0x5d72b4 DATA XREF: get_site_survey_data+0x2cc
+    .got:0x5d72b4 DATA XREF: get_site_survey_data+0x26c
+    .got:0x5d72b4 DATA XREF: get_site_survey_data+0x2a4
+    .got:0x5d72b4 DATA XREF: get_site_survey_info+0x1b4

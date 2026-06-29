@@ -1,0 +1,23 @@
+Variable: PTR_time_group_data_005d82b0
+Address:  0x5d82b0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d82b0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: time_group_asp (0x471298)
+    Xref:     0x4714cc
+    Disasm: lw t9,-0x6b70(gp)
+
+    Function: time_group_asp (0x471298)
+    Xref:     0x471674
+    Disasm: lw t9,-0x6b70(gp)
+
+[*] All References (Address only):
+    .got:0x5d82b0 DATA XREF: time_group_asp+0x234
+    .got:0x5d82b0 DATA XREF: time_group_asp+0x3dc

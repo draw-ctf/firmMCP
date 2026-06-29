@@ -1,0 +1,18 @@
+Variable: PTR_get_rcv_file_name_005d7368
+Address:  0x5d7368
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7368 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0045cac8 (0x45cac8)
+    Xref:     0x45cb48
+    Disasm: lw t9,-0x7ab8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7368 DATA XREF: FUN_0045cac8+0x80

@@ -1,0 +1,18 @@
+Variable: s_hixzddos_add.sh_005839d8
+Address:  0x5839d8
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x5839d8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ddos_asp (0x43b484)
+    Xref:     0x43b7c0
+    Disasm: sw v0,0x2708(s0)
+
+[*] All References (Address only):
+    .rodata:0x5839d8 DATA XREF: ddos_asp+0x33c

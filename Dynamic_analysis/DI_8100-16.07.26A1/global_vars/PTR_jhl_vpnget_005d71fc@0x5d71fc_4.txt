@@ -1,0 +1,248 @@
+Variable: PTR_jhl_vpnget_005d71fc
+Address:  0x5d71fc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d71fc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: get_vpn_state (0x46dcdc)
+    Xref:     0x46dda4
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: get_vpn_state (0x46dcdc)
+    Xref:     0x46de08
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: get_vpn_state (0x46dcdc)
+    Xref:     0x46de88
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: get_vpn_state (0x46dcdc)
+    Xref:     0x46dfac
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: get_vpn_state (0x46dcdc)
+    Xref:     0x46e010
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: get_vpn_state (0x46dcdc)
+    Xref:     0x46e05c
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: get_vpn_state (0x46dcdc)
+    Xref:     0x46e0a8
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: get_vpn_state (0x46dcdc)
+    Xref:     0x46e0f4
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: get_vpn_state (0x46dcdc)
+    Xref:     0x46e140
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: qos_parm_apply (0x4318f0)
+    Xref:     0x431940
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: qos_parm_apply (0x4318f0)
+    Xref:     0x431d54
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: qos_parm_apply (0x4318f0)
+    Xref:     0x431d64
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: qos_restart_asp (0x4314e4)
+    Xref:     0x43173c
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: qos_asp (0x42fc90)
+    Xref:     0x4303b8
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: qos_asp (0x42fc90)
+    Xref:     0x4303e4
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: qos_asp (0x42fc90)
+    Xref:     0x430420
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: qos_asp (0x42fc90)
+    Xref:     0x43044c
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: qos_data (0x42f880)
+    Xref:     0x42fa68
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: qos_data (0x42f880)
+    Xref:     0x42faac
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: qos_data (0x42f880)
+    Xref:     0x42fb10
+    Disasm: _lw t9,-0x7c24(gp)
+
+    Function: mr_data (0x463d58)
+    Xref:     0x464054
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: mr_data (0x463d58)
+    Xref:     0x4640bc
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: mr_data (0x463d58)
+    Xref:     0x464208
+    Disasm: _lw t9,-0x7c24(gp)
+
+    Function: ping_asp (0x42ed4c)
+    Xref:     0x42f070
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: mr_asp (0x464530)
+    Xref:     0x465130
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: mr_asp (0x464530)
+    Xref:     0x465058
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: mr_asp (0x464530)
+    Xref:     0x464eb0
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: dns_tebie_data (0x45cd80)
+    Xref:     0x45ce7c
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: dns_tebie_data (0x45cd80)
+    Xref:     0x45cee8
+    Disasm: _lw t9,-0x7c24(gp)
+
+    Function: menu_nat_more_data (0x423664)
+    Xref:     0x42376c
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: menu_nat_more_data (0x423664)
+    Xref:     0x4237d8
+    Disasm: _lw t9,-0x7c24(gp)
+
+    Function: wansvpns_data (0x432a10)
+    Xref:     0x432af8
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: wansvpns_data (0x432a10)
+    Xref:     0x432b64
+    Disasm: _lw t9,-0x7c24(gp)
+
+    Function: router_data (0x420e0c)
+    Xref:     0x420f74
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: router_data (0x420e0c)
+    Xref:     0x420fe0
+    Disasm: _lw t9,-0x7c24(gp)
+
+    Function: get_vpn_nvarms (0x46dad0)
+    Xref:     0x46dbe8
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: trace_asp (0x42f2ac)
+    Xref:     0x42f600
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: FUN_00419aa0 (0x419aa0)
+    Xref:     0x419ce4
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: vpn_client_asp (0x46e300)
+    Xref:     0x46e554
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: vpn_client_asp (0x46e300)
+    Xref:     0x46e5e0
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: vpn_client_asp (0x46e300)
+    Xref:     0x46e66c
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: spqos_data (0x4363e0)
+    Xref:     0x436524
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: spqos_data (0x4363e0)
+    Xref:     0x436590
+    Disasm: _lw t9,-0x7c24(gp)
+
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418eec
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418f58
+    Disasm: _lw t9,-0x7c24(gp)
+
+    Function: mrprot_data (0x462f80)
+    Xref:     0x4630c0
+    Disasm: lw t9,-0x7c24(gp)
+
+    Function: mrprot_data (0x462f80)
+    Xref:     0x46312c
+    Disasm: _lw t9,-0x7c24(gp)
+
+[*] All References (Address only):
+    .got:0x5d71fc DATA XREF: get_vpn_state+0xc8
+    .got:0x5d71fc DATA XREF: get_vpn_state+0x12c
+    .got:0x5d71fc DATA XREF: get_vpn_state+0x1ac
+    .got:0x5d71fc DATA XREF: get_vpn_state+0x2d0
+    .got:0x5d71fc DATA XREF: get_vpn_state+0x334
+    .got:0x5d71fc DATA XREF: get_vpn_state+0x380
+    .got:0x5d71fc DATA XREF: get_vpn_state+0x3cc
+    .got:0x5d71fc DATA XREF: get_vpn_state+0x418
+    .got:0x5d71fc DATA XREF: get_vpn_state+0x464
+    .got:0x5d71fc DATA XREF: qos_parm_apply+0x50
+    .got:0x5d71fc DATA XREF: qos_parm_apply+0x464
+    .got:0x5d71fc DATA XREF: qos_parm_apply+0x474
+    .got:0x5d71fc DATA XREF: qos_restart_asp+0x258
+    .got:0x5d71fc DATA XREF: qos_asp+0x728
+    .got:0x5d71fc DATA XREF: qos_asp+0x754
+    .got:0x5d71fc DATA XREF: qos_asp+0x790
+    .got:0x5d71fc DATA XREF: qos_asp+0x7bc
+    .got:0x5d71fc DATA XREF: qos_data+0x1e8
+    .got:0x5d71fc DATA XREF: qos_data+0x22c
+    .got:0x5d71fc DATA XREF: qos_data+0x290
+    .got:0x5d71fc DATA XREF: mr_data+0x2fc
+    .got:0x5d71fc DATA XREF: mr_data+0x364
+    .got:0x5d71fc DATA XREF: mr_data+0x4b0
+    .got:0x5d71fc DATA XREF: ping_asp+0x324
+    .got:0x5d71fc DATA XREF: mr_asp+0xc00
+    .got:0x5d71fc DATA XREF: mr_asp+0xb28
+    .got:0x5d71fc DATA XREF: mr_asp+0x980
+    .got:0x5d71fc DATA XREF: dns_tebie_data+0xfc
+    .got:0x5d71fc DATA XREF: dns_tebie_data+0x168
+    .got:0x5d71fc DATA XREF: menu_nat_more_data+0x108
+    .got:0x5d71fc DATA XREF: menu_nat_more_data+0x174
+    .got:0x5d71fc DATA XREF: wansvpns_data+0xe8
+    .got:0x5d71fc DATA XREF: wansvpns_data+0x154
+    .got:0x5d71fc DATA XREF: router_data+0x168
+    .got:0x5d71fc DATA XREF: router_data+0x1d4
+    .got:0x5d71fc DATA XREF: get_vpn_nvarms+0x118
+    .got:0x5d71fc DATA XREF: trace_asp+0x354
+    .got:0x5d71fc DATA XREF: FUN_00419aa0+0x244
+    .got:0x5d71fc DATA XREF: vpn_client_asp+0x254
+    .got:0x5d71fc DATA XREF: vpn_client_asp+0x2e0
+    .got:0x5d71fc DATA XREF: vpn_client_asp+0x36c
+    .got:0x5d71fc DATA XREF: spqos_data+0x144
+    .got:0x5d71fc DATA XREF: spqos_data+0x1b0
+    .got:0x5d71fc DATA XREF: state_view_data+0x70c
+    .got:0x5d71fc DATA XREF: state_view_data+0x778
+    .got:0x5d71fc DATA XREF: mrprot_data+0x140
+    .got:0x5d71fc DATA XREF: mrprot_data+0x1ac

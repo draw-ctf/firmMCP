@@ -1,0 +1,18 @@
+Variable: s_"mode":"%s",_00587bc4
+Address:  0x587bc4
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x587bc4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mr_data (0x463d58)
+    Xref:     0x464274
+    Disasm: _addiu a1,a1,0x7bc4
+
+[*] All References (Address only):
+    .rodata:0x587bc4 DATA XREF: mr_data+0x51c

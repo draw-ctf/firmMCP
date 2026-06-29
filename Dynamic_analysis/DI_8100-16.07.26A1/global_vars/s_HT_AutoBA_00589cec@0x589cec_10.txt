@@ -1,0 +1,24 @@
+Variable: s_HT_AutoBA_00589cec
+Address:  0x589cec
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x589cec .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x47941c
+    Disasm: _addiu a1,v0,-0x6314
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x4796cc
+    Disasm: _addiu a0,v0,-0x6314
+
+[*] All References (Address only):
+    .rodata:0x589cec DATA XREF: FUN_00478774+0xca8
+    .rodata:0x589cec DATA XREF: FUN_00478774+0xf58
+    .rodata:0x589cec DATA XREF: 0x5d4c78

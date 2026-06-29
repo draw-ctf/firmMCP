@@ -1,0 +1,38 @@
+Variable: PTR_dns_group_data_005d7de4
+Address:  0x5d7de4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7de4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: dns_group_asp (0x46f484)
+    Xref:     0x46f6bc
+    Disasm: lw t9,-0x703c(gp)
+
+    Function: dns_group_asp (0x46f484)
+    Xref:     0x46f82c
+    Disasm: lw t9,-0x703c(gp)
+
+    Function: dns_group_asp (0x46f484)
+    Xref:     0x46f8b4
+    Disasm: lw t9,-0x703c(gp)
+
+    Function: dns_group_asp (0x46f484)
+    Xref:     0x46f80c
+    Disasm: _lw t9,-0x703c(gp)
+
+    Function: dns_member_asp (0x46fcb4)
+    Xref:     0x46ffd8
+    Disasm: lw t9,-0x703c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7de4 DATA XREF: dns_group_asp+0x238
+    .got:0x5d7de4 DATA XREF: dns_group_asp+0x3a8
+    .got:0x5d7de4 DATA XREF: dns_group_asp+0x430
+    .got:0x5d7de4 DATA XREF: dns_group_asp+0x388
+    .got:0x5d7de4 DATA XREF: dns_member_asp+0x324

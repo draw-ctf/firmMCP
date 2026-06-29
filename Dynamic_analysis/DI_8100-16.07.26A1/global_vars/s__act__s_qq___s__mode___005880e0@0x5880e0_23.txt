@@ -1,0 +1,18 @@
+Variable: s_{act:%s,qq:'%s',mode:'_005880e0
+Address:  0x5880e0
+Segment:  .rodata
+Size:     23 bytes
+--------------------
+
+Definition:
+.rodata:0x5880e0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: chk_qq_data (0x467e1c)
+    Xref:     0x467ec8
+    Disasm: addiu a1,a1,-0x7f20
+
+[*] All References (Address only):
+    .rodata:0x5880e0 DATA XREF: chk_qq_data+0xac

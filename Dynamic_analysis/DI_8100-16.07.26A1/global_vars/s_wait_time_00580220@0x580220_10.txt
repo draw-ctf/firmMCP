@@ -1,0 +1,19 @@
+Variable: s_wait_time_00580220
+Address:  0x580220
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x580220 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042073c (0x42073c)
+    Xref:     0x420780
+    Disasm: sw a0,0x20(sp)
+
+[*] All References (Address only):
+    .rodata:0x580220 DATA XREF: FUN_0042073c+0x44
+    .rodata:0x580220 DATA XREF: 0x5d44f0

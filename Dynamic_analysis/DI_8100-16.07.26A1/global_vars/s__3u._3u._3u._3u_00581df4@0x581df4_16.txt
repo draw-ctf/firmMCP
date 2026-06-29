@@ -1,0 +1,18 @@
+Variable: s_%3u.%3u.%3u.%3u_00581df4
+Address:  0x581df4
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x581df4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: save_variables (0x42b95c)
+    Xref:     0x42bee8
+    Disasm: addiu a1,a1,0x1df4
+
+[*] All References (Address only):
+    .rodata:0x581df4 DATA XREF: save_variables+0x58c

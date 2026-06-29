@@ -1,0 +1,18 @@
+Variable: s_{"def":"%s","wan_en":"%s","all":_005878d4
+Address:  0x5878d4
+Segment:  .rodata
+Size:     39 bytes
+--------------------
+
+Definition:
+.rodata:0x5878d4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: macfilter_data (0x461308)
+    Xref:     0x4613ec
+    Disasm: addiu a1,a1,0x78d4
+
+[*] All References (Address only):
+    .rodata:0x5878d4 DATA XREF: macfilter_data+0xe4

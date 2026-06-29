@@ -1,0 +1,23 @@
+Variable: s_ike_auth_00588ba8
+Address:  0x588ba8
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x588ba8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_net_asp (0x46c054)
+    Xref:     0x46c228
+    Disasm: _addiu a1,a1,-0x7458
+
+    Function: ipsec_road_asp (0x46b17c)
+    Xref:     0x46b2ac
+    Disasm: _addiu a1,a1,-0x7458
+
+[*] All References (Address only):
+    .rodata:0x588ba8 DATA XREF: ipsec_net_asp+0x1d4
+    .rodata:0x588ba8 DATA XREF: ipsec_road_asp+0x130

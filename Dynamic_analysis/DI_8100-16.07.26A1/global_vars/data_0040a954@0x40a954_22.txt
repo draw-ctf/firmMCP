@@ -1,0 +1,13 @@
+Variable: data_0040a954
+Address:  0x40a954
+Segment:  .dynstr
+Size:     22 bytes
+--------------------
+
+Definition:
+.dynstr:0x40a954 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

@@ -1,0 +1,18 @@
+Variable: s_mr_jh_en_0057fd78
+Address:  0x57fd78
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x57fd78 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_webset (0x41c430)
+    Xref:     0x41cc94
+    Disasm: _addiu a1,v0,-0x288
+
+[*] All References (Address only):
+    .rodata:0x57fd78 DATA XREF: wan_webset+0x864

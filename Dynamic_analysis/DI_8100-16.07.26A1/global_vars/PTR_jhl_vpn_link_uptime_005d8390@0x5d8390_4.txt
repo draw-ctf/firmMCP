@@ -1,0 +1,18 @@
+Variable: PTR_jhl_vpn_link_uptime_005d8390
+Address:  0x5d8390
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8390 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: get_vpn_state (0x46dcdc)
+    Xref:     0x46df70
+    Disasm: lw t9,-0x6a90(gp)
+
+[*] All References (Address only):
+    .got:0x5d8390 DATA XREF: get_vpn_state+0x294

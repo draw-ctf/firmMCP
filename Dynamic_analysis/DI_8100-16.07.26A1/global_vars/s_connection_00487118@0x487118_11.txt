@@ -1,0 +1,18 @@
+Variable: s_connection_00487118
+Address:  0x487118
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x487118 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_do_wwwparm (0x40d83c)
+    Xref:     0x40da20
+    Disasm: _addiu a1,a1,0x7118
+
+[*] All References (Address only):
+    .rodata:0x487118 DATA XREF: httpd_do_wwwparm+0x1e4

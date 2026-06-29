@@ -1,0 +1,18 @@
+Variable: s_,"extend_chanel":"1"_00589ddc
+Address:  0x589ddc
+Segment:  .rodata
+Size:     24 bytes
+--------------------
+
+Definition:
+.rodata:0x589ddc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: rtwl_base_data_buf (0x477594)
+    Xref:     0x4777a8
+    Disasm: lw a0,-0x6224(v0)
+
+[*] All References (Address only):
+    .rodata:0x589ddc DATA XREF: rtwl_base_data_buf+0x214

@@ -1,0 +1,33 @@
+Variable: PTR_setNthValue_005d8000
+Address:  0x5d8000
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8000 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00477940 (0x477940)
+    Xref:     0x477988
+    Disasm: lw t9,-0x6e20(gp)
+
+    Function: clearRadiusSetting (0x4782cc)
+    Xref:     0x478370
+    Disasm: lw t9,-0x6e20(gp)
+
+    Function: clearRadiusSetting (0x4782cc)
+    Xref:     0x4783b4
+    Disasm: lw t9,-0x6e20(gp)
+
+    Function: clearRadiusSetting (0x4782cc)
+    Xref:     0x4783e4
+    Disasm: lw t9,-0x6e20(gp)
+
+[*] All References (Address only):
+    .got:0x5d8000 DATA XREF: FUN_00477940+0x48
+    .got:0x5d8000 DATA XREF: clearRadiusSetting+0xa4
+    .got:0x5d8000 DATA XREF: clearRadiusSetting+0xe8
+    .got:0x5d8000 DATA XREF: clearRadiusSetting+0x118

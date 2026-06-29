@@ -1,0 +1,18 @@
+Variable: PTR_start_fbr_005d7878
+Address:  0x5d7878
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7878 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: thdbase_asp (0x45318c)
+    Xref:     0x453284
+    Disasm: lw t9,-0x75a8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7878 DATA XREF: thdbase_asp+0xf8

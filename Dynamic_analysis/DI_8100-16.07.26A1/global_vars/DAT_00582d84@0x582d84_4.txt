@@ -1,0 +1,18 @@
+Variable: DAT_00582d84
+Address:  0x582d84
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x582d84 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: qos_restart_asp (0x4314e4)
+    Xref:     0x431818
+    Disasm: lw a1,0x2d84(v1)
+
+[*] All References (Address only):
+    .rodata:0x582d84 DATA XREF: qos_restart_asp+0x334

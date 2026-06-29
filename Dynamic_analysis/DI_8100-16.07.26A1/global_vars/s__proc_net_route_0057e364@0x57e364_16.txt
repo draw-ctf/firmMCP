@@ -1,0 +1,18 @@
+Variable: s_/proc/net/route_0057e364
+Address:  0x57e364
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x57e364 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: asp_activeroutes (0x417e70)
+    Xref:     0x417f0c
+    Disasm: addiu a0,a0,-0x1c9c
+
+[*] All References (Address only):
+    .rodata:0x57e364 DATA XREF: asp_activeroutes+0x9c

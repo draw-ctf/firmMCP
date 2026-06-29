@@ -1,0 +1,48 @@
+Variable: PTR_search_str_005d7b44
+Address:  0x5d7b44
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7b44 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x457624
+    Disasm: lw t9,-0x72dc(gp)
+
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x457684
+    Disasm: lw t9,-0x72dc(gp)
+
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x4576b8
+    Disasm: lw t9,-0x72dc(gp)
+
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x4578b4
+    Disasm: lw t9,-0x72dc(gp)
+
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x457774
+    Disasm: lw t9,-0x72dc(gp)
+
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x4577a8
+    Disasm: lw t9,-0x72dc(gp)
+
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x457b0c
+    Disasm: lw t9,-0x72dc(gp)
+
+[*] All References (Address only):
+    .got:0x5d7b44 DATA XREF: usb_upload_do_rcv+0x3cc
+    .got:0x5d7b44 DATA XREF: usb_upload_do_rcv+0x42c
+    .got:0x5d7b44 DATA XREF: usb_upload_do_rcv+0x460
+    .got:0x5d7b44 DATA XREF: usb_upload_do_rcv+0x65c
+    .got:0x5d7b44 DATA XREF: usb_upload_do_rcv+0x51c
+    .got:0x5d7b44 DATA XREF: usb_upload_do_rcv+0x550
+    .got:0x5d7b44 DATA XREF: usb_upload_do_rcv+0x8b4

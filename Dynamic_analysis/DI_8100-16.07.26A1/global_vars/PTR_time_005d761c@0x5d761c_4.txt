@@ -1,0 +1,88 @@
+Variable: PTR_time_005d761c
+Address:  0x5d761c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d761c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042c45c (0x42c45c)
+    Xref:     0x42c498
+    Disasm: lw t9,-0x7804(gp)
+
+    Function: dlink_index_data (0x48305c)
+    Xref:     0x4830a0
+    Disasm: lw t9,-0x7804(gp)
+
+    Function: FUN_0042c88c (0x42c88c)
+    Xref:     0x42c8ac
+    Disasm: lw t9,-0x7804(gp)
+
+    Function: huser_asp (0x4198ac)
+    Xref:     0x4198d4
+    Disasm: lw t9,-0x7804(gp)
+
+    Function: auth_data (0x44e148)
+    Xref:     0x44e1c0
+    Disasm: lw t9,-0x7804(gp)
+
+    Function: httpd_cgi_user_check_admin (0x416d14)
+    Xref:     0x416d30
+    Disasm: lw t9,-0x7804(gp)
+
+    Function: asp_time (0x418128)
+    Xref:     0x418144
+    Disasm: lw t9,-0x7804(gp)
+
+    Function: FUN_0040f278 (0x40f278)
+    Xref:     0x40f294
+    Disasm: lw t9,-0x7804(gp)
+
+    Function: login_cgi (0x41a6f4)
+    Xref:     0x41a784
+    Disasm: lw t9,-0x7804(gp)
+
+    Function: httpd_send_realm_admin (0x415eb0)
+    Xref:     0x415ed8
+    Disasm: lw t9,-0x7804(gp)
+
+    Function: user_sms_asp (0x45c2ac)
+    Xref:     0x45c960
+    Disasm: lw t9,-0x7804(gp)
+
+    Function: flow_warn_data (0x44bf5c)
+    Xref:     0x44c018
+    Disasm: lw t9,-0x7804(gp)
+
+    Function: flow_warn_data (0x44bf5c)
+    Xref:     0x44c0f0
+    Disasm: _lw t9,-0x7804(gp)
+
+    Function: get_sys_time (0x40e7c4)
+    Xref:     0x40e7dc
+    Disasm: lw t9,-0x7804(gp)
+
+    Function: GetDateString (0x40e7fc)
+    Xref:     0x40e930
+    Disasm: lw t9,-0x7804(gp)
+
+[*] All References (Address only):
+    .got:0x5d761c DATA XREF: FUN_0042c45c+0x3c
+    .got:0x5d761c DATA XREF: dlink_index_data+0x44
+    .got:0x5d761c DATA XREF: FUN_0042c88c+0x20
+    .got:0x5d761c DATA XREF: huser_asp+0x28
+    .got:0x5d761c DATA XREF: auth_data+0x78
+    .got:0x5d761c DATA XREF: httpd_cgi_user_check_admin+0x1c
+    .got:0x5d761c DATA XREF: asp_time+0x1c
+    .got:0x5d761c DATA XREF: FUN_0040f278+0x1c
+    .got:0x5d761c DATA XREF: login_cgi+0x90
+    .got:0x5d761c DATA XREF: httpd_send_realm_admin+0x28
+    .got:0x5d761c DATA XREF: user_sms_asp+0x6b4
+    .got:0x5d761c DATA XREF: flow_warn_data+0xbc
+    .got:0x5d761c DATA XREF: flow_warn_data+0x194
+    .got:0x5d761c DATA XREF: get_sys_time+0x18
+    .got:0x5d761c DATA XREF: GetDateString+0x134

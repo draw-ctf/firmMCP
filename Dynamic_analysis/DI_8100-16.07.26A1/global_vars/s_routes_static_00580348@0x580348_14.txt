@@ -1,0 +1,24 @@
+Variable: s_routes_static_00580348
+Address:  0x580348
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x580348 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: router_asp (0x421170)
+    Xref:     0x42119c
+    Disasm: _addiu a1,a1,0x348
+
+    Function: router_data (0x420e0c)
+    Xref:     0x420e64
+    Disasm: sw v1,0x20(sp)
+
+[*] All References (Address only):
+    .rodata:0x580348 DATA XREF: router_asp+0x2c
+    .rodata:0x580348 DATA XREF: router_data+0x58
+    .rodata:0x580348 DATA XREF: 0x5d4504

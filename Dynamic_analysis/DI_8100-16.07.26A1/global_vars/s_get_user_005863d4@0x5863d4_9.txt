@@ -1,0 +1,18 @@
+Variable: s_get_user_005863d4
+Address:  0x5863d4
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x5863d4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: radius_asp (0x454788)
+    Xref:     0x454b1c
+    Disasm: _addiu a1,a1,0x63d4
+
+[*] All References (Address only):
+    .rodata:0x5863d4 DATA XREF: radius_asp+0x394

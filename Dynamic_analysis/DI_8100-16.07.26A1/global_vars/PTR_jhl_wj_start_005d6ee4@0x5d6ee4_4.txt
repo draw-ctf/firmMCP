@@ -1,0 +1,18 @@
+Variable: PTR_jhl_wj_start_005d6ee4
+Address:  0x5d6ee4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6ee4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043cbb0 (0x43cbb0)
+    Xref:     0x43cdfc
+    Disasm: lw t9,-0x7f3c(gp)
+
+[*] All References (Address only):
+    .got:0x5d6ee4 DATA XREF: FUN_0043cbb0+0x24c

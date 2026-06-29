@@ -1,0 +1,29 @@
+Variable: s_Wds3Key_0058a710
+Address:  0x58a710
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x58a710 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047ca14 (0x47ca14)
+    Xref:     0x47ca6c
+    Disasm: sw a0,0x8(a3)
+
+    Function: FUN_0047cbd0 (0x47cbd0)
+    Xref:     0x47ccc4
+    Disasm: _addiu a1,v1,-0x58f0
+
+    Function: FUN_0047cbd0 (0x47cbd0)
+    Xref:     0x47ce7c
+    Disasm: _addiu a0,v0,-0x58f0
+
+[*] All References (Address only):
+    .rodata:0x58a710 DATA XREF: FUN_0047ca14+0x58
+    .rodata:0x58a710 DATA XREF: FUN_0047cbd0+0xf4
+    .rodata:0x58a710 DATA XREF: FUN_0047cbd0+0x2ac
+    .rodata:0x58a710 DATA XREF: 0x5d4ce4

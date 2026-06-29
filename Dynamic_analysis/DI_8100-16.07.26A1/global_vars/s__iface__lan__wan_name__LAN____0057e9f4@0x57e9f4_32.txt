@@ -1,0 +1,18 @@
+Variable: s_{iface:'lan',wan_name:'LAN'},_0057e9f4
+Address:  0x57e9f4
+Segment:  .rodata
+Size:     32 bytes
+--------------------
+
+Definition:
+.rodata:0x57e9f4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00419aa0 (0x419aa0)
+    Xref:     0x419b48
+    Disasm: lw t1,-0x160c(t2)
+
+[*] All References (Address only):
+    .rodata:0x57e9f4 DATA XREF: FUN_00419aa0+0xa8

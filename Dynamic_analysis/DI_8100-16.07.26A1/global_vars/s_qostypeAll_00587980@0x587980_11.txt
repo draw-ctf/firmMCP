@@ -1,0 +1,38 @@
+Variable: s_qostypeAll_00587980
+Address:  0x587980
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x587980 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: qos_type_data (0x461d40)
+    Xref:     0x461db4
+    Disasm: addiu a0,a0,0x7980
+
+    Function: qos_type_asp (0x461efc)
+    Xref:     0x462580
+    Disasm: addiu a0,a0,0x7980
+
+    Function: qos_type_asp (0x461efc)
+    Xref:     0x4628cc
+    Disasm: addiu a0,a0,0x7980
+
+    Function: qos_type_asp (0x461efc)
+    Xref:     0x462934
+    Disasm: addiu a0,a0,0x7980
+
+    Function: qos_type_asp (0x461efc)
+    Xref:     0x4627d8
+    Disasm: addiu a0,a0,0x7980
+
+[*] All References (Address only):
+    .rodata:0x587980 DATA XREF: qos_type_data+0x74
+    .rodata:0x587980 DATA XREF: qos_type_asp+0x684
+    .rodata:0x587980 DATA XREF: qos_type_asp+0x9d0
+    .rodata:0x587980 DATA XREF: qos_type_asp+0xa38
+    .rodata:0x587980 DATA XREF: qos_type_asp+0x8dc

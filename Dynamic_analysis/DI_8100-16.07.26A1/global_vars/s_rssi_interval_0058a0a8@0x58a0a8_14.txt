@@ -1,0 +1,18 @@
+Variable: s_rssi_interval_0058a0a8
+Address:  0x58a0a8
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x58a0a8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x4789f0
+    Disasm: _addiu a1,a1,-0x5f58
+
+[*] All References (Address only):
+    .rodata:0x58a0a8 DATA XREF: FUN_00478774+0x27c

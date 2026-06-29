@@ -1,0 +1,55 @@
+Variable: httpd_lengthtok
+Address:  0x5d10a4
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d10a4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_big_file (0x40e9d0)
+    Xref:     0x40eaa0
+    Disasm: _lw a1,0x0(v0)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40fe48
+    Disasm: lw a1,0x0(v1)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40fc1c
+    Disasm: _lw a1,0x0(v0)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40fa20
+    Disasm: _lw a1,0x0(v0)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40f800
+    Disasm: _lw a1,0x0(v0)
+
+    Function: httpd_send_html_file (0x411afc)
+    Xref:     0x411bc0
+    Disasm: _lw a1,0x0(v0)
+
+    Function: httpd_start (0x40ef18)
+    Xref:     0x40f1bc
+    Disasm: lw a1,0x0(v0)
+
+    Function: httpd_send_mime_file (0x4117d8)
+    Xref:     0x41189c
+    Disasm: _lw a1,0x0(v0)
+
+[*] All References (Address only):
+    .data:0x5d10a4 DATA XREF: 0x0
+    .data:0x5d10a4 DATA XREF: 0x5d7760
+    .data:0x5d10a4 DATA XREF: httpd_send_big_file+0xd0
+    .data:0x5d10a4 DATA XREF: httpd_cgi_ret+0x854
+    .data:0x5d10a4 DATA XREF: httpd_cgi_ret+0x628
+    .data:0x5d10a4 DATA XREF: httpd_cgi_ret+0x42c
+    .data:0x5d10a4 DATA XREF: httpd_cgi_ret+0x20c
+    .data:0x5d10a4 DATA XREF: httpd_send_html_file+0xc4
+    .data:0x5d10a4 DATA XREF: httpd_start+0x2a4
+    .data:0x5d10a4 DATA XREF: httpd_send_mime_file+0xc4

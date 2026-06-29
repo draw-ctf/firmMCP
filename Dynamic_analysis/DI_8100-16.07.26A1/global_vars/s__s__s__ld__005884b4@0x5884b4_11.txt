@@ -1,0 +1,18 @@
+Variable: s_%s|%s|%ld<_005884b4
+Address:  0x5884b4
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x5884b4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00469444 (0x469444)
+    Xref:     0x469648
+    Disasm: addiu a1,s7,-0x7b4c
+
+[*] All References (Address only):
+    .rodata:0x5884b4 DATA XREF: FUN_00469444+0x204

@@ -1,0 +1,18 @@
+Variable: s_/root/dns_member_sys.cfg_005893e4
+Address:  0x5893e4
+Segment:  .rodata
+Size:     25 bytes
+--------------------
+
+Definition:
+.rodata:0x5893e4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: get_dns_member_mem_by_id (0x46f9a8)
+    Xref:     0x46fb54
+    Disasm: addiu a0,a0,-0x6c1c
+
+[*] All References (Address only):
+    .rodata:0x5893e4 DATA XREF: get_dns_member_mem_by_id+0x1ac

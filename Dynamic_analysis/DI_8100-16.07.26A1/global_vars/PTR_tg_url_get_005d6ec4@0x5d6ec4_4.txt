@@ -1,0 +1,18 @@
+Variable: PTR_tg_url_get_005d6ec4
+Address:  0x5d6ec4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6ec4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: rd_data (0x4267a8)
+    Xref:     0x4268e4
+    Disasm: lw t9,-0x7f5c(gp)
+
+[*] All References (Address only):
+    .got:0x5d6ec4 DATA XREF: rd_data+0x13c

@@ -1,0 +1,18 @@
+Variable: PTR_LAB_005d6e50
+Address:  0x5d6e50
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6e50 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: start_wan_reconn_parm (0x41bf98)
+    Xref:     0x41c1bc
+    Disasm: lw a1,-0x7fd0(gp)
+
+[*] All References (Address only):
+    .got:0x5d6e50 DATA XREF: start_wan_reconn_parm+0x224

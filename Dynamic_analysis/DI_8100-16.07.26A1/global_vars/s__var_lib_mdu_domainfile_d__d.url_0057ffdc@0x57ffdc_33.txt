@@ -1,0 +1,18 @@
+Variable: s_/var/lib/mdu/domainfile%d_%d.url_0057ffdc
+Address:  0x57ffdc
+Segment:  .rodata
+Size:     33 bytes
+--------------------
+
+Definition:
+.rodata:0x57ffdc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: base_ddns_data (0x41ec8c)
+    Xref:     0x41f144
+    Disasm: addiu a1,a1,-0x24
+
+[*] All References (Address only):
+    .rodata:0x57ffdc DATA XREF: base_ddns_data+0x4b8

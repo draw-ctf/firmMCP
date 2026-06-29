@@ -1,0 +1,18 @@
+Variable: s_{"ip":%u,"n":"%s","i":%u,"g":%d,_00587f0c
+Address:  0x587f0c
+Segment:  .rodata
+Size:     145 bytes
+--------------------
+
+Definition:
+.rodata:0x587f0c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: nthdlist_data (0x466fb4)
+    Xref:     0x467210
+    Disasm: addiu a1,a1,0x7f0c
+
+[*] All References (Address only):
+    .rodata:0x587f0c DATA XREF: nthdlist_data+0x25c

@@ -1,0 +1,13 @@
+Variable: data_004080d7
+Address:  0x4080d7
+Segment:  .dynstr
+Size:     23 bytes
+--------------------
+
+Definition:
+.dynstr:0x4080d7 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

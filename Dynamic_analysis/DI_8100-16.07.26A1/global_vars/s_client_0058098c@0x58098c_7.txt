@@ -1,0 +1,18 @@
+Variable: s_client_0058098c
+Address:  0x58098c
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x58098c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ovpn_state_data (0x425868)
+    Xref:     0x4258e0
+    Disasm: _addiu a1,a1,0x98c
+
+[*] All References (Address only):
+    .rodata:0x58098c DATA XREF: ovpn_state_data+0x78

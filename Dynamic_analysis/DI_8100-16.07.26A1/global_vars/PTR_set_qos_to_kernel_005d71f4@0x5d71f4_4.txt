@@ -1,0 +1,33 @@
+Variable: PTR_set_qos_to_kernel_005d71f4
+Address:  0x5d71f4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d71f4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: spqos_cgi (0x437620)
+    Xref:     0x437934
+    Disasm: lw t9,-0x7c2c(gp)
+
+    Function: spqos_asp (0x436680)
+    Xref:     0x436ff4
+    Disasm: lw t9,-0x7c2c(gp)
+
+    Function: spqos_asp (0x436680)
+    Xref:     0x4371dc
+    Disasm: lw t9,-0x7c2c(gp)
+
+    Function: spqos_asp (0x436680)
+    Xref:     0x4373d8
+    Disasm: lw t9,-0x7c2c(gp)
+
+[*] All References (Address only):
+    .got:0x5d71f4 DATA XREF: spqos_cgi+0x314
+    .got:0x5d71f4 DATA XREF: spqos_asp+0x974
+    .got:0x5d71f4 DATA XREF: spqos_asp+0xb5c
+    .got:0x5d71f4 DATA XREF: spqos_asp+0xd58

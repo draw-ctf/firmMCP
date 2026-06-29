@@ -1,0 +1,23 @@
+Variable: s_wk_mode_0057f7dc
+Address:  0x57f7dc
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x57f7dc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_webset (0x41c430)
+    Xref:     0x41c9b0
+    Disasm: addiu a0,a0,-0x824
+
+    Function: wan_webset (0x41c430)
+    Xref:     0x41cf58
+    Disasm: _addiu a1,a1,-0x824
+
+[*] All References (Address only):
+    .rodata:0x57f7dc DATA XREF: wan_webset+0x580
+    .rodata:0x57f7dc DATA XREF: wan_webset+0xb28

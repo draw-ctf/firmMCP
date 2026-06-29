@@ -1,0 +1,23 @@
+Variable: PTR_httpd_send_data_not_alloc_005d8218
+Address:  0x5d8218
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8218 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40fb84
+    Disasm: _lw t9,-0x6c08(gp)
+
+    Function: httpd_send_mime_file (0x4117d8)
+    Xref:     0x411a18
+    Disasm: _lw t9,-0x6c08(gp)
+
+[*] All References (Address only):
+    .got:0x5d8218 DATA XREF: httpd_cgi_ret+0x590
+    .got:0x5d8218 DATA XREF: httpd_send_mime_file+0x240

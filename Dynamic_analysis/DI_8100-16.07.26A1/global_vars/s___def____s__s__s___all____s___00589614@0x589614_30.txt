@@ -1,0 +1,18 @@
+Variable: s_{"def":"%s|%s|%s","all":"%s"}_00589614
+Address:  0x589614
+Segment:  .rodata
+Size:     30 bytes
+--------------------
+
+Definition:
+.rodata:0x589614 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: web_keyword_data (0x47250c)
+    Xref:     0x4725ec
+    Disasm: addiu a2,a2,-0x69ec
+
+[*] All References (Address only):
+    .rodata:0x589614 DATA XREF: web_keyword_data+0xe0

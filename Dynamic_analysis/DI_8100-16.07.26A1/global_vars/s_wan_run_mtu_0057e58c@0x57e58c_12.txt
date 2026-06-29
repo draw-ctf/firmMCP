@@ -1,0 +1,18 @@
+Variable: s_wan_run_mtu_0057e58c
+Address:  0x57e58c
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x57e58c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418c84
+    Disasm: _addiu a0,a0,-0x1a74
+
+[*] All References (Address only):
+    .rodata:0x57e58c DATA XREF: state_view_data+0x4a4

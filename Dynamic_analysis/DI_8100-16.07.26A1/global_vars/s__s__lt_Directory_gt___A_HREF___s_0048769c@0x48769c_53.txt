@@ -1,0 +1,18 @@
+Variable: s_%s_&lt;Directory&gt;_<A_HREF='%s_0048769c
+Address:  0x48769c
+Segment:  .rodata
+Size:     53 bytes
+--------------------
+
+Definition:
+.rodata:0x48769c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_usb_file (0x410780)
+    Xref:     0x410ad4
+    Disasm: addiu a1,a1,0x769c
+
+[*] All References (Address only):
+    .rodata:0x48769c DATA XREF: httpd_send_usb_file+0x354

@@ -1,0 +1,34 @@
+Variable: s_WdsList_0058a718
+Address:  0x58a718
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x58a718 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047ca14 (0x47ca14)
+    Xref:     0x47ca70
+    Disasm: sw a1,0xc(a3)
+
+    Function: FUN_0047ca14 (0x47ca14)
+    Xref:     0x47ca5c
+    Disasm: lw a1,0xc(a2)
+
+    Function: FUN_0047cbd0 (0x47cbd0)
+    Xref:     0x47cce4
+    Disasm: _addiu a1,v0,-0x58e8
+
+    Function: FUN_0047cbd0 (0x47cbd0)
+    Xref:     0x47cedc
+    Disasm: _addiu a0,v0,-0x58e8
+
+[*] All References (Address only):
+    .rodata:0x58a718 DATA XREF: FUN_0047ca14+0x5c
+    .rodata:0x58a718 DATA XREF: FUN_0047ca14+0x48
+    .rodata:0x58a718 DATA XREF: FUN_0047cbd0+0x114
+    .rodata:0x58a718 DATA XREF: FUN_0047cbd0+0x30c
+    .rodata:0x58a718 DATA XREF: 0x5d4ce8

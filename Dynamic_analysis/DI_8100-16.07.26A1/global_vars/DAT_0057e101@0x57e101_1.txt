@@ -1,0 +1,108 @@
+Variable: DAT_0057e101
+Address:  0x57e101
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x57e101 .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: thdctlist_data (0x468c54)
+    Xref:     0x468dac
+    Disasm: lbu v1,0x1(v0)
+
+    Function: weblogin_data (0x415860)
+    Xref:     0x4158d4
+    Disasm: lbu a2,0x9(v0)
+
+    Function: hictlistxx2_data (0x434814)
+    Xref:     0x43492c
+    Disasm: lbu v1,0x1(v0)
+
+    Function: dnsc_list_data (0x45f834)
+    Xref:     0x45f97c
+    Disasm: lbu v1,0x1(v0)
+
+    Function: qqlist_data (0x4360cc)
+    Xref:     0x43617c
+    Disasm: lbu v1,0x1(v0)
+
+    Function: mr_list_data (0x4654b0)
+    Xref:     0x465524
+    Disasm: lbu v0,0x1(v0)
+
+    Function: get_mrcl_type_data (0x428940)
+    Xref:     0x428978
+    Disasm: lbu a1,0x1(v0)
+
+    Function: hictlistxx_data (0x434d78)
+    Xref:     0x434e8c
+    Disasm: lbu v1,0x1(v0)
+
+    Function: web_user_data (0x448230)
+    Xref:     0x448320
+    Disasm: lbu v1,0x1(v0)
+
+    Function: hictlist_data (0x4342fc)
+    Xref:     0x434410
+    Disasm: lbu v1,0x1(v0)
+
+    Function: sys_log_data (0x453ef8)
+    Xref:     0x453fd0
+    Disasm: lbu a0,0x1(v0)
+
+    Function: shibie_id_data (0x4352e8)
+    Xref:     0x4353f8
+    Disasm: lbu v1,0x1(v0)
+
+    Function: FUN_00448694 (0x448694)
+    Xref:     0x448748
+    Disasm: lbu v1,0x1(v0)
+
+    Function: hilist_data (0x433e80)
+    Xref:     0x433f68
+    Disasm: lbu v1,0x1(v0)
+
+    Function: dhcp_detect_list_data_send (0x44fab4)
+    Xref:     0x44fb74
+    Disasm: lbu v1,0x1(v0)
+
+    Function: dlink_sys_log_data (0x45337c)
+    Xref:     0x4533dc
+    Disasm: lbu a0,0x1(v0)
+
+    Function: dhcp_list_data (0x44f73c)
+    Xref:     0x44f840
+    Disasm: lbu v1,0x1(v0)
+
+    Function: tgfiles_buf (0x426b98)
+    Xref:     0x426be0
+    Disasm: lbu a2,0x1(v0)
+
+    Function: pppoe_list_data (0x4467b4)
+    Xref:     0x44687c
+    Disasm: lbu v1,0x1(v0)
+
+[*] All References (Address only):
+    .rodata:0x57e101 DATA XREF: thdctlist_data+0x158
+    .rodata:0x57e101 DATA XREF: weblogin_data+0x74
+    .rodata:0x57e101 DATA XREF: hictlistxx2_data+0x118
+    .rodata:0x57e101 DATA XREF: dnsc_list_data+0x148
+    .rodata:0x57e101 DATA XREF: qqlist_data+0xb0
+    .rodata:0x57e101 DATA XREF: mr_list_data+0x74
+    .rodata:0x57e101 DATA XREF: get_mrcl_type_data+0x38
+    .rodata:0x57e101 DATA XREF: hictlistxx_data+0x114
+    .rodata:0x57e101 DATA XREF: web_user_data+0xf0
+    .rodata:0x57e101 DATA XREF: hictlist_data+0x114
+    .rodata:0x57e101 DATA XREF: sys_log_data+0xd8
+    .rodata:0x57e101 DATA XREF: shibie_id_data+0x110
+    .rodata:0x57e101 DATA XREF: FUN_00448694+0xb4
+    .rodata:0x57e101 DATA XREF: hilist_data+0xe8
+    .rodata:0x57e101 DATA XREF: dhcp_detect_list_data_send+0xc0
+    .rodata:0x57e101 DATA XREF: dlink_sys_log_data+0x60
+    .rodata:0x57e101 DATA XREF: dhcp_list_data+0x104
+    .rodata:0x57e101 DATA XREF: tgfiles_buf+0x48
+    .rodata:0x57e101 DATA XREF: pppoe_list_data+0xc8

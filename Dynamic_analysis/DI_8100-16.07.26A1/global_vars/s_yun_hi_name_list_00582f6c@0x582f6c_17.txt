@@ -1,0 +1,18 @@
+Variable: s_yun_hi_name_list_00582f6c
+Address:  0x582f6c
+Segment:  .rodata
+Size:     17 bytes
+--------------------
+
+Definition:
+.rodata:0x582f6c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: reinit_yun_hi_name_list (0x433374)
+    Xref:     0x433418
+    Disasm: _addiu a0,a0,0x2f6c
+
+[*] All References (Address only):
+    .rodata:0x582f6c DATA XREF: reinit_yun_hi_name_list+0xa4

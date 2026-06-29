@@ -1,0 +1,24 @@
+Variable: s_HT_MCS_00589cc8
+Address:  0x589cc8
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x589cc8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x4793ac
+    Disasm: _addiu a1,v0,-0x6338
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x47965c
+    Disasm: _addiu a0,v0,-0x6338
+
+[*] All References (Address only):
+    .rodata:0x589cc8 DATA XREF: FUN_00478774+0xc38
+    .rodata:0x589cc8 DATA XREF: FUN_00478774+0xee8
+    .rodata:0x589cc8 DATA XREF: 0x5d4c68

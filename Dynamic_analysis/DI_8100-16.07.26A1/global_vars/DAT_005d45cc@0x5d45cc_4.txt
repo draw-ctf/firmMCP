@@ -1,0 +1,18 @@
+Variable: DAT_005d45cc
+Address:  0x5d45cc
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d45cc .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: ovpn_def_asp (0x4264b0)
+    Xref:     0x4265c4
+    Disasm: lw t0,0x10(v0)
+
+[*] All References (Address only):
+    .data:0x5d45cc DATA XREF: ovpn_def_asp+0x114

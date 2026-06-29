@@ -1,0 +1,18 @@
+Variable: s_/welcome/ioswificheck.php_0048777c
+Address:  0x48777c
+Segment:  .rodata
+Size:     26 bytes
+--------------------
+
+Definition:
+.rodata:0x48777c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_dowith_get (0x410e48)
+    Xref:     0x410f30
+    Disasm: _addiu a1,a1,0x777c
+
+[*] All References (Address only):
+    .rodata:0x48777c DATA XREF: httpd_dowith_get+0xe8

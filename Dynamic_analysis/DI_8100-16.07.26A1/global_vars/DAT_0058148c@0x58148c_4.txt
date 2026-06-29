@@ -1,0 +1,23 @@
+Variable: DAT_0058148c
+Address:  0x58148c
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x58148c .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: port_mode_asp (0x429a98)
+    Xref:     0x429c2c
+    Disasm: lw a3,0x10(v0)
+
+    Function: port_mode_asp (0x429a98)
+    Xref:     0x429d14
+    Disasm: lw a3,0x10(v0)
+
+[*] All References (Address only):
+    .rodata:0x58148c DATA XREF: port_mode_asp+0x194
+    .rodata:0x58148c DATA XREF: port_mode_asp+0x27c

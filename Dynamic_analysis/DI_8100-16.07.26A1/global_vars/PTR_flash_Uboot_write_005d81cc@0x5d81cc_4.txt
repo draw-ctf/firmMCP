@@ -1,0 +1,23 @@
+Variable: PTR_flash_Uboot_write_005d81cc
+Address:  0x5d81cc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d81cc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: upfile_cgi (0x42da50)
+    Xref:     0x42e0e8
+    Disasm: lw t9,-0x6c54(gp)
+
+    Function: upfile_cgi (0x42da50)
+    Xref:     0x42e1ac
+    Disasm: lw t9,-0x6c54(gp)
+
+[*] All References (Address only):
+    .got:0x5d81cc DATA XREF: upfile_cgi+0x698
+    .got:0x5d81cc DATA XREF: upfile_cgi+0x75c

@@ -1,0 +1,18 @@
+Variable: s_WAIT_PINCODE_0058a968
+Address:  0x58a968
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x58a968 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: getWscStatusStr (0x47e1fc)
+    Xref:     0x47e2c0
+    Disasm: _addiu v0,v0,-0x5698
+
+[*] All References (Address only):
+    .rodata:0x58a968 DATA XREF: getWscStatusStr+0xc4

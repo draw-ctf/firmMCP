@@ -1,0 +1,23 @@
+Variable: s_witwon_video_shibieID_00589960
+Address:  0x589960
+Segment:  .rodata
+Size:     22 bytes
+--------------------
+
+Definition:
+.rodata:0x589960 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047688c (0x47688c)
+    Xref:     0x47698c
+    Disasm: _addiu a0,a0,-0x66a0
+
+    Function: FUN_00476af4 (0x476af4)
+    Xref:     0x476e8c
+    Disasm: _addiu a0,a0,-0x66a0
+
+[*] All References (Address only):
+    .rodata:0x589960 DATA XREF: FUN_0047688c+0x100
+    .rodata:0x589960 DATA XREF: FUN_00476af4+0x398

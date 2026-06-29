@@ -1,0 +1,18 @@
+Variable: s_{"dual_lan":"%d",_00580364
+Address:  0x580364
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x580364 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: router_data (0x420e0c)
+    Xref:     0x420e98
+    Disasm: addiu a1,a1,0x364
+
+[*] All References (Address only):
+    .rodata:0x580364 DATA XREF: router_data+0x8c

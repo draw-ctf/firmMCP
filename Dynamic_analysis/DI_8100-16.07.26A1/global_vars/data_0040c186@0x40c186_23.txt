@@ -1,0 +1,13 @@
+Variable: data_0040c186
+Address:  0x40c186
+Segment:  .dynstr
+Size:     23 bytes
+--------------------
+
+Definition:
+.dynstr:0x40c186 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

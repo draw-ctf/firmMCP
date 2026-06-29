@@ -1,0 +1,18 @@
+Variable: s_"onlywan_tcp":"%s",_00587be4
+Address:  0x587be4
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x587be4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mr_data (0x463d58)
+    Xref:     0x4642bc
+    Disasm: _addiu a1,a1,0x7be4
+
+[*] All References (Address only):
+    .rodata:0x587be4 DATA XREF: mr_data+0x564

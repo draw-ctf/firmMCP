@@ -1,0 +1,18 @@
+Variable: DAT_00487524
+Address:  0x487524
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x487524 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_auth_pic_file (0x410534)
+    Xref:     0x4105ac
+    Disasm: lw a1,0x7524(a3)
+
+[*] All References (Address only):
+    .rodata:0x487524 DATA XREF: httpd_send_auth_pic_file+0x78

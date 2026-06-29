@@ -1,0 +1,18 @@
+Variable: DAT_0058b3a4
+Address:  0x58b3a4
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x58b3a4 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: url_member_get_file (0x480f48)
+    Xref:     0x48103c
+    Disasm: lw a0,0x8(a2)
+
+[*] All References (Address only):
+    .rodata:0x58b3a4 DATA XREF: url_member_get_file+0xf4

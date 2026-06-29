@@ -1,0 +1,18 @@
+Variable: s_srv_ip_00587cb0
+Address:  0x587cb0
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x587cb0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mr_asp (0x464530)
+    Xref:     0x4652fc
+    Disasm: _addiu a1,v0,0x7cb0
+
+[*] All References (Address only):
+    .rodata:0x587cb0 DATA XREF: mr_asp+0xdcc

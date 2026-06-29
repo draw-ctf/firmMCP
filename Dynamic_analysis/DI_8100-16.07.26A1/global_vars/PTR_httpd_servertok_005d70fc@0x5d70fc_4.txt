@@ -1,0 +1,73 @@
+Variable: PTR_httpd_servertok_005d70fc
+Address:  0x5d70fc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d70fc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_realm (0x415d38)
+    Xref:     0x415db0
+    Disasm: lw v0,-0x7d24(gp)
+
+    Function: httpd_send_big_file (0x40e9d0)
+    Xref:     0x40eaac
+    Disasm: lw v0,-0x7d24(gp)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40fdc4
+    Disasm: lw v0,-0x7d24(gp)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40fbf0
+    Disasm: lw v0,-0x7d24(gp)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40f9f4
+    Disasm: lw v0,-0x7d24(gp)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40f7d4
+    Disasm: lw v0,-0x7d24(gp)
+
+    Function: httpd_send_info (0x40dd80)
+    Xref:     0x40dddc
+    Disasm: lw v0,-0x7d24(gp)
+
+    Function: httpd_send_html_file (0x411afc)
+    Xref:     0x411b74
+    Disasm: lw v0,-0x7d24(gp)
+
+    Function: httpd_send_realm_admin (0x415eb0)
+    Xref:     0x41605c
+    Disasm: lw v0,-0x7d24(gp)
+
+    Function: httpd_start (0x40ef18)
+    Xref:     0x40ef94
+    Disasm: lw v0,-0x7d24(gp)
+
+    Function: httpd_send_mime_file (0x4117d8)
+    Xref:     0x411850
+    Disasm: lw v0,-0x7d24(gp)
+
+    Function: FUN_0040f398 (0x40f398)
+    Xref:     0x40f3f4
+    Disasm: lw v0,-0x7d24(gp)
+
+[*] All References (Address only):
+    .got:0x5d70fc DATA XREF: httpd_send_realm+0x78
+    .got:0x5d70fc DATA XREF: httpd_send_big_file+0xdc
+    .got:0x5d70fc DATA XREF: httpd_cgi_ret+0x7d0
+    .got:0x5d70fc DATA XREF: httpd_cgi_ret+0x5fc
+    .got:0x5d70fc DATA XREF: httpd_cgi_ret+0x400
+    .got:0x5d70fc DATA XREF: httpd_cgi_ret+0x1e0
+    .got:0x5d70fc DATA XREF: httpd_send_info+0x5c
+    .got:0x5d70fc DATA XREF: httpd_send_html_file+0x78
+    .got:0x5d70fc DATA XREF: httpd_send_realm_admin+0x1ac
+    .got:0x5d70fc DATA XREF: httpd_start+0x7c
+    .got:0x5d70fc DATA XREF: httpd_send_mime_file+0x78
+    .got:0x5d70fc DATA XREF: FUN_0040f398+0x5c

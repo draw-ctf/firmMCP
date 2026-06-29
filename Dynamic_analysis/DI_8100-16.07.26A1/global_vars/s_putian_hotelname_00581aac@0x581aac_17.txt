@@ -1,0 +1,28 @@
+Variable: s_putian_hotelname_00581aac
+Address:  0x581aac
+Segment:  .rodata
+Size:     17 bytes
+--------------------
+
+Definition:
+.rodata:0x581aac .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042aa88 (0x42aa88)
+    Xref:     0x42ab30
+    Disasm: _addiu a0,a0,0x1aac
+
+    Function: FUN_0042abdc (0x42abdc)
+    Xref:     0x42aca4
+    Disasm: _addiu a0,s4,0x1aac
+
+    Function: FUN_0042abdc (0x42abdc)
+    Xref:     0x42adb0
+    Disasm: addiu a0,s4,0x1aac
+
+[*] All References (Address only):
+    .rodata:0x581aac DATA XREF: FUN_0042aa88+0xa8
+    .rodata:0x581aac DATA XREF: FUN_0042abdc+0xc8
+    .rodata:0x581aac DATA XREF: FUN_0042abdc+0x1d4

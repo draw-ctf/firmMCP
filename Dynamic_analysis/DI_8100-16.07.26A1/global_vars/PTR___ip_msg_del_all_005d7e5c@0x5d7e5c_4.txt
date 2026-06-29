@@ -1,0 +1,23 @@
+Variable: PTR___ip_msg_del_all_005d7e5c
+Address:  0x5d7e5c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7e5c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00443f3c (0x443f3c)
+    Xref:     0x443f8c
+    Disasm: lw t9,-0x6fc4(gp)
+
+    Function: FUN_00443f3c (0x443f3c)
+    Xref:     0x444050
+    Disasm: lw t9,-0x6fc4(gp)
+
+[*] All References (Address only):
+    .got:0x5d7e5c DATA XREF: FUN_00443f3c+0x50
+    .got:0x5d7e5c DATA XREF: FUN_00443f3c+0x114

@@ -1,0 +1,18 @@
+Variable: PTR___hi_msg_add_005d7e3c
+Address:  0x5d7e3c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7e3c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: hi_msg_set (0x443624)
+    Xref:     0x443640
+    Disasm: lw t9,-0x6fe4(gp)
+
+[*] All References (Address only):
+    .got:0x5d7e3c DATA XREF: hi_msg_set+0x1c

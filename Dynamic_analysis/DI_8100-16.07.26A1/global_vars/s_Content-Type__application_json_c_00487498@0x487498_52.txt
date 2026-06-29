@@ -1,0 +1,33 @@
+Variable: s_Content-Type:_application/json;c_00487498
+Address:  0x487498
+Segment:  .rodata
+Size:     52 bytes
+--------------------
+
+Definition:
+.rodata:0x487498 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40ff24
+    Disasm: lw v0,0x0(a2)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40fcf0
+    Disasm: lw v0,0x0(a2)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40faf4
+    Disasm: lw v0,0x0(a2)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40f8d4
+    Disasm: lw v0,0x0(a2)
+
+[*] All References (Address only):
+    .rodata:0x487498 DATA XREF: httpd_cgi_ret+0x930
+    .rodata:0x487498 DATA XREF: httpd_cgi_ret+0x6fc
+    .rodata:0x487498 DATA XREF: httpd_cgi_ret+0x500
+    .rodata:0x487498 DATA XREF: httpd_cgi_ret+0x2e0

@@ -1,0 +1,23 @@
+Variable: s_AccessControlList_00589e34
+Address:  0x589e34
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x589e34 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: AccessPolicyHandle (0x4779fc)
+    Xref:     0x477acc
+    Disasm: addiu a1,a1,-0x61cc
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a7d0
+    Disasm: _addiu a0,a0,-0x61cc
+
+[*] All References (Address only):
+    .rodata:0x589e34 DATA XREF: AccessPolicyHandle+0xd0
+    .rodata:0x589e34 DATA XREF: rtwl_security_buf+0x9d4

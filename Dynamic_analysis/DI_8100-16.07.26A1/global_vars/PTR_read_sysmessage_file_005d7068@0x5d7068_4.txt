@@ -1,0 +1,28 @@
+Variable: PTR_read_sysmessage_file_005d7068
+Address:  0x5d7068
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7068 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: sys_log_data (0x453ef8)
+    Xref:     0x45443c
+    Disasm: lw t9,-0x7db8(gp)
+
+    Function: sys_log_data (0x453ef8)
+    Xref:     0x454534
+    Disasm: lw t9,-0x7db8(gp)
+
+    Function: sys_log_data (0x453ef8)
+    Xref:     0x454558
+    Disasm: lw t9,-0x7db8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7068 DATA XREF: sys_log_data+0x544
+    .got:0x5d7068 DATA XREF: sys_log_data+0x63c
+    .got:0x5d7068 DATA XREF: sys_log_data+0x660

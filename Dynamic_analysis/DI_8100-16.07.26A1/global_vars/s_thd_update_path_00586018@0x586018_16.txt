@@ -1,0 +1,28 @@
+Variable: s_thd_update_path_00586018
+Address:  0x586018
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x586018 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: thd_update_asp (0x4510b8)
+    Xref:     0x451170
+    Disasm: _move a0,s0
+
+    Function: thd_update_asp (0x4510b8)
+    Xref:     0x451198
+    Disasm: move a0,s0
+
+    Function: thd_update_data (0x450f50)
+    Xref:     0x450fdc
+    Disasm: _addiu a0,a0,0x6018
+
+[*] All References (Address only):
+    .rodata:0x586018 DATA XREF: thd_update_asp+0xb8
+    .rodata:0x586018 DATA XREF: thd_update_asp+0xe0
+    .rodata:0x586018 DATA XREF: thd_update_data+0x8c

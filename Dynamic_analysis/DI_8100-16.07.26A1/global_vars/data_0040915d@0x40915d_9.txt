@@ -1,0 +1,13 @@
+Variable: data_0040915d
+Address:  0x40915d
+Segment:  .dynstr
+Size:     9 bytes
+--------------------
+
+Definition:
+.dynstr:0x40915d .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

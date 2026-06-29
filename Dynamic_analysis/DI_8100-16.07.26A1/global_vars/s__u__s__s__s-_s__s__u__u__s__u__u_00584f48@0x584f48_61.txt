@@ -1,0 +1,18 @@
+Variable: s_%u|%s|%s|%s-%s|%s|%u|%u|%s|%u|%u_00584f48
+Address:  0x584f48
+Segment:  .rodata
+Size:     61 bytes
+--------------------
+
+Definition:
+.rodata:0x584f48 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: user_get_state (0x448c34)
+    Xref:     0x448f20
+    Disasm: addiu a1,v1,0x4f48
+
+[*] All References (Address only):
+    .rodata:0x584f48 DATA XREF: user_get_state+0x2ec

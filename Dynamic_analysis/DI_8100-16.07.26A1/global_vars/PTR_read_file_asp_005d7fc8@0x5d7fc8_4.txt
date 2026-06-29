@@ -1,0 +1,68 @@
+Variable: PTR_read_file_asp_005d7fc8
+Address:  0x5d7fc8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7fc8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: server_key (0x426410)
+    Xref:     0x426420
+    Disasm: lw t9,-0x6e58(gp)
+
+    Function: dianxin_txt (0x428578)
+    Xref:     0x428588
+    Disasm: lw t9,-0x6e58(gp)
+
+    Function: jiaoyu_txt (0x4285d8)
+    Xref:     0x4285e8
+    Disasm: lw t9,-0x6e58(gp)
+
+    Function: other_txt (0x4285f8)
+    Xref:     0x428608
+    Disasm: lw t9,-0x6e58(gp)
+
+    Function: wangtong_txt (0x428598)
+    Xref:     0x4285a8
+    Disasm: lw t9,-0x6e58(gp)
+
+    Function: yidong_txt (0x4285b8)
+    Xref:     0x4285c8
+    Disasm: lw t9,-0x6e58(gp)
+
+    Function: ziding1_txt (0x428618)
+    Xref:     0x428628
+    Disasm: lw t9,-0x6e58(gp)
+
+    Function: ziding2_txt (0x428638)
+    Xref:     0x428648
+    Disasm: lw t9,-0x6e58(gp)
+
+    Function: ca_crt (0x426230)
+    Xref:     0x426240
+    Disasm: lw t9,-0x6e58(gp)
+
+    Function: dh1024_pem (0x4262d0)
+    Xref:     0x4262e0
+    Disasm: lw t9,-0x6e58(gp)
+
+    Function: server_crt (0x426370)
+    Xref:     0x426380
+    Disasm: lw t9,-0x6e58(gp)
+
+[*] All References (Address only):
+    .got:0x5d7fc8 DATA XREF: server_key+0x10
+    .got:0x5d7fc8 DATA XREF: dianxin_txt+0x10
+    .got:0x5d7fc8 DATA XREF: jiaoyu_txt+0x10
+    .got:0x5d7fc8 DATA XREF: other_txt+0x10
+    .got:0x5d7fc8 DATA XREF: wangtong_txt+0x10
+    .got:0x5d7fc8 DATA XREF: yidong_txt+0x10
+    .got:0x5d7fc8 DATA XREF: ziding1_txt+0x10
+    .got:0x5d7fc8 DATA XREF: ziding2_txt+0x10
+    .got:0x5d7fc8 DATA XREF: ca_crt+0x10
+    .got:0x5d7fc8 DATA XREF: dh1024_pem+0x10
+    .got:0x5d7fc8 DATA XREF: server_crt+0x10

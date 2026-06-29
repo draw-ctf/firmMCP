@@ -1,0 +1,29 @@
+Variable: s_dianxin_0057f674
+Address:  0x57f674
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x57f674 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mrcl_ips_get_type (0x4279dc)
+    Xref:     0x427a04
+    Disasm: lw a0,0x4(s0)
+
+    Function: mrcl_dianxin_cgi (0x4281e4)
+    Xref:     0x428204
+    Disasm: _addiu a2,a2,-0x98c
+
+    Function: mrclfile_del_asp (0x427f48)
+    Xref:     0x427fb8
+    Disasm: lw a1,0x0(v0)
+
+[*] All References (Address only):
+    .rodata:0x57f674 DATA XREF: mrcl_ips_get_type+0x28
+    .rodata:0x57f674 DATA XREF: mrcl_dianxin_cgi+0x20
+    .rodata:0x57f674 DATA XREF: mrclfile_del_asp+0x70
+    .rodata:0x57f674 DATA XREF: 0x5d4604

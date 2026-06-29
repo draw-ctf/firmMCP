@@ -1,0 +1,18 @@
+Variable: DAT_005848aa
+Address:  0x5848aa
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x5848aa .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: hi_set_msg_asp (0x4436b0)
+    Xref:     0x443778
+    Disasm: lbu a2,0xa(v0)
+
+[*] All References (Address only):
+    .rodata:0x5848aa DATA XREF: hi_set_msg_asp+0xc8

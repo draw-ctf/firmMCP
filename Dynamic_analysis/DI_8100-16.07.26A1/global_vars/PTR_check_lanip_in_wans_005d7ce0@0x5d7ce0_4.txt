@@ -1,0 +1,23 @@
+Variable: PTR_check_lanip_in_wans_005d7ce0
+Address:  0x5d7ce0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7ce0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: shut_set_asp (0x4835f8)
+    Xref:     0x4837f4
+    Disasm: lw t9,-0x7140(gp)
+
+    Function: base_network1_asp (0x41e374)
+    Xref:     0x41e42c
+    Disasm: lw t9,-0x7140(gp)
+
+[*] All References (Address only):
+    .got:0x5d7ce0 DATA XREF: shut_set_asp+0x1fc
+    .got:0x5d7ce0 DATA XREF: base_network1_asp+0xb8

@@ -1,0 +1,28 @@
+Variable: s_BssidNum_0058a0f4
+Address:  0x58a0f4
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x58a0f4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x479e44
+    Disasm: _addiu a0,a0,-0x5f0c
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x479114
+    Disasm: _addiu a0,s0,-0x5f0c
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x479138
+    Disasm: addiu a0,s0,-0x5f0c
+
+[*] All References (Address only):
+    .rodata:0x58a0f4 DATA XREF: rtwl_security_buf+0x48
+    .rodata:0x58a0f4 DATA XREF: FUN_00478774+0x9a0
+    .rodata:0x58a0f4 DATA XREF: FUN_00478774+0x9c4

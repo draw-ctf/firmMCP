@@ -1,0 +1,18 @@
+Variable: PTR_start_auto_filter_upgrade_005d7a3c
+Address:  0x5d7a3c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7a3c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: upgrade_filter_auto_asp (0x459c78)
+    Xref:     0x459d7c
+    Disasm: lw t9,-0x73e4(gp)
+
+[*] All References (Address only):
+    .got:0x5d7a3c DATA XREF: upgrade_filter_auto_asp+0x104

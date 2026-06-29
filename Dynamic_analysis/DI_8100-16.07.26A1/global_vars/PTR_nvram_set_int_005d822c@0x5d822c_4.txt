@@ -1,0 +1,18 @@
+Variable: PTR_nvram_set_int_005d822c
+Address:  0x5d822c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d822c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: huser_asp (0x4198ac)
+    Xref:     0x419974
+    Disasm: lw t9,-0x6bf4(gp)
+
+[*] All References (Address only):
+    .got:0x5d822c DATA XREF: huser_asp+0xc8

@@ -1,0 +1,28 @@
+Variable: PTR_httpd_get_file_005d7f7c
+Address:  0x5d7f7c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7f7c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_file (0x410c48)
+    Xref:     0x410ce4
+    Disasm: lw t9,-0x6ea4(gp)
+
+    Function: httpd_set_xx (0x4176d4)
+    Xref:     0x417714
+    Disasm: lw t9,-0x6ea4(gp)
+
+    Function: org_html (0x425e9c)
+    Xref:     0x425ed8
+    Disasm: lw t9,-0x6ea4(gp)
+
+[*] All References (Address only):
+    .got:0x5d7f7c DATA XREF: httpd_send_file+0x9c
+    .got:0x5d7f7c DATA XREF: httpd_set_xx+0x40
+    .got:0x5d7f7c DATA XREF: org_html+0x3c

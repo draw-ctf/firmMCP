@@ -1,0 +1,23 @@
+Variable: DAT_00580fe4
+Address:  0x580fe4
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x580fe4 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: mrclfile_del_asp (0x427f48)
+    Xref:     0x428104
+    Disasm: lw v1,0xfe4(a2)
+
+    Function: mrclfile_del_asp (0x427f48)
+    Xref:     0x42800c
+    Disasm: lw v1,0xfe4(a2)
+
+[*] All References (Address only):
+    .rodata:0x580fe4 DATA XREF: mrclfile_del_asp+0x1bc
+    .rodata:0x580fe4 DATA XREF: mrclfile_del_asp+0xc4

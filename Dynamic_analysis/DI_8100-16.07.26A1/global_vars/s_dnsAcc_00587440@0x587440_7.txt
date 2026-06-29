@@ -1,0 +1,28 @@
+Variable: s_dnsAcc_00587440
+Address:  0x587440
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x587440 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: dns_acc_data (0x45d0cc)
+    Xref:     0x45d120
+    Disasm: addiu a0,a0,0x7440
+
+    Function: FUN_0045d390 (0x45d390)
+    Xref:     0x45d788
+    Disasm: addiu a0,a0,0x7440
+
+    Function: FUN_0045d390 (0x45d390)
+    Xref:     0x45d868
+    Disasm: addiu a0,a0,0x7440
+
+[*] All References (Address only):
+    .rodata:0x587440 DATA XREF: dns_acc_data+0x54
+    .rodata:0x587440 DATA XREF: FUN_0045d390+0x3f8
+    .rodata:0x587440 DATA XREF: FUN_0045d390+0x4d8

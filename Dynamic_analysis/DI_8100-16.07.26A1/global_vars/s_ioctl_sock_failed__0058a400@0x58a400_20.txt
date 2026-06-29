@@ -1,0 +1,38 @@
+Variable: s_ioctl_sock_failed!_0058a400
+Address:  0x58a400
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x58a400 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: getWlanWdsInfo (0x47bc20)
+    Xref:     0x47bdc8
+    Disasm: addiu a0,a0,-0x5c00
+
+    Function: get_site_survey_data (0x47c1c4)
+    Xref:     0x47c4bc
+    Disasm: addiu a0,a0,-0x5c00
+
+    Function: arp_getWlanStaInfo (0x47b2f4)
+    Xref:     0x47b4c8
+    Disasm: addiu a0,a0,-0x5c00
+
+    Function: get_site_survey_info (0x47cee8)
+    Xref:     0x47d28c
+    Disasm: addiu a0,a0,-0x5c00
+
+    Function: getWlanClientStatus (0x47c758)
+    Xref:     0x47c7cc
+    Disasm: addiu a0,a0,-0x5c00
+
+[*] All References (Address only):
+    .rodata:0x58a400 DATA XREF: getWlanWdsInfo+0x1a8
+    .rodata:0x58a400 DATA XREF: get_site_survey_data+0x2f8
+    .rodata:0x58a400 DATA XREF: arp_getWlanStaInfo+0x1d4
+    .rodata:0x58a400 DATA XREF: get_site_survey_info+0x3a4
+    .rodata:0x58a400 DATA XREF: getWlanClientStatus+0x74

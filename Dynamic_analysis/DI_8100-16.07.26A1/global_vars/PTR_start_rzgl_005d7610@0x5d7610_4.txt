@@ -1,0 +1,43 @@
+Variable: PTR_start_rzgl_005d7610
+Address:  0x5d7610
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7610 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b63c
+    Disasm: lw t9,-0x7810(gp)
+
+    Function: pppoe_base_asp (0x446024)
+    Xref:     0x4465f0
+    Disasm: lw t9,-0x7810(gp)
+
+    Function: webgl_asp (0x419514)
+    Xref:     0x4197f8
+    Disasm: _lw t9,-0x7810(gp)
+
+    Function: webgl_asp (0x419514)
+    Xref:     0x4197b0
+    Disasm: lw t9,-0x7810(gp)
+
+    Function: user_sms_asp (0x45c2ac)
+    Xref:     0x45c718
+    Disasm: lw t9,-0x7810(gp)
+
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41bd88
+    Disasm: lw t9,-0x7810(gp)
+
+[*] All References (Address only):
+    .got:0x5d7610 DATA XREF: rzgl_asp+0x63c
+    .got:0x5d7610 DATA XREF: pppoe_base_asp+0x5cc
+    .got:0x5d7610 DATA XREF: webgl_asp+0x2e4
+    .got:0x5d7610 DATA XREF: webgl_asp+0x29c
+    .got:0x5d7610 DATA XREF: user_sms_asp+0x46c
+    .got:0x5d7610 DATA XREF: lan_webset+0x228

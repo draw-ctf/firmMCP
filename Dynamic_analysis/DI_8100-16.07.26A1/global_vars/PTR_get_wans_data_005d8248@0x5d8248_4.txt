@@ -1,0 +1,88 @@
+Variable: PTR_get_wans_data_005d8248
+Address:  0x5d8248
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8248 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: arp_st_data (0x43f49c)
+    Xref:     0x43f560
+    Disasm: lw t9,-0x6bd8(gp)
+
+    Function: mrcl_rule_data (0x428de8)
+    Xref:     0x428e68
+    Disasm: lw t9,-0x6bd8(gp)
+
+    Function: menu_1_1_data (0x482de0)
+    Xref:     0x482f50
+    Disasm: lw t9,-0x6bd8(gp)
+
+    Function: vpn_client_data (0x46e188)
+    Xref:     0x46e228
+    Disasm: lw t9,-0x6bd8(gp)
+
+    Function: dns_tebie_data (0x45cd80)
+    Xref:     0x45ce08
+    Disasm: lw t9,-0x6bd8(gp)
+
+    Function: nat_base_data (0x42127c)
+    Xref:     0x4213a0
+    Disasm: lw t9,-0x6bd8(gp)
+
+    Function: menu_nat_more_data (0x423664)
+    Xref:     0x4236e4
+    Disasm: lw t9,-0x6bd8(gp)
+
+    Function: wansvpns_data (0x432a10)
+    Xref:     0x432a64
+    Disasm: lw t9,-0x6bd8(gp)
+
+    Function: router_data (0x420e0c)
+    Xref:     0x420ee4
+    Disasm: lw t9,-0x6bd8(gp)
+
+    Function: arp_list_data (0x43fe80)
+    Xref:     0x440250
+    Disasm: lw t9,-0x6bd8(gp)
+
+    Function: menu_nat_data (0x421b44)
+    Xref:     0x421bd4
+    Disasm: lw t9,-0x6bd8(gp)
+
+    Function: upnp_data_send (0x424b04)
+    Xref:     0x424bc0
+    Disasm: lw t9,-0x6bd8(gp)
+
+    Function: jingx_data (0x445320)
+    Xref:     0x445430
+    Disasm: lw t9,-0x6bd8(gp)
+
+    Function: spqos_data (0x4363e0)
+    Xref:     0x4364c0
+    Disasm: lw t9,-0x6bd8(gp)
+
+    Function: mrprot_data (0x462f80)
+    Xref:     0x463058
+    Disasm: lw t9,-0x6bd8(gp)
+
+[*] All References (Address only):
+    .got:0x5d8248 DATA XREF: arp_st_data+0xc4
+    .got:0x5d8248 DATA XREF: mrcl_rule_data+0x80
+    .got:0x5d8248 DATA XREF: menu_1_1_data+0x170
+    .got:0x5d8248 DATA XREF: vpn_client_data+0xa0
+    .got:0x5d8248 DATA XREF: dns_tebie_data+0x88
+    .got:0x5d8248 DATA XREF: nat_base_data+0x124
+    .got:0x5d8248 DATA XREF: menu_nat_more_data+0x80
+    .got:0x5d8248 DATA XREF: wansvpns_data+0x54
+    .got:0x5d8248 DATA XREF: router_data+0xd8
+    .got:0x5d8248 DATA XREF: arp_list_data+0x3d0
+    .got:0x5d8248 DATA XREF: menu_nat_data+0x90
+    .got:0x5d8248 DATA XREF: upnp_data_send+0xbc
+    .got:0x5d8248 DATA XREF: jingx_data+0x110
+    .got:0x5d8248 DATA XREF: spqos_data+0xe0
+    .got:0x5d8248 DATA XREF: mrprot_data+0xd8

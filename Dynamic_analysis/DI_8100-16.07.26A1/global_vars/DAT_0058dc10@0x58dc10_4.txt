@@ -1,0 +1,18 @@
+Variable: DAT_0058dc10
+Address:  0x58dc10
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x58dc10 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: shut_set_data (0x48323c)
+    Xref:     0x483504
+    Disasm: lw a3,0x4(a1)
+
+[*] All References (Address only):
+    .rodata:0x58dc10 DATA XREF: shut_set_data+0x2c8

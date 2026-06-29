@@ -1,0 +1,18 @@
+Variable: s_0|2|1000|10_00583834
+Address:  0x583834
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x583834 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043ac34 (0x43ac34)
+    Xref:     0x43ad44
+    Disasm: sw s0,0x10(sp)
+
+[*] All References (Address only):
+    .rodata:0x583834 DATA XREF: FUN_0043ac34+0x110

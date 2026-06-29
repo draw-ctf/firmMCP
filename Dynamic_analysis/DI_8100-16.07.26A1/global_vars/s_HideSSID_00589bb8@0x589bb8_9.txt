@@ -1,0 +1,24 @@
+Variable: s_HideSSID_00589bb8
+Address:  0x589bb8
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x589bb8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x4788bc
+    Disasm: _addiu a1,v0,-0x6448
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x47915c
+    Disasm: _addiu a0,v0,-0x6448
+
+[*] All References (Address only):
+    .rodata:0x589bb8 DATA XREF: FUN_00478774+0x148
+    .rodata:0x589bb8 DATA XREF: FUN_00478774+0x9e8
+    .rodata:0x589bb8 DATA XREF: 0x5d4c18

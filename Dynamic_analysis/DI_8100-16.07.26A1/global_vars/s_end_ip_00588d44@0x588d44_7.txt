@@ -1,0 +1,18 @@
+Variable: s_end_ip_00588d44
+Address:  0x588d44
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x588d44 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_l2tp_asp (0x46b954)
+    Xref:     0x46baac
+    Disasm: _addiu a1,a1,-0x72bc
+
+[*] All References (Address only):
+    .rodata:0x588d44 DATA XREF: ipsec_l2tp_asp+0x158

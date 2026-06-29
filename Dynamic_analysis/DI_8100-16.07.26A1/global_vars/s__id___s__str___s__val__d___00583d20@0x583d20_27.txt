@@ -1,0 +1,18 @@
+Variable: s_{id:'%s',str:'%s',val:%d},_00583d20
+Address:  0x583d20
+Segment:  .rodata
+Size:     27 bytes
+--------------------
+
+Definition:
+.rodata:0x583d20 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: dbsrv_data (0x43ce80)
+    Xref:     0x43d01c
+    Disasm: _addiu a1,s6,0x3d20
+
+[*] All References (Address only):
+    .rodata:0x583d20 DATA XREF: dbsrv_data+0x19c

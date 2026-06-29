@@ -1,0 +1,18 @@
+Variable: s_http_mod_win_00582bf0
+Address:  0x582bf0
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x582bf0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043085c (0x43085c)
+    Xref:     0x430a64
+    Disasm: _addiu a1,a1,0x2bf0
+
+[*] All References (Address only):
+    .rodata:0x582bf0 DATA XREF: FUN_0043085c+0x208

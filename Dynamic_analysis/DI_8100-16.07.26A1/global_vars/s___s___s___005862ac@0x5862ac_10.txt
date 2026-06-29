@@ -1,0 +1,28 @@
+Variable: s_"%s_<%s",_005862ac
+Address:  0x5862ac
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x5862ac .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: read_error_by_ipsec_file (0x453c68)
+    Xref:     0x453e00
+    Disasm: _addiu a2,a2,0x62ac
+
+    Function: read_ipsec_file (0x453a54)
+    Xref:     0x453bdc
+    Disasm: _addiu a2,a2,0x62ac
+
+    Function: read_vpnmessage_file (0x453774)
+    Xref:     0x4539d0
+    Disasm: addiu a2,a2,0x62ac
+
+[*] All References (Address only):
+    .rodata:0x5862ac DATA XREF: read_error_by_ipsec_file+0x198
+    .rodata:0x5862ac DATA XREF: read_ipsec_file+0x188
+    .rodata:0x5862ac DATA XREF: read_vpnmessage_file+0x25c

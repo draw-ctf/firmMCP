@@ -1,0 +1,18 @@
+Variable: DAT_005d42e0
+Address:  0x5d42e0
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d42e0 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_004141d0 (0x4141d0)
+    Xref:     0x41421c
+    Disasm: lw a2,0x42e0(a3)
+
+[*] All References (Address only):
+    .data:0x5d42e0 DATA XREF: FUN_004141d0+0x4c

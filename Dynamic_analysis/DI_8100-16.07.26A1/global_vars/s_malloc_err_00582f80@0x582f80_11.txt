@@ -1,0 +1,18 @@
+Variable: s_malloc_err_00582f80
+Address:  0x582f80
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x582f80 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: reinit_yun_hi_name_list (0x433374)
+    Xref:     0x43346c
+    Disasm: _addiu a0,a0,0x2f80
+
+[*] All References (Address only):
+    .rodata:0x582f80 DATA XREF: reinit_yun_hi_name_list+0xf8

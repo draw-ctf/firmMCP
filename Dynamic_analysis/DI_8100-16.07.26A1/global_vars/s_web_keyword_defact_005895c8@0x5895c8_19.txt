@@ -1,0 +1,23 @@
+Variable: s_web_keyword_defact_005895c8
+Address:  0x5895c8
+Segment:  .rodata
+Size:     19 bytes
+--------------------
+
+Definition:
+.rodata:0x5895c8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: web_keyword_data (0x47250c)
+    Xref:     0x472558
+    Disasm: _addiu a0,a0,-0x6a38
+
+    Function: web_keyword_asp (0x472664)
+    Xref:     0x472c04
+    Disasm: _addiu a0,a0,-0x6a38
+
+[*] All References (Address only):
+    .rodata:0x5895c8 DATA XREF: web_keyword_data+0x4c
+    .rodata:0x5895c8 DATA XREF: web_keyword_asp+0x5a0

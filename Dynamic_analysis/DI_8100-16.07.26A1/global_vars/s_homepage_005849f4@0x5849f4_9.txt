@@ -1,0 +1,18 @@
+Variable: s_homepage_005849f4
+Address:  0x5849f4
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x5849f4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: sys_log_data (0x453ef8)
+    Xref:     0x454214
+    Disasm: _addiu a1,a1,0x49f4
+
+[*] All References (Address only):
+    .rodata:0x5849f4 DATA XREF: sys_log_data+0x31c

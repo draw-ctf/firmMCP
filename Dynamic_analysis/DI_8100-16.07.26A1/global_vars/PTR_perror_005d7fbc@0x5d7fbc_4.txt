@@ -1,0 +1,93 @@
+Variable: PTR_perror_005d7fbc
+Address:  0x5d7fbc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7fbc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00417440 (0x417440)
+    Xref:     0x417480
+    Disasm: _lw t9,-0x6e64(gp)
+
+    Function: FUN_00417440 (0x417440)
+    Xref:     0x41749c
+    Disasm: _lw t9,-0x6e64(gp)
+
+    Function: FUN_00417440 (0x417440)
+    Xref:     0x4174d0
+    Disasm: lw t9,-0x6e64(gp)
+
+    Function: FUN_00417440 (0x417440)
+    Xref:     0x417508
+    Disasm: lw t9,-0x6e64(gp)
+
+    Function: httpd_tggl_init (0x4128d0)
+    Xref:     0x412a98
+    Disasm: lw t9,-0x6e64(gp)
+
+    Function: httpd_tggl_init (0x4128d0)
+    Xref:     0x412a3c
+    Disasm: lw t9,-0x6e64(gp)
+
+    Function: httpd_tggl_init (0x4128d0)
+    Xref:     0x412a7c
+    Disasm: lw t9,-0x6e64(gp)
+
+    Function: FUN_00417080 (0x417080)
+    Xref:     0x41711c
+    Disasm: lw t9,-0x6e64(gp)
+
+    Function: FUN_00417080 (0x417080)
+    Xref:     0x417270
+    Disasm: lw t9,-0x6e64(gp)
+
+    Function: FUN_00417080 (0x417080)
+    Xref:     0x417248
+    Disasm: lw t9,-0x6e64(gp)
+
+    Function: FUN_00417080 (0x417080)
+    Xref:     0x4171f8
+    Disasm: lw t9,-0x6e64(gp)
+
+    Function: FUN_00417080 (0x417080)
+    Xref:     0x417230
+    Disasm: lw t9,-0x6e64(gp)
+
+    Function: httpd_sever_init (0x4126f0)
+    Xref:     0x4128b8
+    Disasm: lw t9,-0x6e64(gp)
+
+    Function: httpd_sever_init (0x4126f0)
+    Xref:     0x41285c
+    Disasm: lw t9,-0x6e64(gp)
+
+    Function: httpd_sever_init (0x4126f0)
+    Xref:     0x41289c
+    Disasm: lw t9,-0x6e64(gp)
+
+    Function: start_wan_reconn_parm (0x41bf98)
+    Xref:     0x41c130
+    Disasm: lw t9,-0x6e64(gp)
+
+[*] All References (Address only):
+    .got:0x5d7fbc DATA XREF: FUN_00417440+0x40
+    .got:0x5d7fbc DATA XREF: FUN_00417440+0x5c
+    .got:0x5d7fbc DATA XREF: FUN_00417440+0x90
+    .got:0x5d7fbc DATA XREF: FUN_00417440+0xc8
+    .got:0x5d7fbc DATA XREF: httpd_tggl_init+0x1c8
+    .got:0x5d7fbc DATA XREF: httpd_tggl_init+0x16c
+    .got:0x5d7fbc DATA XREF: httpd_tggl_init+0x1ac
+    .got:0x5d7fbc DATA XREF: FUN_00417080+0x9c
+    .got:0x5d7fbc DATA XREF: FUN_00417080+0x1f0
+    .got:0x5d7fbc DATA XREF: FUN_00417080+0x1c8
+    .got:0x5d7fbc DATA XREF: FUN_00417080+0x178
+    .got:0x5d7fbc DATA XREF: FUN_00417080+0x1b0
+    .got:0x5d7fbc DATA XREF: httpd_sever_init+0x1c8
+    .got:0x5d7fbc DATA XREF: httpd_sever_init+0x16c
+    .got:0x5d7fbc DATA XREF: httpd_sever_init+0x1ac
+    .got:0x5d7fbc DATA XREF: start_wan_reconn_parm+0x198

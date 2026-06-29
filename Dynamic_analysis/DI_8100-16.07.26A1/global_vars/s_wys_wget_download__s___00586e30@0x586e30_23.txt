@@ -1,0 +1,18 @@
+Variable: s_wys_wget_download_%s_&_00586e30
+Address:  0x586e30
+Segment:  .rodata
+Size:     23 bytes
+--------------------
+
+Definition:
+.rodata:0x586e30 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: upgrade_filter_now_asp (0x459ff0)
+    Xref:     0x45a084
+    Disasm: _addiu a1,a1,0x6e30
+
+[*] All References (Address only):
+    .rodata:0x586e30 DATA XREF: upgrade_filter_now_asp+0x94

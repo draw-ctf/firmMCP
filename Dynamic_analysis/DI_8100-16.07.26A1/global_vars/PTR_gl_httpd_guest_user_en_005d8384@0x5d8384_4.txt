@@ -1,0 +1,48 @@
+Variable: PTR_gl_httpd_guest_user_en_005d8384
+Address:  0x5d8384
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8384 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_cgi_user_check (0x416954)
+    Xref:     0x416a60
+    Disasm: _lw v0,-0x6a9c(gp)
+
+    Function: httpd_cgi_user_check (0x416954)
+    Xref:     0x416a7c
+    Disasm: lw v0,-0x6a9c(gp)
+
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x413204
+    Disasm: lw v1,-0x6a9c(gp)
+
+    Function: httpd_user_check (0x415a08)
+    Xref:     0x415a98
+    Disasm: _lw v0,-0x6a9c(gp)
+
+    Function: httpd_user_check (0x415a08)
+    Xref:     0x415ad0
+    Disasm: lw v0,-0x6a9c(gp)
+
+    Function: httpd_user_check_cookie (0x4162bc)
+    Xref:     0x416390
+    Disasm: _lw v0,-0x6a9c(gp)
+
+    Function: httpd_user_check_cookie (0x4162bc)
+    Xref:     0x416558
+    Disasm: lw v0,-0x6a9c(gp)
+
+[*] All References (Address only):
+    .got:0x5d8384 DATA XREF: httpd_cgi_user_check+0x10c
+    .got:0x5d8384 DATA XREF: httpd_cgi_user_check+0x128
+    .got:0x5d8384 DATA XREF: set_jhttpd_info+0x498
+    .got:0x5d8384 DATA XREF: httpd_user_check+0x90
+    .got:0x5d8384 DATA XREF: httpd_user_check+0xc8
+    .got:0x5d8384 DATA XREF: httpd_user_check_cookie+0xd4
+    .got:0x5d8384 DATA XREF: httpd_user_check_cookie+0x29c

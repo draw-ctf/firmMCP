@@ -1,0 +1,23 @@
+Variable: s_vpn-connect_00588fb8
+Address:  0x588fb8
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x588fb8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_state_asp (0x46d188)
+    Xref:     0x46d47c
+    Disasm: sw v0,0x46c(sp)
+
+    Function: ipsec_state_asp (0x46d188)
+    Xref:     0x46d3fc
+    Disasm: sw v1,0x43c(sp)
+
+[*] All References (Address only):
+    .rodata:0x588fb8 DATA XREF: ipsec_state_asp+0x2f4
+    .rodata:0x588fb8 DATA XREF: ipsec_state_asp+0x274

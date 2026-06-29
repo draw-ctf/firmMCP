@@ -1,0 +1,28 @@
+Variable: s_arp_sys_00583e68
+Address:  0x583e68
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x583e68 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: arp_sys_asp (0x43e550)
+    Xref:     0x43e618
+    Disasm: addiu a0,s7,0x3e68
+
+    Function: arp_sys_asp (0x43e550)
+    Xref:     0x43e784
+    Disasm: addiu a0,s7,0x3e68
+
+    Function: arp_sys_data (0x43e370)
+    Xref:     0x43e3c0
+    Disasm: _addiu a0,a0,0x3e68
+
+[*] All References (Address only):
+    .rodata:0x583e68 DATA XREF: arp_sys_asp+0xc8
+    .rodata:0x583e68 DATA XREF: arp_sys_asp+0x234
+    .rodata:0x583e68 DATA XREF: arp_sys_data+0x50

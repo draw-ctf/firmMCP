@@ -1,0 +1,23 @@
+Variable: DAT_00586244
+Address:  0x586244
+Segment:  .rodata
+Size:     2 bytes
+--------------------
+
+Definition:
+.rodata:0x586244 .byte 2
+
+
+[*] Usage Context:
+--------------------
+    Function: dnsc_list_data (0x45f834)
+    Xref:     0x45f8a8
+    Disasm: lhu a0,0x6244(a1)
+
+    Function: sys_log_asp (0x45356c)
+    Xref:     0x4536c0
+    Disasm: lhu a2,0x6244(a1)
+
+[*] All References (Address only):
+    .rodata:0x586244 DATA XREF: dnsc_list_data+0x74
+    .rodata:0x586244 DATA XREF: sys_log_asp+0x154

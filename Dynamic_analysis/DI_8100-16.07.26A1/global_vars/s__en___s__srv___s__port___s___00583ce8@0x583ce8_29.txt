@@ -1,0 +1,18 @@
+Variable: s_{en:'%s',srv:'%s',port:'%s',_00583ce8
+Address:  0x583ce8
+Segment:  .rodata
+Size:     29 bytes
+--------------------
+
+Definition:
+.rodata:0x583ce8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: dbsrv_data (0x43ce80)
+    Xref:     0x43cf14
+    Disasm: addiu a1,a1,0x3ce8
+
+[*] All References (Address only):
+    .rodata:0x583ce8 DATA XREF: dbsrv_data+0x94

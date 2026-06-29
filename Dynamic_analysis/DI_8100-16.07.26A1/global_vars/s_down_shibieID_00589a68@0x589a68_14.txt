@@ -1,0 +1,18 @@
+Variable: s_down_shibieID_00589a68
+Address:  0x589a68
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x589a68 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00476af4 (0x476af4)
+    Xref:     0x476c50
+    Disasm: _addiu a1,a1,-0x6598
+
+[*] All References (Address only):
+    .rodata:0x589a68 DATA XREF: FUN_00476af4+0x15c

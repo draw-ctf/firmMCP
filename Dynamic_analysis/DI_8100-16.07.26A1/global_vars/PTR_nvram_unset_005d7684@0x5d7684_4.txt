@@ -1,0 +1,108 @@
+Variable: PTR_nvram_unset_005d7684
+Address:  0x5d7684
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7684 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: thd_update_asp (0x4510b8)
+    Xref:     0x4511ac
+    Disasm: lw t9,-0x779c(gp)
+
+    Function: ovpn_def_asp (0x4264b0)
+    Xref:     0x426604
+    Disasm: lw t9,-0x779c(gp)
+
+    Function: ovpn_def_asp (0x4264b0)
+    Xref:     0x426618
+    Disasm: lw t9,-0x779c(gp)
+
+    Function: ovpn_def_asp (0x4264b0)
+    Xref:     0x42662c
+    Disasm: lw t9,-0x779c(gp)
+
+    Function: ovpn_def_asp (0x4264b0)
+    Xref:     0x426640
+    Disasm: lw t9,-0x779c(gp)
+
+    Function: FUN_00442e58 (0x442e58)
+    Xref:     0x4432e0
+    Disasm: lw t9,-0x779c(gp)
+
+    Function: FUN_00442e58 (0x442e58)
+    Xref:     0x44330c
+    Disasm: lw t9,-0x779c(gp)
+
+    Function: FUN_00442e58 (0x442e58)
+    Xref:     0x443338
+    Disasm: lw t9,-0x779c(gp)
+
+    Function: filegl_asp (0x44ca64)
+    Xref:     0x44cadc
+    Disasm: lw t9,-0x779c(gp)
+
+    Function: filegl_asp (0x44ca64)
+    Xref:     0x44cbe8
+    Disasm: _lw t9,-0x779c(gp)
+
+    Function: tgfile_asp (0x426ae4)
+    Xref:     0x426b3c
+    Disasm: lw t9,-0x779c(gp)
+
+    Function: mrclfile_del_asp (0x427f48)
+    Xref:     0x4280d0
+    Disasm: lw t9,-0x779c(gp)
+
+    Function: main (0x413b14)
+    Xref:     0x413b98
+    Disasm: lw t9,-0x779c(gp)
+
+    Function: start_wan_reconn_parm (0x41bf98)
+    Xref:     0x41c208
+    Disasm: lw t9,-0x779c(gp)
+
+    Function: start_wan_reconn_parm (0x41bf98)
+    Xref:     0x41c288
+    Disasm: lw t9,-0x779c(gp)
+
+    Function: start_wan_reconn_parm (0x41bf98)
+    Xref:     0x41c394
+    Disasm: lw t9,-0x779c(gp)
+
+    Function: start_wan_reconn_parm (0x41bf98)
+    Xref:     0x41c3bc
+    Disasm: lw t9,-0x779c(gp)
+
+    Function: start_wan_reconn_parm (0x41bf98)
+    Xref:     0x41c40c
+    Disasm: lw t9,-0x779c(gp)
+
+    Function: url_update_asp (0x482bbc)
+    Xref:     0x482cb0
+    Disasm: lw t9,-0x779c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7684 DATA XREF: thd_update_asp+0xf4
+    .got:0x5d7684 DATA XREF: ovpn_def_asp+0x154
+    .got:0x5d7684 DATA XREF: ovpn_def_asp+0x168
+    .got:0x5d7684 DATA XREF: ovpn_def_asp+0x17c
+    .got:0x5d7684 DATA XREF: ovpn_def_asp+0x190
+    .got:0x5d7684 DATA XREF: FUN_00442e58+0x488
+    .got:0x5d7684 DATA XREF: FUN_00442e58+0x4b4
+    .got:0x5d7684 DATA XREF: FUN_00442e58+0x4e0
+    .got:0x5d7684 DATA XREF: filegl_asp+0x78
+    .got:0x5d7684 DATA XREF: filegl_asp+0x184
+    .got:0x5d7684 DATA XREF: tgfile_asp+0x58
+    .got:0x5d7684 DATA XREF: mrclfile_del_asp+0x188
+    .got:0x5d7684 DATA XREF: main+0x84
+    .got:0x5d7684 DATA XREF: start_wan_reconn_parm+0x270
+    .got:0x5d7684 DATA XREF: start_wan_reconn_parm+0x2f0
+    .got:0x5d7684 DATA XREF: start_wan_reconn_parm+0x3fc
+    .got:0x5d7684 DATA XREF: start_wan_reconn_parm+0x424
+    .got:0x5d7684 DATA XREF: start_wan_reconn_parm+0x474
+    .got:0x5d7684 DATA XREF: url_update_asp+0xf4

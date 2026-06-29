@@ -1,0 +1,18 @@
+Variable: DAT_00583e55
+Address:  0x583e55
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x583e55 .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: get_json_data_len (0x43e070)
+    Xref:     0x43e0f0
+    Disasm: lbu v0,0x1(t5)
+
+[*] All References (Address only):
+    .rodata:0x583e55 DATA XREF: get_json_data_len+0x80

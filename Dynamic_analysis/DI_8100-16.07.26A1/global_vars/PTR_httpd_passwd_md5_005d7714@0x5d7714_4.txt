@@ -1,0 +1,33 @@
+Variable: PTR_httpd_passwd_md5_005d7714
+Address:  0x5d7714
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7714 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x413140
+    Disasm: lw t9,-0x770c(gp)
+
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x413154
+    Disasm: lw t9,-0x770c(gp)
+
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x413168
+    Disasm: lw t9,-0x770c(gp)
+
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x41321c
+    Disasm: lw t9,-0x770c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7714 DATA XREF: set_jhttpd_info+0x3d4
+    .got:0x5d7714 DATA XREF: set_jhttpd_info+0x3e8
+    .got:0x5d7714 DATA XREF: set_jhttpd_info+0x3fc
+    .got:0x5d7714 DATA XREF: set_jhttpd_info+0x4b0

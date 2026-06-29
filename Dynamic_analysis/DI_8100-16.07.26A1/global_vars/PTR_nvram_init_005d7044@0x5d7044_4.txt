@@ -1,0 +1,18 @@
+Variable: PTR_nvram_init_005d7044
+Address:  0x5d7044
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7044 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: start_wan_reconn_parm (0x41bf98)
+    Xref:     0x41c1a4
+    Disasm: lw t9,-0x7ddc(gp)
+
+[*] All References (Address only):
+    .got:0x5d7044 DATA XREF: start_wan_reconn_parm+0x20c

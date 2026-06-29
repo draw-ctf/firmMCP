@@ -1,0 +1,24 @@
+Variable: s_HTTP/1.1_%u_%s_00486dc0
+Address:  0x486dc0
+Segment:  .rodata
+Size:     17 bytes
+--------------------
+
+Definition:
+.rodata:0x486dc0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_realm (0x415d38)
+    Xref:     0x415d84
+    Disasm: lw a1,0x0(v0)
+
+    Function: httpd_send_realm_admin (0x415eb0)
+    Xref:     0x416048
+    Disasm: lw a1,0x0(v0)
+
+[*] All References (Address only):
+    .rodata:0x486dc0 DATA XREF: httpd_send_realm+0x4c
+    .rodata:0x486dc0 DATA XREF: httpd_send_realm_admin+0x198
+    .rodata:0x486dc0 DATA XREF: 0x5d10c0

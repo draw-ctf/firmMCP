@@ -1,0 +1,16 @@
+Variable: file_80
+Address:  0x5d35f0
+Segment:  .data
+Size:     36 bytes
+--------------------
+
+Definition:
+.data:0x5d35f0 .byte 36
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    .data:0x5d35f0 DATA XREF: 0x0
+    .data:0x5d35f0 DATA XREF: 0x5d78b8
+    .data:0x5d35f0 DATA XREF: 0x5d1250

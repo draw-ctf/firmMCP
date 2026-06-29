@@ -1,0 +1,23 @@
+Variable: s_WscModeOption_00589fb0
+Address:  0x589fb0
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x589fb0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: WPSRestart (0x478424)
+    Xref:     0x47850c
+    Disasm: _addiu a0,a0,-0x6050
+
+    Function: WPSAPPBCStartAll (0x47eed4)
+    Xref:     0x47eef8
+    Disasm: _addiu a0,a0,-0x6050
+
+[*] All References (Address only):
+    .rodata:0x589fb0 DATA XREF: WPSRestart+0xe8
+    .rodata:0x589fb0 DATA XREF: WPSAPPBCStartAll+0x24

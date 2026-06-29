@@ -1,0 +1,38 @@
+Variable: s_url_member_0058b35c
+Address:  0x58b35c
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x58b35c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: url_memberfile_cgi (0x481248)
+    Xref:     0x481324
+    Disasm: addiu a0,a0,-0x4ca4
+
+    Function: url_memberfile_cgi (0x481248)
+    Xref:     0x481318
+    Disasm: _addiu a0,a0,-0x4ca4
+
+    Function: url_member_asp (0x480a04)
+    Xref:     0x480c0c
+    Disasm: addiu a0,a0,-0x4ca4
+
+    Function: url_member_asp (0x480a04)
+    Xref:     0x480e90
+    Disasm: addiu a0,a0,-0x4ca4
+
+    Function: url_member_data (0x4807f0)
+    Xref:     0x480888
+    Disasm: _addiu a0,a0,-0x4ca4
+
+[*] All References (Address only):
+    .rodata:0x58b35c DATA XREF: url_memberfile_cgi+0xdc
+    .rodata:0x58b35c DATA XREF: url_memberfile_cgi+0xd0
+    .rodata:0x58b35c DATA XREF: url_member_asp+0x208
+    .rodata:0x58b35c DATA XREF: url_member_asp+0x48c
+    .rodata:0x58b35c DATA XREF: url_member_data+0x98

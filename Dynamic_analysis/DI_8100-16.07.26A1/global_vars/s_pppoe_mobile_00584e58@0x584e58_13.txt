@@ -1,0 +1,18 @@
+Variable: s_pppoe/mobile_00584e58
+Address:  0x584e58
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x584e58 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: usersfile_cgi (0x4477d0)
+    Xref:     0x448158
+    Disasm: _addiu a1,a1,0x4e58
+
+[*] All References (Address only):
+    .rodata:0x584e58 DATA XREF: usersfile_cgi+0x988

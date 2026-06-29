@@ -1,0 +1,18 @@
+Variable: PTR_set_link_status_by_id_005d7694
+Address:  0x5d7694
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7694 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: port_mode_asp (0x429a98)
+    Xref:     0x429cdc
+    Disasm: lw t9,-0x778c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7694 DATA XREF: port_mode_asp+0x244

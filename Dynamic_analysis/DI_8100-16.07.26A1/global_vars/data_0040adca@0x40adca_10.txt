@@ -1,0 +1,13 @@
+Variable: data_0040adca
+Address:  0x40adca
+Segment:  .dynstr
+Size:     10 bytes
+--------------------
+
+Definition:
+.dynstr:0x40adca .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

@@ -1,0 +1,13 @@
+Variable: data_0040ae17
+Address:  0x40ae17
+Segment:  .dynstr
+Size:     10 bytes
+--------------------
+
+Definition:
+.dynstr:0x40ae17 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

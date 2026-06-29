@@ -1,0 +1,33 @@
+Variable: PTR_strftime_005d72d8
+Address:  0x5d72d8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d72d8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: base_ddns_data (0x41ec8c)
+    Xref:     0x41f650
+    Disasm: lw t9,-0x7b48(gp)
+
+    Function: base_ddns_data (0x41ec8c)
+    Xref:     0x41f784
+    Disasm: lw t9,-0x7b48(gp)
+
+    Function: asp_time (0x418128)
+    Xref:     0x418198
+    Disasm: lw t9,-0x7b48(gp)
+
+    Function: httpd_send_usb_file (0x410780)
+    Xref:     0x410aac
+    Disasm: lw t9,-0x7b48(gp)
+
+[*] All References (Address only):
+    .got:0x5d72d8 DATA XREF: base_ddns_data+0x9c4
+    .got:0x5d72d8 DATA XREF: base_ddns_data+0xaf8
+    .got:0x5d72d8 DATA XREF: asp_time+0x70
+    .got:0x5d72d8 DATA XREF: httpd_send_usb_file+0x32c

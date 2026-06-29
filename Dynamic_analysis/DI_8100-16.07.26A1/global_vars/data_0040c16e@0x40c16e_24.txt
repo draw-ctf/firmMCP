@@ -1,0 +1,13 @@
+Variable: data_0040c16e
+Address:  0x40c16e
+Segment:  .dynstr
+Size:     24 bytes
+--------------------
+
+Definition:
+.dynstr:0x40c16e .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

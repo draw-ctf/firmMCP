@@ -1,0 +1,23 @@
+Variable: PTR_gl_exec_service_name_005d7818
+Address:  0x5d7818
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7818 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: __restart_jhttpd_fun (0x42b868)
+    Xref:     0x42b87c
+    Disasm: _lw a0,-0x7608(gp)
+
+    Function: jhl_gl_restart_jhttpd (0x42b880)
+    Xref:     0x42b8b8
+    Disasm: lw a0,-0x7608(gp)
+
+[*] All References (Address only):
+    .got:0x5d7818 DATA XREF: __restart_jhttpd_fun+0x14
+    .got:0x5d7818 DATA XREF: jhl_gl_restart_jhttpd+0x38

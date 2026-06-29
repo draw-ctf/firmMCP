@@ -1,0 +1,18 @@
+Variable: PTR_getWlanWdsInfo_005d7cd0
+Address:  0x5d7cd0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7cd0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047ca14 (0x47ca14)
+    Xref:     0x47cae0
+    Disasm: lw t9,-0x7150(gp)
+
+[*] All References (Address only):
+    .got:0x5d7cd0 DATA XREF: FUN_0047ca14+0xcc

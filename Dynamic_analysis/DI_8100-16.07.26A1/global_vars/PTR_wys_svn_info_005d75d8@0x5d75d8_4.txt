@@ -1,0 +1,23 @@
+Variable: PTR_wys_svn_info_005d75d8
+Address:  0x5d75d8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d75d8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: upgrade_data (0x42c5c8)
+    Xref:     0x42c6dc
+    Disasm: lw v1,-0x7848(gp)
+
+    Function: FUN_0042e280 (0x42e280)
+    Xref:     0x42e368
+    Disasm: lw v1,-0x7848(gp)
+
+[*] All References (Address only):
+    .got:0x5d75d8 DATA XREF: upgrade_data+0x114
+    .got:0x5d75d8 DATA XREF: FUN_0042e280+0xe8

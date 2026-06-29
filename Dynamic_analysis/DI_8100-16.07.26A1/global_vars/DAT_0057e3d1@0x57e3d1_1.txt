@@ -1,0 +1,158 @@
+Variable: DAT_0057e3d1
+Address:  0x57e3d1
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x57e3d1 .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: thdctlist_data (0x468c54)
+    Xref:     0x468f4c
+    Disasm: lbu v1,0x1(v0)
+
+    Function: hictlistxx2_data (0x434814)
+    Xref:     0x434b1c
+    Disasm: lbu v1,0x1(v0)
+
+    Function: dnsc_list_data (0x45f834)
+    Xref:     0x45fa90
+    Disasm: lbu v1,0x1(v0)
+
+    Function: qqlist_data (0x4360cc)
+    Xref:     0x436234
+    Disasm: lbu v1,0x1(v0)
+
+    Function: urlgidlist_data (0x48289c)
+    Xref:     0x482954
+    Disasm: lbu a0,0x1(v1)
+
+    Function: mr_list_data (0x4654b0)
+    Xref:     0x465568
+    Disasm: lbu a2,0x1(a0)
+
+    Function: get_mrcl_type_data (0x428940)
+    Xref:     0x428d68
+    Disasm: lbu a2,0x1(a0)
+
+    Function: hictlistxx_data (0x434d78)
+    Xref:     0x435088
+    Disasm: lbu v1,0x1(v0)
+
+    Function: menu_1_1_data (0x482de0)
+    Xref:     0x482fe4
+    Disasm: lbu a3,0x1(v0)
+
+    Function: dns_tebie_data (0x45cd80)
+    Xref:     0x45cf00
+    Disasm: lbu a3,0x1(v0)
+
+    Function: asp_activeroutes (0x417e70)
+    Xref:     0x41808c
+    Disasm: lbu a0,0x1(v1)
+
+    Function: menu_nat_more_data (0x423664)
+    Xref:     0x4237ec
+    Disasm: lbu v1,0x1(v0)
+
+    Function: router_data (0x420e0c)
+    Xref:     0x420ff4
+    Disasm: lbu a1,0x1(v0)
+
+    Function: router_data (0x420e0c)
+    Xref:     0x42109c
+    Disasm: lbu a2,0x1(v1)
+
+    Function: web_user_data (0x448230)
+    Xref:     0x44862c
+    Disasm: lbu v1,0x1(v0)
+
+    Function: hictlist_data (0x4342fc)
+    Xref:     0x4345b0
+    Disasm: lbu v1,0x1(v0)
+
+    Function: sys_log_data (0x453ef8)
+    Xref:     0x45405c
+    Disasm: lbu v1,0x1(v0)
+
+    Function: shibie_id_data (0x4352e8)
+    Xref:     0x4354ec
+    Disasm: lbu v1,0x1(v0)
+
+    Function: FUN_004826ec (0x4826ec)
+    Xref:     0x4827a4
+    Disasm: lbu a0,0x1(v1)
+
+    Function: FUN_00448694 (0x448694)
+    Xref:     0x44885c
+    Disasm: lbu v1,0x1(v0)
+
+    Function: hilist_data (0x433e80)
+    Xref:     0x434128
+    Disasm: lbu v1,0x1(v0)
+
+    Function: get_wans_data (0x4322b4)
+    Xref:     0x4324ac
+    Disasm: lbu v1,0x1(v0)
+
+    Function: dlink_sys_log_data (0x45337c)
+    Xref:     0x45342c
+    Disasm: lbu a1,0x1(v1)
+
+    Function: dhcp_list_data (0x44f73c)
+    Xref:     0x44f934
+    Disasm: lbu v1,0x1(v0)
+
+    Function: spqos_data (0x4363e0)
+    Xref:     0x4365a8
+    Disasm: lbu a3,0x1(v0)
+
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418d50
+    Disasm: lbu a1,0x1(v0)
+
+    Function: tgfiles_buf (0x426b98)
+    Xref:     0x426cdc
+    Disasm: lbu a0,0x1(v1)
+
+    Function: mrprot_data (0x462f80)
+    Xref:     0x463140
+    Disasm: lbu a1,0x1(v0)
+
+    Function: pppoe_list_data (0x4467b4)
+    Xref:     0x4468ac
+    Disasm: lbu v1,0x1(v0)
+
+[*] All References (Address only):
+    .rodata:0x57e3d1 DATA XREF: thdctlist_data+0x2f8
+    .rodata:0x57e3d1 DATA XREF: hictlistxx2_data+0x308
+    .rodata:0x57e3d1 DATA XREF: dnsc_list_data+0x25c
+    .rodata:0x57e3d1 DATA XREF: qqlist_data+0x168
+    .rodata:0x57e3d1 DATA XREF: urlgidlist_data+0xb8
+    .rodata:0x57e3d1 DATA XREF: mr_list_data+0xb8
+    .rodata:0x57e3d1 DATA XREF: get_mrcl_type_data+0x428
+    .rodata:0x57e3d1 DATA XREF: hictlistxx_data+0x310
+    .rodata:0x57e3d1 DATA XREF: menu_1_1_data+0x204
+    .rodata:0x57e3d1 DATA XREF: dns_tebie_data+0x180
+    .rodata:0x57e3d1 DATA XREF: asp_activeroutes+0x21c
+    .rodata:0x57e3d1 DATA XREF: menu_nat_more_data+0x188
+    .rodata:0x57e3d1 DATA XREF: router_data+0x1e8
+    .rodata:0x57e3d1 DATA XREF: router_data+0x290
+    .rodata:0x57e3d1 DATA XREF: web_user_data+0x3fc
+    .rodata:0x57e3d1 DATA XREF: hictlist_data+0x2b4
+    .rodata:0x57e3d1 DATA XREF: sys_log_data+0x164
+    .rodata:0x57e3d1 DATA XREF: shibie_id_data+0x204
+    .rodata:0x57e3d1 DATA XREF: FUN_004826ec+0xb8
+    .rodata:0x57e3d1 DATA XREF: FUN_00448694+0x1c8
+    .rodata:0x57e3d1 DATA XREF: hilist_data+0x2a8
+    .rodata:0x57e3d1 DATA XREF: get_wans_data+0x1f8
+    .rodata:0x57e3d1 DATA XREF: dlink_sys_log_data+0xb0
+    .rodata:0x57e3d1 DATA XREF: dhcp_list_data+0x1f8
+    .rodata:0x57e3d1 DATA XREF: spqos_data+0x1c8
+    .rodata:0x57e3d1 DATA XREF: state_view_data+0x570
+    .rodata:0x57e3d1 DATA XREF: tgfiles_buf+0x144
+    .rodata:0x57e3d1 DATA XREF: mrprot_data+0x1c0
+    .rodata:0x57e3d1 DATA XREF: pppoe_list_data+0xf8

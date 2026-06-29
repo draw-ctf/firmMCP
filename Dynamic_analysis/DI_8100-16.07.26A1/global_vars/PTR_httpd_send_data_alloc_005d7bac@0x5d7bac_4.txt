@@ -1,0 +1,83 @@
+Variable: PTR_httpd_send_data_alloc_005d7bac
+Address:  0x5d7bac
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7bac .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_realm (0x415d38)
+    Xref:     0x415e4c
+    Disasm: lw t9,-0x7274(gp)
+
+    Function: httpd_send_big_file (0x40e9d0)
+    Xref:     0x40ebd8
+    Disasm: lw t9,-0x7274(gp)
+
+    Function: getinfo (0x42e1fc)
+    Xref:     0x42e258
+    Disasm: lw t9,-0x7274(gp)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40fb54
+    Disasm: lw t9,-0x7274(gp)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40fd50
+    Disasm: lw t9,-0x7274(gp)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40f968
+    Disasm: _lw t9,-0x7274(gp)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40f934
+    Disasm: lw t9,-0x7274(gp)
+
+    Function: httpd_send_info (0x40dd80)
+    Xref:     0x40df34
+    Disasm: lw t9,-0x7274(gp)
+
+    Function: httpd_send_html_file (0x411afc)
+    Xref:     0x411ca4
+    Disasm: lw t9,-0x7274(gp)
+
+    Function: httpd_send_referer (0x40d2e4)
+    Xref:     0x40d358
+    Disasm: lw t9,-0x7274(gp)
+
+    Function: httpd_send_realm_admin (0x415eb0)
+    Xref:     0x4160f8
+    Disasm: lw t9,-0x7274(gp)
+
+    Function: httpd_start (0x40ef18)
+    Xref:     0x40f090
+    Disasm: lw t9,-0x7274(gp)
+
+    Function: httpd_send_mime_file (0x4117d8)
+    Xref:     0x411980
+    Disasm: lw t9,-0x7274(gp)
+
+    Function: FUN_0040f398 (0x40f398)
+    Xref:     0x40f570
+    Disasm: lw t9,-0x7274(gp)
+
+[*] All References (Address only):
+    .got:0x5d7bac DATA XREF: httpd_send_realm+0x114
+    .got:0x5d7bac DATA XREF: httpd_send_big_file+0x208
+    .got:0x5d7bac DATA XREF: getinfo+0x5c
+    .got:0x5d7bac DATA XREF: httpd_cgi_ret+0x560
+    .got:0x5d7bac DATA XREF: httpd_cgi_ret+0x75c
+    .got:0x5d7bac DATA XREF: httpd_cgi_ret+0x374
+    .got:0x5d7bac DATA XREF: httpd_cgi_ret+0x340
+    .got:0x5d7bac DATA XREF: httpd_send_info+0x1b4
+    .got:0x5d7bac DATA XREF: httpd_send_html_file+0x1a8
+    .got:0x5d7bac DATA XREF: httpd_send_referer+0x74
+    .got:0x5d7bac DATA XREF: httpd_send_realm_admin+0x248
+    .got:0x5d7bac DATA XREF: httpd_start+0x178
+    .got:0x5d7bac DATA XREF: httpd_send_mime_file+0x1a8
+    .got:0x5d7bac DATA XREF: FUN_0040f398+0x1d8

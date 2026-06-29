@@ -1,0 +1,18 @@
+Variable: PTR___httpd_enter_hash_005d7f94
+Address:  0x5d7f94
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7f94 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_conn_add (0x413438)
+    Xref:     0x413528
+    Disasm: lw t9,-0x6e8c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7f94 DATA XREF: httpd_conn_add+0xf0

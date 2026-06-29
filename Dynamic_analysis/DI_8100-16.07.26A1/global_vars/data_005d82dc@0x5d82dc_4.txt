@@ -1,0 +1,13 @@
+Variable: data_005d82dc
+Address:  0x5d82dc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d82dc .ptr 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

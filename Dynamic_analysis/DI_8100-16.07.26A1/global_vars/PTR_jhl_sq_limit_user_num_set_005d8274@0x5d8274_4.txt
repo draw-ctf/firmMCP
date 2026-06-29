@@ -1,0 +1,18 @@
+Variable: PTR_jhl_sq_limit_user_num_set_005d8274
+Address:  0x5d8274
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8274 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043c600 (0x43c600)
+    Xref:     0x43c66c
+    Disasm: lw t9,-0x6bac(gp)
+
+[*] All References (Address only):
+    .got:0x5d8274 DATA XREF: FUN_0043c600+0x6c

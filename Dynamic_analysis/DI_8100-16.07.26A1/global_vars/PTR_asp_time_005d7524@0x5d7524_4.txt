@@ -1,0 +1,28 @@
+Variable: PTR_asp_time_005d7524
+Address:  0x5d7524
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7524 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: menu_1_1_data (0x482de0)
+    Xref:     0x482eb0
+    Disasm: lw t9,-0x78fc(gp)
+
+    Function: shut_set_data (0x48323c)
+    Xref:     0x483360
+    Disasm: lw t9,-0x78fc(gp)
+
+    Function: base_time_data (0x41eb00)
+    Xref:     0x41eb40
+    Disasm: lw t9,-0x78fc(gp)
+
+[*] All References (Address only):
+    .got:0x5d7524 DATA XREF: menu_1_1_data+0xd0
+    .got:0x5d7524 DATA XREF: shut_set_data+0x124
+    .got:0x5d7524 DATA XREF: base_time_data+0x40

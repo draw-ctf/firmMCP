@@ -1,0 +1,23 @@
+Variable: PTR_jhl_stop_redial_005d737c
+Address:  0x5d737c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d737c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_3g_set (0x455c78)
+    Xref:     0x4561ec
+    Disasm: lw t9,-0x7aa4(gp)
+
+    Function: wan_3g_set (0x455c78)
+    Xref:     0x45607c
+    Disasm: lw t9,-0x7aa4(gp)
+
+[*] All References (Address only):
+    .got:0x5d737c DATA XREF: wan_3g_set+0x574
+    .got:0x5d737c DATA XREF: wan_3g_set+0x404

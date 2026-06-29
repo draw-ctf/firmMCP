@@ -1,0 +1,18 @@
+Variable: s_url_old_005875c0
+Address:  0x5875c0
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x5875c0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0045e83c (0x45e83c)
+    Xref:     0x45e910
+    Disasm: _addiu a1,a1,0x75c0
+
+[*] All References (Address only):
+    .rodata:0x5875c0 DATA XREF: FUN_0045e83c+0xd4

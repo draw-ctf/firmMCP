@@ -1,0 +1,18 @@
+Variable: s_mac_wl_00581c7c
+Address:  0x581c7c
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x581c7c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: sq_cgi (0x4501f0)
+    Xref:     0x450398
+    Disasm: _addiu a0,a0,0x1c7c
+
+[*] All References (Address only):
+    .rodata:0x581c7c DATA XREF: sq_cgi+0x1a8

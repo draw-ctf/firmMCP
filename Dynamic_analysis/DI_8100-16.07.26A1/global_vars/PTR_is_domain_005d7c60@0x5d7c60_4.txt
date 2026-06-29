@@ -1,0 +1,18 @@
+Variable: PTR_is_domain_005d7c60
+Address:  0x5d7c60
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7c60 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: show_ipsec_status (0x46c934)
+    Xref:     0x46cdd4
+    Disasm: lw t9,-0x71c0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7c60 DATA XREF: show_ipsec_status+0x4a0

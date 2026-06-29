@@ -1,0 +1,18 @@
+Variable: PTR_start_auto_reboot_005d7a58
+Address:  0x5d7a58
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7a58 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: auto_reboot_asp (0x42a180)
+    Xref:     0x42a264
+    Disasm: lw t9,-0x73c8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7a58 DATA XREF: auto_reboot_asp+0xe4

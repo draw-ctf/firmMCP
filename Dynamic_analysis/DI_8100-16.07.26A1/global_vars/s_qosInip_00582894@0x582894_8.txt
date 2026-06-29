@@ -1,0 +1,28 @@
+Variable: s_qosInip_00582894
+Address:  0x582894
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x582894 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: qos_asp (0x42fc90)
+    Xref:     0x42fda4
+    Disasm: _addiu a0,a0,0x2894
+
+    Function: qos_asp (0x42fc90)
+    Xref:     0x42fe70
+    Disasm: _addiu a0,a0,0x2894
+
+    Function: qos_data (0x42f880)
+    Xref:     0x42fb80
+    Disasm: _addiu a0,a0,0x2894
+
+[*] All References (Address only):
+    .rodata:0x582894 DATA XREF: qos_asp+0x114
+    .rodata:0x582894 DATA XREF: qos_asp+0x1e0
+    .rodata:0x582894 DATA XREF: qos_data+0x300

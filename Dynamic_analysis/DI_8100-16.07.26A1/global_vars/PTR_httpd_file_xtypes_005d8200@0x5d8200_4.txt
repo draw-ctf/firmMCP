@@ -1,0 +1,68 @@
+Variable: PTR_httpd_file_xtypes_005d8200
+Address:  0x5d8200
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8200 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_find_type (0x40c4c0)
+    Xref:     0x40c534
+    Disasm: lw v0,-0x6c20(gp)
+
+    Function: httpd_find_type (0x40c4c0)
+    Xref:     0x40c5c4
+    Disasm: lw v0,-0x6c20(gp)
+
+    Function: httpd_find_type (0x40c4c0)
+    Xref:     0x40c5b4
+    Disasm: lw v0,-0x6c20(gp)
+
+    Function: httpd_find_type (0x40c4c0)
+    Xref:     0x40c5f8
+    Disasm: lw v0,-0x6c20(gp)
+
+    Function: httpd_find_type (0x40c4c0)
+    Xref:     0x40c5e8
+    Disasm: lw v0,-0x6c20(gp)
+
+    Function: httpd_find_type (0x40c4c0)
+    Xref:     0x40c520
+    Disasm: lw v0,-0x6c20(gp)
+
+    Function: httpd_find_type (0x40c4c0)
+    Xref:     0x40c580
+    Disasm: lw v0,-0x6c20(gp)
+
+    Function: httpd_find_type (0x40c4c0)
+    Xref:     0x40c608
+    Disasm: lw v0,-0x6c20(gp)
+
+    Function: httpd_find_type (0x40c4c0)
+    Xref:     0x40c55c
+    Disasm: lw v0,-0x6c20(gp)
+
+    Function: httpd_find_type (0x40c4c0)
+    Xref:     0x40c590
+    Disasm: lw v0,-0x6c20(gp)
+
+    Function: httpd_find_type (0x40c4c0)
+    Xref:     0x40c548
+    Disasm: lw v0,-0x6c20(gp)
+
+[*] All References (Address only):
+    .got:0x5d8200 DATA XREF: httpd_find_type+0x74
+    .got:0x5d8200 DATA XREF: httpd_find_type+0x104
+    .got:0x5d8200 DATA XREF: httpd_find_type+0xf4
+    .got:0x5d8200 DATA XREF: httpd_find_type+0x138
+    .got:0x5d8200 DATA XREF: httpd_find_type+0x128
+    .got:0x5d8200 DATA XREF: httpd_find_type+0x60
+    .got:0x5d8200 DATA XREF: httpd_find_type+0xc0
+    .got:0x5d8200 DATA XREF: httpd_find_type+0x148
+    .got:0x5d8200 DATA XREF: httpd_find_type+0x9c
+    .got:0x5d8200 DATA XREF: httpd_find_type+0xd0
+    .got:0x5d8200 DATA XREF: httpd_find_type+0x88

@@ -1,0 +1,13 @@
+Variable: data_0049c30a
+Address:  0x49c30a
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x49c30a .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

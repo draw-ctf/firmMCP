@@ -1,0 +1,18 @@
+Variable: PTR_jhl_parm_get_def_005d73d8
+Address:  0x5d73d8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d73d8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: homepage_push_data (0x4657e0)
+    Xref:     0x46584c
+    Disasm: lw t9,-0x7a48(gp)
+
+[*] All References (Address only):
+    .got:0x5d73d8 DATA XREF: homepage_push_data+0x6c

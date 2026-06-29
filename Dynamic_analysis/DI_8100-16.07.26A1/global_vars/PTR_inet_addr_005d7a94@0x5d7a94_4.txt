@@ -1,0 +1,18 @@
+Variable: PTR_inet_addr_005d7a94
+Address:  0x5d7a94
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7a94 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: get_client_info (0x417d2c)
+    Xref:     0x417de0
+    Disasm: _lw t9,-0x738c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7a94 DATA XREF: get_client_info+0xb4

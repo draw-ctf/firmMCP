@@ -1,0 +1,18 @@
+Variable: PTR_thd_group_str_add_005d6f4c
+Address:  0x5d6f4c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6f4c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: thd_memberfile_cgi (0x452a20)
+    Xref:     0x452bc8
+    Disasm: lw t9,-0x7ed4(gp)
+
+[*] All References (Address only):
+    .got:0x5d6f4c DATA XREF: thd_memberfile_cgi+0x1a8

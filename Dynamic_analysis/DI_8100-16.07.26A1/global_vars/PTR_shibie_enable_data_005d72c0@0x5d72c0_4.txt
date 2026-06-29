@@ -1,0 +1,18 @@
+Variable: PTR_shibie_enable_data_005d72c0
+Address:  0x5d72c0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d72c0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: shibie_enable_asp (0x47485c)
+    Xref:     0x474898
+    Disasm: lw t9,-0x7b60(gp)
+
+[*] All References (Address only):
+    .got:0x5d72c0 DATA XREF: shibie_enable_asp+0x3c

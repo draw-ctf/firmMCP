@@ -1,0 +1,18 @@
+Variable: s_<html><head><script_type='text/j_005823f0
+Address:  0x5823f0
+Segment:  .rodata
+Size:     185 bytes
+--------------------
+
+Definition:
+.rodata:0x5823f0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: upfile_cgi (0x42da50)
+    Xref:     0x42e0ac
+    Disasm: addiu a1,a1,0x23f0
+
+[*] All References (Address only):
+    .rodata:0x5823f0 DATA XREF: upfile_cgi+0x65c

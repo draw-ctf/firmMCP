@@ -1,0 +1,18 @@
+Variable: s_{"all":"%s","def_max":"%s","def__005838d0
+Address:  0x5838d0
+Segment:  .rodata
+Size:     258 bytes
+--------------------
+
+Definition:
+.rodata:0x5838d0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ddos_data (0x43b274)
+    Xref:     0x43b414
+    Disasm: _addiu a2,a2,0x38d0
+
+[*] All References (Address only):
+    .rodata:0x5838d0 DATA XREF: ddos_data+0x1a0

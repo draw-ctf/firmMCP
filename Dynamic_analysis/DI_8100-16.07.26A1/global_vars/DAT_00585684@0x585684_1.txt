@@ -1,0 +1,18 @@
+Variable: DAT_00585684
+Address:  0x585684
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x585684 .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: char_replace (0x44d678)
+    Xref:     0x44d6f4
+    Disasm: lbu v0,0x4(t4)
+
+[*] All References (Address only):
+    .rodata:0x585684 DATA XREF: char_replace+0x7c

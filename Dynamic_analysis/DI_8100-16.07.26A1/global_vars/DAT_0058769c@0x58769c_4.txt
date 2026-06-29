@@ -1,0 +1,18 @@
+Variable: DAT_0058769c
+Address:  0x58769c
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x58769c .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: upgrade_filter_cgi (0x45f4d4)
+    Xref:     0x45f5fc
+    Disasm: lw v1,0x0(a2)
+
+[*] All References (Address only):
+    .rodata:0x58769c DATA XREF: upgrade_filter_cgi+0x128

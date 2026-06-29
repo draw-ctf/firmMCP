@@ -1,0 +1,18 @@
+Variable: s_SHIBIE_%s_005894bc
+Address:  0x5894bc
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x5894bc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: shibie_group_data (0x470f5c)
+    Xref:     0x471018
+    Disasm: addiu a2,a2,-0x6b44
+
+[*] All References (Address only):
+    .rodata:0x5894bc DATA XREF: shibie_group_data+0xbc

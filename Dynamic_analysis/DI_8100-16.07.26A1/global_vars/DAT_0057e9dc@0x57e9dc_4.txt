@@ -1,0 +1,133 @@
+Variable: DAT_0057e9dc
+Address:  0x57e9dc
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x57e9dc .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043085c (0x43085c)
+    Xref:     0x431260
+    Disasm: lw a3,0xc(v0)
+
+    Function: FUN_0043c814 (0x43c814)
+    Xref:     0x43c974
+    Disasm: lw a3,0xc(v0)
+
+    Function: FUN_00456cb0 (0x456cb0)
+    Xref:     0x456d2c
+    Disasm: lw a3,0xc(v0)
+
+    Function: huser_asp (0x4198ac)
+    Xref:     0x4199bc
+    Disasm: lw a3,0xc(v0)
+
+    Function: huser_asp (0x4198ac)
+    Xref:     0x419a50
+    Disasm: lw a3,0xc(v0)
+
+    Function: qj_asp (0x445148)
+    Xref:     0x44528c
+    Disasm: lw a2,0xc(v0)
+
+    Function: FUN_00450508 (0x450508)
+    Xref:     0x450588
+    Disasm: lw a3,0xc(v0)
+
+    Function: FUN_00450508 (0x450508)
+    Xref:     0x4506c0
+    Disasm: lw a3,0xc(v0)
+
+    Function: msg_asp (0x443920)
+    Xref:     0x443a00
+    Disasm: lw t2,0xc(v0)
+
+    Function: saveparm_usb_asp (0x440a60)
+    Xref:     0x440be0
+    Disasm: lw a2,0xc(v0)
+
+    Function: macset_asp (0x420604)
+    Xref:     0x42067c
+    Disasm: lw a2,0xc(v0)
+
+    Function: switch_port_speed_asp (0x45bec8)
+    Xref:     0x45bf80
+    Disasm: lw t2,0xc(v0)
+
+    Function: switch_port_speed_asp (0x45bec8)
+    Xref:     0x45c010
+    Disasm: lw t2,0xc(v0)
+
+    Function: FUN_0044aec4 (0x44aec4)
+    Xref:     0x44af3c
+    Disasm: lw a3,0xc(v0)
+
+    Function: FUN_0044aec4 (0x44aec4)
+    Xref:     0x44afbc
+    Disasm: lw a3,0xc(v0)
+
+    Function: sq_asp (0x450a9c)
+    Xref:     0x450b18
+    Disasm: lw t2,0xc(v0)
+
+    Function: sq_asp (0x450a9c)
+    Xref:     0x450bc8
+    Disasm: lw t2,0xc(v0)
+
+    Function: FUN_0047c680 (0x47c680)
+    Xref:     0x47c714
+    Disasm: lw a3,0xc(v0)
+
+    Function: user_sms_asp (0x45c2ac)
+    Xref:     0x45c6b4
+    Disasm: lw a3,0xc(v0)
+
+    Function: user_sms_asp (0x45c2ac)
+    Xref:     0x45c740
+    Disasm: lw a3,0xc(v0)
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x441100
+    Disasm: lw a2,0xc(v0)
+
+    Function: FUN_00458b20 (0x458b20)
+    Xref:     0x458c38
+    Disasm: lw t2,0xc(v0)
+
+    Function: notify_asp (0x44dbfc)
+    Xref:     0x44dc8c
+    Disasm: lw a3,0xc(v0)
+
+    Function: FUN_0043cbb0 (0x43cbb0)
+    Xref:     0x43ce14
+    Disasm: lw a2,0xc(v0)
+
+[*] All References (Address only):
+    .rodata:0x57e9dc DATA XREF: FUN_0043085c+0xa04
+    .rodata:0x57e9dc DATA XREF: FUN_0043c814+0x160
+    .rodata:0x57e9dc DATA XREF: FUN_00456cb0+0x7c
+    .rodata:0x57e9dc DATA XREF: huser_asp+0x110
+    .rodata:0x57e9dc DATA XREF: huser_asp+0x1a4
+    .rodata:0x57e9dc DATA XREF: qj_asp+0x144
+    .rodata:0x57e9dc DATA XREF: FUN_00450508+0x80
+    .rodata:0x57e9dc DATA XREF: FUN_00450508+0x1b8
+    .rodata:0x57e9dc DATA XREF: msg_asp+0xe0
+    .rodata:0x57e9dc DATA XREF: saveparm_usb_asp+0x180
+    .rodata:0x57e9dc DATA XREF: macset_asp+0x78
+    .rodata:0x57e9dc DATA XREF: switch_port_speed_asp+0xb8
+    .rodata:0x57e9dc DATA XREF: switch_port_speed_asp+0x148
+    .rodata:0x57e9dc DATA XREF: FUN_0044aec4+0x78
+    .rodata:0x57e9dc DATA XREF: FUN_0044aec4+0xf8
+    .rodata:0x57e9dc DATA XREF: sq_asp+0x7c
+    .rodata:0x57e9dc DATA XREF: sq_asp+0x12c
+    .rodata:0x57e9dc DATA XREF: FUN_0047c680+0x94
+    .rodata:0x57e9dc DATA XREF: user_sms_asp+0x408
+    .rodata:0x57e9dc DATA XREF: user_sms_asp+0x494
+    .rodata:0x57e9dc DATA XREF: restore_usb_cgi+0x1a8
+    .rodata:0x57e9dc DATA XREF: FUN_00458b20+0x118
+    .rodata:0x57e9dc DATA XREF: notify_asp+0x90
+    .rodata:0x57e9dc DATA XREF: FUN_0043cbb0+0x264

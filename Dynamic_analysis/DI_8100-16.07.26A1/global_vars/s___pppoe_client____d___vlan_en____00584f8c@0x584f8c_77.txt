@@ -1,0 +1,18 @@
+Variable: s_{"pppoe_client":"%d","vlan_en":"_00584f8c
+Address:  0x584f8c
+Segment:  .rodata
+Size:     77 bytes
+--------------------
+
+Definition:
+.rodata:0x584f8c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: user_data (0x449070)
+    Xref:     0x44912c
+    Disasm: addiu a1,a1,0x4f8c
+
+[*] All References (Address only):
+    .rodata:0x584f8c DATA XREF: user_data+0xbc

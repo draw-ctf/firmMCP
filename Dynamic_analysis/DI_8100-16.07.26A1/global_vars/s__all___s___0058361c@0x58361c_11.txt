@@ -1,0 +1,53 @@
+Variable: s_{all:'%s'}_0058361c
+Address:  0x58361c
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x58361c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00438cd8 (0x438cd8)
+    Xref:     0x438ec8
+    Disasm: _addiu a2,a2,0x361c
+
+    Function: ip_group_data (0x439974)
+    Xref:     0x4399c8
+    Disasm: _addiu a1,a1,0x361c
+
+    Function: time_group_data (0x471190)
+    Xref:     0x4711ec
+    Disasm: _addiu a2,a2,0x361c
+
+    Function: yyxz_dlink_asp (0x4391b4)
+    Xref:     0x439390
+    Disasm: _addiu a1,a1,0x361c
+
+    Function: shibie_group_data (0x470f5c)
+    Xref:     0x4710c0
+    Disasm: _addiu a1,a1,0x361c
+
+    Function: shibie_group_data (0x470f5c)
+    Xref:     0x471144
+    Disasm: _addiu a1,a1,0x361c
+
+    Function: yyxz_data (0x438b64)
+    Xref:     0x438c08
+    Disasm: _addiu a2,a2,0x361c
+
+    Function: yyxz_data (0x438b64)
+    Xref:     0x438c88
+    Disasm: _addiu a2,a2,0x361c
+
+[*] All References (Address only):
+    .rodata:0x58361c DATA XREF: FUN_00438cd8+0x1f0
+    .rodata:0x58361c DATA XREF: ip_group_data+0x54
+    .rodata:0x58361c DATA XREF: time_group_data+0x5c
+    .rodata:0x58361c DATA XREF: yyxz_dlink_asp+0x1dc
+    .rodata:0x58361c DATA XREF: shibie_group_data+0x164
+    .rodata:0x58361c DATA XREF: shibie_group_data+0x1e8
+    .rodata:0x58361c DATA XREF: yyxz_data+0xa4
+    .rodata:0x58361c DATA XREF: yyxz_data+0x124

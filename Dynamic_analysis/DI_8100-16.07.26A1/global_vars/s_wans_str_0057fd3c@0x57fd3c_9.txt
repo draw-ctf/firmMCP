@@ -1,0 +1,38 @@
+Variable: s_wans_str_0057fd3c
+Address:  0x57fd3c
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x57fd3c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043267c (0x43267c)
+    Xref:     0x43269c
+    Disasm: _addiu a1,a1,-0x2c4
+
+    Function: wan_webset (0x41c430)
+    Xref:     0x41c488
+    Disasm: _addiu a1,a1,-0x2c4
+
+    Function: save_variables (0x42b95c)
+    Xref:     0x42b9ac
+    Disasm: _addiu a1,a1,-0x2c4
+
+    Function: mr_asp (0x464530)
+    Xref:     0x4647a8
+    Disasm: _addiu a1,a1,-0x2c4
+
+    Function: vpn_client_asp (0x46e300)
+    Xref:     0x46e370
+    Disasm: addiu a1,a1,-0x2c4
+
+[*] All References (Address only):
+    .rodata:0x57fd3c DATA XREF: FUN_0043267c+0x20
+    .rodata:0x57fd3c DATA XREF: wan_webset+0x58
+    .rodata:0x57fd3c DATA XREF: save_variables+0x50
+    .rodata:0x57fd3c DATA XREF: mr_asp+0x278
+    .rodata:0x57fd3c DATA XREF: vpn_client_asp+0x70

@@ -1,0 +1,19 @@
+Variable: s_defaults_005845a4
+Address:  0x5845a4
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x5845a4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: defaults_asp_timer_fun (0x4426c0)
+    Xref:     0x4427e4
+    Disasm: sw v1,0x1c(sp)
+
+[*] All References (Address only):
+    .rodata:0x5845a4 DATA XREF: defaults_asp_timer_fun+0x124
+    .rodata:0x5845a4 DATA XREF: 0x5d48e4

@@ -1,0 +1,63 @@
+Variable: s_ipsec_mode_00588c50
+Address:  0x588c50
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x588c50 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_net_asp (0x46c054)
+    Xref:     0x46c7d8
+    Disasm: _addiu a0,s1,-0x73b0
+
+    Function: ipsec_net_asp (0x46c054)
+    Xref:     0x46c810
+    Disasm: addiu a0,s1,-0x73b0
+
+    Function: ipsec_net_asp (0x46c054)
+    Xref:     0x46c830
+    Disasm: addiu a0,a0,-0x73b0
+
+    Function: ipsec_l2tp_asp (0x46b954)
+    Xref:     0x46bb44
+    Disasm: addiu a0,v0,-0x73b0
+
+    Function: ipsec_l2tp_asp (0x46b954)
+    Xref:     0x46bc50
+    Disasm: _addiu a0,v0,-0x73b0
+
+    Function: ipsec_l2tp_asp (0x46b954)
+    Xref:     0x46bd18
+    Disasm: addiu a0,v0,-0x73b0
+
+    Function: ipsec_road_asp (0x46b17c)
+    Xref:     0x46b5bc
+    Disasm: addiu a0,a0,-0x73b0
+
+    Function: ipsec_road_asp (0x46b17c)
+    Xref:     0x46b684
+    Disasm: _addiu a0,s0,-0x73b0
+
+    Function: ipsec_road_asp (0x46b17c)
+    Xref:     0x46b6bc
+    Disasm: addiu a0,s0,-0x73b0
+
+    Function: show_ipsec_status (0x46c934)
+    Xref:     0x46c980
+    Disasm: _addiu a0,a0,-0x73b0
+
+[*] All References (Address only):
+    .rodata:0x588c50 DATA XREF: ipsec_net_asp+0x784
+    .rodata:0x588c50 DATA XREF: ipsec_net_asp+0x7bc
+    .rodata:0x588c50 DATA XREF: ipsec_net_asp+0x7dc
+    .rodata:0x588c50 DATA XREF: ipsec_l2tp_asp+0x1f0
+    .rodata:0x588c50 DATA XREF: ipsec_l2tp_asp+0x2fc
+    .rodata:0x588c50 DATA XREF: ipsec_l2tp_asp+0x3c4
+    .rodata:0x588c50 DATA XREF: ipsec_road_asp+0x440
+    .rodata:0x588c50 DATA XREF: ipsec_road_asp+0x508
+    .rodata:0x588c50 DATA XREF: ipsec_road_asp+0x540
+    .rodata:0x588c50 DATA XREF: show_ipsec_status+0x4c

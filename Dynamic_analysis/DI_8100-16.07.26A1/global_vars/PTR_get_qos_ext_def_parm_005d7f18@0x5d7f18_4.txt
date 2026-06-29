@@ -1,0 +1,23 @@
+Variable: PTR_get_qos_ext_def_parm_005d7f18
+Address:  0x5d7f18
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7f18 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043085c (0x43085c)
+    Xref:     0x430ca8
+    Disasm: _lw t9,-0x6f08(gp)
+
+    Function: FUN_0043085c (0x43085c)
+    Xref:     0x4312c4
+    Disasm: lw t9,-0x6f08(gp)
+
+[*] All References (Address only):
+    .got:0x5d7f18 DATA XREF: FUN_0043085c+0x44c
+    .got:0x5d7f18 DATA XREF: FUN_0043085c+0xa68

@@ -1,0 +1,23 @@
+Variable: PTR_shibie_fbr_check_data_005d7e88
+Address:  0x5d7e88
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7e88 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0046a6d0 (0x46a6d0)
+    Xref:     0x46a7ec
+    Disasm: lw t9,-0x6f98(gp)
+
+    Function: FUN_0046a6d0 (0x46a6d0)
+    Xref:     0x46a830
+    Disasm: lw t9,-0x6f98(gp)
+
+[*] All References (Address only):
+    .got:0x5d7e88 DATA XREF: FUN_0046a6d0+0x11c
+    .got:0x5d7e88 DATA XREF: FUN_0046a6d0+0x160

@@ -1,0 +1,18 @@
+Variable: s_{"err":"not_param"}_00589830
+Address:  0x589830
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x589830 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: xwgl_bwr_asp (0x474aac)
+    Xref:     0x475284
+    Disasm: lw a0,-0x67d0(v1)
+
+[*] All References (Address only):
+    .rodata:0x589830 DATA XREF: xwgl_bwr_asp+0x7d8

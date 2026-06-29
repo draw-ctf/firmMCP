@@ -1,0 +1,18 @@
+Variable: s_,"url_update":"0"}_0058b348
+Address:  0x58b348
+Segment:  .rodata
+Size:     19 bytes
+--------------------
+
+Definition:
+.rodata:0x58b348 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: url_group_data (0x480070)
+    Xref:     0x480128
+    Disasm: addiu a2,a2,-0x4cb8
+
+[*] All References (Address only):
+    .rodata:0x58b348 DATA XREF: url_group_data+0xb8

@@ -1,0 +1,18 @@
+Variable: PTR___retset_timer_fun_005d7978
+Address:  0x5d7978
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7978 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: jhl_gl_reset_timer (0x42b6a4)
+    Xref:     0x42b6f4
+    Disasm: lw v0,-0x74a8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7978 DATA XREF: jhl_gl_reset_timer+0x50

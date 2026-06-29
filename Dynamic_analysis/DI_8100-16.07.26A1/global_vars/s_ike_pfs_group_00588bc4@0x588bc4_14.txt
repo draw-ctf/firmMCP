@@ -1,0 +1,23 @@
+Variable: s_ike_pfs_group_00588bc4
+Address:  0x588bc4
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x588bc4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_net_asp (0x46c054)
+    Xref:     0x46c260
+    Disasm: _addiu a1,a1,-0x743c
+
+    Function: ipsec_road_asp (0x46b17c)
+    Xref:     0x46b2e4
+    Disasm: _addiu a1,a1,-0x743c
+
+[*] All References (Address only):
+    .rodata:0x588bc4 DATA XREF: ipsec_net_asp+0x20c
+    .rodata:0x588bc4 DATA XREF: ipsec_road_asp+0x168

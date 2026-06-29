@@ -1,0 +1,18 @@
+Variable: s_"id":"%08X","z0":%u,"z1":%u,"pri_00583258
+Address:  0x583258
+Segment:  .rodata
+Size:     89 bytes
+--------------------
+
+Definition:
+.rodata:0x583258 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: hictlistxx2_data (0x434814)
+    Xref:     0x434ae4
+    Disasm: _addiu a1,a1,0x3258
+
+[*] All References (Address only):
+    .rodata:0x583258 DATA XREF: hictlistxx2_data+0x2d0

@@ -1,0 +1,18 @@
+Variable: PTR_get_site_survey_info_005d7c34
+Address:  0x5d7c34
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7c34 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: wl_wds_apscan_data (0x47d338)
+    Xref:     0x47d374
+    Disasm: lw t9,-0x71ec(gp)
+
+[*] All References (Address only):
+    .got:0x5d7c34 DATA XREF: wl_wds_apscan_data+0x3c

@@ -1,0 +1,18 @@
+Variable: PTR_stop_wan_reconn_parm_005d8388
+Address:  0x5d8388
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8388 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_webset (0x41c430)
+    Xref:     0x41cac8
+    Disasm: _lw t9,-0x6a98(gp)
+
+[*] All References (Address only):
+    .got:0x5d8388 DATA XREF: wan_webset+0x698

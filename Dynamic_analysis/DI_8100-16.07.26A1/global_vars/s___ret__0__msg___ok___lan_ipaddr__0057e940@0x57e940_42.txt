@@ -1,0 +1,23 @@
+Variable: s_{"ret":0,"msg":"ok","lan_ipaddr"_0057e940
+Address:  0x57e940
+Segment:  .rodata
+Size:     42 bytes
+--------------------
+
+Definition:
+.rodata:0x57e940 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: webgl_asp (0x419514)
+    Xref:     0x41969c
+    Disasm: _addiu a1,a1,-0x16c0
+
+    Function: base_network1_asp (0x41e374)
+    Xref:     0x41e5c4
+    Disasm: _addiu a1,a1,-0x16c0
+
+[*] All References (Address only):
+    .rodata:0x57e940 DATA XREF: webgl_asp+0x188
+    .rodata:0x57e940 DATA XREF: base_network1_asp+0x250

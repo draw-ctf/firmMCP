@@ -1,0 +1,193 @@
+Variable: PTR_get_json_data_005d7d5c
+Address:  0x5d7d5c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7d5c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: url_group_data (0x480070)
+    Xref:     0x4800e8
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: url_rule_data (0x481410)
+    Xref:     0x4814e8
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: user_get_state (0x448c34)
+    Xref:     0x448de0
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: user_get_state (0x448c34)
+    Xref:     0x448e04
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: user_get_state (0x448c34)
+    Xref:     0x448e28
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: base_ddns_data (0x41ec8c)
+    Xref:     0x41f67c
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: base_ddns_data (0x41ec8c)
+    Xref:     0x41f7fc
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: base_ddns_data (0x41ec8c)
+    Xref:     0x41f71c
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: base_ddns_data (0x41ec8c)
+    Xref:     0x41f7a8
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: get_wan_nvarms (0x41a8a4)
+    Xref:     0x41aa74
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: get_nvarms (0x41a100)
+    Xref:     0x41a1e8
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x479ed0
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x479fb8
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a034
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a0b0
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a180
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a250
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a320
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a3dc
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a454
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a4d0
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a54c
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a5c8
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a644
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a6c0
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a73c
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: FUN_0041a23c (0x41a23c)
+    Xref:     0x41a358
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: web_user_data (0x448230)
+    Xref:     0x448408
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: get_vpn_nvarms (0x46dad0)
+    Xref:     0x46dc14
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: FUN_00448694 (0x448694)
+    Xref:     0x448774
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: hilist_data (0x433e80)
+    Xref:     0x434054
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: dhcp_list_data (0x44f73c)
+    Xref:     0x44f874
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: url_member_data (0x4807f0)
+    Xref:     0x48084c
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: thd_member_get_by_gid (0x4517f0)
+    Xref:     0x4518ec
+    Disasm: _lw t9,-0x70c4(gp)
+
+    Function: thd_member_get_by_gid (0x4517f0)
+    Xref:     0x451938
+    Disasm: lw t9,-0x70c4(gp)
+
+    Function: spqos_data (0x4363e0)
+    Xref:     0x436488
+    Disasm: lw t9,-0x70c4(gp)
+
+[*] All References (Address only):
+    .got:0x5d7d5c DATA XREF: url_group_data+0x78
+    .got:0x5d7d5c DATA XREF: url_rule_data+0xd8
+    .got:0x5d7d5c DATA XREF: user_get_state+0x1ac
+    .got:0x5d7d5c DATA XREF: user_get_state+0x1d0
+    .got:0x5d7d5c DATA XREF: user_get_state+0x1f4
+    .got:0x5d7d5c DATA XREF: base_ddns_data+0x9f0
+    .got:0x5d7d5c DATA XREF: base_ddns_data+0xb70
+    .got:0x5d7d5c DATA XREF: base_ddns_data+0xa90
+    .got:0x5d7d5c DATA XREF: base_ddns_data+0xb1c
+    .got:0x5d7d5c DATA XREF: get_wan_nvarms+0x1d0
+    .got:0x5d7d5c DATA XREF: get_nvarms+0xe8
+    .got:0x5d7d5c DATA XREF: rtwl_security_buf+0xd4
+    .got:0x5d7d5c DATA XREF: rtwl_security_buf+0x1bc
+    .got:0x5d7d5c DATA XREF: rtwl_security_buf+0x238
+    .got:0x5d7d5c DATA XREF: rtwl_security_buf+0x2b4
+    .got:0x5d7d5c DATA XREF: rtwl_security_buf+0x384
+    .got:0x5d7d5c DATA XREF: rtwl_security_buf+0x454
+    .got:0x5d7d5c DATA XREF: rtwl_security_buf+0x524
+    .got:0x5d7d5c DATA XREF: rtwl_security_buf+0x5e0
+    .got:0x5d7d5c DATA XREF: rtwl_security_buf+0x658
+    .got:0x5d7d5c DATA XREF: rtwl_security_buf+0x6d4
+    .got:0x5d7d5c DATA XREF: rtwl_security_buf+0x750
+    .got:0x5d7d5c DATA XREF: rtwl_security_buf+0x7cc
+    .got:0x5d7d5c DATA XREF: rtwl_security_buf+0x848
+    .got:0x5d7d5c DATA XREF: rtwl_security_buf+0x8c4
+    .got:0x5d7d5c DATA XREF: rtwl_security_buf+0x940
+    .got:0x5d7d5c DATA XREF: FUN_0041a23c+0x11c
+    .got:0x5d7d5c DATA XREF: web_user_data+0x1d8
+    .got:0x5d7d5c DATA XREF: get_vpn_nvarms+0x144
+    .got:0x5d7d5c DATA XREF: FUN_00448694+0xe0
+    .got:0x5d7d5c DATA XREF: hilist_data+0x1d4
+    .got:0x5d7d5c DATA XREF: dhcp_list_data+0x138
+    .got:0x5d7d5c DATA XREF: url_member_data+0x5c
+    .got:0x5d7d5c DATA XREF: thd_member_get_by_gid+0xfc
+    .got:0x5d7d5c DATA XREF: thd_member_get_by_gid+0x148
+    .got:0x5d7d5c DATA XREF: spqos_data+0xa8

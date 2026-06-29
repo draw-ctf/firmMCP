@@ -1,0 +1,18 @@
+Variable: s_port_speed_0057fd84
+Address:  0x57fd84
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x57fd84 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_webset (0x41c430)
+    Xref:     0x41ccb4
+    Disasm: _addiu a1,a1,-0x27c
+
+[*] All References (Address only):
+    .rodata:0x57fd84 DATA XREF: wan_webset+0x884

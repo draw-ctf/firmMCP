@@ -1,0 +1,19 @@
+Variable: s_WscGetConf=1_0058ac64
+Address:  0x58ac64
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x58ac64 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: WPSAPPBCStartAll (0x47eed4)
+    Xref:     0x47efa8
+    Disasm: sw a3,0x3c(sp)
+
+[*] All References (Address only):
+    .rodata:0x58ac64 DATA XREF: WPSAPPBCStartAll+0xd4
+    .rodata:0x58ac64 DATA XREF: 0x5d4d7c

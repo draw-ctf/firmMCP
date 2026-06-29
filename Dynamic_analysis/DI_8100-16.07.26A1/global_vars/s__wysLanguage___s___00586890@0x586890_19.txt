@@ -1,0 +1,18 @@
+Variable: s_{wysLanguage:'%s'}_00586890
+Address:  0x586890
+Segment:  .rodata
+Size:     19 bytes
+--------------------
+
+Definition:
+.rodata:0x586890 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00456c24 (0x456c24)
+    Xref:     0x456c6c
+    Disasm: _addiu a1,a1,0x6890
+
+[*] All References (Address only):
+    .rodata:0x586890 DATA XREF: FUN_00456c24+0x48

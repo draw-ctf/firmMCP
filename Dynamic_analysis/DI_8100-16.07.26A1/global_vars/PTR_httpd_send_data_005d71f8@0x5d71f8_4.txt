@@ -1,0 +1,23 @@
+Variable: PTR_httpd_send_data_005d71f8
+Address:  0x5d71f8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d71f8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_continue (0x40e2e4)
+    Xref:     0x40e410
+    Disasm: lw t9,-0x7c28(gp)
+
+    Function: httpd_send_continue (0x40e2e4)
+    Xref:     0x40e390
+    Disasm: lw t9,-0x7c28(gp)
+
+[*] All References (Address only):
+    .got:0x5d71f8 DATA XREF: httpd_send_continue+0x12c
+    .got:0x5d71f8 DATA XREF: httpd_send_continue+0xac

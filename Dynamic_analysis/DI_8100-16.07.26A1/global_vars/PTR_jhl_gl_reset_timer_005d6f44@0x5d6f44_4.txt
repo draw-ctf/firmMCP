@@ -1,0 +1,23 @@
+Variable: PTR_jhl_gl_reset_timer_005d6f44
+Address:  0x5d6f44
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6f44 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: shut_set_asp (0x4835f8)
+    Xref:     0x483878
+    Disasm: lw t9,-0x7edc(gp)
+
+    Function: macset_asp (0x420604)
+    Xref:     0x4206cc
+    Disasm: lw t9,-0x7edc(gp)
+
+[*] All References (Address only):
+    .got:0x5d6f44 DATA XREF: shut_set_asp+0x280
+    .got:0x5d6f44 DATA XREF: macset_asp+0xc8

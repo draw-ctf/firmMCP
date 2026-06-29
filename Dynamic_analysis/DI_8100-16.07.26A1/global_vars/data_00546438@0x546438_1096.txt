@@ -1,0 +1,13 @@
+Variable: data_00546438
+Address:  0x546438
+Segment:  .rodata
+Size:     1096 bytes
+--------------------
+
+Definition:
+.rodata:0x546438 .byte 1096
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

@@ -1,0 +1,133 @@
+Variable: PTR_nvram_match_def_005d718c
+Address:  0x5d718c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d718c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: dnsc_list_data (0x45f834)
+    Xref:     0x45f87c
+    Disasm: lw t9,-0x7c94(gp)
+
+    Function: auto_reboot_asp (0x42a180)
+    Xref:     0x42a1f4
+    Disasm: lw t9,-0x7c94(gp)
+
+    Function: auto_reboot_asp (0x42a180)
+    Xref:     0x42a220
+    Disasm: lw t9,-0x7c94(gp)
+
+    Function: portset_asp (0x445a4c)
+    Xref:     0x445a90
+    Disasm: lw t9,-0x7c94(gp)
+
+    Function: sys_log_data (0x453ef8)
+    Xref:     0x454464
+    Disasm: lw t9,-0x7c94(gp)
+
+    Function: sys_log_data (0x453ef8)
+    Xref:     0x45441c
+    Disasm: lw t9,-0x7c94(gp)
+
+    Function: user_sms_asp (0x45c2ac)
+    Xref:     0x45c4b8
+    Disasm: _lw t9,-0x7c94(gp)
+
+    Function: user_sms_asp (0x45c2ac)
+    Xref:     0x45c4d8
+    Disasm: _lw t9,-0x7c94(gp)
+
+    Function: user_sms_asp (0x45c2ac)
+    Xref:     0x45c4f8
+    Disasm: _lw t9,-0x7c94(gp)
+
+    Function: user_sms_asp (0x45c2ac)
+    Xref:     0x45c518
+    Disasm: _lw t9,-0x7c94(gp)
+
+    Function: user_sms_asp (0x45c2ac)
+    Xref:     0x45c538
+    Disasm: _lw t9,-0x7c94(gp)
+
+    Function: user_sms_asp (0x45c2ac)
+    Xref:     0x45c558
+    Disasm: _lw t9,-0x7c94(gp)
+
+    Function: user_sms_asp (0x45c2ac)
+    Xref:     0x45c578
+    Disasm: _lw t9,-0x7c94(gp)
+
+    Function: user_sms_asp (0x45c2ac)
+    Xref:     0x45c59c
+    Disasm: _lw t9,-0x7c94(gp)
+
+    Function: user_sms_asp (0x45c2ac)
+    Xref:     0x45c5c0
+    Disasm: _lw t9,-0x7c94(gp)
+
+    Function: user_sms_asp (0x45c2ac)
+    Xref:     0x45c5e4
+    Disasm: _lw t9,-0x7c94(gp)
+
+    Function: user_sms_asp (0x45c2ac)
+    Xref:     0x45c608
+    Disasm: _lw t9,-0x7c94(gp)
+
+    Function: user_sms_asp (0x45c2ac)
+    Xref:     0x45c62c
+    Disasm: _lw t9,-0x7c94(gp)
+
+    Function: user_sms_asp (0x45c2ac)
+    Xref:     0x45c650
+    Disasm: _lw t9,-0x7c94(gp)
+
+    Function: FUN_00458b20 (0x458b20)
+    Xref:     0x458bac
+    Disasm: lw t9,-0x7c94(gp)
+
+    Function: FUN_00458b20 (0x458b20)
+    Xref:     0x458bd4
+    Disasm: lw t9,-0x7c94(gp)
+
+    Function: FUN_0042abdc (0x42abdc)
+    Xref:     0x42ac98
+    Disasm: lw t9,-0x7c94(gp)
+
+    Function: FUN_0042abdc (0x42abdc)
+    Xref:     0x42acb4
+    Disasm: _lw t9,-0x7c94(gp)
+
+    Function: FUN_0042abdc (0x42abdc)
+    Xref:     0x42acd8
+    Disasm: lw t9,-0x7c94(gp)
+
+[*] All References (Address only):
+    .got:0x5d718c DATA XREF: dnsc_list_data+0x48
+    .got:0x5d718c DATA XREF: auto_reboot_asp+0x74
+    .got:0x5d718c DATA XREF: auto_reboot_asp+0xa0
+    .got:0x5d718c DATA XREF: portset_asp+0x44
+    .got:0x5d718c DATA XREF: sys_log_data+0x56c
+    .got:0x5d718c DATA XREF: sys_log_data+0x524
+    .got:0x5d718c DATA XREF: user_sms_asp+0x20c
+    .got:0x5d718c DATA XREF: user_sms_asp+0x22c
+    .got:0x5d718c DATA XREF: user_sms_asp+0x24c
+    .got:0x5d718c DATA XREF: user_sms_asp+0x26c
+    .got:0x5d718c DATA XREF: user_sms_asp+0x28c
+    .got:0x5d718c DATA XREF: user_sms_asp+0x2ac
+    .got:0x5d718c DATA XREF: user_sms_asp+0x2cc
+    .got:0x5d718c DATA XREF: user_sms_asp+0x2f0
+    .got:0x5d718c DATA XREF: user_sms_asp+0x314
+    .got:0x5d718c DATA XREF: user_sms_asp+0x338
+    .got:0x5d718c DATA XREF: user_sms_asp+0x35c
+    .got:0x5d718c DATA XREF: user_sms_asp+0x380
+    .got:0x5d718c DATA XREF: user_sms_asp+0x3a4
+    .got:0x5d718c DATA XREF: FUN_00458b20+0x8c
+    .got:0x5d718c DATA XREF: FUN_00458b20+0xb4
+    .got:0x5d718c DATA XREF: FUN_0042abdc+0xbc
+    .got:0x5d718c DATA XREF: FUN_0042abdc+0xd8
+    .got:0x5d718c DATA XREF: FUN_0042abdc+0xfc

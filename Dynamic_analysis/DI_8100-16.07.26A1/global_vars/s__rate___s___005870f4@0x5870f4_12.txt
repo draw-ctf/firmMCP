@@ -1,0 +1,18 @@
+Variable: s_{rate:'%s'}_005870f4
+Address:  0x5870f4
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x5870f4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: switch_port_speed_data (0x45be1c)
+    Xref:     0x45be88
+    Disasm: _addiu a2,a2,0x70f4
+
+[*] All References (Address only):
+    .rodata:0x5870f4 DATA XREF: switch_port_speed_data+0x6c

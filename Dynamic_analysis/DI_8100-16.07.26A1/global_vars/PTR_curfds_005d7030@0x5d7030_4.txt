@@ -1,0 +1,33 @@
+Variable: PTR_curfds_005d7030
+Address:  0x5d7030
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7030 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_poll (0x413864)
+    Xref:     0x413898
+    Disasm: lw s5,-0x7df0(gp)
+
+    Function: FUN_004124bc (0x4124bc)
+    Xref:     0x412520
+    Disasm: lw a2,-0x7df0(gp)
+
+    Function: httpd_poll_init (0x412674)
+    Xref:     0x4126a8
+    Disasm: _lw a0,-0x7df0(gp)
+
+    Function: httpd_conn_epoll_add (0x4123e8)
+    Xref:     0x41244c
+    Disasm: _lw a2,-0x7df0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7030 DATA XREF: httpd_poll+0x34
+    .got:0x5d7030 DATA XREF: FUN_004124bc+0x64
+    .got:0x5d7030 DATA XREF: httpd_poll_init+0x34
+    .got:0x5d7030 DATA XREF: httpd_conn_epoll_add+0x64

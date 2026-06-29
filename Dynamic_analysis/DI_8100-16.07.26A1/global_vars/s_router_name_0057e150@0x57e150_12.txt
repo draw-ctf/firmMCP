@@ -1,0 +1,49 @@
+Variable: s_router_name_0057e150
+Address:  0x57e150
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x57e150 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: pppoe_help_data (0x450c94)
+    Xref:     0x450cf4
+    Disasm: _addiu a0,a0,-0x1eb0
+
+    Function: save_variables (0x42b95c)
+    Xref:     0x42ba40
+    Disasm: lw a1,-0xddc(v0)
+
+    Function: save_variables (0x42b95c)
+    Xref:     0x42bccc
+    Disasm: lw a2,0x0(s2)
+
+    Function: save_variables (0x42b95c)
+    Xref:     0x42bad0
+    Disasm: _lw a0,0x0(s2)
+
+    Function: save_variables (0x42b95c)
+    Xref:     0x42bb00
+    Disasm: lw a0,0x0(s2)
+
+    Function: httpd_send_realm (0x415d38)
+    Xref:     0x415d68
+    Disasm: _addiu a0,a0,-0x1eb0
+
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418898
+    Disasm: _addiu a0,a0,-0x1eb0
+
+[*] All References (Address only):
+    .rodata:0x57e150 DATA XREF: pppoe_help_data+0x60
+    .rodata:0x57e150 DATA XREF: save_variables+0xe4
+    .rodata:0x57e150 DATA XREF: save_variables+0x370
+    .rodata:0x57e150 DATA XREF: save_variables+0x174
+    .rodata:0x57e150 DATA XREF: save_variables+0x1a4
+    .rodata:0x57e150 DATA XREF: httpd_send_realm+0x30
+    .rodata:0x57e150 DATA XREF: state_view_data+0xb8
+    .rodata:0x57e150 DATA XREF: 0x5cf224

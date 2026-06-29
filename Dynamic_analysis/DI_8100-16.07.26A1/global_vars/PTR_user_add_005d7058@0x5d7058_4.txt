@@ -1,0 +1,28 @@
+Variable: PTR_user_add_005d7058
+Address:  0x5d7058
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7058 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: user_asp (0x44923c)
+    Xref:     0x44969c
+    Disasm: lw t9,-0x7dc8(gp)
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x442048
+    Disasm: lw t9,-0x7dc8(gp)
+
+    Function: usersfile_cgi (0x4477d0)
+    Xref:     0x447eec
+    Disasm: lw t9,-0x7dc8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7058 DATA XREF: user_asp+0x460
+    .got:0x5d7058 DATA XREF: restore_usb_cgi+0x10f0
+    .got:0x5d7058 DATA XREF: usersfile_cgi+0x71c

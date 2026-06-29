@@ -1,0 +1,13 @@
+Variable: data_0058c008
+Address:  0x58c008
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x58c008 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

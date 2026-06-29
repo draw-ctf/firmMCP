@@ -1,0 +1,78 @@
+Variable: PTR_jhl_get_wan_proto_005d75dc
+Address:  0x5d75dc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d75dc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: jhl_nat_onebyone_add_iface (0x421cd4)
+    Xref:     0x421e70
+    Disasm: lw t9,-0x7844(gp)
+
+    Function: qos_parm_apply (0x4318f0)
+    Xref:     0x431af4
+    Disasm: lw t9,-0x7844(gp)
+
+    Function: get_wan_nvarms (0x41a8a4)
+    Xref:     0x41a980
+    Disasm: lw t9,-0x7844(gp)
+
+    Function: mr_data (0x463d58)
+    Xref:     0x463ecc
+    Disasm: lw t9,-0x7844(gp)
+
+    Function: mr_asp (0x464530)
+    Xref:     0x46494c
+    Disasm: lw t9,-0x7844(gp)
+
+    Function: mr_asp (0x464530)
+    Xref:     0x464c04
+    Disasm: lw t9,-0x7844(gp)
+
+    Function: wan_connect_asp (0x419e70)
+    Xref:     0x419ee8
+    Disasm: lw t9,-0x7844(gp)
+
+    Function: jhl_nat_more_del_wanip (0x423e60)
+    Xref:     0x423fdc
+    Disasm: lw t9,-0x7844(gp)
+
+    Function: jhl_nat_more_add_wanip (0x423af0)
+    Xref:     0x423c6c
+    Disasm: lw t9,-0x7844(gp)
+
+    Function: FUN_00419aa0 (0x419aa0)
+    Xref:     0x419c1c
+    Disasm: lw t9,-0x7844(gp)
+
+    Function: jhl_nat_onebyone_del_iface (0x421f44)
+    Xref:     0x4220a0
+    Disasm: lw t9,-0x7844(gp)
+
+    Function: FUN_0041a3c4 (0x41a3c4)
+    Xref:     0x41a4d4
+    Disasm: lw t9,-0x7844(gp)
+
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418a98
+    Disasm: lw t9,-0x7844(gp)
+
+[*] All References (Address only):
+    .got:0x5d75dc DATA XREF: jhl_nat_onebyone_add_iface+0x19c
+    .got:0x5d75dc DATA XREF: qos_parm_apply+0x204
+    .got:0x5d75dc DATA XREF: get_wan_nvarms+0xdc
+    .got:0x5d75dc DATA XREF: mr_data+0x174
+    .got:0x5d75dc DATA XREF: mr_asp+0x41c
+    .got:0x5d75dc DATA XREF: mr_asp+0x6d4
+    .got:0x5d75dc DATA XREF: wan_connect_asp+0x78
+    .got:0x5d75dc DATA XREF: jhl_nat_more_del_wanip+0x17c
+    .got:0x5d75dc DATA XREF: jhl_nat_more_add_wanip+0x17c
+    .got:0x5d75dc DATA XREF: FUN_00419aa0+0x17c
+    .got:0x5d75dc DATA XREF: jhl_nat_onebyone_del_iface+0x15c
+    .got:0x5d75dc DATA XREF: FUN_0041a3c4+0x110
+    .got:0x5d75dc DATA XREF: state_view_data+0x2b8

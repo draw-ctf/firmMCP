@@ -1,0 +1,28 @@
+Variable: s_{"wan_ping":"%s"}_005874e0
+Address:  0x5874e0
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x5874e0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_ping_data (0x45e05c)
+    Xref:     0x45e0a4
+    Disasm: _addiu a1,a1,0x74e0
+
+    Function: wan_ping_asp (0x45df10)
+    Xref:     0x45df9c
+    Disasm: _addiu a1,a1,0x74e0
+
+    Function: wan_ping_asp (0x45df10)
+    Xref:     0x45e020
+    Disasm: _addiu a1,a1,0x74e0
+
+[*] All References (Address only):
+    .rodata:0x5874e0 DATA XREF: wan_ping_data+0x48
+    .rodata:0x5874e0 DATA XREF: wan_ping_asp+0x8c
+    .rodata:0x5874e0 DATA XREF: wan_ping_asp+0x110

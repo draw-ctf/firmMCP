@@ -1,0 +1,18 @@
+Variable: PTR_gethostbyname_005d74fc
+Address:  0x5d74fc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d74fc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: show_ipsec_status (0x46c934)
+    Xref:     0x46cde8
+    Disasm: lw t9,-0x7924(gp)
+
+[*] All References (Address only):
+    .got:0x5d74fc DATA XREF: show_ipsec_status+0x4b4

@@ -1,0 +1,19 @@
+Variable: s_yidong_0057f688
+Address:  0x57f688
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x57f688 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mrcl_yidong_cgi (0x42822c)
+    Xref:     0x42824c
+    Disasm: _addiu a2,a2,-0x978
+
+[*] All References (Address only):
+    .rodata:0x57f688 DATA XREF: mrcl_yidong_cgi+0x20
+    .rodata:0x57f688 DATA XREF: 0x5d4614

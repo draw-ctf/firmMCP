@@ -1,0 +1,18 @@
+Variable: s_if-modified-since_0048712c
+Address:  0x48712c
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x48712c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_do_wwwparm (0x40d83c)
+    Xref:     0x40da58
+    Disasm: _addiu a1,a1,0x712c
+
+[*] All References (Address only):
+    .rodata:0x48712c DATA XREF: httpd_do_wwwparm+0x21c

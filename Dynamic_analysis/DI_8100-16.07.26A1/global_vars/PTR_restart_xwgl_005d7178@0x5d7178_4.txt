@@ -1,0 +1,23 @@
+Variable: PTR_restart_xwgl_005d7178
+Address:  0x5d7178
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7178 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: user_group_asp (0x46ecec)
+    Xref:     0x46eff8
+    Disasm: lw t9,-0x7ca8(gp)
+
+    Function: user_group_asp (0x46ecec)
+    Xref:     0x46f1d8
+    Disasm: lw t9,-0x7ca8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7178 DATA XREF: user_group_asp+0x30c
+    .got:0x5d7178 DATA XREF: user_group_asp+0x4ec

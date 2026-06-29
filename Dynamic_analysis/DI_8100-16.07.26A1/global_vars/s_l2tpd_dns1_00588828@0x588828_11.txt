@@ -1,0 +1,23 @@
+Variable: s_l2tpd_dns1_00588828
+Address:  0x588828
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x588828 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_l2tp_asp (0x46b954)
+    Xref:     0x46bbf8
+    Disasm: _addiu a0,a0,-0x77d8
+
+    Function: ipsec_l2tp_data (0x46b6c8)
+    Xref:     0x46b7fc
+    Disasm: _addiu a0,a0,-0x77d8
+
+[*] All References (Address only):
+    .rodata:0x588828 DATA XREF: ipsec_l2tp_asp+0x2a4
+    .rodata:0x588828 DATA XREF: ipsec_l2tp_data+0x134

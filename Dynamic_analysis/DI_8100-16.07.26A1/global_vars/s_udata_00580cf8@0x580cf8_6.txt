@@ -1,0 +1,18 @@
+Variable: s_udata_00580cf8
+Address:  0x580cf8
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x580cf8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: tggl_asp (0x426ee4)
+    Xref:     0x426fc0
+    Disasm: _addiu a1,a1,0xcf8
+
+[*] All References (Address only):
+    .rodata:0x580cf8 DATA XREF: tggl_asp+0xdc

@@ -1,0 +1,18 @@
+Variable: s_<html><head><script_type='text/j_005820b8
+Address:  0x5820b8
+Segment:  .rodata
+Size:     187 bytes
+--------------------
+
+Definition:
+.rodata:0x5820b8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042c88c (0x42c88c)
+    Xref:     0x42c984
+    Disasm: _addiu a2,a2,0x20b8
+
+[*] All References (Address only):
+    .rodata:0x5820b8 DATA XREF: FUN_0042c88c+0xf8

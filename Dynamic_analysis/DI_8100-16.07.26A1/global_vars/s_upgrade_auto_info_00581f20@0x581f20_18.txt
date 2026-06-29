@@ -1,0 +1,23 @@
+Variable: s_upgrade_auto_info_00581f20
+Address:  0x581f20
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x581f20 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: upgrade_data (0x42c5c8)
+    Xref:     0x42c6bc
+    Disasm: _addiu a0,a0,0x1f20
+
+    Function: FUN_0045a624 (0x45a624)
+    Xref:     0x45a6b0
+    Disasm: _addiu a0,a0,0x1f20
+
+[*] All References (Address only):
+    .rodata:0x581f20 DATA XREF: upgrade_data+0xf4
+    .rodata:0x581f20 DATA XREF: FUN_0045a624+0x8c

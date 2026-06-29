@@ -1,0 +1,18 @@
+Variable: s_POST_004877c4
+Address:  0x4877c4
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x4877c4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_do_recv (0x4110e4)
+    Xref:     0x41125c
+    Disasm: addiu a1,a1,0x77c4
+
+[*] All References (Address only):
+    .rodata:0x4877c4 DATA XREF: httpd_do_recv+0x178

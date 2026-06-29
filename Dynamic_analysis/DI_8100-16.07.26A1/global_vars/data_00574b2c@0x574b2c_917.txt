@@ -1,0 +1,13 @@
+Variable: data_00574b2c
+Address:  0x574b2c
+Segment:  .rodata
+Size:     917 bytes
+--------------------
+
+Definition:
+.rodata:0x574b2c .byte 917
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

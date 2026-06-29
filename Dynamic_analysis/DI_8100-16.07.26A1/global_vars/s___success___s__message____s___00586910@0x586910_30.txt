@@ -1,0 +1,18 @@
+Variable: s_{"success":%s,"message":"%s"}_00586910
+Address:  0x586910
+Segment:  .rodata
+Size:     30 bytes
+--------------------
+
+Definition:
+.rodata:0x586910 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x457500
+    Disasm: addiu a2,a2,0x6910
+
+[*] All References (Address only):
+    .rodata:0x586910 DATA XREF: usb_upload_do_rcv+0x2a8

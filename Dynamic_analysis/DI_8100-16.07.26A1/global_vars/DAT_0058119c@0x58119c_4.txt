@@ -1,0 +1,18 @@
+Variable: DAT_0058119c
+Address:  0x58119c
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x58119c .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: get_mrcl_type_data (0x428940)
+    Xref:     0x428b28
+    Disasm: lw a0,0x10(v1)
+
+[*] All References (Address only):
+    .rodata:0x58119c DATA XREF: get_mrcl_type_data+0x1e8

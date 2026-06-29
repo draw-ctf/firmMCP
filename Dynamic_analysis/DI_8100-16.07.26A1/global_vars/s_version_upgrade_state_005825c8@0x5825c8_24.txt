@@ -1,0 +1,18 @@
+Variable: s_version_upgrade_state_005825c8
+Address:  0x5825c8
+Segment:  .rodata
+Size:     24 bytes
+--------------------
+
+Definition:
+.rodata:0x5825c8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042e3f8 (0x42e3f8)
+    Xref:     0x42e4ac
+    Disasm: _addiu a0,a0,0x25c8
+
+[*] All References (Address only):
+    .rodata:0x5825c8 DATA XREF: FUN_0042e3f8+0xb4

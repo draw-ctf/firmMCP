@@ -1,0 +1,23 @@
+Variable: PTR_read_file_buf_005d7614
+Address:  0x5d7614
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7614 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: read_file_asp (0x42609c)
+    Xref:     0x4260d0
+    Disasm: lw t9,-0x780c(gp)
+
+    Function: FUN_00425b40 (0x425b40)
+    Xref:     0x425b80
+    Disasm: lw t9,-0x780c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7614 DATA XREF: read_file_asp+0x34
+    .got:0x5d7614 DATA XREF: FUN_00425b40+0x40

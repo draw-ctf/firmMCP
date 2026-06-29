@@ -1,0 +1,28 @@
+Variable: PTR_ll_httpd_conn_all_num_005d80e0
+Address:  0x5d80e0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d80e0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_conn_add (0x413438)
+    Xref:     0x413540
+    Disasm: lw a3,-0x6d40(gp)
+
+    Function: FUN_004132b4 (0x4132b4)
+    Xref:     0x4132f0
+    Disasm: lw v0,-0x6d40(gp)
+
+    Function: main (0x413b14)
+    Xref:     0x413cdc
+    Disasm: lw s3,-0x6d40(gp)
+
+[*] All References (Address only):
+    .got:0x5d80e0 DATA XREF: httpd_conn_add+0x108
+    .got:0x5d80e0 DATA XREF: FUN_004132b4+0x3c
+    .got:0x5d80e0 DATA XREF: main+0x1c8

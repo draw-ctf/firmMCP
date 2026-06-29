@@ -1,0 +1,20 @@
+Variable: DAT_005ce000
+Address:  0x5ce000
+Segment:  .ctors
+Size:     4 bytes
+--------------------
+
+Definition:
+.ctors:0x5ce000 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00483a90 (0x483a90)
+    Xref:     0x483abc
+    Disasm: lw t9,-0x4(t9)
+
+[*] All References (Address only):
+    .ctors:0x5ce000 DATA XREF: 0x4000bc
+    .ctors:0x5ce000 DATA XREF: 0x214
+    .ctors:0x5ce000 DATA XREF: FUN_00483a90+0x2c

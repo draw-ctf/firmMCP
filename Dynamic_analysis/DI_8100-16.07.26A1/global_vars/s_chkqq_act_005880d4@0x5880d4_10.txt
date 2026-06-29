@@ -1,0 +1,33 @@
+Variable: s_chkqq_act_005880d4
+Address:  0x5880d4
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x5880d4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: chk_qq_asp (0x4680c0)
+    Xref:     0x468208
+    Disasm: addiu a0,a0,-0x7f2c
+
+    Function: chk_qq_asp (0x4680c0)
+    Xref:     0x468504
+    Disasm: _addiu a0,a0,-0x7f2c
+
+    Function: chk_qq_asp (0x4680c0)
+    Xref:     0x4685fc
+    Disasm: _addiu a0,a0,-0x7f2c
+
+    Function: chk_qq_data (0x467e1c)
+    Xref:     0x467ea4
+    Disasm: _addiu a0,a0,-0x7f2c
+
+[*] All References (Address only):
+    .rodata:0x5880d4 DATA XREF: chk_qq_asp+0x148
+    .rodata:0x5880d4 DATA XREF: chk_qq_asp+0x444
+    .rodata:0x5880d4 DATA XREF: chk_qq_asp+0x53c
+    .rodata:0x5880d4 DATA XREF: chk_qq_data+0x88

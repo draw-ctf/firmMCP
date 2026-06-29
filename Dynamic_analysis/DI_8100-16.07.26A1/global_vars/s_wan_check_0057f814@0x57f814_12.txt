@@ -1,0 +1,23 @@
+Variable: s_wan_check_0057f814
+Address:  0x57f814
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x57f814 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_webset (0x41c430)
+    Xref:     0x41c7e0
+    Disasm: addiu a0,a1,-0x7ec
+
+    Function: wan_webset (0x41c430)
+    Xref:     0x41cc74
+    Disasm: _addiu a1,v0,-0x7ec
+
+[*] All References (Address only):
+    .rodata:0x57f814 DATA XREF: wan_webset+0x3b0
+    .rodata:0x57f814 DATA XREF: wan_webset+0x844

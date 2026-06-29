@@ -1,0 +1,18 @@
+Variable: s_ipsec_l2tp_max_00588ca0
+Address:  0x588ca0
+Segment:  .rodata
+Size:     15 bytes
+--------------------
+
+Definition:
+.rodata:0x588ca0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_l2tp_data (0x46b6c8)
+    Xref:     0x46b748
+    Disasm: _addiu a0,a0,-0x7360
+
+[*] All References (Address only):
+    .rodata:0x588ca0 DATA XREF: ipsec_l2tp_data+0x80

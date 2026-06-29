@@ -1,0 +1,13 @@
+Variable: data_00486050
+Address:  0x486050
+Segment:  .rodata
+Size:     32 bytes
+--------------------
+
+Definition:
+.rodata:0x486050 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

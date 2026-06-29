@@ -1,0 +1,18 @@
+Variable: PTR___restart_jhttpd_fun_005d7034
+Address:  0x5d7034
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7034 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: jhl_gl_restart_jhttpd (0x42b880)
+    Xref:     0x42b8e8
+    Disasm: lw v0,-0x7dec(gp)
+
+[*] All References (Address only):
+    .got:0x5d7034 DATA XREF: jhl_gl_restart_jhttpd+0x68

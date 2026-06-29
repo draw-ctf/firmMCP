@@ -1,0 +1,18 @@
+Variable: PTR___hi_msg_free_005d73b8
+Address:  0x5d73b8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d73b8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: __hi_msg_del (0x4435a4)
+    Xref:     0x4435d8
+    Disasm: _lw t9,-0x7a68(gp)
+
+[*] All References (Address only):
+    .got:0x5d73b8 DATA XREF: __hi_msg_del+0x34

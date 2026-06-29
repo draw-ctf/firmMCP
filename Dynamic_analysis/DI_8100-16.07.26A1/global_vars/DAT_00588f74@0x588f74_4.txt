@@ -1,0 +1,18 @@
+Variable: DAT_00588f74
+Address:  0x588f74
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x588f74 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_state_asp (0x46d188)
+    Xref:     0x46d26c
+    Disasm: lw a0,-0x708c(v1)
+
+[*] All References (Address only):
+    .rodata:0x588f74 DATA XREF: ipsec_state_asp+0xe4

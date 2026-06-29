@@ -1,0 +1,38 @@
+Variable: s_web_keyword_all_00589604
+Address:  0x589604
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x589604 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: web_keyword_data (0x47250c)
+    Xref:     0x4725c0
+    Disasm: _addiu a0,a0,-0x69fc
+
+    Function: web_keyword_asp (0x472664)
+    Xref:     0x472a10
+    Disasm: _addiu a0,a0,-0x69fc
+
+    Function: web_keyword_asp (0x472664)
+    Xref:     0x472d98
+    Disasm: addiu a0,a0,-0x69fc
+
+    Function: web_keyword_asp (0x472664)
+    Xref:     0x472c78
+    Disasm: addiu a0,v0,-0x69fc
+
+    Function: web_keyword_asp (0x472664)
+    Xref:     0x472ce4
+    Disasm: addiu a0,v1,-0x69fc
+
+[*] All References (Address only):
+    .rodata:0x589604 DATA XREF: web_keyword_data+0xb4
+    .rodata:0x589604 DATA XREF: web_keyword_asp+0x3ac
+    .rodata:0x589604 DATA XREF: web_keyword_asp+0x734
+    .rodata:0x589604 DATA XREF: web_keyword_asp+0x614
+    .rodata:0x589604 DATA XREF: web_keyword_asp+0x680

@@ -1,0 +1,48 @@
+Variable: s_Key2Type_00589eec
+Address:  0x589eec
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x589eec .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47eadc
+    Disasm: _addiu a1,a1,-0x6114
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47edd0
+    Disasm: _addiu a1,a1,-0x6114
+
+    Function: confWEP (0x477d64)
+    Xref:     0x477e74
+    Disasm: _addiu a1,v0,-0x6114
+
+    Function: confWEP (0x477d64)
+    Xref:     0x477f10
+    Disasm: _addiu a1,v0,-0x6114
+
+    Function: confWEP (0x477d64)
+    Xref:     0x478110
+    Disasm: _addiu a1,v0,-0x6114
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a144
+    Disasm: _addiu a0,a0,-0x6114
+
+    Function: FUN_0047d688 (0x47d688)
+    Xref:     0x47d7d0
+    Disasm: _addiu a1,a1,-0x6114
+
+[*] All References (Address only):
+    .rodata:0x589eec DATA XREF: FUN_0047e48c+0x650
+    .rodata:0x589eec DATA XREF: FUN_0047e48c+0x944
+    .rodata:0x589eec DATA XREF: confWEP+0x110
+    .rodata:0x589eec DATA XREF: confWEP+0x1ac
+    .rodata:0x589eec DATA XREF: confWEP+0x3ac
+    .rodata:0x589eec DATA XREF: rtwl_security_buf+0x348
+    .rodata:0x589eec DATA XREF: FUN_0047d688+0x148

@@ -1,0 +1,18 @@
+Variable: s_wangtong_path_00581408
+Address:  0x581408
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x581408 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mr_addr_update_asp (0x429590)
+    Xref:     0x429614
+    Disasm: _addiu a1,a1,0x1408
+
+[*] All References (Address only):
+    .rodata:0x581408 DATA XREF: mr_addr_update_asp+0x84

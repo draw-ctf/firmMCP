@@ -1,0 +1,48 @@
+Variable: s_index.htm_00486ff8
+Address:  0x486ff8
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x486ff8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_file (0x410c48)
+    Xref:     0x410cd4
+    Disasm: _move a0,s1
+
+    Function: httpd_send_file (0x410c48)
+    Xref:     0x410cdc
+    Disasm: move a0,s1
+
+    Function: httpd_send_file (0x410c48)
+    Xref:     0x410d30
+    Disasm: _move a0,s1
+
+    Function: httpd_send_file (0x410c48)
+    Xref:     0x410e00
+    Disasm: _move a0,s1
+
+    Function: httpd_send_file (0x410c48)
+    Xref:     0x410dcc
+    Disasm: _move a2,s1
+
+    Function: login_cgi (0x41a6f4)
+    Xref:     0x41a7a4
+    Disasm: addiu a2,a2,0x6ff8
+
+    Function: FUN_0040d3b0 (0x40d3b0)
+    Xref:     0x40d3f4
+    Disasm: _addiu a1,a1,0x6ff8
+
+[*] All References (Address only):
+    .rodata:0x486ff8 DATA XREF: httpd_send_file+0x8c
+    .rodata:0x486ff8 DATA XREF: httpd_send_file+0x94
+    .rodata:0x486ff8 DATA XREF: httpd_send_file+0xe8
+    .rodata:0x486ff8 DATA XREF: httpd_send_file+0x1b8
+    .rodata:0x486ff8 DATA XREF: httpd_send_file+0x184
+    .rodata:0x486ff8 DATA XREF: login_cgi+0xb0
+    .rodata:0x486ff8 DATA XREF: FUN_0040d3b0+0x44

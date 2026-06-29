@@ -1,0 +1,188 @@
+Variable: PTR_fwrite_005d728c
+Address:  0x5d728c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d728c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: getWlanWdsInfo (0x47bc20)
+    Xref:     0x47be18
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: getWlanWdsInfo (0x47bc20)
+    Xref:     0x47bdc0
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: upgrade_filter_cgi (0x45f4d4)
+    Xref:     0x45f698
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: flash_Uboot_read (0x42d15c)
+    Xref:     0x42d2f0
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: flash_Uboot_read (0x42d15c)
+    Xref:     0x42d33c
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: flash_Uboot_read (0x42d15c)
+    Xref:     0x42d2d0
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: flash_Uboot_read (0x42d15c)
+    Xref:     0x42d310
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: flash_Kernel_write (0x42cd44)
+    Xref:     0x42cfc8
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: flash_Kernel_write (0x42cd44)
+    Xref:     0x42d0a4
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: flash_Kernel_write (0x42cd44)
+    Xref:     0x42d084
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: flash_Kernel_write (0x42cd44)
+    Xref:     0x42d044
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: flash_Kernel_write (0x42cd44)
+    Xref:     0x42d118
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: flash_Kernel_write (0x42cd44)
+    Xref:     0x42d0c4
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: flash_Kernel_write (0x42cd44)
+    Xref:     0x42d138
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: get_site_survey_data (0x47c1c4)
+    Xref:     0x47c52c
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: get_site_survey_data (0x47c1c4)
+    Xref:     0x47c4b4
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x4578fc
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: arp_getWlanStaInfo (0x47b2f4)
+    Xref:     0x47b518
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: arp_getWlanStaInfo (0x47b2f4)
+    Xref:     0x47b4c0
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: get_site_survey_info (0x47cee8)
+    Xref:     0x47d2fc
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: get_site_survey_info (0x47cee8)
+    Xref:     0x47d284
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: getWlanClientStatus (0x47c758)
+    Xref:     0x47c7d0
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: getWlanClientStatus (0x47c758)
+    Xref:     0x47c800
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: flash_Uboot_write (0x42d35c)
+    Xref:     0x42d940
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: flash_Uboot_write (0x42d35c)
+    Xref:     0x42d8d0
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: flash_Uboot_write (0x42d35c)
+    Xref:     0x42d7b4
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: flash_Uboot_write (0x42d35c)
+    Xref:     0x42d744
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: flash_Uboot_write (0x42d35c)
+    Xref:     0x42d6a0
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: flash_Uboot_write (0x42d35c)
+    Xref:     0x42d5e4
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: flash_Uboot_write (0x42d35c)
+    Xref:     0x42d7e4
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: flash_Uboot_write (0x42d35c)
+    Xref:     0x42d9c8
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: flash_Kernel_read (0x42cb44)
+    Xref:     0x42ccd8
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: flash_Kernel_read (0x42cb44)
+    Xref:     0x42cd24
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: flash_Kernel_read (0x42cb44)
+    Xref:     0x42ccb8
+    Disasm: lw t9,-0x7b94(gp)
+
+    Function: flash_Kernel_read (0x42cb44)
+    Xref:     0x42ccf8
+    Disasm: lw t9,-0x7b94(gp)
+
+[*] All References (Address only):
+    .got:0x5d728c DATA XREF: getWlanWdsInfo+0x1f8
+    .got:0x5d728c DATA XREF: getWlanWdsInfo+0x1a0
+    .got:0x5d728c DATA XREF: upgrade_filter_cgi+0x1c4
+    .got:0x5d728c DATA XREF: flash_Uboot_read+0x194
+    .got:0x5d728c DATA XREF: flash_Uboot_read+0x1e0
+    .got:0x5d728c DATA XREF: flash_Uboot_read+0x174
+    .got:0x5d728c DATA XREF: flash_Uboot_read+0x1b4
+    .got:0x5d728c DATA XREF: flash_Kernel_write+0x284
+    .got:0x5d728c DATA XREF: flash_Kernel_write+0x360
+    .got:0x5d728c DATA XREF: flash_Kernel_write+0x340
+    .got:0x5d728c DATA XREF: flash_Kernel_write+0x300
+    .got:0x5d728c DATA XREF: flash_Kernel_write+0x3d4
+    .got:0x5d728c DATA XREF: flash_Kernel_write+0x380
+    .got:0x5d728c DATA XREF: flash_Kernel_write+0x3f4
+    .got:0x5d728c DATA XREF: get_site_survey_data+0x368
+    .got:0x5d728c DATA XREF: get_site_survey_data+0x2f0
+    .got:0x5d728c DATA XREF: usb_upload_do_rcv+0x6a4
+    .got:0x5d728c DATA XREF: arp_getWlanStaInfo+0x224
+    .got:0x5d728c DATA XREF: arp_getWlanStaInfo+0x1cc
+    .got:0x5d728c DATA XREF: get_site_survey_info+0x414
+    .got:0x5d728c DATA XREF: get_site_survey_info+0x39c
+    .got:0x5d728c DATA XREF: getWlanClientStatus+0x78
+    .got:0x5d728c DATA XREF: getWlanClientStatus+0xa8
+    .got:0x5d728c DATA XREF: flash_Uboot_write+0x5e4
+    .got:0x5d728c DATA XREF: flash_Uboot_write+0x574
+    .got:0x5d728c DATA XREF: flash_Uboot_write+0x458
+    .got:0x5d728c DATA XREF: flash_Uboot_write+0x3e8
+    .got:0x5d728c DATA XREF: flash_Uboot_write+0x344
+    .got:0x5d728c DATA XREF: flash_Uboot_write+0x288
+    .got:0x5d728c DATA XREF: flash_Uboot_write+0x488
+    .got:0x5d728c DATA XREF: flash_Uboot_write+0x66c
+    .got:0x5d728c DATA XREF: flash_Kernel_read+0x194
+    .got:0x5d728c DATA XREF: flash_Kernel_read+0x1e0
+    .got:0x5d728c DATA XREF: flash_Kernel_read+0x174
+    .got:0x5d728c DATA XREF: flash_Kernel_read+0x1b4

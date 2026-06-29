@@ -1,0 +1,28 @@
+Variable: s_jhluser_login_0057e0c4
+Address:  0x57e0c4
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x57e0c4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: jhl_user_login_save (0x415434)
+    Xref:     0x415514
+    Disasm: _addiu a0,a0,-0x1f3c
+
+    Function: jhl_user_login_init (0x41523c)
+    Xref:     0x415290
+    Disasm: _addiu a0,a0,-0x1f3c
+
+    Function: weblogin_asp (0x41573c)
+    Xref:     0x4157c8
+    Disasm: addiu a0,a0,-0x1f3c
+
+[*] All References (Address only):
+    .rodata:0x57e0c4 DATA XREF: jhl_user_login_save+0xe0
+    .rodata:0x57e0c4 DATA XREF: jhl_user_login_init+0x54
+    .rodata:0x57e0c4 DATA XREF: weblogin_asp+0x8c

@@ -1,0 +1,49 @@
+Variable: s_pppoe_005808a8
+Address:  0x5808a8
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x5808a8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_line_detection_timeout (0x425188)
+    Xref:     0x425280
+    Disasm: addiu a1,s0,0x8a8
+
+    Function: wan_line_detection_timeout (0x425188)
+    Xref:     0x4252d4
+    Disasm: move a2,s3
+
+    Function: sys_log_data (0x453ef8)
+    Xref:     0x454114
+    Disasm: _addiu a1,a1,0x8a8
+
+    Function: user_list_down_asp (0x45ba98)
+    Xref:     0x45bbe8
+    Disasm: _addiu a1,a1,0x8a8
+
+    Function: user_list_down_asp (0x45ba98)
+    Xref:     0x45bd18
+    Disasm: sw a3,0xa4(sp)
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x441ea8
+    Disasm: _addiu a1,a1,0x8a8
+
+    Function: usersfile_cgi (0x4477d0)
+    Xref:     0x447d44
+    Disasm: _addiu a1,a1,0x8a8
+
+[*] All References (Address only):
+    .rodata:0x5808a8 DATA XREF: wan_line_detection_timeout+0xf8
+    .rodata:0x5808a8 DATA XREF: wan_line_detection_timeout+0x14c
+    .rodata:0x5808a8 DATA XREF: sys_log_data+0x21c
+    .rodata:0x5808a8 DATA XREF: user_list_down_asp+0x150
+    .rodata:0x5808a8 DATA XREF: user_list_down_asp+0x280
+    .rodata:0x5808a8 DATA XREF: restore_usb_cgi+0xf50
+    .rodata:0x5808a8 DATA XREF: usersfile_cgi+0x574
+    .rodata:0x5808a8 DATA XREF: 0x5d49a4

@@ -1,0 +1,43 @@
+Variable: s_urlrd_005849e8
+Address:  0x5849e8
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x5849e8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: urlrd_data (0x465c40)
+    Xref:     0x465c98
+    Disasm: addiu a0,a0,0x49e8
+
+    Function: urlrd_asp (0x465db8)
+    Xref:     0x465fdc
+    Disasm: _addiu a1,v0,0x49e8
+
+    Function: urlrd_asp (0x465db8)
+    Xref:     0x466144
+    Disasm: _addiu a0,v1,0x49e8
+
+    Function: urlrd_asp (0x465db8)
+    Xref:     0x4666f0
+    Disasm: _addiu a0,v1,0x49e8
+
+    Function: urlrd_asp (0x465db8)
+    Xref:     0x4668c0
+    Disasm: addiu a0,a1,0x49e8
+
+    Function: sys_log_data (0x453ef8)
+    Xref:     0x4541d4
+    Disasm: _addiu a1,a1,0x49e8
+
+[*] All References (Address only):
+    .rodata:0x5849e8 DATA XREF: urlrd_data+0x58
+    .rodata:0x5849e8 DATA XREF: urlrd_asp+0x224
+    .rodata:0x5849e8 DATA XREF: urlrd_asp+0x38c
+    .rodata:0x5849e8 DATA XREF: urlrd_asp+0x938
+    .rodata:0x5849e8 DATA XREF: urlrd_asp+0xb08
+    .rodata:0x5849e8 DATA XREF: sys_log_data+0x2dc

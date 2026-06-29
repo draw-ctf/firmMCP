@@ -1,0 +1,23 @@
+Variable: s_ipsec_road_ipsec_auth_0058899c
+Address:  0x58899c
+Segment:  .rodata
+Size:     22 bytes
+--------------------
+
+Definition:
+.rodata:0x58899c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_road_data (0x46ad50)
+    Xref:     0x46af54
+    Disasm: _addiu a0,a0,-0x7664
+
+    Function: ipsec_road_asp (0x46b17c)
+    Xref:     0x46b514
+    Disasm: _addiu a0,a0,-0x7664
+
+[*] All References (Address only):
+    .rodata:0x58899c DATA XREF: ipsec_road_data+0x204
+    .rodata:0x58899c DATA XREF: ipsec_road_asp+0x398

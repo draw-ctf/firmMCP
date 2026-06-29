@@ -1,0 +1,33 @@
+Variable: PTR_qos_parm_apply_005d73e0
+Address:  0x5d73e0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d73e0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043267c (0x43267c)
+    Xref:     0x432828
+    Disasm: _lw t9,-0x7a40(gp)
+
+    Function: wan_webset (0x41c430)
+    Xref:     0x41c82c
+    Disasm: _lw t9,-0x7a40(gp)
+
+    Function: save_variables (0x42b95c)
+    Xref:     0x42bd5c
+    Disasm: lw t9,-0x7a40(gp)
+
+    Function: vpn_client_asp (0x46e300)
+    Xref:     0x46e504
+    Disasm: _lw t9,-0x7a40(gp)
+
+[*] All References (Address only):
+    .got:0x5d73e0 DATA XREF: FUN_0043267c+0x1ac
+    .got:0x5d73e0 DATA XREF: wan_webset+0x3fc
+    .got:0x5d73e0 DATA XREF: save_variables+0x400
+    .got:0x5d73e0 DATA XREF: vpn_client_asp+0x204

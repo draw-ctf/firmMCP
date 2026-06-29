@@ -1,0 +1,28 @@
+Variable: s_Content-Type:_%s_0048739c
+Address:  0x48739c
+Segment:  .rodata
+Size:     21 bytes
+--------------------
+
+Definition:
+.rodata:0x48739c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_big_file (0x40e9d0)
+    Xref:     0x40ebc8
+    Disasm: _addiu a1,a1,0x739c
+
+    Function: httpd_send_html_file (0x411afc)
+    Xref:     0x411c88
+    Disasm: _addiu a1,a1,0x739c
+
+    Function: httpd_send_mime_file (0x4117d8)
+    Xref:     0x411964
+    Disasm: _addiu a1,a1,0x739c
+
+[*] All References (Address only):
+    .rodata:0x48739c DATA XREF: httpd_send_big_file+0x1f8
+    .rodata:0x48739c DATA XREF: httpd_send_html_file+0x18c
+    .rodata:0x48739c DATA XREF: httpd_send_mime_file+0x18c

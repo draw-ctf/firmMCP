@@ -1,0 +1,13 @@
+Variable: data_00486a6c
+Address:  0x486a6c
+Segment:  .rodata
+Size:     28 bytes
+--------------------
+
+Definition:
+.rodata:0x486a6c .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

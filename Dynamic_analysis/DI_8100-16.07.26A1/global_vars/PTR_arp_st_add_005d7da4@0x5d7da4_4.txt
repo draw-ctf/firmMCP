@@ -1,0 +1,33 @@
+Variable: PTR_arp_st_add_005d7da4
+Address:  0x5d7da4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7da4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: arp_st_asp (0x43f658)
+    Xref:     0x43f848
+    Disasm: _lw t9,-0x707c(gp)
+
+    Function: arp_list_st_asp (0x4402f0)
+    Xref:     0x440748
+    Disasm: lw t9,-0x707c(gp)
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x441bac
+    Disasm: lw t9,-0x707c(gp)
+
+    Function: arpstsfile_cgi (0x43efb0)
+    Xref:     0x43f44c
+    Disasm: lw t9,-0x707c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7da4 DATA XREF: arp_st_asp+0x1f0
+    .got:0x5d7da4 DATA XREF: arp_list_st_asp+0x458
+    .got:0x5d7da4 DATA XREF: restore_usb_cgi+0xc54
+    .got:0x5d7da4 DATA XREF: arpstsfile_cgi+0x49c

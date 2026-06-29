@@ -1,0 +1,13 @@
+Variable: data_005d8304
+Address:  0x5d8304
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8304 .ptr 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

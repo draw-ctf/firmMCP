@@ -1,0 +1,18 @@
+Variable: PTR_httpd_tggl_init_005d70ac
+Address:  0x5d70ac
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d70ac .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: main (0x413b14)
+    Xref:     0x413d88
+    Disasm: _lw t9,-0x7d74(gp)
+
+[*] All References (Address only):
+    .got:0x5d70ac DATA XREF: main+0x274

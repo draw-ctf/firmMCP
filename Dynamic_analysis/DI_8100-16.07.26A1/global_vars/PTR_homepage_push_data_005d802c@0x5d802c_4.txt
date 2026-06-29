@@ -1,0 +1,18 @@
+Variable: PTR_homepage_push_data_005d802c
+Address:  0x5d802c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d802c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00465938 (0x465938)
+    Xref:     0x465b04
+    Disasm: lw t9,-0x6df4(gp)
+
+[*] All References (Address only):
+    .got:0x5d802c DATA XREF: FUN_00465938+0x1cc

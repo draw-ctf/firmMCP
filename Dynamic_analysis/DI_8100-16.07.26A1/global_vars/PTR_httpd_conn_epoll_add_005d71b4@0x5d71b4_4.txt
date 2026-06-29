@@ -1,0 +1,18 @@
+Variable: PTR_httpd_conn_epoll_add_005d71b4
+Address:  0x5d71b4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d71b4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_conn_add (0x413438)
+    Xref:     0x413514
+    Disasm: lw t9,-0x7c6c(gp)
+
+[*] All References (Address only):
+    .got:0x5d71b4 DATA XREF: httpd_conn_add+0xdc

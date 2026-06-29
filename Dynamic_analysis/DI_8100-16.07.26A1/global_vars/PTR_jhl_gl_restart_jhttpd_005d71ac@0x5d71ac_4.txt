@@ -1,0 +1,18 @@
+Variable: PTR_jhl_gl_restart_jhttpd_005d71ac
+Address:  0x5d71ac
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d71ac .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: webgl_asp (0x419514)
+    Xref:     0x4197e0
+    Disasm: lw t9,-0x7c74(gp)
+
+[*] All References (Address only):
+    .got:0x5d71ac DATA XREF: webgl_asp+0x2cc

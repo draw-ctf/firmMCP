@@ -1,0 +1,28 @@
+Variable: PTR_sq_file_get_jb_005d7cac
+Address:  0x5d7cac
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7cac .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: base_network_data (0x41b0f4)
+    Xref:     0x41b604
+    Disasm: lw t9,-0x7174(gp)
+
+    Function: shut_set_data (0x48323c)
+    Xref:     0x483284
+    Disasm: lw t9,-0x7174(gp)
+
+    Function: portset_data (0x445708)
+    Xref:     0x445748
+    Disasm: lw t9,-0x7174(gp)
+
+[*] All References (Address only):
+    .got:0x5d7cac DATA XREF: base_network_data+0x510
+    .got:0x5d7cac DATA XREF: shut_set_data+0x48
+    .got:0x5d7cac DATA XREF: portset_data+0x40

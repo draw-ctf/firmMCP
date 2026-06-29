@@ -1,0 +1,14 @@
+Variable: s_ovpn_ka_0058096c
+Address:  0x58096c
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x58096c .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    .rodata:0x58096c DATA XREF: 0x5d4564

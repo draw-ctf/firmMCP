@@ -1,0 +1,30 @@
+Variable: httpd_not_found
+Address:  0x5d1094
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d1094 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_file (0x410c48)
+    Xref:     0x410dc4
+    Disasm: lw a1,0x0(v0)
+
+    Function: tgfile_htm (0x426964)
+    Xref:     0x426a08
+    Disasm: lw a1,0x0(v0)
+
+    Function: httpd_dowith_post (0x40e1c8)
+    Xref:     0x40e2d0
+    Disasm: lw a1,0x0(v0)
+
+[*] All References (Address only):
+    .data:0x5d1094 DATA XREF: 0x0
+    .data:0x5d1094 DATA XREF: 0x5d70dc
+    .data:0x5d1094 DATA XREF: httpd_send_file+0x17c
+    .data:0x5d1094 DATA XREF: tgfile_htm+0xa4
+    .data:0x5d1094 DATA XREF: httpd_dowith_post+0x108

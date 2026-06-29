@@ -1,0 +1,18 @@
+Variable: PTR_str2mac_005d820c
+Address:  0x5d820c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d820c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00450508 (0x450508)
+    Xref:     0x450554
+    Disasm: lw t9,-0x6c14(gp)
+
+[*] All References (Address only):
+    .got:0x5d820c DATA XREF: FUN_00450508+0x4c

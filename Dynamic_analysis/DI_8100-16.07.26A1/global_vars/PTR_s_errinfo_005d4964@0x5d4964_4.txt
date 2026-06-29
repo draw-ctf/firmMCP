@@ -1,0 +1,18 @@
+Variable: PTR_s_errinfo_005d4964
+Address:  0x5d4964
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d4964 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: errinfo_asp (0x44d5d0)
+    Xref:     0x44d604
+    Disasm: lw a0,0x4(v0)
+
+[*] All References (Address only):
+    .data:0x5d4964 DATA XREF: errinfo_asp+0x34

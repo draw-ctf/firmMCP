@@ -1,0 +1,18 @@
+Variable: s_{"ip":%u,"tp":"%s","dt":"%s"},_005834c0
+Address:  0x5834c0
+Segment:  .rodata
+Size:     31 bytes
+--------------------
+
+Definition:
+.rodata:0x5834c0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: qqlist_data (0x4360cc)
+    Xref:     0x4361e8
+    Disasm: addiu a1,s8,0x34c0
+
+[*] All References (Address only):
+    .rodata:0x5834c0 DATA XREF: qqlist_data+0x11c

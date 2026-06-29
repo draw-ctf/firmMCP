@@ -1,0 +1,18 @@
+Variable: PTR_menu_nat_more_data_005d7a1c
+Address:  0x5d7a1c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7a1c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: menu_nat_more_asp (0x4241a4)
+    Xref:     0x4246b4
+    Disasm: lw t9,-0x7404(gp)
+
+[*] All References (Address only):
+    .got:0x5d7a1c DATA XREF: menu_nat_more_asp+0x510

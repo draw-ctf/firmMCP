@@ -1,0 +1,28 @@
+Variable: s_isbase64_0057fd48
+Address:  0x57fd48
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x57fd48 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_webset (0x41c430)
+    Xref:     0x41c4a4
+    Disasm: addiu a1,a1,-0x2b8
+
+    Function: save_variables (0x42b95c)
+    Xref:     0x42b9cc
+    Disasm: _addiu a1,a1,-0x2b8
+
+    Function: urlrd_asp (0x465db8)
+    Xref:     0x46603c
+    Disasm: _addiu a1,a1,-0x2b8
+
+[*] All References (Address only):
+    .rodata:0x57fd48 DATA XREF: wan_webset+0x74
+    .rodata:0x57fd48 DATA XREF: save_variables+0x70
+    .rodata:0x57fd48 DATA XREF: urlrd_asp+0x284

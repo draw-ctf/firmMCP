@@ -1,0 +1,18 @@
+Variable: s_%s:%s,_0058953c
+Address:  0x58953c
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x58953c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: filter_data (0x4717b4)
+    Xref:     0x471a5c
+    Disasm: _addiu a1,s7,-0x6ac4
+
+[*] All References (Address only):
+    .rodata:0x58953c DATA XREF: filter_data+0x2a8

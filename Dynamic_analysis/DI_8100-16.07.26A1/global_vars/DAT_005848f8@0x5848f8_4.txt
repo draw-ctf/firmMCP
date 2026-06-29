@@ -1,0 +1,28 @@
+Variable: DAT_005848f8
+Address:  0x5848f8
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x5848f8 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: ddate_data (0x44ad2c)
+    Xref:     0x44ae58
+    Disasm: lw t1,0xc(t3)
+
+    Function: msg_data (0x443a48)
+    Xref:     0x443bdc
+    Disasm: lw a2,0xc(v0)
+
+    Function: rzgl_data (0x44a60c)
+    Xref:     0x44a82c
+    Disasm: lw a2,0xc(v0)
+
+[*] All References (Address only):
+    .rodata:0x5848f8 DATA XREF: ddate_data+0x12c
+    .rodata:0x5848f8 DATA XREF: msg_data+0x194
+    .rodata:0x5848f8 DATA XREF: rzgl_data+0x220

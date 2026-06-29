@@ -1,0 +1,18 @@
+Variable: PTR_rtwl_security_buf_005d7df4
+Address:  0x5d7df4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7df4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: rtwl_security (0x47a8c8)
+    Xref:     0x47a90c
+    Disasm: lw t9,-0x702c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7df4 DATA XREF: rtwl_security+0x44

@@ -1,0 +1,19 @@
+Variable: s_dhcp_mask_0057f8fc
+Address:  0x57f8fc
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x57f8fc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41bbc8
+    Disasm: sw v1,0x4(a3)
+
+[*] All References (Address only):
+    .rodata:0x57f8fc DATA XREF: lan_webset+0x68
+    .rodata:0x57f8fc DATA XREF: 0x5d44a4

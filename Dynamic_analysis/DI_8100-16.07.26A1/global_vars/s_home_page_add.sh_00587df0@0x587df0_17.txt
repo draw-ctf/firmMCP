@@ -1,0 +1,18 @@
+Variable: s_home_page_add.sh_00587df0
+Address:  0x587df0
+Segment:  .rodata
+Size:     17 bytes
+--------------------
+
+Definition:
+.rodata:0x587df0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00465938 (0x465938)
+    Xref:     0x465a90
+    Disasm: sw v0,0x830(sp)
+
+[*] All References (Address only):
+    .rodata:0x587df0 DATA XREF: FUN_00465938+0x158

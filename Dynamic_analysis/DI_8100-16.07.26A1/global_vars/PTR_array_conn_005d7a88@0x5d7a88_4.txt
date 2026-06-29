@@ -1,0 +1,68 @@
+Variable: PTR_array_conn_005d7a88
+Address:  0x5d7a88
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7a88 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_poll (0x413864)
+    Xref:     0x4138a4
+    Disasm: lw a0,-0x7398(gp)
+
+    Function: httpd_poll (0x413864)
+    Xref:     0x4138c0
+    Disasm: lw s6,-0x7398(gp)
+
+    Function: FUN_004124bc (0x4124bc)
+    Xref:     0x4124d4
+    Disasm: lw a3,-0x7398(gp)
+
+    Function: httpd_conn_epoll_write (0x4125d0)
+    Xref:     0x4125f8
+    Disasm: lw v0,-0x7398(gp)
+
+    Function: httpd_conn_epoll_del (0x412188)
+    Xref:     0x4121a0
+    Disasm: lw v1,-0x7398(gp)
+
+    Function: FUN_00412580 (0x412580)
+    Xref:     0x41258c
+    Disasm: lw v0,-0x7398(gp)
+
+    Function: httpd_conn_epoll_read (0x4121bc)
+    Xref:     0x4121d4
+    Disasm: lw v1,-0x7398(gp)
+
+    Function: FUN_004125a8 (0x4125a8)
+    Xref:     0x4125b4
+    Disasm: lw v0,-0x7398(gp)
+
+    Function: FUN_0041264c (0x41264c)
+    Xref:     0x412658
+    Disasm: lw v0,-0x7398(gp)
+
+    Function: httpd_poll_init (0x412674)
+    Xref:     0x412688
+    Disasm: lw a2,-0x7398(gp)
+
+    Function: httpd_conn_epoll_add (0x4123e8)
+    Xref:     0x412400
+    Disasm: lw a3,-0x7398(gp)
+
+[*] All References (Address only):
+    .got:0x5d7a88 DATA XREF: httpd_poll+0x40
+    .got:0x5d7a88 DATA XREF: httpd_poll+0x5c
+    .got:0x5d7a88 DATA XREF: FUN_004124bc+0x18
+    .got:0x5d7a88 DATA XREF: httpd_conn_epoll_write+0x28
+    .got:0x5d7a88 DATA XREF: httpd_conn_epoll_del+0x18
+    .got:0x5d7a88 DATA XREF: FUN_00412580+0xc
+    .got:0x5d7a88 DATA XREF: httpd_conn_epoll_read+0x18
+    .got:0x5d7a88 DATA XREF: FUN_004125a8+0xc
+    .got:0x5d7a88 DATA XREF: FUN_0041264c+0xc
+    .got:0x5d7a88 DATA XREF: httpd_poll_init+0x14
+    .got:0x5d7a88 DATA XREF: httpd_conn_epoll_add+0x18

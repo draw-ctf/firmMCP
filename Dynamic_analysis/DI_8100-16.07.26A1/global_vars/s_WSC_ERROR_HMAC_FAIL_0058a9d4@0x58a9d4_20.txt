@@ -1,0 +1,18 @@
+Variable: s_WSC_ERROR_HMAC_FAIL_0058a9d4
+Address:  0x58a9d4
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x58a9d4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: getWscStatusStr (0x47e1fc)
+    Xref:     0x47e308
+    Disasm: _addiu v0,v0,-0x562c
+
+[*] All References (Address only):
+    .rodata:0x58a9d4 DATA XREF: getWscStatusStr+0x10c

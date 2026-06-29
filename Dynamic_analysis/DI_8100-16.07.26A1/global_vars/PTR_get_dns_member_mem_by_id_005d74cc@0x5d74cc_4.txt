@@ -1,0 +1,18 @@
+Variable: PTR_get_dns_member_mem_by_id_005d74cc
+Address:  0x5d74cc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d74cc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: dns_member_asp (0x46fcb4)
+    Xref:     0x46ff00
+    Disasm: lw t9,-0x7954(gp)
+
+[*] All References (Address only):
+    .got:0x5d74cc DATA XREF: dns_member_asp+0x24c

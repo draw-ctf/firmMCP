@@ -1,0 +1,18 @@
+Variable: PTR_thd_group_add_005d7398
+Address:  0x5d7398
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7398 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: thd_group_asp (0x451254)
+    Xref:     0x451448
+    Disasm: _lw t9,-0x7a88(gp)
+
+[*] All References (Address only):
+    .got:0x5d7398 DATA XREF: thd_group_asp+0x1f4

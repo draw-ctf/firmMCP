@@ -1,0 +1,18 @@
+Variable: s_/etc/mrcl/%s_tmp.txt_00580ec0
+Address:  0x580ec0
+Segment:  .rodata
+Size:     21 bytes
+--------------------
+
+Definition:
+.rodata:0x580ec0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mrclfile_cgi (0x427bbc)
+    Xref:     0x427c98
+    Disasm: addiu a1,a1,0xec0
+
+[*] All References (Address only):
+    .rodata:0x580ec0 DATA XREF: mrclfile_cgi+0xdc

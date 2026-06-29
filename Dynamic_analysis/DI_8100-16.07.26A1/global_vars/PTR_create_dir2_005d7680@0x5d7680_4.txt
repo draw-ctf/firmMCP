@@ -1,0 +1,23 @@
+Variable: PTR_create_dir2_005d7680
+Address:  0x5d7680
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7680 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x457584
+    Disasm: lw t9,-0x77a0(gp)
+
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x457594
+    Disasm: lw t9,-0x77a0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7680 DATA XREF: usb_upload_do_rcv+0x32c
+    .got:0x5d7680 DATA XREF: usb_upload_do_rcv+0x33c

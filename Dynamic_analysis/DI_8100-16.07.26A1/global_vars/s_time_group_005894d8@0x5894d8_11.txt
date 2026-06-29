@@ -1,0 +1,53 @@
+Variable: s_time_group_005894d8
+Address:  0x5894d8
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x5894d8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: time_group_data (0x471190)
+    Xref:     0x4711d0
+    Disasm: _addiu a0,a0,-0x6b28
+
+    Function: time_group_asp (0x471298)
+    Xref:     0x4713f0
+    Disasm: move a0,s7
+
+    Function: time_group_asp (0x471298)
+    Xref:     0x471454
+    Disasm: move a0,s7
+
+    Function: time_group_asp (0x471298)
+    Xref:     0x4714b4
+    Disasm: _move a0,s7
+
+    Function: time_group_asp (0x471298)
+    Xref:     0x4716bc
+    Disasm: move a0,s7
+
+    Function: time_group_asp (0x471298)
+    Xref:     0x4715e8
+    Disasm: _move a0,s7
+
+    Function: time_group_asp (0x471298)
+    Xref:     0x471600
+    Disasm: move a0,s7
+
+    Function: time_group_asp (0x471298)
+    Xref:     0x471654
+    Disasm: move a0,s7
+
+[*] All References (Address only):
+    .rodata:0x5894d8 DATA XREF: time_group_data+0x40
+    .rodata:0x5894d8 DATA XREF: time_group_asp+0x158
+    .rodata:0x5894d8 DATA XREF: time_group_asp+0x1bc
+    .rodata:0x5894d8 DATA XREF: time_group_asp+0x21c
+    .rodata:0x5894d8 DATA XREF: time_group_asp+0x424
+    .rodata:0x5894d8 DATA XREF: time_group_asp+0x350
+    .rodata:0x5894d8 DATA XREF: time_group_asp+0x368
+    .rodata:0x5894d8 DATA XREF: time_group_asp+0x3bc

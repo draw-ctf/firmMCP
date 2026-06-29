@@ -1,0 +1,38 @@
+Variable: s_Content-Encoding:_gzip_00487374
+Address:  0x487374
+Segment:  .rodata
+Size:     28 bytes
+--------------------
+
+Definition:
+.rodata:0x487374 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_big_file (0x40e9d0)
+    Xref:     0x40eb0c
+    Disasm: lw v1,0x7374(a0)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40fdf0
+    Disasm: lw a0,0x7374(v1)
+
+    Function: httpd_send_html_file (0x411afc)
+    Xref:     0x411c10
+    Disasm: lw v1,0x7374(a0)
+
+    Function: httpd_start (0x40ef18)
+    Xref:     0x40f1e0
+    Disasm: lw a0,0x7374(v1)
+
+    Function: httpd_send_mime_file (0x4117d8)
+    Xref:     0x4118ec
+    Disasm: lw v1,0x7374(a0)
+
+[*] All References (Address only):
+    .rodata:0x487374 DATA XREF: httpd_send_big_file+0x13c
+    .rodata:0x487374 DATA XREF: httpd_cgi_ret+0x7fc
+    .rodata:0x487374 DATA XREF: httpd_send_html_file+0x114
+    .rodata:0x487374 DATA XREF: httpd_start+0x2c8
+    .rodata:0x487374 DATA XREF: httpd_send_mime_file+0x114

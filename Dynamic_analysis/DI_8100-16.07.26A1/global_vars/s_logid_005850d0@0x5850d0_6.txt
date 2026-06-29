@@ -1,0 +1,23 @@
+Variable: s_logid_005850d0
+Address:  0x5850d0
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x5850d0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b09c
+    Disasm: _addiu a1,a1,0x50d0
+
+    Function: rzgl_data (0x44a60c)
+    Xref:     0x44a72c
+    Disasm: _addiu a1,a1,0x50d0
+
+[*] All References (Address only):
+    .rodata:0x5850d0 DATA XREF: rzgl_asp+0x9c
+    .rodata:0x5850d0 DATA XREF: rzgl_data+0x120

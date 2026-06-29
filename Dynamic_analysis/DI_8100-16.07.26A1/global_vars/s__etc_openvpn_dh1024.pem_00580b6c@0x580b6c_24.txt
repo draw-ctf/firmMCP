@@ -1,0 +1,28 @@
+Variable: s_/etc/openvpn/dh1024.pem_00580b6c
+Address:  0x580b6c
+Segment:  .rodata
+Size:     24 bytes
+--------------------
+
+Definition:
+.rodata:0x580b6c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: dh1024_pem (0x4262d0)
+    Xref:     0x4262ec
+    Disasm: _addiu a1,a1,0xb6c
+
+    Function: dh1024_pem_cgi (0x4262f0)
+    Xref:     0x42631c
+    Disasm: _addiu a1,s0,0xb6c
+
+    Function: dh1024_pem_cgi (0x4262f0)
+    Xref:     0x426324
+    Disasm: addiu a1,s0,0xb6c
+
+[*] All References (Address only):
+    .rodata:0x580b6c DATA XREF: dh1024_pem+0x1c
+    .rodata:0x580b6c DATA XREF: dh1024_pem_cgi+0x2c
+    .rodata:0x580b6c DATA XREF: dh1024_pem_cgi+0x34

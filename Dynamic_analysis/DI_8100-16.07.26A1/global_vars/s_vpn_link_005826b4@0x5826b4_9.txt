@@ -1,0 +1,43 @@
+Variable: s_vpn_link_005826b4
+Address:  0x5826b4
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x5826b4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: get_vpn_state (0x46dcdc)
+    Xref:     0x46e0b0
+    Disasm: _addiu a0,a0,0x26b4
+
+    Function: qos_parm_apply (0x4318f0)
+    Xref:     0x431d70
+    Disasm: _addiu a0,a0,0x26b4
+
+    Function: qos_restart_asp (0x4314e4)
+    Xref:     0x431748
+    Disasm: _addiu a0,a0,0x26b4
+
+    Function: qos_asp (0x42fc90)
+    Xref:     0x430458
+    Disasm: _addiu a0,a0,0x26b4
+
+    Function: ping_asp (0x42ed4c)
+    Xref:     0x42f078
+    Disasm: _addiu a0,a0,0x26b4
+
+    Function: trace_asp (0x42f2ac)
+    Xref:     0x42f608
+    Disasm: _addiu a0,a0,0x26b4
+
+[*] All References (Address only):
+    .rodata:0x5826b4 DATA XREF: get_vpn_state+0x3d4
+    .rodata:0x5826b4 DATA XREF: qos_parm_apply+0x480
+    .rodata:0x5826b4 DATA XREF: qos_restart_asp+0x264
+    .rodata:0x5826b4 DATA XREF: qos_asp+0x7c8
+    .rodata:0x5826b4 DATA XREF: ping_asp+0x32c
+    .rodata:0x5826b4 DATA XREF: trace_asp+0x35c

@@ -1,0 +1,18 @@
+Variable: s_anyip_en_0057f8a8
+Address:  0x57f8a8
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x57f8a8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41bbfc
+    Disasm: addiu a1,a1,-0x758
+
+[*] All References (Address only):
+    .rodata:0x57f8a8 DATA XREF: lan_webset+0x9c

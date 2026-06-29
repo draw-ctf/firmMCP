@@ -1,0 +1,18 @@
+Variable: s_,"ssid0_disable":"0"_00589d88
+Address:  0x589d88
+Segment:  .rodata
+Size:     24 bytes
+--------------------
+
+Definition:
+.rodata:0x589d88 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: rtwl_base_data_buf (0x477594)
+    Xref:     0x4776e8
+    Disasm: lw a0,-0x6278(v1)
+
+[*] All References (Address only):
+    .rodata:0x589d88 DATA XREF: rtwl_base_data_buf+0x154

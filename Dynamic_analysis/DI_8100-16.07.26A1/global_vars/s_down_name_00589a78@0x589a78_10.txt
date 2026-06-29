@@ -1,0 +1,28 @@
+Variable: s_down_name_00589a78
+Address:  0x589a78
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x589a78 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00476af4 (0x476af4)
+    Xref:     0x476cb4
+    Disasm: sw v0,0x170(sp)
+
+    Function: FUN_00476af4 (0x476af4)
+    Xref:     0x476d5c
+    Disasm: lw a2,0x170(sp)
+
+    Function: FUN_00476af4 (0x476af4)
+    Xref:     0x477380
+    Disasm: lw a3,0x170(sp)
+
+[*] All References (Address only):
+    .rodata:0x589a78 DATA XREF: FUN_00476af4+0x1c0
+    .rodata:0x589a78 DATA XREF: FUN_00476af4+0x268
+    .rodata:0x589a78 DATA XREF: FUN_00476af4+0x88c

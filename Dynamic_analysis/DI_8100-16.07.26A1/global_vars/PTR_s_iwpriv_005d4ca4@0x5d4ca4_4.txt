@@ -1,0 +1,18 @@
+Variable: PTR_s_iwpriv_005d4ca4
+Address:  0x5d4ca4
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d4ca4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: WPSRestart (0x478424)
+    Xref:     0x4786c0
+    Disasm: lw a1,0x4ca4(v1)
+
+[*] All References (Address only):
+    .data:0x5d4ca4 DATA XREF: WPSRestart+0x29c

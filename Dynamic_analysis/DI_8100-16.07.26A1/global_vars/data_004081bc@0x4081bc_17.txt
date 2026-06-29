@@ -1,0 +1,13 @@
+Variable: data_004081bc
+Address:  0x4081bc
+Segment:  .dynstr
+Size:     17 bytes
+--------------------
+
+Definition:
+.dynstr:0x4081bc .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

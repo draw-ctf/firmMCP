@@ -1,0 +1,18 @@
+Variable: DAT_0058a74c
+Address:  0x58a74c
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x58a74c .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: wl_wds_apscan_data (0x47d338)
+    Xref:     0x47d3a0
+    Disasm: lw v0,-0x58b4(v0)
+
+[*] All References (Address only):
+    .rodata:0x58a74c DATA XREF: wl_wds_apscan_data+0x68

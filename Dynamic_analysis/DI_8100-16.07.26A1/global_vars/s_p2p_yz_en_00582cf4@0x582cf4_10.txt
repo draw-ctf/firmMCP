@@ -1,0 +1,18 @@
+Variable: s_p2p_yz_en_00582cf4
+Address:  0x582cf4
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x582cf4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043085c (0x43085c)
+    Xref:     0x430c78
+    Disasm: _addiu a1,a1,0x2cf4
+
+[*] All References (Address only):
+    .rodata:0x582cf4 DATA XREF: FUN_0043085c+0x41c

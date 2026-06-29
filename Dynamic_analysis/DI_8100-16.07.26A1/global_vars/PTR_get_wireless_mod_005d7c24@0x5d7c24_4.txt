@@ -1,0 +1,23 @@
+Variable: PTR_get_wireless_mod_005d7c24
+Address:  0x5d7c24
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7c24 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: get_site_survey_data (0x47c1c4)
+    Xref:     0x47c370
+    Disasm: lw t9,-0x71fc(gp)
+
+    Function: get_site_survey_info (0x47cee8)
+    Xref:     0x47d0ac
+    Disasm: lw t9,-0x71fc(gp)
+
+[*] All References (Address only):
+    .got:0x5d7c24 DATA XREF: get_site_survey_data+0x1ac
+    .got:0x5d7c24 DATA XREF: get_site_survey_info+0x1c4

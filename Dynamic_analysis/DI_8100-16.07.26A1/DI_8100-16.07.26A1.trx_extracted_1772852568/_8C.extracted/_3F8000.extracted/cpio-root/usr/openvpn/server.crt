@@ -1,0 +1,68 @@
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number: 2 (0x2)
+        Signature Algorithm: md5WithRSAEncryption
+        Issuer: C=CN, ST=BJ, L=BJ, O=D-Link, OU=IT, CN=jhl/emailAddress=service@dlink.com.cn
+        Validity
+            Not Before: Oct 14 15:36:29 2011 GMT
+            Not After : Oct 11 15:36:29 2021 GMT
+        Subject: C=CN, ST=BJ, O=D-Link, OU=IT, CN=jhl/emailAddress=service@dlink.com.cn
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+            RSA Public Key: (1024 bit)
+                Modulus (1024 bit):
+                    00:bb:d2:42:17:ac:c6:a4:83:4f:f4:73:88:0c:2f:
+                    99:85:56:79:2a:5f:2a:00:c1:5e:89:6c:04:c5:a0:
+                    3e:f6:f3:a8:6e:7b:ca:8e:63:40:28:af:d5:af:cb:
+                    7c:58:02:0f:40:66:06:af:77:24:eb:70:a2:bd:06:
+                    53:99:1b:b1:42:f0:c7:c7:8a:d7:0d:31:0d:d7:e6:
+                    9d:37:91:9f:85:f4:bb:0e:7a:5f:d0:64:a5:bb:41:
+                    ec:02:3b:d4:9e:c2:c0:28:64:c1:85:15:96:df:d0:
+                    8e:2b:ac:cb:27:24:fa:bb:db:c3:87:5e:c0:c1:0a:
+                    5a:a0:9c:51:54:8f:fa:37:59
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Basic Constraints: 
+                CA:FALSE
+            Netscape Cert Type: 
+                SSL Server
+            Netscape Comment: 
+                OpenSSL Generated Server Certificate
+            X509v3 Subject Key Identifier: 
+                95:19:B6:F2:0C:72:05:EE:50:12:85:AF:54:9F:CF:A7:51:1A:71:12
+            X509v3 Authority Key Identifier: 
+                keyid:96:A1:D3:78:D2:1F:1B:49:2F:6D:2E:C2:79:09:46:EA:66:3E:63:B8
+                DirName:/C=CN/ST=BJ/L=BJ/O=D-Link/OU=IT/CN=jhl/emailAddress=service@dlink.com.cn
+                serial:D0:E9:02:8F:2B:87:2D:24
+
+    Signature Algorithm: md5WithRSAEncryption
+        20:b6:9e:ec:d9:e2:6a:3c:50:35:f5:75:a1:f3:d3:bc:c5:ac:
+        5b:f6:5b:d7:a6:0b:78:d5:f9:b4:4d:48:62:1a:f2:b2:3b:6e:
+        10:13:e6:7c:01:18:b1:8f:3e:6a:4c:fa:df:99:40:64:bd:fd:
+        1c:76:96:2d:3e:6a:b0:8b:84:54:ac:79:92:5a:3e:80:b3:f3:
+        17:08:4d:d6:b5:26:f1:32:00:40:cc:22:88:86:09:63:22:ec:
+        54:d8:4f:b3:a0:02:01:3a:13:4a:f7:05:e2:1a:2d:63:fc:65:
+        0c:2a:05:d8:ee:d8:2f:16:d1:e9:da:d1:f1:1b:40:bd:86:5c:
+        4f:63
+-----BEGIN CERTIFICATE-----
+MIIDfjCCAuegAwIBAgIBAjANBgkqhkiG9w0BAQQFADB4MQswCQYDVQQGEwJDTjEL
+MAkGA1UECBMCQkoxCzAJBgNVBAcTAkJKMQ8wDQYDVQQKEwZELUxpbmsxCzAJBgNV
+BAsTAklUMQwwCgYDVQQDEwNqaGwxIzAhBgkqhkiG9w0BCQEWFHNlcnZpY2VAZGxp
+bmsuY29tLmNuMB4XDTExMTAxNDE1MzYyOVoXDTIxMTAxMTE1MzYyOVowazELMAkG
+A1UEBhMCQ04xCzAJBgNVBAgTAkJKMQ8wDQYDVQQKEwZELUxpbmsxCzAJBgNVBAsT
+AklUMQwwCgYDVQQDEwNqaGwxIzAhBgkqhkiG9w0BCQEWFHNlcnZpY2VAZGxpbmsu
+Y29tLmNuMIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQC70kIXrMakg0/0c4gM
+L5mFVnkqXyoAwV6JbATFoD7286hue8qOY0Aor9Wvy3xYAg9AZgavdyTrcKK9BlOZ
+G7FC8MfHitcNMQ3X5p03kZ+F9LsOel/QZKW7QewCO9SewsAoZMGFFZbf0I4rrMsn
+JPq728OHXsDBClqgnFFUj/o3WQIDAQABo4IBIzCCAR8wCQYDVR0TBAIwADARBglg
+hkgBhvhCAQEEBAMCBkAwMwYJYIZIAYb4QgENBCYWJE9wZW5TU0wgR2VuZXJhdGVk
+IFNlcnZlciBDZXJ0aWZpY2F0ZTAdBgNVHQ4EFgQUlRm28gxyBe5QEoWvVJ/Pp1Ea
+cRIwgaoGA1UdIwSBojCBn4AUlqHTeNIfG0kvbS7CeQlG6mY+Y7ihfKR6MHgxCzAJ
+BgNVBAYTAkNOMQswCQYDVQQIEwJCSjELMAkGA1UEBxMCQkoxDzANBgNVBAoTBkQt
+TGluazELMAkGA1UECxMCSVQxDDAKBgNVBAMTA2pobDEjMCEGCSqGSIb3DQEJARYU
+c2VydmljZUBkbGluay5jb20uY26CCQDQ6QKPK4ctJDANBgkqhkiG9w0BAQQFAAOB
+gQAgtp7s2eJqPFA19XWh89O8xaxb9lvXpgt41fm0TUhiGvKyO24QE+Z8ARixjz5q
+TPrfmUBkvf0cdpYtPmqwi4RUrHmSWj6As/MXCE3WtSbxMgBAzCKIhgljIuxU2E+z
+oAIBOhNK9wXiGi1j/GUMKgXY7tgvFtHp2tHxG0C9hlxPYw==
+-----END CERTIFICATE-----

@@ -1,0 +1,18 @@
+Variable: s_%s_%s_%s_005885f0
+Address:  0x5885f0
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x5885f0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: read_export_sysmessage_file (0x469be8)
+    Xref:     0x469dc8
+    Disasm: addiu a1,a1,-0x7a10
+
+[*] All References (Address only):
+    .rodata:0x5885f0 DATA XREF: read_export_sysmessage_file+0x1e0

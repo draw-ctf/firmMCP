@@ -1,0 +1,18 @@
+Variable: s_dns_v_0057f7ac
+Address:  0x57f7ac
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x57f7ac .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_webset (0x41c430)
+    Xref:     0x41cf00
+    Disasm: _addiu a1,a1,-0x854
+
+[*] All References (Address only):
+    .rodata:0x57f7ac DATA XREF: wan_webset+0xad0

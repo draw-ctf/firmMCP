@@ -1,0 +1,18 @@
+Variable: s_shibie_gid_005879cc
+Address:  0x5879cc
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x5879cc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: qos_type_asp (0x461efc)
+    Xref:     0x462074
+    Disasm: _addiu a1,a1,0x79cc
+
+[*] All References (Address only):
+    .rodata:0x5879cc DATA XREF: qos_type_asp+0x178

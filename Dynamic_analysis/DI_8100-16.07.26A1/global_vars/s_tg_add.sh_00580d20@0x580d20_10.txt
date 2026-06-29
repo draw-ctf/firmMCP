@@ -1,0 +1,18 @@
+Variable: s_tg_add.sh_00580d20
+Address:  0x580d20
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x580d20 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: tggl_asp (0x426ee4)
+    Xref:     0x427180
+    Disasm: sw v0,0x5468(sp)
+
+[*] All References (Address only):
+    .rodata:0x580d20 DATA XREF: tggl_asp+0x29c

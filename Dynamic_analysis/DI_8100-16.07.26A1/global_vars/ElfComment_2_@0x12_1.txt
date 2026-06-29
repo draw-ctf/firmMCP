@@ -1,0 +1,13 @@
+Variable: ElfComment[2]
+Address:  0x12
+Segment:  .comment
+Size:     1 bytes
+--------------------
+
+Definition:
+.comment:0x12 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

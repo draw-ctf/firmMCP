@@ -1,0 +1,18 @@
+Variable: PTR_vpn_user_data_005d6f74
+Address:  0x5d6f74
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6f74 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: vpn_user_asp (0x46d6f0)
+    Xref:     0x46d968
+    Disasm: lw t9,-0x7eac(gp)
+
+[*] All References (Address only):
+    .got:0x5d6f74 DATA XREF: vpn_user_asp+0x278

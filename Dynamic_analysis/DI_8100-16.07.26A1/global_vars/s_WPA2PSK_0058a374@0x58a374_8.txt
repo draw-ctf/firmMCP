@@ -1,0 +1,28 @@
+Variable: s_WPA2PSK_0058a374
+Address:  0x58a374
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x58a374 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ed60
+    Disasm: addiu a2,s0,-0x5c8c
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ed94
+    Disasm: addiu a1,s0,-0x5c8c
+
+    Function: GetAuthMode (0x47be4c)
+    Xref:     0x47bf08
+    Disasm: _addiu v0,v0,-0x5c8c
+
+[*] All References (Address only):
+    .rodata:0x58a374 DATA XREF: FUN_0047e48c+0x8d4
+    .rodata:0x58a374 DATA XREF: FUN_0047e48c+0x908
+    .rodata:0x58a374 DATA XREF: GetAuthMode+0xbc

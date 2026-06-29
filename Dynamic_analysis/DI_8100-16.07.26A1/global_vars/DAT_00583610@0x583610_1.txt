@@ -1,0 +1,23 @@
+Variable: DAT_00583610
+Address:  0x583610
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x583610 .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: yyxz_dlink_asp (0x4391b4)
+    Xref:     0x4393f8
+    Disasm: lbu v1,0x4(v0)
+
+    Function: yyxz_data (0x438b64)
+    Xref:     0x438c50
+    Disasm: lbu v0,0x4(a3)
+
+[*] All References (Address only):
+    .rodata:0x583610 DATA XREF: yyxz_dlink_asp+0x244
+    .rodata:0x583610 DATA XREF: yyxz_data+0xec

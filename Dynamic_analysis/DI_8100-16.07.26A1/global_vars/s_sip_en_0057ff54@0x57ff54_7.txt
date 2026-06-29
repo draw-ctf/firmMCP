@@ -1,0 +1,18 @@
+Variable: s_sip_en_0057ff54
+Address:  0x57ff54
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x57ff54 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: base_ident_asp (0x41e7e4)
+    Xref:     0x41e83c
+    Disasm: _addiu a1,a1,-0xac
+
+[*] All References (Address only):
+    .rodata:0x57ff54 DATA XREF: base_ident_asp+0x58

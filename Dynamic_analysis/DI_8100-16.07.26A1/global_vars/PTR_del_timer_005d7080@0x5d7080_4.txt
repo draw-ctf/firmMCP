@@ -1,0 +1,28 @@
+Variable: PTR_del_timer_005d7080
+Address:  0x5d7080
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7080 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_conn_send_finish (0x413e2c)
+    Xref:     0x413e9c
+    Disasm: _lw t9,-0x7da0(gp)
+
+    Function: httpd_conn_send_finish (0x413e2c)
+    Xref:     0x414038
+    Disasm: lw t9,-0x7da0(gp)
+
+    Function: httpd_conn_close (0x413624)
+    Xref:     0x413660
+    Disasm: _lw t9,-0x7da0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7080 DATA XREF: httpd_conn_send_finish+0x70
+    .got:0x5d7080 DATA XREF: httpd_conn_send_finish+0x20c
+    .got:0x5d7080 DATA XREF: httpd_conn_close+0x3c

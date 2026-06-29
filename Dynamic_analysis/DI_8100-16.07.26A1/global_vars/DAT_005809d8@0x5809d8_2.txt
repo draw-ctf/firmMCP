@@ -1,0 +1,18 @@
+Variable: DAT_005809d8
+Address:  0x5809d8
+Segment:  .rodata
+Size:     2 bytes
+--------------------
+
+Definition:
+.rodata:0x5809d8 .byte 2
+
+
+[*] Usage Context:
+--------------------
+    Function: ovpn_state_data (0x425868)
+    Xref:     0x4259d8
+    Disasm: lhu a3,0xc(v0)
+
+[*] All References (Address only):
+    .rodata:0x5809d8 DATA XREF: ovpn_state_data+0x170

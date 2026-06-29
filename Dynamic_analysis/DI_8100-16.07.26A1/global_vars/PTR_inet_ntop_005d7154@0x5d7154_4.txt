@@ -1,0 +1,18 @@
+Variable: PTR_inet_ntop_005d7154
+Address:  0x5d7154
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7154 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: show_ipsec_status (0x46c934)
+    Xref:     0x46ce24
+    Disasm: lw t9,-0x7ccc(gp)
+
+[*] All References (Address only):
+    .got:0x5d7154 DATA XREF: show_ipsec_status+0x4f0

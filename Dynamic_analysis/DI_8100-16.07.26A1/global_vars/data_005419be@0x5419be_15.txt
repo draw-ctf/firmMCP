@@ -1,0 +1,13 @@
+Variable: data_005419be
+Address:  0x5419be
+Segment:  .rodata
+Size:     15 bytes
+--------------------
+
+Definition:
+.rodata:0x5419be .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

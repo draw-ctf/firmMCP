@@ -1,0 +1,13 @@
+Variable: data_00407fed
+Address:  0x407fed
+Segment:  .dynstr
+Size:     22 bytes
+--------------------
+
+Definition:
+.dynstr:0x407fed .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

@@ -1,0 +1,24 @@
+Variable: s_HT_DisallowTKIP_00589d08
+Address:  0x589d08
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x589d08 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x479454
+    Disasm: _addiu a1,v0,-0x62f8
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x479710
+    Disasm: _addiu a0,v0,-0x62f8
+
+[*] All References (Address only):
+    .rodata:0x589d08 DATA XREF: FUN_00478774+0xce0
+    .rodata:0x589d08 DATA XREF: FUN_00478774+0xf9c
+    .rodata:0x589d08 DATA XREF: 0x5d4c80

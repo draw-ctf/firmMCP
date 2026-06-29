@@ -1,0 +1,18 @@
+Variable: PTR_s_mac_defwan_005d44e0
+Address:  0x5d44e0
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d44e0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: macset_data (0x420410)
+    Xref:     0x420464
+    Disasm: lw t1,0x44e0(a2)
+
+[*] All References (Address only):
+    .data:0x5d44e0 DATA XREF: macset_data+0x54

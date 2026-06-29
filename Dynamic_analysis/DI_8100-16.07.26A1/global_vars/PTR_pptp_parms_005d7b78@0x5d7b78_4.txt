@@ -1,0 +1,23 @@
+Variable: PTR_pptp_parms_005d7b78
+Address:  0x5d7b78
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7b78 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: vpn_data (0x46aa40)
+    Xref:     0x46aa90
+    Disasm: lw a0,-0x72a8(gp)
+
+    Function: vpn_asp (0x46ab7c)
+    Xref:     0x46aba0
+    Disasm: lw a1,-0x72a8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7b78 DATA XREF: vpn_data+0x50
+    .got:0x5d7b78 DATA XREF: vpn_asp+0x24

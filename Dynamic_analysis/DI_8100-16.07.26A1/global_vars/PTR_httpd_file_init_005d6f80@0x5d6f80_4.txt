@@ -1,0 +1,18 @@
+Variable: PTR_httpd_file_init_005d6f80
+Address:  0x5d6f80
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6f80 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: mem_init_fun (0x412ce4)
+    Xref:     0x412d2c
+    Disasm: lw t9,-0x7ea0(gp)
+
+[*] All References (Address only):
+    .got:0x5d6f80 DATA XREF: mem_init_fun+0x48

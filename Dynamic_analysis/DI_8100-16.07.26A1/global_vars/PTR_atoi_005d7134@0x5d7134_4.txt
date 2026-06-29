@@ -1,0 +1,138 @@
+Variable: PTR_atoi_005d7134
+Address:  0x5d7134
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7134 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: defaults_asp (0x442850)
+    Xref:     0x44288c
+    Disasm: _lw t9,-0x7cec(gp)
+
+    Function: port_mode_data (0x42987c)
+    Xref:     0x4299a8
+    Disasm: _lw t9,-0x7cec(gp)
+
+    Function: port_mode_data (0x42987c)
+    Xref:     0x4299cc
+    Disasm: lw t9,-0x7cec(gp)
+
+    Function: FUN_0043ac34 (0x43ac34)
+    Xref:     0x43acc0
+    Disasm: _lw t9,-0x7cec(gp)
+
+    Function: WPSRestart (0x478424)
+    Xref:     0x478678
+    Disasm: lw t9,-0x7cec(gp)
+
+    Function: base_ddns_data (0x41ec8c)
+    Xref:     0x41f0d8
+    Disasm: lw t9,-0x7cec(gp)
+
+    Function: ping_asp (0x42ed4c)
+    Xref:     0x42f058
+    Disasm: lw t9,-0x7cec(gp)
+
+    Function: ping_asp (0x42ed4c)
+    Xref:     0x42f024
+    Disasm: lw t9,-0x7cec(gp)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x479e54
+    Disasm: lw t9,-0x7cec(gp)
+
+    Function: FUN_0047a9b0 (0x47a9b0)
+    Xref:     0x47a9e8
+    Disasm: _lw t9,-0x7cec(gp)
+
+    Function: ct_destroy_asp (0x435a54)
+    Xref:     0x435b44
+    Disasm: lw t9,-0x7cec(gp)
+
+    Function: wan_connect_asp (0x419e70)
+    Xref:     0x419ed4
+    Disasm: lw t9,-0x7cec(gp)
+
+    Function: FUN_0043c600 (0x43c600)
+    Xref:     0x43c65c
+    Disasm: lw t9,-0x7cec(gp)
+
+    Function: errinfo_htm (0x44d234)
+    Xref:     0x44d374
+    Disasm: _lw t9,-0x7cec(gp)
+
+    Function: port_mode_asp (0x429a98)
+    Xref:     0x429af8
+    Disasm: lw t9,-0x7cec(gp)
+
+    Function: port_mode_asp (0x429a98)
+    Xref:     0x429bcc
+    Disasm: _lw t9,-0x7cec(gp)
+
+    Function: port_mode_asp (0x429a98)
+    Xref:     0x429cb4
+    Disasm: lw t9,-0x7cec(gp)
+
+    Function: port_mode_asp (0x429a98)
+    Xref:     0x429cc8
+    Disasm: lw t9,-0x7cec(gp)
+
+    Function: trace_asp (0x42f2ac)
+    Xref:     0x42f5e8
+    Disasm: lw t9,-0x7cec(gp)
+
+    Function: trace_asp (0x42f2ac)
+    Xref:     0x42f5b4
+    Disasm: lw t9,-0x7cec(gp)
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x478dac
+    Disasm: lw t9,-0x7cec(gp)
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x478dec
+    Disasm: _lw t9,-0x7cec(gp)
+
+    Function: FUN_00442bbc (0x442bbc)
+    Xref:     0x442bfc
+    Disasm: _lw t9,-0x7cec(gp)
+
+    Function: vpn_connect_asp (0x46e7b0)
+    Xref:     0x46e810
+    Disasm: _lw t9,-0x7cec(gp)
+
+    Function: filter_data (0x4717b4)
+    Xref:     0x471860
+    Disasm: _lw t9,-0x7cec(gp)
+
+[*] All References (Address only):
+    .got:0x5d7134 DATA XREF: defaults_asp+0x3c
+    .got:0x5d7134 DATA XREF: port_mode_data+0x12c
+    .got:0x5d7134 DATA XREF: port_mode_data+0x150
+    .got:0x5d7134 DATA XREF: FUN_0043ac34+0x8c
+    .got:0x5d7134 DATA XREF: WPSRestart+0x254
+    .got:0x5d7134 DATA XREF: base_ddns_data+0x44c
+    .got:0x5d7134 DATA XREF: ping_asp+0x30c
+    .got:0x5d7134 DATA XREF: ping_asp+0x2d8
+    .got:0x5d7134 DATA XREF: rtwl_security_buf+0x58
+    .got:0x5d7134 DATA XREF: FUN_0047a9b0+0x38
+    .got:0x5d7134 DATA XREF: ct_destroy_asp+0xf0
+    .got:0x5d7134 DATA XREF: wan_connect_asp+0x64
+    .got:0x5d7134 DATA XREF: FUN_0043c600+0x5c
+    .got:0x5d7134 DATA XREF: errinfo_htm+0x140
+    .got:0x5d7134 DATA XREF: port_mode_asp+0x60
+    .got:0x5d7134 DATA XREF: port_mode_asp+0x134
+    .got:0x5d7134 DATA XREF: port_mode_asp+0x21c
+    .got:0x5d7134 DATA XREF: port_mode_asp+0x230
+    .got:0x5d7134 DATA XREF: trace_asp+0x33c
+    .got:0x5d7134 DATA XREF: trace_asp+0x308
+    .got:0x5d7134 DATA XREF: FUN_00478774+0x638
+    .got:0x5d7134 DATA XREF: FUN_00478774+0x678
+    .got:0x5d7134 DATA XREF: FUN_00442bbc+0x40
+    .got:0x5d7134 DATA XREF: vpn_connect_asp+0x60
+    .got:0x5d7134 DATA XREF: filter_data+0xac

@@ -1,0 +1,33 @@
+Variable: s_/tmp/mnt/sda1/parm/router_parm.c_00584438
+Address:  0x584438
+Segment:  .rodata
+Size:     35 bytes
+--------------------
+
+Definition:
+.rodata:0x584438 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: saveparm_usb_asp (0x440a60)
+    Xref:     0x440d18
+    Disasm: sw v0,0x13c(sp)
+
+    Function: saveparm_usb_asp (0x440a60)
+    Xref:     0x440e38
+    Disasm: sw v0,0x154(sp)
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x441198
+    Disasm: _addiu a0,s0,0x4438
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x441518
+    Disasm: sw t0,0x158(sp)
+
+[*] All References (Address only):
+    .rodata:0x584438 DATA XREF: saveparm_usb_asp+0x2b8
+    .rodata:0x584438 DATA XREF: saveparm_usb_asp+0x3d8
+    .rodata:0x584438 DATA XREF: restore_usb_cgi+0x240
+    .rodata:0x584438 DATA XREF: restore_usb_cgi+0x5c0

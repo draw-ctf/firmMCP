@@ -1,0 +1,13 @@
+Variable: data_00407f07
+Address:  0x407f07
+Segment:  .dynstr
+Size:     6 bytes
+--------------------
+
+Definition:
+.dynstr:0x407f07 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

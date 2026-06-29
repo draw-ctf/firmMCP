@@ -1,0 +1,18 @@
+Variable: PTR_s_1_005cfabc
+Address:  0x5cfabc
+Segment:  .data.rel.ro
+Size:     4 bytes
+--------------------
+
+Definition:
+.data.rel.ro:0x5cfabc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: base_ddns_data (0x41ec8c)
+    Xref:     0x41eeb8
+    Disasm: _lw a1,0x0(v1)
+
+[*] All References (Address only):
+    .data.rel.ro:0x5cfabc DATA XREF: base_ddns_data+0x22c

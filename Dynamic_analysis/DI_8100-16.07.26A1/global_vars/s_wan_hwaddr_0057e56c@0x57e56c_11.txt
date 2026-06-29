@@ -1,0 +1,18 @@
+Variable: s_wan_hwaddr_0057e56c
+Address:  0x57e56c
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x57e56c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418c38
+    Disasm: _addiu a0,a0,-0x1a94
+
+[*] All References (Address only):
+    .rodata:0x57e56c DATA XREF: state_view_data+0x458

@@ -1,0 +1,18 @@
+Variable: PTR_wan_3g_data_005d8134
+Address:  0x5d8134
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8134 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_3g_set (0x455c78)
+    Xref:     0x45603c
+    Disasm: lw t9,-0x6cec(gp)
+
+[*] All References (Address only):
+    .got:0x5d8134 DATA XREF: wan_3g_set+0x3c4

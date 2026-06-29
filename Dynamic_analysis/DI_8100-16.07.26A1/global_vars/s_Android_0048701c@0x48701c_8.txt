@@ -1,0 +1,18 @@
+Variable: s_Android_0048701c
+Address:  0x48701c
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x48701c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d564
+    Disasm: _addiu a1,a1,0x701c
+
+[*] All References (Address only):
+    .rodata:0x48701c DATA XREF: check_client_is_or_not_mobile+0xbc

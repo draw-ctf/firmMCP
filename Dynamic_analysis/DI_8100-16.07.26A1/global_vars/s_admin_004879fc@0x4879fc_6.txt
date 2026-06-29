@@ -1,0 +1,14 @@
+Variable: s_admin_004879fc
+Address:  0x4879fc
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x4879fc .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    .rodata:0x4879fc DATA XREF: 0x5d4420

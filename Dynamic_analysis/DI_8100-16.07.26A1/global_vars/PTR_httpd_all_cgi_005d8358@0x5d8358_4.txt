@@ -1,0 +1,18 @@
+Variable: PTR_httpd_all_cgi_005d8358
+Address:  0x5d8358
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8358 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_get_cgi (0x40c978)
+    Xref:     0x40c9b8
+    Disasm: lw s0,-0x6ac8(gp)
+
+[*] All References (Address only):
+    .got:0x5d8358 DATA XREF: httpd_get_cgi+0x40

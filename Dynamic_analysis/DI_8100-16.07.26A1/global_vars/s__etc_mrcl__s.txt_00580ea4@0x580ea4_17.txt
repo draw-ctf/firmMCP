@@ -1,0 +1,28 @@
+Variable: s_/etc/mrcl/%s.txt_00580ea4
+Address:  0x580ea4
+Segment:  .rodata
+Size:     17 bytes
+--------------------
+
+Definition:
+.rodata:0x580ea4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00427a64 (0x427a64)
+    Xref:     0x427aac
+    Disasm: addiu a1,a1,0xea4
+
+    Function: mrclfile_del_asp (0x427f48)
+    Xref:     0x428094
+    Disasm: _addiu a1,a1,0xea4
+
+    Function: mrclfile_cgi (0x427bbc)
+    Xref:     0x427d0c
+    Disasm: _addiu a1,a1,0xea4
+
+[*] All References (Address only):
+    .rodata:0x580ea4 DATA XREF: FUN_00427a64+0x48
+    .rodata:0x580ea4 DATA XREF: mrclfile_del_asp+0x14c
+    .rodata:0x580ea4 DATA XREF: mrclfile_cgi+0x150

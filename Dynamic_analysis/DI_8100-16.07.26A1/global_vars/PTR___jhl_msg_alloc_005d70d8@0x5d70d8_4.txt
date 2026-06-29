@@ -1,0 +1,18 @@
+Variable: PTR___jhl_msg_alloc_005d70d8
+Address:  0x5d70d8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d70d8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00443d78 (0x443d78)
+    Xref:     0x443dd0
+    Disasm: lw t9,-0x7d48(gp)
+
+[*] All References (Address only):
+    .got:0x5d70d8 DATA XREF: FUN_00443d78+0x58

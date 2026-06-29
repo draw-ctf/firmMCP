@@ -1,0 +1,38 @@
+Variable: s_WPAPSK_0058a21c
+Address:  0x58a21c
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x58a21c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ea1c
+    Disasm: addiu a2,s0,-0x5de4
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ea50
+    Disasm: addiu a1,s0,-0x5de4
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a3b4
+    Disasm: _addiu a0,a0,-0x5de4
+
+    Function: GetAuthMode (0x47be4c)
+    Xref:     0x47bf00
+    Disasm: _addiu v0,v0,-0x5de4
+
+    Function: FUN_0047d688 (0x47d688)
+    Xref:     0x47d77c
+    Disasm: _addiu a1,a1,-0x5de4
+
+[*] All References (Address only):
+    .rodata:0x58a21c DATA XREF: FUN_0047e48c+0x590
+    .rodata:0x58a21c DATA XREF: FUN_0047e48c+0x5c4
+    .rodata:0x58a21c DATA XREF: rtwl_security_buf+0x5b8
+    .rodata:0x58a21c DATA XREF: GetAuthMode+0xb4
+    .rodata:0x58a21c DATA XREF: FUN_0047d688+0xf4

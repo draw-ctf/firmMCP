@@ -1,0 +1,33 @@
+Variable: PTR_mkstemp_005d7410
+Address:  0x5d7410
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7410 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: restore_cgi (0x442408)
+    Xref:     0x4424ac
+    Disasm: lw t9,-0x7a10(gp)
+
+    Function: wayosparm_cfg (0x4421c4)
+    Xref:     0x442210
+    Disasm: lw t9,-0x7a10(gp)
+
+    Function: saveparm_usb_asp (0x440a60)
+    Xref:     0x440c34
+    Disasm: lw t9,-0x7a10(gp)
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x4414f0
+    Disasm: lw t9,-0x7a10(gp)
+
+[*] All References (Address only):
+    .got:0x5d7410 DATA XREF: restore_cgi+0xa4
+    .got:0x5d7410 DATA XREF: wayosparm_cfg+0x4c
+    .got:0x5d7410 DATA XREF: saveparm_usb_asp+0x1d4
+    .got:0x5d7410 DATA XREF: restore_usb_cgi+0x598

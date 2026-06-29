@@ -1,0 +1,18 @@
+Variable: s_"RekeyInterval":"%s",_0058a264
+Address:  0x58a264
+Segment:  .rodata
+Size:     22 bytes
+--------------------
+
+Definition:
+.rodata:0x58a264 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a4f8
+    Disasm: _addiu a1,a1,-0x5d9c
+
+[*] All References (Address only):
+    .rodata:0x58a264 DATA XREF: rtwl_security_buf+0x6fc

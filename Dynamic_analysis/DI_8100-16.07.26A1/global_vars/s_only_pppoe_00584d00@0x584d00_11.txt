@@ -1,0 +1,18 @@
+Variable: s_only_pppoe_00584d00
+Address:  0x584d00
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x584d00 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: pppoe_base_asp (0x446024)
+    Xref:     0x44613c
+    Disasm: _addiu a1,a1,0x4d00
+
+[*] All References (Address only):
+    .rodata:0x584d00 DATA XREF: pppoe_base_asp+0x118

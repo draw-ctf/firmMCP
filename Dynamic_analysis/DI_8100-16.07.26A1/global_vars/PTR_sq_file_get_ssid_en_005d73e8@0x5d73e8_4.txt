@@ -1,0 +1,28 @@
+Variable: PTR_sq_file_get_ssid_en_005d73e8
+Address:  0x5d73e8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d73e8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0045a99c (0x45a99c)
+    Xref:     0x45a9e0
+    Disasm: lw t9,-0x7a38(gp)
+
+    Function: FUN_0045aa48 (0x45aa48)
+    Xref:     0x45aa68
+    Disasm: lw t9,-0x7a38(gp)
+
+    Function: wayos_guanggao_data (0x46a26c)
+    Xref:     0x46a2b4
+    Disasm: lw t9,-0x7a38(gp)
+
+[*] All References (Address only):
+    .got:0x5d73e8 DATA XREF: FUN_0045a99c+0x44
+    .got:0x5d73e8 DATA XREF: FUN_0045aa48+0x20
+    .got:0x5d73e8 DATA XREF: wayos_guanggao_data+0x48

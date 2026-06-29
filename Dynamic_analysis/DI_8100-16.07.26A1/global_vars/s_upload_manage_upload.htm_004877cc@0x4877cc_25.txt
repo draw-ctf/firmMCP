@@ -1,0 +1,18 @@
+Variable: s_upload_manage/upload.htm_004877cc
+Address:  0x4877cc
+Segment:  .rodata
+Size:     25 bytes
+--------------------
+
+Definition:
+.rodata:0x4877cc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_do_recv (0x4110e4)
+    Xref:     0x41165c
+    Disasm: _addiu a1,a1,0x77cc
+
+[*] All References (Address only):
+    .rodata:0x4877cc DATA XREF: httpd_do_recv+0x578

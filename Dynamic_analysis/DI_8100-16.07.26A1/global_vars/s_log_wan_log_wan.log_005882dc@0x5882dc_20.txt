@@ -1,0 +1,24 @@
+Variable: s_log/wan_log/wan.log_005882dc
+Address:  0x5882dc
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x5882dc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00469444 (0x469444)
+    Xref:     0x469508
+    Disasm: sw a1,0xc(a3)
+
+    Function: FUN_00469444 (0x469444)
+    Xref:     0x4694f4
+    Disasm: lw a1,0xc(a2)
+
+[*] All References (Address only):
+    .rodata:0x5882dc DATA XREF: FUN_00469444+0xc4
+    .rodata:0x5882dc DATA XREF: FUN_00469444+0xb0
+    .rodata:0x5882dc DATA XREF: 0x5d4ad8

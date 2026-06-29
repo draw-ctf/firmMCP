@@ -1,0 +1,28 @@
+Variable: s_hictlist_show_enable_005833c4
+Address:  0x5833c4
+Segment:  .rodata
+Size:     21 bytes
+--------------------
+
+Definition:
+.rodata:0x5833c4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: hictlist_show_data (0x435704)
+    Xref:     0x435730
+    Disasm: _addiu a0,a0,0x33c4
+
+    Function: FUN_00435780 (0x435780)
+    Xref:     0x4357d4
+    Disasm: _move a0,s1
+
+    Function: FUN_00435780 (0x435780)
+    Xref:     0x43586c
+    Disasm: move a0,s1
+
+[*] All References (Address only):
+    .rodata:0x5833c4 DATA XREF: hictlist_show_data+0x2c
+    .rodata:0x5833c4 DATA XREF: FUN_00435780+0x54
+    .rodata:0x5833c4 DATA XREF: FUN_00435780+0xec

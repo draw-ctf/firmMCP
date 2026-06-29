@@ -1,0 +1,18 @@
+Variable: s_g3_conn_bytes_005854d0
+Address:  0x5854d0
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x5854d0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: flow_warn_data (0x44bf5c)
+    Xref:     0x44c05c
+    Disasm: _addiu a0,a0,0x54d0
+
+[*] All References (Address only):
+    .rodata:0x5854d0 DATA XREF: flow_warn_data+0x100

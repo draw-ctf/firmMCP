@@ -1,0 +1,24 @@
+Variable: s_ct_max_00580204
+Address:  0x580204
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x580204 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: tcgl_data (0x4201f4)
+    Xref:     0x420240
+    Disasm: sw v1,0x28(sp)
+
+    Function: ctxz_data (0x439e04)
+    Xref:     0x439ee0
+    Disasm: _addiu a0,a0,0x204
+
+[*] All References (Address only):
+    .rodata:0x580204 DATA XREF: tcgl_data+0x4c
+    .rodata:0x580204 DATA XREF: ctxz_data+0xdc
+    .rodata:0x580204 DATA XREF: 0x5d44c4

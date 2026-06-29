@@ -1,0 +1,14 @@
+Variable: s_telnetd_eas_0057e8ac
+Address:  0x57e8ac
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x57e8ac .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    .rodata:0x57e8ac DATA XREF: 0x5d4460

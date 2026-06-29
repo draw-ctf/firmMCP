@@ -1,0 +1,23 @@
+Variable: DAT_00586102
+Address:  0x586102
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x586102 .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: urlgidlist_data (0x48289c)
+    Xref:     0x4829ac
+    Disasm: lbu t1,0x12(v0)
+
+    Function: thdgid_list_data (0x451a08)
+    Xref:     0x451b38
+    Disasm: lbu t1,0x12(v0)
+
+[*] All References (Address only):
+    .rodata:0x586102 DATA XREF: urlgidlist_data+0x110
+    .rodata:0x586102 DATA XREF: thdgid_list_data+0x130

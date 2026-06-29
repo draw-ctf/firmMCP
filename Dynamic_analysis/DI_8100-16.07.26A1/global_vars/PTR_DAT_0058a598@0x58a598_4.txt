@@ -1,0 +1,28 @@
+Variable: PTR_DAT_0058a598
+Address:  0x58a598
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x58a598 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ea78
+    Disasm: _addiu a2,a2,-0x5a68
+
+    Function: getWPSEncrypType (0x47e100)
+    Xref:     0x47e154
+    Disasm: addiu a1,a1,-0x5a68
+
+    Function: GetEncryptType (0x47bb9c)
+    Xref:     0x47bbf4
+    Disasm: _addiu v0,v0,-0x5a68
+
+[*] All References (Address only):
+    .rodata:0x58a598 DATA XREF: FUN_0047e48c+0x5ec
+    .rodata:0x58a598 DATA XREF: getWPSEncrypType+0x54
+    .rodata:0x58a598 DATA XREF: GetEncryptType+0x58

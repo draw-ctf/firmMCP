@@ -1,0 +1,18 @@
+Variable: s_ct_num1_00582ba8
+Address:  0x582ba8
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x582ba8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043085c (0x43085c)
+    Xref:     0x430984
+    Disasm: _addiu a1,a1,0x2ba8
+
+[*] All References (Address only):
+    .rodata:0x582ba8 DATA XREF: FUN_0043085c+0x128

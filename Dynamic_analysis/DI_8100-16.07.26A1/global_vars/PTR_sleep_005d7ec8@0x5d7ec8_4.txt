@@ -1,0 +1,93 @@
+Variable: PTR_sleep_005d7ec8
+Address:  0x5d7ec8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7ec8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047d460 (0x47d460)
+    Xref:     0x47d4cc
+    Disasm: lw t9,-0x6f58(gp)
+
+    Function: exec_service (0x4178b0)
+    Xref:     0x417930
+    Disasm: lw t9,-0x6f58(gp)
+
+    Function: exec_service (0x4178b0)
+    Xref:     0x417988
+    Disasm: _lw t9,-0x6f58(gp)
+
+    Function: defaults_asp_timer_fun (0x4426c0)
+    Xref:     0x442704
+    Disasm: lw t9,-0x6f58(gp)
+
+    Function: defaults_asp_timer_fun (0x4426c0)
+    Xref:     0x442778
+    Disasm: lw t9,-0x6f58(gp)
+
+    Function: defaults_asp_timer_fun (0x4426c0)
+    Xref:     0x4427f8
+    Disasm: lw t9,-0x6f58(gp)
+
+    Function: stop_wan_reconn_parm (0x41be94)
+    Xref:     0x41bf34
+    Disasm: lw t9,-0x6f58(gp)
+
+    Function: stop_wan_reconn_parm (0x41be94)
+    Xref:     0x41bf78
+    Disasm: _lw t9,-0x6f58(gp)
+
+    Function: FUN_0047c680 (0x47c680)
+    Xref:     0x47c6ec
+    Disasm: lw t9,-0x6f58(gp)
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x4791f0
+    Disasm: lw t9,-0x6f58(gp)
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x479798
+    Disasm: lw t9,-0x6f58(gp)
+
+    Function: main (0x413b14)
+    Xref:     0x413dac
+    Disasm: lw t9,-0x6f58(gp)
+
+    Function: main (0x413b14)
+    Xref:     0x413dd0
+    Disasm: lw t9,-0x6f58(gp)
+
+    Function: prepare_upgrade (0x42bfd0)
+    Xref:     0x42c024
+    Disasm: lw t9,-0x6f58(gp)
+
+    Function: usb_umount_asp (0x4553f8)
+    Xref:     0x4555e8
+    Disasm: lw t9,-0x6f58(gp)
+
+    Function: radius_asp (0x454788)
+    Xref:     0x454da0
+    Disasm: lw t9,-0x6f58(gp)
+
+[*] All References (Address only):
+    .got:0x5d7ec8 DATA XREF: FUN_0047d460+0x6c
+    .got:0x5d7ec8 DATA XREF: exec_service+0x80
+    .got:0x5d7ec8 DATA XREF: exec_service+0xd8
+    .got:0x5d7ec8 DATA XREF: defaults_asp_timer_fun+0x44
+    .got:0x5d7ec8 DATA XREF: defaults_asp_timer_fun+0xb8
+    .got:0x5d7ec8 DATA XREF: defaults_asp_timer_fun+0x138
+    .got:0x5d7ec8 DATA XREF: stop_wan_reconn_parm+0xa0
+    .got:0x5d7ec8 DATA XREF: stop_wan_reconn_parm+0xe4
+    .got:0x5d7ec8 DATA XREF: FUN_0047c680+0x6c
+    .got:0x5d7ec8 DATA XREF: FUN_00478774+0xa7c
+    .got:0x5d7ec8 DATA XREF: FUN_00478774+0x1024
+    .got:0x5d7ec8 DATA XREF: main+0x298
+    .got:0x5d7ec8 DATA XREF: main+0x2bc
+    .got:0x5d7ec8 DATA XREF: prepare_upgrade+0x54
+    .got:0x5d7ec8 DATA XREF: usb_umount_asp+0x1f0
+    .got:0x5d7ec8 DATA XREF: radius_asp+0x618

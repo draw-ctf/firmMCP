@@ -1,0 +1,24 @@
+Variable: s_FragThreshold_00589c68
+Address:  0x589c68
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x589c68 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x4792b0
+    Disasm: _addiu a1,v1,-0x6398
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x47954c
+    Disasm: _addiu a0,v0,-0x6398
+
+[*] All References (Address only):
+    .rodata:0x589c68 DATA XREF: FUN_00478774+0xb3c
+    .rodata:0x589c68 DATA XREF: FUN_00478774+0xdd8
+    .rodata:0x589c68 DATA XREF: 0x5d4c48

@@ -1,0 +1,23 @@
+Variable: PTR_asp_jhl_dns_005d82f4
+Address:  0x5d82f4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d82f4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418bec
+    Disasm: _lw t9,-0x6b2c(gp)
+
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418bfc
+    Disasm: lw t9,-0x6b2c(gp)
+
+[*] All References (Address only):
+    .got:0x5d82f4 DATA XREF: state_view_data+0x40c
+    .got:0x5d82f4 DATA XREF: state_view_data+0x41c

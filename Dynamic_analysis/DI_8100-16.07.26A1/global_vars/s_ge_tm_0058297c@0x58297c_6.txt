@@ -1,0 +1,18 @@
+Variable: s_ge_tm_0058297c
+Address:  0x58297c
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x58297c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: qos_asp (0x42fc90)
+    Xref:     0x4305d0
+    Disasm: _addiu a1,v0,0x297c
+
+[*] All References (Address only):
+    .rodata:0x58297c DATA XREF: qos_asp+0x940

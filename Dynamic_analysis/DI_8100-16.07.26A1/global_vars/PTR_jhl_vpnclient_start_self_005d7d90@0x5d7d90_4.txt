@@ -1,0 +1,23 @@
+Variable: PTR_jhl_vpnclient_start_self_005d7d90
+Address:  0x5d7d90
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7d90 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: vpn_client_asp (0x46e300)
+    Xref:     0x46e580
+    Disasm: lw t9,-0x7090(gp)
+
+    Function: vpn_connect_asp (0x46e7b0)
+    Xref:     0x46e964
+    Disasm: lw t9,-0x7090(gp)
+
+[*] All References (Address only):
+    .got:0x5d7d90 DATA XREF: vpn_client_asp+0x280
+    .got:0x5d7d90 DATA XREF: vpn_connect_asp+0x1b4

@@ -1,0 +1,23 @@
+Variable: PTR_s_delall_005d48b8
+Address:  0x5d48b8
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d48b8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: arp_st_delall (0x43e990)
+    Xref:     0x43e9c4
+    Disasm: lw a2,0x8(v0)
+
+    Function: reinit_yun_hi_name_list (0x433374)
+    Xref:     0x4333d0
+    Disasm: addiu a1,s0,0x28
+
+[*] All References (Address only):
+    .data:0x5d48b8 DATA XREF: arp_st_delall+0x34
+    .data:0x5d48b8 DATA XREF: reinit_yun_hi_name_list+0x5c

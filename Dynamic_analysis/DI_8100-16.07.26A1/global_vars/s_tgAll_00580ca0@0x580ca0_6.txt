@@ -1,0 +1,33 @@
+Variable: s_tgAll_00580ca0
+Address:  0x580ca0
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x580ca0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: tggl_data (0x426d7c)
+    Xref:     0x426dd4
+    Disasm: addiu a0,a0,0xca0
+
+    Function: tggl_asp (0x426ee4)
+    Xref:     0x427274
+    Disasm: _addiu a0,a0,0xca0
+
+    Function: tggl_asp (0x426ee4)
+    Xref:     0x427528
+    Disasm: addiu a0,a0,0xca0
+
+    Function: tggl_asp (0x426ee4)
+    Xref:     0x42747c
+    Disasm: _addiu a0,a0,0xca0
+
+[*] All References (Address only):
+    .rodata:0x580ca0 DATA XREF: tggl_data+0x58
+    .rodata:0x580ca0 DATA XREF: tggl_asp+0x390
+    .rodata:0x580ca0 DATA XREF: tggl_asp+0x644
+    .rodata:0x580ca0 DATA XREF: tggl_asp+0x598

@@ -1,0 +1,33 @@
+Variable: s_hixz_ct_005836a8
+Address:  0x5836a8
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x5836a8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ctxz_data (0x439e04)
+    Xref:     0x439ec8
+    Disasm: _addiu a0,a0,0x36a8
+
+    Function: ctxz_asp (0x439fa8)
+    Xref:     0x43a3a0
+    Disasm: _addiu a0,a0,0x36a8
+
+    Function: ctxz_asp (0x439fa8)
+    Xref:     0x43a9f8
+    Disasm: addiu a0,a0,0x36a8
+
+    Function: ctxz_asp (0x439fa8)
+    Xref:     0x43a930
+    Disasm: _addiu a0,a0,0x36a8
+
+[*] All References (Address only):
+    .rodata:0x5836a8 DATA XREF: ctxz_data+0xc4
+    .rodata:0x5836a8 DATA XREF: ctxz_asp+0x3f8
+    .rodata:0x5836a8 DATA XREF: ctxz_asp+0xa50
+    .rodata:0x5836a8 DATA XREF: ctxz_asp+0x988

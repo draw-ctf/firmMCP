@@ -1,0 +1,18 @@
+Variable: PTR_httpd_do_recv_005d7e94
+Address:  0x5d7e94
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7e94 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_poll (0x413864)
+    Xref:     0x4139f8
+    Disasm: _lw t9,-0x6f8c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7e94 DATA XREF: httpd_poll+0x194

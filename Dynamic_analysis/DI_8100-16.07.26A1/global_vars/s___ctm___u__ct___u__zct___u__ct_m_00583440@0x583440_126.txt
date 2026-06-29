@@ -1,0 +1,18 @@
+Variable: s_{"ctm":%u,"ct":%u,"zct":%u,"ct_m_00583440
+Address:  0x583440
+Segment:  .rodata
+Size:     126 bytes
+--------------------
+
+Definition:
+.rodata:0x583440 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: hixx_data (0x435d3c)
+    Xref:     0x435f70
+    Disasm: addiu a1,a1,0x3440
+
+[*] All References (Address only):
+    .rodata:0x583440 DATA XREF: hixx_data+0x234

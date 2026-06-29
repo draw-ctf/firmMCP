@@ -1,0 +1,18 @@
+Variable: s_/etc/mrcl/dianxin.txt_00581058
+Address:  0x581058
+Segment:  .rodata
+Size:     22 bytes
+--------------------
+
+Definition:
+.rodata:0x581058 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: dianxin_txt (0x428578)
+    Xref:     0x428594
+    Disasm: _addiu a1,a1,0x1058
+
+[*] All References (Address only):
+    .rodata:0x581058 DATA XREF: dianxin_txt+0x1c

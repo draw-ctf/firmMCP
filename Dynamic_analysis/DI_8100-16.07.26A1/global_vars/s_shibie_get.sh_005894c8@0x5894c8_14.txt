@@ -1,0 +1,18 @@
+Variable: s_shibie_get.sh_005894c8
+Address:  0x5894c8
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x5894c8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: shibie_group_data (0x470f5c)
+    Xref:     0x471084
+    Disasm: sw v0,-0x6e00(t0)
+
+[*] All References (Address only):
+    .rodata:0x5894c8 DATA XREF: shibie_group_data+0x128

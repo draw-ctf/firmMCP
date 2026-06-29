@@ -1,0 +1,14 @@
+Variable: s_ovpn_net_00580980
+Address:  0x580980
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x580980 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    .rodata:0x580980 DATA XREF: 0x5d4574

@@ -1,0 +1,18 @@
+Variable: s_{tzktime:'%s',tzkname:'%s',enabl_00586d10
+Address:  0x586d10
+Segment:  .rodata
+Size:     61 bytes
+--------------------
+
+Definition:
+.rodata:0x586d10 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: upgrade_filter_auto_data (0x459ad4)
+    Xref:     0x459bd4
+    Disasm: addiu a1,a1,0x6d10
+
+[*] All References (Address only):
+    .rodata:0x586d10 DATA XREF: upgrade_filter_auto_data+0x100

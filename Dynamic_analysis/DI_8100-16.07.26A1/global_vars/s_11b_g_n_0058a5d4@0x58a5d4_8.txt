@@ -1,0 +1,18 @@
+Variable: s_11b/g/n_0058a5d4
+Address:  0x58a5d4
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x58a5d4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: get_wireless_mod (0x47c02c)
+    Xref:     0x47c0ac
+    Disasm: _addiu v0,v0,-0x5a2c
+
+[*] All References (Address only):
+    .rodata:0x58a5d4 DATA XREF: get_wireless_mod+0x80

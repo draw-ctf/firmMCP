@@ -1,0 +1,18 @@
+Variable: s_now_speed_up:%lu,now_speed_down:_00582e7c
+Address:  0x582e7c
+Segment:  .rodata
+Size:     38 bytes
+--------------------
+
+Definition:
+.rodata:0x582e7c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00432c30 (0x432c30)
+    Xref:     0x432ff0
+    Disasm: _addiu a1,a1,0x2e7c
+
+[*] All References (Address only):
+    .rodata:0x582e7c DATA XREF: FUN_00432c30+0x3c0

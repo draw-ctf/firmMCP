@@ -1,0 +1,33 @@
+Variable: s_/tmp/mnt/sda1/tmp/%s_005868e4
+Address:  0x5868e4
+Segment:  .rodata
+Size:     21 bytes
+--------------------
+
+Definition:
+.rodata:0x5868e4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x4573cc
+    Disasm: addiu a2,a2,0x68e4
+
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x4574a0
+    Disasm: addiu a2,a2,0x68e4
+
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x45757c
+    Disasm: _addiu a2,a2,0x68e4
+
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x457a20
+    Disasm: _addiu a2,a2,0x68e4
+
+[*] All References (Address only):
+    .rodata:0x5868e4 DATA XREF: usb_upload_do_rcv+0x174
+    .rodata:0x5868e4 DATA XREF: usb_upload_do_rcv+0x248
+    .rodata:0x5868e4 DATA XREF: usb_upload_do_rcv+0x324
+    .rodata:0x5868e4 DATA XREF: usb_upload_do_rcv+0x7c8

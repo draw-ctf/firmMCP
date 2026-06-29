@@ -1,0 +1,23 @@
+Variable: PTR_pppoe_srv_start_005d816c
+Address:  0x5d816c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d816c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: pppoe_base_asp (0x446024)
+    Xref:     0x4464fc
+    Disasm: lw t9,-0x6cb4(gp)
+
+    Function: pppoe_base_asp (0x446024)
+    Xref:     0x4465d8
+    Disasm: lw t9,-0x6cb4(gp)
+
+[*] All References (Address only):
+    .got:0x5d816c DATA XREF: pppoe_base_asp+0x4d8
+    .got:0x5d816c DATA XREF: pppoe_base_asp+0x5b4

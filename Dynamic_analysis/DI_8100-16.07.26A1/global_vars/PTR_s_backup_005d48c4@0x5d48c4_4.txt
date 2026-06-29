@@ -1,0 +1,18 @@
+Variable: PTR_s_backup_005d48c4
+Address:  0x5d48c4
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d48c4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: saveparm_usb_asp (0x440a60)
+    Xref:     0x440c50
+    Disasm: lw a3,0x4(v0)
+
+[*] All References (Address only):
+    .data:0x5d48c4 DATA XREF: saveparm_usb_asp+0x1f0

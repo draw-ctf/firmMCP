@@ -1,0 +1,18 @@
+Variable: PTR_dlink_menu_js_str_005d7f58
+Address:  0x5d7f58
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7f58 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: dlink_menu_js (0x483988)
+    Xref:     0x4839ec
+    Disasm: lw v0,-0x6ec8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7f58 DATA XREF: dlink_menu_js+0x64

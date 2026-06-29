@@ -1,0 +1,23 @@
+Variable: PTR_mr_addr_update_data_005d7e28
+Address:  0x5d7e28
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7e28 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: mr_addr_update_asp (0x429590)
+    Xref:     0x4297f8
+    Disasm: lw t9,-0x6ff8(gp)
+
+    Function: mr_addr_update_asp (0x429590)
+    Xref:     0x429848
+    Disasm: lw t9,-0x6ff8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7e28 DATA XREF: mr_addr_update_asp+0x268
+    .got:0x5d7e28 DATA XREF: mr_addr_update_asp+0x2b8

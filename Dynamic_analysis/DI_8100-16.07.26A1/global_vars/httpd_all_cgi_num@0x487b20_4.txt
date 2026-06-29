@@ -1,0 +1,20 @@
+Variable: httpd_all_cgi_num
+Address:  0x487b20
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x487b20 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_get_cgi (0x40c978)
+    Xref:     0x40c9ac
+    Disasm: lw v0,0x0(v0)
+
+[*] All References (Address only):
+    .rodata:0x487b20 DATA XREF: 0x0
+    .rodata:0x487b20 DATA XREF: 0x5d7b38
+    .rodata:0x487b20 DATA XREF: httpd_get_cgi+0x34

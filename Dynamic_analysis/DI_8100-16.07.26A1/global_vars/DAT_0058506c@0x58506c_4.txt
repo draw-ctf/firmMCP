@@ -1,0 +1,28 @@
+Variable: DAT_0058506c
+Address:  0x58506c
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x58506c .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: thd_member_asp2 (0x452120)
+    Xref:     0x452440
+    Disasm: lw a1,0x4(v0)
+
+    Function: url_member_asp (0x480a04)
+    Xref:     0x480cdc
+    Disasm: lw a1,0x4(v0)
+
+    Function: user_asp (0x44923c)
+    Xref:     0x449a94
+    Disasm: lw a1,0x4(v0)
+
+[*] All References (Address only):
+    .rodata:0x58506c DATA XREF: thd_member_asp2+0x320
+    .rodata:0x58506c DATA XREF: url_member_asp+0x2d8
+    .rodata:0x58506c DATA XREF: user_asp+0x858

@@ -1,0 +1,28 @@
+Variable: s_smtp_server_0058750c
+Address:  0x58750c
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x58750c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mail_filter_data (0x45e0d8)
+    Xref:     0x45e14c
+    Disasm: _addiu a0,a0,0x750c
+
+    Function: mail_filter_asp (0x45e1cc)
+    Xref:     0x45e23c
+    Disasm: addiu a1,s1,0x750c
+
+    Function: mail_filter_asp (0x45e1cc)
+    Xref:     0x45e27c
+    Disasm: addiu a0,s1,0x750c
+
+[*] All References (Address only):
+    .rodata:0x58750c DATA XREF: mail_filter_data+0x74
+    .rodata:0x58750c DATA XREF: mail_filter_asp+0x70
+    .rodata:0x58750c DATA XREF: mail_filter_asp+0xb0

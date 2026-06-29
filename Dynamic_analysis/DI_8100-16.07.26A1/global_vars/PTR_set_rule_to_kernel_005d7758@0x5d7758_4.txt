@@ -1,0 +1,103 @@
+Variable: PTR_set_rule_to_kernel_005d7758
+Address:  0x5d7758
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7758 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_bh_att_apply_real (0x41dcc4)
+    Xref:     0x41dd78
+    Disasm: lw t9,-0x76c8(gp)
+
+    Function: wan_bh_att_apply_real (0x41dcc4)
+    Xref:     0x41de2c
+    Disasm: lw t9,-0x76c8(gp)
+
+    Function: FUN_0042b08c (0x42b08c)
+    Xref:     0x42b458
+    Disasm: lw t9,-0x76c8(gp)
+
+    Function: FUN_0042b08c (0x42b08c)
+    Xref:     0x42b24c
+    Disasm: lw t9,-0x76c8(gp)
+
+    Function: wan_isp_apply_real (0x41d63c)
+    Xref:     0x41d768
+    Disasm: lw t9,-0x76c8(gp)
+
+    Function: mrprot_asp (0x4632d4)
+    Xref:     0x463878
+    Disasm: lw t9,-0x76c8(gp)
+
+    Function: mrprot_asp (0x4632d4)
+    Xref:     0x463b94
+    Disasm: lw t9,-0x76c8(gp)
+
+    Function: mrprot_asp (0x4632d4)
+    Xref:     0x463c44
+    Disasm: lw t9,-0x76c8(gp)
+
+    Function: qos_type_asp (0x461efc)
+    Xref:     0x46245c
+    Disasm: lw t9,-0x76c8(gp)
+
+    Function: qos_type_asp (0x461efc)
+    Xref:     0x4627a8
+    Disasm: lw t9,-0x76c8(gp)
+
+    Function: qos_type_asp (0x461efc)
+    Xref:     0x462740
+    Disasm: lw t9,-0x76c8(gp)
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x44144c
+    Disasm: lw t9,-0x76c8(gp)
+
+    Function: delete_all_default_mr (0x41d318)
+    Xref:     0x41d5b8
+    Disasm: lw t9,-0x76c8(gp)
+
+    Function: mrprot_cgi (0x462b10)
+    Xref:     0x462d5c
+    Disasm: lw t9,-0x76c8(gp)
+
+    Function: acc_asp (0x460324)
+    Xref:     0x4607fc
+    Disasm: lw t9,-0x76c8(gp)
+
+    Function: acc_asp (0x460324)
+    Xref:     0x460be8
+    Disasm: lw t9,-0x76c8(gp)
+
+    Function: acc_asp (0x460324)
+    Xref:     0x460b40
+    Disasm: lw t9,-0x76c8(gp)
+
+    Function: acc_asp (0x460324)
+    Xref:     0x460c98
+    Disasm: lw t9,-0x76c8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7758 DATA XREF: wan_bh_att_apply_real+0xb4
+    .got:0x5d7758 DATA XREF: wan_bh_att_apply_real+0x168
+    .got:0x5d7758 DATA XREF: FUN_0042b08c+0x3cc
+    .got:0x5d7758 DATA XREF: FUN_0042b08c+0x1c0
+    .got:0x5d7758 DATA XREF: wan_isp_apply_real+0x12c
+    .got:0x5d7758 DATA XREF: mrprot_asp+0x5a4
+    .got:0x5d7758 DATA XREF: mrprot_asp+0x8c0
+    .got:0x5d7758 DATA XREF: mrprot_asp+0x970
+    .got:0x5d7758 DATA XREF: qos_type_asp+0x560
+    .got:0x5d7758 DATA XREF: qos_type_asp+0x8ac
+    .got:0x5d7758 DATA XREF: qos_type_asp+0x844
+    .got:0x5d7758 DATA XREF: restore_usb_cgi+0x4f4
+    .got:0x5d7758 DATA XREF: delete_all_default_mr+0x2a0
+    .got:0x5d7758 DATA XREF: mrprot_cgi+0x24c
+    .got:0x5d7758 DATA XREF: acc_asp+0x4d8
+    .got:0x5d7758 DATA XREF: acc_asp+0x8c4
+    .got:0x5d7758 DATA XREF: acc_asp+0x81c
+    .got:0x5d7758 DATA XREF: acc_asp+0x974

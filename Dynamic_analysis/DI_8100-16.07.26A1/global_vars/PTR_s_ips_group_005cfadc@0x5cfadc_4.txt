@@ -1,0 +1,48 @@
+Variable: PTR_s_ips_group_005cfadc
+Address:  0x5cfadc
+Segment:  .data.rel.ro
+Size:     4 bytes
+--------------------
+
+Definition:
+.data.rel.ro:0x5cfadc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: ips_group_asp (0x470744)
+    Xref:     0x470ae0
+    Disasm: lw a0,0x0(v0)
+
+    Function: ips_group_asp (0x470744)
+    Xref:     0x470be4
+    Disasm: lw a0,0x0(v0)
+
+    Function: ips_group_asp (0x470744)
+    Xref:     0x470c1c
+    Disasm: _lw a1,0x0(v1)
+
+    Function: ips_group_asp (0x470744)
+    Xref:     0x470e18
+    Disasm: lw a0,0x0(v0)
+
+    Function: ips_group_asp (0x470744)
+    Xref:     0x470e90
+    Disasm: lw a0,0x0(v1)
+
+    Function: ips_group_asp (0x470744)
+    Xref:     0x470d2c
+    Disasm: lw a0,0x0(v0)
+
+    Function: ips_group_asp (0x470744)
+    Xref:     0x470d54
+    Disasm: lw a0,0x0(v1)
+
+[*] All References (Address only):
+    .data.rel.ro:0x5cfadc DATA XREF: ips_group_asp+0x39c
+    .data.rel.ro:0x5cfadc DATA XREF: ips_group_asp+0x4a0
+    .data.rel.ro:0x5cfadc DATA XREF: ips_group_asp+0x4d8
+    .data.rel.ro:0x5cfadc DATA XREF: ips_group_asp+0x6d4
+    .data.rel.ro:0x5cfadc DATA XREF: ips_group_asp+0x74c
+    .data.rel.ro:0x5cfadc DATA XREF: ips_group_asp+0x5e8
+    .data.rel.ro:0x5cfadc DATA XREF: ips_group_asp+0x610

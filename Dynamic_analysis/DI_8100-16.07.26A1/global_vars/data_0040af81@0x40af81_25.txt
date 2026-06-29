@@ -1,0 +1,13 @@
+Variable: data_0040af81
+Address:  0x40af81
+Segment:  .dynstr
+Size:     25 bytes
+--------------------
+
+Definition:
+.dynstr:0x40af81 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

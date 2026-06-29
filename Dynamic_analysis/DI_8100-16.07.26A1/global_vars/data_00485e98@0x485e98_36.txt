@@ -1,0 +1,13 @@
+Variable: data_00485e98
+Address:  0x485e98
+Segment:  .rodata
+Size:     36 bytes
+--------------------
+
+Definition:
+.rodata:0x485e98 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

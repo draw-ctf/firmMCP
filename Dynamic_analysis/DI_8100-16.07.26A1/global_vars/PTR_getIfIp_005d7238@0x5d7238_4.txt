@@ -1,0 +1,18 @@
+Variable: PTR_getIfIp_005d7238
+Address:  0x5d7238
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7238 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: WPSRestart (0x478424)
+    Xref:     0x478544
+    Disasm: lw t9,-0x7be8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7238 DATA XREF: WPSRestart+0x120

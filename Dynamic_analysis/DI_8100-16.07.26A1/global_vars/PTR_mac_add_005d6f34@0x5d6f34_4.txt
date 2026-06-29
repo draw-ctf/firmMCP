@@ -1,0 +1,18 @@
+Variable: PTR_mac_add_005d6f34
+Address:  0x5d6f34
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6f34 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: sq_cgi (0x4501f0)
+    Xref:     0x450414
+    Disasm: lw t9,-0x7eec(gp)
+
+[*] All References (Address only):
+    .got:0x5d6f34 DATA XREF: sq_cgi+0x224

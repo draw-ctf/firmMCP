@@ -1,0 +1,18 @@
+Variable: s_{dns:'%s',fips:'%s'}_0058157c
+Address:  0x58157c
+Segment:  .rodata
+Size:     21 bytes
+--------------------
+
+Definition:
+.rodata:0x58157c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: jianbin_exception_data (0x42a2c0)
+    Xref:     0x42a360
+    Disasm: _addiu a1,a1,0x157c
+
+[*] All References (Address only):
+    .rodata:0x58157c DATA XREF: jianbin_exception_data+0xa0

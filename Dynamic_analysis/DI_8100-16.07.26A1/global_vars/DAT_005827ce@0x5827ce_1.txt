@@ -1,0 +1,18 @@
+Variable: DAT_005827ce
+Address:  0x5827ce
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x5827ce .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: trace_data (0x42f08c)
+    Xref:     0x42f16c
+    Disasm: lbu a2,0xe(a1)
+
+[*] All References (Address only):
+    .rodata:0x5827ce DATA XREF: trace_data+0xe0

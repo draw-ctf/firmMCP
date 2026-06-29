@@ -1,0 +1,18 @@
+Variable: PTR_anyip_do_005d7f30
+Address:  0x5d7f30
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7f30 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41bdac
+    Disasm: _lw t9,-0x6ef0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7f30 DATA XREF: lan_webset+0x24c

@@ -1,0 +1,18 @@
+Variable: s_url_add.sh_0058b4a4
+Address:  0x58b4a4
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x58b4a4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: url_rule_asp (0x481784)
+    Xref:     0x481fc4
+    Disasm: sw v0,0x2830(v1)
+
+[*] All References (Address only):
+    .rodata:0x58b4a4 DATA XREF: url_rule_asp+0x840

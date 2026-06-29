@@ -1,0 +1,18 @@
+Variable: PTR_dns_memberfile_buf_005d754c
+Address:  0x5d754c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d754c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_004705c4 (0x4705c4)
+    Xref:     0x470644
+    Disasm: _lw t9,-0x78d4(gp)
+
+[*] All References (Address only):
+    .got:0x5d754c DATA XREF: FUN_004705c4+0x80

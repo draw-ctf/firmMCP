@@ -1,0 +1,18 @@
+Variable: s_yidong_path_00581418
+Address:  0x581418
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x581418 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mr_addr_update_asp (0x429590)
+    Xref:     0x429630
+    Disasm: _addiu a1,a1,0x1418
+
+[*] All References (Address only):
+    .rodata:0x581418 DATA XREF: mr_addr_update_asp+0xa0

@@ -1,0 +1,88 @@
+Variable: PTR_stat_005d72ac
+Address:  0x5d72ac
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d72ac .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00469444 (0x469444)
+    Xref:     0x469634
+    Disasm: lw t9,-0x7b74(gp)
+
+    Function: base_ddns_data (0x41ec8c)
+    Xref:     0x41f6dc
+    Disasm: lw t9,-0x7b74(gp)
+
+    Function: auth_data (0x44e148)
+    Xref:     0x44e1dc
+    Disasm: lw t9,-0x7b74(gp)
+
+    Function: auth_data (0x44e148)
+    Xref:     0x44e234
+    Disasm: lw t9,-0x7b74(gp)
+
+    Function: auth_data (0x44e148)
+    Xref:     0x44e484
+    Disasm: lw t9,-0x7b74(gp)
+
+    Function: httpd_send_auth_pic_file (0x410534)
+    Xref:     0x4105fc
+    Disasm: lw t9,-0x7b74(gp)
+
+    Function: httpd_send_auth_pic_file (0x410534)
+    Xref:     0x41065c
+    Disasm: lw t9,-0x7b74(gp)
+
+    Function: httpd_send_auth_pic_file (0x410534)
+    Xref:     0x410754
+    Disasm: lw t9,-0x7b74(gp)
+
+    Function: FUN_0040ee58 (0x40ee58)
+    Xref:     0x40eea8
+    Disasm: lw t9,-0x7b74(gp)
+
+    Function: read_file_buf (0x425a84)
+    Xref:     0x425ab0
+    Disasm: lw t9,-0x7b74(gp)
+
+    Function: msp_info_htm (0x44d74c)
+    Xref:     0x44d880
+    Disasm: lw t9,-0x7b74(gp)
+
+    Function: msp_info_htm (0x44d74c)
+    Xref:     0x44d944
+    Disasm: lw t9,-0x7b74(gp)
+
+    Function: httpd_send_usb_file (0x410780)
+    Xref:     0x410884
+    Disasm: lw t9,-0x7b74(gp)
+
+    Function: httpd_send_usb_file (0x410780)
+    Xref:     0x410a78
+    Disasm: lw t9,-0x7b74(gp)
+
+    Function: httpd_send_usb_file (0x410780)
+    Xref:     0x410934
+    Disasm: lw t9,-0x7b74(gp)
+
+[*] All References (Address only):
+    .got:0x5d72ac DATA XREF: FUN_00469444+0x1f0
+    .got:0x5d72ac DATA XREF: base_ddns_data+0xa50
+    .got:0x5d72ac DATA XREF: auth_data+0x94
+    .got:0x5d72ac DATA XREF: auth_data+0xec
+    .got:0x5d72ac DATA XREF: auth_data+0x33c
+    .got:0x5d72ac DATA XREF: httpd_send_auth_pic_file+0xc8
+    .got:0x5d72ac DATA XREF: httpd_send_auth_pic_file+0x128
+    .got:0x5d72ac DATA XREF: httpd_send_auth_pic_file+0x220
+    .got:0x5d72ac DATA XREF: FUN_0040ee58+0x50
+    .got:0x5d72ac DATA XREF: read_file_buf+0x2c
+    .got:0x5d72ac DATA XREF: msp_info_htm+0x134
+    .got:0x5d72ac DATA XREF: msp_info_htm+0x1f8
+    .got:0x5d72ac DATA XREF: httpd_send_usb_file+0x104
+    .got:0x5d72ac DATA XREF: httpd_send_usb_file+0x2f8
+    .got:0x5d72ac DATA XREF: httpd_send_usb_file+0x1b4

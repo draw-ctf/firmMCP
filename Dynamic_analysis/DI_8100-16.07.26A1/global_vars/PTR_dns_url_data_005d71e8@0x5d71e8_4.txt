@@ -1,0 +1,18 @@
+Variable: PTR_dns_url_data_005d71e8
+Address:  0x5d71e8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d71e8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: dns_url_asp (0x45da7c)
+    Xref:     0x45dbd8
+    Disasm: lw t9,-0x7c38(gp)
+
+[*] All References (Address only):
+    .got:0x5d71e8 DATA XREF: dns_url_asp+0x15c

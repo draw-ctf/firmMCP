@@ -1,0 +1,18 @@
+Variable: s_/proc/wys_pg2/ids_005880f8
+Address:  0x5880f8
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x5880f8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: chk_qq_data (0x467e1c)
+    Xref:     0x467ee8
+    Disasm: _addiu a0,a0,-0x7f08
+
+[*] All References (Address only):
+    .rodata:0x5880f8 DATA XREF: chk_qq_data+0xcc

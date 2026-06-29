@@ -1,0 +1,63 @@
+Variable: PTR_set_group_to_kernel_005d6eb8
+Address:  0x5d6eb8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6eb8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: user_group_asp (0x46ecec)
+    Xref:     0x46eed8
+    Disasm: lw t9,-0x7f68(gp)
+
+    Function: user_group_asp (0x46ecec)
+    Xref:     0x46f124
+    Disasm: lw t9,-0x7f68(gp)
+
+    Function: dns_group_asp (0x46f484)
+    Xref:     0x46f5c8
+    Disasm: lw t9,-0x7f68(gp)
+
+    Function: dns_group_asp (0x46f484)
+    Xref:     0x46f840
+    Disasm: lw t9,-0x7f68(gp)
+
+    Function: dns_member_asp (0x46fcb4)
+    Xref:     0x46ff2c
+    Disasm: lw t9,-0x7f68(gp)
+
+    Function: dns_member_asp (0x46fcb4)
+    Xref:     0x470134
+    Disasm: lw t9,-0x7f68(gp)
+
+    Function: time_group_asp (0x471298)
+    Xref:     0x4713dc
+    Disasm: lw t9,-0x7f68(gp)
+
+    Function: time_group_asp (0x471298)
+    Xref:     0x4715d4
+    Disasm: lw t9,-0x7f68(gp)
+
+    Function: ips_group_asp (0x470744)
+    Xref:     0x470ad4
+    Disasm: lw t9,-0x7f68(gp)
+
+    Function: ips_group_asp (0x470744)
+    Xref:     0x470d20
+    Disasm: lw t9,-0x7f68(gp)
+
+[*] All References (Address only):
+    .got:0x5d6eb8 DATA XREF: user_group_asp+0x1ec
+    .got:0x5d6eb8 DATA XREF: user_group_asp+0x438
+    .got:0x5d6eb8 DATA XREF: dns_group_asp+0x144
+    .got:0x5d6eb8 DATA XREF: dns_group_asp+0x3bc
+    .got:0x5d6eb8 DATA XREF: dns_member_asp+0x278
+    .got:0x5d6eb8 DATA XREF: dns_member_asp+0x480
+    .got:0x5d6eb8 DATA XREF: time_group_asp+0x144
+    .got:0x5d6eb8 DATA XREF: time_group_asp+0x33c
+    .got:0x5d6eb8 DATA XREF: ips_group_asp+0x390
+    .got:0x5d6eb8 DATA XREF: ips_group_asp+0x5dc

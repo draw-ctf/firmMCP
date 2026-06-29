@@ -1,0 +1,23 @@
+Variable: PTR_killall_tk_005d7ca4
+Address:  0x5d7ca4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7ca4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: usb_paswd_asp (0x455754)
+    Xref:     0x455784
+    Disasm: lw t9,-0x717c(gp)
+
+    Function: usb_umount_asp (0x4553f8)
+    Xref:     0x4555d0
+    Disasm: lw t9,-0x717c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7ca4 DATA XREF: usb_paswd_asp+0x30
+    .got:0x5d7ca4 DATA XREF: usb_umount_asp+0x1d8

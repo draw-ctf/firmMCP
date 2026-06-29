@@ -1,0 +1,18 @@
+Variable: s_Skyfire_004870a0
+Address:  0x4870a0
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x4870a0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d708
+    Disasm: _addiu a1,a1,0x70a0
+
+[*] All References (Address only):
+    .rodata:0x4870a0 DATA XREF: check_client_is_or_not_mobile+0x260

@@ -1,0 +1,18 @@
+Variable: s_content-type_004870f0
+Address:  0x4870f0
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x4870f0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_do_wwwparm (0x40d83c)
+    Xref:     0x40d968
+    Disasm: _addiu a1,a1,0x70f0
+
+[*] All References (Address only):
+    .rodata:0x4870f0 DATA XREF: httpd_do_wwwparm+0x12c

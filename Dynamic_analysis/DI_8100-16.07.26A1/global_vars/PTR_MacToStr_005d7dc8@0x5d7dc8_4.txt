@@ -1,0 +1,83 @@
+Variable: PTR_MacToStr_005d7dc8
+Address:  0x5d7dc8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7dc8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: user_get_state (0x448c34)
+    Xref:     0x448fd0
+    Disasm: lw t9,-0x7058(gp)
+
+    Function: FUN_00450508 (0x450508)
+    Xref:     0x4505e0
+    Disasm: lw t9,-0x7058(gp)
+
+    Function: FUN_00450508 (0x450508)
+    Xref:     0x45061c
+    Disasm: lw t9,-0x7058(gp)
+
+    Function: FUN_00450508 (0x450508)
+    Xref:     0x450678
+    Disasm: lw t9,-0x7058(gp)
+
+    Function: sq_cgi (0x4501f0)
+    Xref:     0x450360
+    Disasm: lw t9,-0x7058(gp)
+
+    Function: sq_cgi (0x4501f0)
+    Xref:     0x4503a4
+    Disasm: lw t9,-0x7058(gp)
+
+    Function: sq_cgi (0x4501f0)
+    Xref:     0x4503d4
+    Disasm: lw t9,-0x7058(gp)
+
+    Function: sq_cgi (0x4501f0)
+    Xref:     0x450444
+    Disasm: lw t9,-0x7058(gp)
+
+    Function: get_site_survey_info (0x47cee8)
+    Xref:     0x47d088
+    Disasm: lw t9,-0x7058(gp)
+
+    Function: hilist_data (0x433e80)
+    Xref:     0x433fa0
+    Disasm: lw t9,-0x7058(gp)
+
+    Function: webuser_get (0x4446a0)
+    Xref:     0x4447d4
+    Disasm: lw t9,-0x7058(gp)
+
+    Function: webuser_get (0x4446a0)
+    Xref:     0x444724
+    Disasm: lw t9,-0x7058(gp)
+
+    Function: reinit_yun_hi_name_list (0x433374)
+    Xref:     0x4333cc
+    Disasm: lw t9,-0x7058(gp)
+
+    Function: arp_st_getfile (0x43ebd0)
+    Xref:     0x43edc0
+    Disasm: lw t9,-0x7058(gp)
+
+[*] All References (Address only):
+    .got:0x5d7dc8 DATA XREF: user_get_state+0x39c
+    .got:0x5d7dc8 DATA XREF: FUN_00450508+0xd8
+    .got:0x5d7dc8 DATA XREF: FUN_00450508+0x114
+    .got:0x5d7dc8 DATA XREF: FUN_00450508+0x170
+    .got:0x5d7dc8 DATA XREF: sq_cgi+0x170
+    .got:0x5d7dc8 DATA XREF: sq_cgi+0x1b4
+    .got:0x5d7dc8 DATA XREF: sq_cgi+0x1e4
+    .got:0x5d7dc8 DATA XREF: sq_cgi+0x254
+    .got:0x5d7dc8 DATA XREF: get_site_survey_info+0x1a0
+    .got:0x5d7dc8 DATA XREF: hilist_data+0x120
+    .got:0x5d7dc8 DATA XREF: webuser_get+0x134
+    .got:0x5d7dc8 DATA XREF: webuser_get+0x84
+    .got:0x5d7dc8 DATA XREF: reinit_yun_hi_name_list+0x58
+    .got:0x5d7dc8 DATA XREF: arp_st_getfile+0x1f0

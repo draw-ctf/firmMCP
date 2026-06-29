@@ -1,0 +1,18 @@
+Variable: DAT_0058a120
+Address:  0x58a120
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x58a120 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x479e7c
+    Disasm: lw a1,0x4(v0)
+
+[*] All References (Address only):
+    .rodata:0x58a120 DATA XREF: rtwl_security_buf+0x80

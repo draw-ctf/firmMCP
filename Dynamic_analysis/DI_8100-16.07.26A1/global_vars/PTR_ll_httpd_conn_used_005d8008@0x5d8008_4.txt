@@ -1,0 +1,38 @@
+Variable: PTR_ll_httpd_conn_used_005d8008
+Address:  0x5d8008
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8008 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: webcon_data (0x44084c)
+    Xref:     0x4408ac
+    Disasm: lw s3,-0x6e18(gp)
+
+    Function: httpd_conn_add (0x413438)
+    Xref:     0x413544
+    Disasm: lw a0,-0x6e18(gp)
+
+    Function: httpd_mem_init (0x4120d8)
+    Xref:     0x4120e8
+    Disasm: lw v1,-0x6e18(gp)
+
+    Function: __httpd_conn_all_close_socket (0x412208)
+    Xref:     0x412234
+    Disasm: lw s2,-0x6e18(gp)
+
+    Function: main (0x413b14)
+    Xref:     0x413ce0
+    Disasm: lw s2,-0x6e18(gp)
+
+[*] All References (Address only):
+    .got:0x5d8008 DATA XREF: webcon_data+0x60
+    .got:0x5d8008 DATA XREF: httpd_conn_add+0x10c
+    .got:0x5d8008 DATA XREF: httpd_mem_init+0x10
+    .got:0x5d8008 DATA XREF: __httpd_conn_all_close_socket+0x2c
+    .got:0x5d8008 DATA XREF: main+0x1cc

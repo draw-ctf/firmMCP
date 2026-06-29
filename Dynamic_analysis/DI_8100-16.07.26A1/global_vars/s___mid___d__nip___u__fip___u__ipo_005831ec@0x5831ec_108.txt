@@ -1,0 +1,18 @@
+Variable: s_{"mid":%d,"nip":%u,"fip":%u,"ipo_005831ec
+Address:  0x5831ec
+Segment:  .rodata
+Size:     108 bytes
+--------------------
+
+Definition:
+.rodata:0x5831ec .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: hictlistxx2_data (0x434814)
+    Xref:     0x434a34
+    Disasm: addiu a1,a1,0x31ec
+
+[*] All References (Address only):
+    .rodata:0x5831ec DATA XREF: hictlistxx2_data+0x220

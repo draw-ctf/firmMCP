@@ -1,0 +1,33 @@
+Variable: PTR_qq_val_edt_005d7168
+Address:  0x5d7168
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7168 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: xwgl_bwr_asp (0x474aac)
+    Xref:     0x474cd4
+    Disasm: lw t9,-0x7cb8(gp)
+
+    Function: xwgl_bwr_asp (0x474aac)
+    Xref:     0x474d3c
+    Disasm: lw t9,-0x7cb8(gp)
+
+    Function: xwgl_bwr_asp (0x474aac)
+    Xref:     0x474f8c
+    Disasm: lw t9,-0x7cb8(gp)
+
+    Function: xwgl_bwr_asp (0x474aac)
+    Xref:     0x4750b0
+    Disasm: lw t9,-0x7cb8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7168 DATA XREF: xwgl_bwr_asp+0x228
+    .got:0x5d7168 DATA XREF: xwgl_bwr_asp+0x290
+    .got:0x5d7168 DATA XREF: xwgl_bwr_asp+0x4e0
+    .got:0x5d7168 DATA XREF: xwgl_bwr_asp+0x604

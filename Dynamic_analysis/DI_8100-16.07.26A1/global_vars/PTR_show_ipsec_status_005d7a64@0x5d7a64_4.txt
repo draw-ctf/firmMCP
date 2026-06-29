@@ -1,0 +1,18 @@
+Variable: PTR_show_ipsec_status_005d7a64
+Address:  0x5d7a64
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7a64 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_state_data (0x46cf88)
+    Xref:     0x46cfe4
+    Disasm: lw t9,-0x73bc(gp)
+
+[*] All References (Address only):
+    .got:0x5d7a64 DATA XREF: ipsec_state_data+0x5c

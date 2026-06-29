@@ -1,0 +1,13 @@
+Variable: data_005d8118
+Address:  0x5d8118
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8118 .ptr 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

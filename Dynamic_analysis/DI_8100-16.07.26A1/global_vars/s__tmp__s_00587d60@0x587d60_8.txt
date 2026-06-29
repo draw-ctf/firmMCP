@@ -1,0 +1,18 @@
+Variable: s_/tmp/%s_00587d60
+Address:  0x587d60
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x587d60 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_004655e8 (0x4655e8)
+    Xref:     0x4656c4
+    Disasm: _addiu a1,a1,0x7d60
+
+[*] All References (Address only):
+    .rodata:0x587d60 DATA XREF: FUN_004655e8+0xdc

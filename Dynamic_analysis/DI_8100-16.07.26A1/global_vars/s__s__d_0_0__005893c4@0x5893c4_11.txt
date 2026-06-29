@@ -1,0 +1,18 @@
+Variable: s_%s|%d|0|0<_005893c4
+Address:  0x5893c4
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x5893c4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: dns_group_asp (0x46f484)
+    Xref:     0x46f61c
+    Disasm: addiu a1,a1,-0x6c3c
+
+[*] All References (Address only):
+    .rodata:0x5893c4 DATA XREF: dns_group_asp+0x198

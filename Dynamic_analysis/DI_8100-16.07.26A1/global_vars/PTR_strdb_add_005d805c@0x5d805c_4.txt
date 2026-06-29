@@ -1,0 +1,28 @@
+Variable: PTR_strdb_add_005d805c
+Address:  0x5d805c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d805c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_net_asp (0x46c054)
+    Xref:     0x46c618
+    Disasm: lw t9,-0x6dc4(gp)
+
+    Function: chk_qq_asp (0x4680c0)
+    Xref:     0x4684ac
+    Disasm: lw t9,-0x6dc4(gp)
+
+    Function: chk_qq_asp (0x4680c0)
+    Xref:     0x46831c
+    Disasm: lw t9,-0x6dc4(gp)
+
+[*] All References (Address only):
+    .got:0x5d805c DATA XREF: ipsec_net_asp+0x5c4
+    .got:0x5d805c DATA XREF: chk_qq_asp+0x3ec
+    .got:0x5d805c DATA XREF: chk_qq_asp+0x25c

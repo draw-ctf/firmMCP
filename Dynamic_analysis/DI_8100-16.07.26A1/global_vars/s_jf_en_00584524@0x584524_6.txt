@@ -1,0 +1,23 @@
+Variable: s_jf_en_00584524
+Address:  0x584524
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x584524 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x4415a0
+    Disasm: _addiu a0,a0,0x4524
+
+    Function: usersfile_cgi (0x4477d0)
+    Xref:     0x447890
+    Disasm: _addiu a0,a0,0x4524
+
+[*] All References (Address only):
+    .rodata:0x584524 DATA XREF: restore_usb_cgi+0x648
+    .rodata:0x584524 DATA XREF: usersfile_cgi+0xc0

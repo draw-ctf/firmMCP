@@ -1,0 +1,18 @@
+Variable: PTR___httpd_conn_all_close_socket_005d78d4
+Address:  0x5d78d4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d78d4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: exit_clean (0x4122a8)
+    Xref:     0x412318
+    Disasm: lw t9,-0x754c(gp)
+
+[*] All References (Address only):
+    .got:0x5d78d4 DATA XREF: exit_clean+0x70

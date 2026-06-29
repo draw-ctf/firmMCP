@@ -1,0 +1,18 @@
+Variable: s_,"userinfo_en":"%d"_0058537c
+Address:  0x58537c
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x58537c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: rzgl_data (0x44a60c)
+    Xref:     0x44ab34
+    Disasm: _addiu a1,a1,0x537c
+
+[*] All References (Address only):
+    .rodata:0x58537c DATA XREF: rzgl_data+0x528

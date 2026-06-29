@@ -1,0 +1,23 @@
+Variable: PTR_dns_acc_get_005d72d0
+Address:  0x5d72d0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d72d0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0045d390 (0x45d390)
+    Xref:     0x45d764
+    Disasm: lw t9,-0x7b50(gp)
+
+    Function: FUN_0045d390 (0x45d390)
+    Xref:     0x45d810
+    Disasm: _lw t9,-0x7b50(gp)
+
+[*] All References (Address only):
+    .got:0x5d72d0 DATA XREF: FUN_0045d390+0x3d4
+    .got:0x5d72d0 DATA XREF: FUN_0045d390+0x480

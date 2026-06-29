@@ -1,0 +1,48 @@
+Variable: PTR_read_tg_html_from_usb_005d7870
+Address:  0x5d7870
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7870 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: notify_htm (0x44cc2c)
+    Xref:     0x44ccf8
+    Disasm: lw t9,-0x75b0(gp)
+
+    Function: auth_htm (0x44b8fc)
+    Xref:     0x44b9c8
+    Disasm: lw t9,-0x75b0(gp)
+
+    Function: tgfile_htm (0x426964)
+    Xref:     0x426a8c
+    Disasm: lw t9,-0x75b0(gp)
+
+    Function: ddate_htm (0x44bdf0)
+    Xref:     0x44bebc
+    Disasm: lw t9,-0x75b0(gp)
+
+    Function: flow_warn_htm (0x44c198)
+    Xref:     0x44c264
+    Disasm: lw t9,-0x75b0(gp)
+
+    Function: install_htm (0x44cd98)
+    Xref:     0x44ce64
+    Disasm: lw t9,-0x75b0(gp)
+
+    Function: ddate_notify_htm (0x44c734)
+    Xref:     0x44c800
+    Disasm: lw t9,-0x75b0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7870 DATA XREF: notify_htm+0xcc
+    .got:0x5d7870 DATA XREF: auth_htm+0xcc
+    .got:0x5d7870 DATA XREF: tgfile_htm+0x128
+    .got:0x5d7870 DATA XREF: ddate_htm+0xcc
+    .got:0x5d7870 DATA XREF: flow_warn_htm+0xcc
+    .got:0x5d7870 DATA XREF: install_htm+0xcc
+    .got:0x5d7870 DATA XREF: ddate_notify_htm+0xcc

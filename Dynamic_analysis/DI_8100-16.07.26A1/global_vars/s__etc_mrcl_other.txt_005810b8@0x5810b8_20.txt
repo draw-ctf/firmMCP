@@ -1,0 +1,18 @@
+Variable: s_/etc/mrcl/other.txt_005810b8
+Address:  0x5810b8
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x5810b8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: other_txt (0x4285f8)
+    Xref:     0x428614
+    Disasm: _addiu a1,a1,0x10b8
+
+[*] All References (Address only):
+    .rodata:0x5810b8 DATA XREF: other_txt+0x1c

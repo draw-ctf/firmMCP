@@ -1,0 +1,13 @@
+Variable: data_0058ca74
+Address:  0x58ca74
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x58ca74 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

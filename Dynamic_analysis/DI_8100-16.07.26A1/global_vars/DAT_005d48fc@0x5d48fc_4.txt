@@ -1,0 +1,18 @@
+Variable: DAT_005d48fc
+Address:  0x5d48fc
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d48fc .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: defaults_asp_timer_fun (0x4426c0)
+    Xref:     0x442740
+    Disasm: lw a1,0xc(t0)
+
+[*] All References (Address only):
+    .data:0x5d48fc DATA XREF: defaults_asp_timer_fun+0x80

@@ -1,0 +1,23 @@
+Variable: s_ike_lifetime_00588bb4
+Address:  0x588bb4
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x588bb4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_net_asp (0x46c054)
+    Xref:     0x46c244
+    Disasm: _addiu a1,a1,-0x744c
+
+    Function: ipsec_road_asp (0x46b17c)
+    Xref:     0x46b2c8
+    Disasm: _addiu a1,a1,-0x744c
+
+[*] All References (Address only):
+    .rodata:0x588bb4 DATA XREF: ipsec_net_asp+0x1f0
+    .rodata:0x588bb4 DATA XREF: ipsec_road_asp+0x14c

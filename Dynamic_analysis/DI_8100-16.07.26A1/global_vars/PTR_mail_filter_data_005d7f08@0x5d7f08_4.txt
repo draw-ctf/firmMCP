@@ -1,0 +1,18 @@
+Variable: PTR_mail_filter_data_005d7f08
+Address:  0x5d7f08
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7f08 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: mail_filter_asp (0x45e1cc)
+    Xref:     0x45e2f0
+    Disasm: lw t9,-0x6f18(gp)
+
+[*] All References (Address only):
+    .got:0x5d7f08 DATA XREF: mail_filter_asp+0x124

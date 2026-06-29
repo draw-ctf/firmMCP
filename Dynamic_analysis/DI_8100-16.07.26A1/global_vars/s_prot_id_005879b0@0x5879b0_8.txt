@@ -1,0 +1,18 @@
+Variable: s_prot_id_005879b0
+Address:  0x5879b0
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x5879b0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: qos_type_asp (0x461efc)
+    Xref:     0x461ff0
+    Disasm: addiu a1,a1,0x79b0
+
+[*] All References (Address only):
+    .rodata:0x5879b0 DATA XREF: qos_type_asp+0xf4

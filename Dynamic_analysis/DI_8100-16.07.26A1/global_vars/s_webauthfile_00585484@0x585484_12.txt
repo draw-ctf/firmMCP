@@ -1,0 +1,23 @@
+Variable: s_webauthfile_00585484
+Address:  0x585484
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x585484 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: auth_htm (0x44b8fc)
+    Xref:     0x44b9d4
+    Disasm: _addiu a2,a2,0x5484
+
+    Function: webauthfile_cgi (0x44ba68)
+    Xref:     0x44bba8
+    Disasm: _addiu a2,a2,0x5484
+
+[*] All References (Address only):
+    .rodata:0x585484 DATA XREF: auth_htm+0xd8
+    .rodata:0x585484 DATA XREF: webauthfile_cgi+0x140

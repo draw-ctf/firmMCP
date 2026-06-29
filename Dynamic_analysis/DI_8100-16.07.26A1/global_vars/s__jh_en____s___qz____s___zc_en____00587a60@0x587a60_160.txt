@@ -1,0 +1,18 @@
+Variable: s_"jh_en":"%s","qz":"%s","zc_en":"_00587a60
+Address:  0x587a60
+Segment:  .rodata
+Size:     160 bytes
+--------------------
+
+Definition:
+.rodata:0x587a60 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mr_data (0x463d58)
+    Xref:     0x464024
+    Disasm: _addiu a1,a1,0x7a60
+
+[*] All References (Address only):
+    .rodata:0x587a60 DATA XREF: mr_data+0x2cc

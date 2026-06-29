@@ -1,0 +1,18 @@
+Variable: s_gzip_/tmp/webdata_00583044
+Address:  0x583044
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x583044 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: jhl_data_giz (0x433d44)
+    Xref:     0x433d9c
+    Disasm: _addiu a0,a0,0x3044
+
+[*] All References (Address only):
+    .rodata:0x583044 DATA XREF: jhl_data_giz+0x58

@@ -1,0 +1,18 @@
+Variable: s_{use:%lu}_005854e0
+Address:  0x5854e0
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x5854e0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: flow_warn_data (0x44bf5c)
+    Xref:     0x44c09c
+    Disasm: _addiu a1,a1,0x54e0
+
+[*] All References (Address only):
+    .rodata:0x5854e0 DATA XREF: flow_warn_data+0x140

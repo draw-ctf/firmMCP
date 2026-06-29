@@ -1,0 +1,33 @@
+Variable: s_/var/run/racoon.sock_00588f90
+Address:  0x588f90
+Segment:  .rodata
+Size:     21 bytes
+--------------------
+
+Definition:
+.rodata:0x588f90 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_state_asp (0x46d188)
+    Xref:     0x46d440
+    Disasm: sw s0,0x450(sp)
+
+    Function: ipsec_state_asp (0x46d188)
+    Xref:     0x46d478
+    Disasm: sw s0,0x468(sp)
+
+    Function: ipsec_state_asp (0x46d188)
+    Xref:     0x46d3f8
+    Disasm: sw v0,0x438(sp)
+
+    Function: ipsec_state_asp (0x46d188)
+    Xref:     0x46d3a0
+    Disasm: sw v0,0x420(sp)
+
+[*] All References (Address only):
+    .rodata:0x588f90 DATA XREF: ipsec_state_asp+0x2b8
+    .rodata:0x588f90 DATA XREF: ipsec_state_asp+0x2f0
+    .rodata:0x588f90 DATA XREF: ipsec_state_asp+0x270
+    .rodata:0x588f90 DATA XREF: ipsec_state_asp+0x218

@@ -1,0 +1,23 @@
+Variable: PTR_if_read_stats_005d74d8
+Address:  0x5d74d8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d74d8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: flow_warn_data (0x44bf5c)
+    Xref:     0x44c014
+    Disasm: _lw t9,-0x7948(gp)
+
+    Function: flow_warn_data (0x44bf5c)
+    Xref:     0x44c0f4
+    Disasm: lw t9,-0x7948(gp)
+
+[*] All References (Address only):
+    .got:0x5d74d8 DATA XREF: flow_warn_data+0xb8
+    .got:0x5d74d8 DATA XREF: flow_warn_data+0x198

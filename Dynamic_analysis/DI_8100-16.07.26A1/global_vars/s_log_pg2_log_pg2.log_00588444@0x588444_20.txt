@@ -1,0 +1,14 @@
+Variable: s_log/pg2_log/pg2.log_00588444
+Address:  0x588444
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x588444 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    .rodata:0x588444 DATA XREF: 0x5d4b28

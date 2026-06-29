@@ -1,0 +1,23 @@
+Variable: PTR_upnp_ctrl_file_exists_005d7408
+Address:  0x5d7408
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7408 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: upnp_ctrl_asp (0x425000)
+    Xref:     0x425168
+    Disasm: lw t9,-0x7a18(gp)
+
+    Function: upnp_ctrl_file_exists (0x424f18)
+    Xref:     0x424fd8
+    Disasm: lw v1,-0x7a18(gp)
+
+[*] All References (Address only):
+    .got:0x5d7408 DATA XREF: upnp_ctrl_asp+0x168
+    .got:0x5d7408 DATA XREF: upnp_ctrl_file_exists+0xc0

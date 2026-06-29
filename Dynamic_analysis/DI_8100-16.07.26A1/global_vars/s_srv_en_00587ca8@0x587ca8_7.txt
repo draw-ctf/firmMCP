@@ -1,0 +1,18 @@
+Variable: s_srv_en_00587ca8
+Address:  0x587ca8
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x587ca8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mr_asp (0x464530)
+    Xref:     0x4652d8
+    Disasm: _addiu a1,v1,0x7ca8
+
+[*] All References (Address only):
+    .rodata:0x587ca8 DATA XREF: mr_asp+0xda8

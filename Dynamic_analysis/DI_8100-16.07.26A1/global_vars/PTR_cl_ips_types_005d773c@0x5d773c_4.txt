@@ -1,0 +1,18 @@
+Variable: PTR_cl_ips_types_005d773c
+Address:  0x5d773c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d773c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: mrcl_ips_get_type (0x4279dc)
+    Xref:     0x4279fc
+    Disasm: lw s0,-0x76e4(gp)
+
+[*] All References (Address only):
+    .got:0x5d773c DATA XREF: mrcl_ips_get_type+0x20

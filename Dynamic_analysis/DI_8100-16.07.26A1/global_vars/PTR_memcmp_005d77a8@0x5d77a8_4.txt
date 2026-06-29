@@ -1,0 +1,123 @@
+Variable: PTR_memcmp_005d77a8
+Address:  0x5d77a8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d77a8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: usb_3g_connect_asp (0x4564c8)
+    Xref:     0x456678
+    Disasm: lw t9,-0x7678(gp)
+
+    Function: httpd_do_recv (0x4110e4)
+    Xref:     0x411228
+    Disasm: lw t9,-0x7678(gp)
+
+    Function: httpd_do_recv (0x4110e4)
+    Xref:     0x411254
+    Disasm: lw t9,-0x7678(gp)
+
+    Function: httpd_cgi_user_check (0x416954)
+    Xref:     0x416c64
+    Disasm: _lw t9,-0x7678(gp)
+
+    Function: ping_asp (0x42ed4c)
+    Xref:     0x42ee38
+    Disasm: lw t9,-0x7678(gp)
+
+    Function: ping_asp (0x42ed4c)
+    Xref:     0x42ee74
+    Disasm: lw t9,-0x7678(gp)
+
+    Function: search_str (0x457198)
+    Xref:     0x4571e4
+    Disasm: lw t9,-0x7678(gp)
+
+    Function: upfile_cgi (0x42da50)
+    Xref:     0x42dfb4
+    Disasm: lw t9,-0x7678(gp)
+
+    Function: chk_qq_data (0x467e1c)
+    Xref:     0x467f20
+    Disasm: lw t9,-0x7678(gp)
+
+    Function: chk_qq_data (0x467e1c)
+    Xref:     0x467f98
+    Disasm: lw t9,-0x7678(gp)
+
+    Function: httpd_user_check (0x415a08)
+    Xref:     0x415c60
+    Disasm: _lw t9,-0x7678(gp)
+
+    Function: upgrade_filter_asp (0x45f20c)
+    Xref:     0x45f2cc
+    Disasm: lw t9,-0x7678(gp)
+
+    Function: errinfo_htm (0x44d234)
+    Xref:     0x44d2c0
+    Disasm: lw t9,-0x7678(gp)
+
+    Function: errinfo_htm (0x44d234)
+    Xref:     0x44d454
+    Disasm: lw t9,-0x7678(gp)
+
+    Function: thd_memberfile_cgi (0x452a20)
+    Xref:     0x452b70
+    Disasm: _lw t9,-0x7678(gp)
+
+    Function: thd_memberfile_cgi (0x452a20)
+    Xref:     0x452ce0
+    Disasm: _lw t9,-0x7678(gp)
+
+    Function: httpd_user_check_cookie (0x4162bc)
+    Xref:     0x4164ac
+    Disasm: _lw t9,-0x7678(gp)
+
+    Function: trace_asp (0x42f2ac)
+    Xref:     0x42f390
+    Disasm: _lw t9,-0x7678(gp)
+
+    Function: trace_asp (0x42f2ac)
+    Xref:     0x42f3d0
+    Disasm: lw t9,-0x7678(gp)
+
+    Function: find_file_end (0x42c7c8)
+    Xref:     0x42c820
+    Disasm: lw t9,-0x7678(gp)
+
+    Function: filter_data (0x4717b4)
+    Xref:     0x4719cc
+    Disasm: lw t9,-0x7678(gp)
+
+    Function: filter_data (0x4717b4)
+    Xref:     0x471aa0
+    Disasm: lw t9,-0x7678(gp)
+
+[*] All References (Address only):
+    .got:0x5d77a8 DATA XREF: usb_3g_connect_asp+0x1b0
+    .got:0x5d77a8 DATA XREF: httpd_do_recv+0x144
+    .got:0x5d77a8 DATA XREF: httpd_do_recv+0x170
+    .got:0x5d77a8 DATA XREF: httpd_cgi_user_check+0x310
+    .got:0x5d77a8 DATA XREF: ping_asp+0xec
+    .got:0x5d77a8 DATA XREF: ping_asp+0x128
+    .got:0x5d77a8 DATA XREF: search_str+0x4c
+    .got:0x5d77a8 DATA XREF: upfile_cgi+0x564
+    .got:0x5d77a8 DATA XREF: chk_qq_data+0x104
+    .got:0x5d77a8 DATA XREF: chk_qq_data+0x17c
+    .got:0x5d77a8 DATA XREF: httpd_user_check+0x258
+    .got:0x5d77a8 DATA XREF: upgrade_filter_asp+0xc0
+    .got:0x5d77a8 DATA XREF: errinfo_htm+0x8c
+    .got:0x5d77a8 DATA XREF: errinfo_htm+0x220
+    .got:0x5d77a8 DATA XREF: thd_memberfile_cgi+0x150
+    .got:0x5d77a8 DATA XREF: thd_memberfile_cgi+0x2c0
+    .got:0x5d77a8 DATA XREF: httpd_user_check_cookie+0x1f0
+    .got:0x5d77a8 DATA XREF: trace_asp+0xe4
+    .got:0x5d77a8 DATA XREF: trace_asp+0x124
+    .got:0x5d77a8 DATA XREF: find_file_end+0x58
+    .got:0x5d77a8 DATA XREF: filter_data+0x218
+    .got:0x5d77a8 DATA XREF: filter_data+0x2ec

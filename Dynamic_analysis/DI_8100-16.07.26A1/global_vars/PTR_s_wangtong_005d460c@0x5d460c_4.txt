@@ -1,0 +1,28 @@
+Variable: PTR_s_wangtong_005d460c
+Address:  0x5d460c
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d460c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: mrclfile_del_asp (0x427f48)
+    Xref:     0x427fdc
+    Disasm: lw v1,0x0(v0)
+
+    Function: mrclfile_del_asp (0x427f48)
+    Xref:     0x427fb8
+    Disasm: lw a1,0x0(v0)
+
+    Function: mrclfile_del_asp (0x427f48)
+    Xref:     0x427fec
+    Disasm: lw v0,0x0(s0)
+
+[*] All References (Address only):
+    .data:0x5d460c DATA XREF: mrclfile_del_asp+0x94
+    .data:0x5d460c DATA XREF: mrclfile_del_asp+0x70
+    .data:0x5d460c DATA XREF: mrclfile_del_asp+0xa4

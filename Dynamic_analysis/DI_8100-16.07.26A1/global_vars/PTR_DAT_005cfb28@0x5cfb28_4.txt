@@ -1,0 +1,18 @@
+Variable: PTR_DAT_005cfb28
+Address:  0x5cfb28
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5cfb28 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: GetDateString (0x40e7fc)
+    Xref:     0x40e83c
+    Disasm: lw t1,0x10(v0)
+
+[*] All References (Address only):
+    .data:0x5cfb28 DATA XREF: GetDateString+0x40

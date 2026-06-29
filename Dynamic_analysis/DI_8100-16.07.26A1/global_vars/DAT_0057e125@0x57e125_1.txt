@@ -1,0 +1,68 @@
+Variable: DAT_0057e125
+Address:  0x57e125
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x57e125 .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: webcon_data (0x44084c)
+    Xref:     0x44099c
+    Disasm: lbu a2,0x1(v0)
+
+    Function: weblogin_data (0x415860)
+    Xref:     0x41595c
+    Disasm: lbu a2,0x1(v0)
+
+    Function: FUN_00432c30 (0x432c30)
+    Xref:     0x432f24
+    Disasm: lbu a2,0x1(v1)
+
+    Function: thdinfo_list_data (0x4674c8)
+    Xref:     0x467868
+    Disasm: lbu a2,0x1(v0)
+
+    Function: thdname_list_data (0x467988)
+    Xref:     0x467c38
+    Disasm: lbu a2,0x1(v0)
+
+    Function: wansvpns_data (0x432a10)
+    Xref:     0x432b80
+    Disasm: lbu a2,0x1(v1)
+
+    Function: FUN_0047ca14 (0x47ca14)
+    Xref:     0x47cb44
+    Disasm: lbu a3,0x1(v1)
+
+    Function: FUN_0042a6fc (0x42a6fc)
+    Xref:     0x42a840
+    Disasm: lbu a2,0x1(v1)
+
+    Function: dbsrv_data (0x43ce80)
+    Xref:     0x43d050
+    Disasm: lbu a2,0x1(v1)
+
+    Function: upnp_data_send (0x424b04)
+    Xref:     0x424c8c
+    Disasm: lbu a2,0x1(v1)
+
+    Function: nthdlist_data (0x466fb4)
+    Xref:     0x4672a8
+    Disasm: lbu a2,0x1(v0)
+
+[*] All References (Address only):
+    .rodata:0x57e125 DATA XREF: webcon_data+0x150
+    .rodata:0x57e125 DATA XREF: weblogin_data+0xfc
+    .rodata:0x57e125 DATA XREF: FUN_00432c30+0x2f4
+    .rodata:0x57e125 DATA XREF: thdinfo_list_data+0x3a0
+    .rodata:0x57e125 DATA XREF: thdname_list_data+0x2b0
+    .rodata:0x57e125 DATA XREF: wansvpns_data+0x170
+    .rodata:0x57e125 DATA XREF: FUN_0047ca14+0x130
+    .rodata:0x57e125 DATA XREF: FUN_0042a6fc+0x144
+    .rodata:0x57e125 DATA XREF: dbsrv_data+0x1d0
+    .rodata:0x57e125 DATA XREF: upnp_data_send+0x188
+    .rodata:0x57e125 DATA XREF: nthdlist_data+0x2f4

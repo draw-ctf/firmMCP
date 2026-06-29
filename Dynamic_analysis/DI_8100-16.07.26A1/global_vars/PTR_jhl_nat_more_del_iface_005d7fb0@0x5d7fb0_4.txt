@@ -1,0 +1,18 @@
+Variable: PTR_jhl_nat_more_del_iface_005d7fb0
+Address:  0x5d7fb0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7fb0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: menu_nat_more_asp (0x4241a4)
+    Xref:     0x424a10
+    Disasm: lw t9,-0x6e70(gp)
+
+[*] All References (Address only):
+    .got:0x5d7fb0 DATA XREF: menu_nat_more_asp+0x86c

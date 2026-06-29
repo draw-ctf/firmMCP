@@ -1,0 +1,18 @@
+Variable: s_default__0057fdf8
+Address:  0x57fdf8
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x57fdf8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: delete_all_default_mr (0x41d318)
+    Xref:     0x41d584
+    Disasm: _addiu a3,v0,-0x208
+
+[*] All References (Address only):
+    .rodata:0x57fdf8 DATA XREF: delete_all_default_mr+0x26c

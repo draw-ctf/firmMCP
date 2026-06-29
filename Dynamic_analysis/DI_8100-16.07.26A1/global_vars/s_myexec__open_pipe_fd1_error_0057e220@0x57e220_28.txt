@@ -1,0 +1,23 @@
+Variable: s_myexec:_open_pipe_fd1_error_0057e220
+Address:  0x57e220
+Segment:  .rodata
+Size:     28 bytes
+--------------------
+
+Definition:
+.rodata:0x57e220 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00417440 (0x417440)
+    Xref:     0x417560
+    Disasm: _addiu a0,a0,-0x1de0
+
+    Function: FUN_00417080 (0x417080)
+    Xref:     0x417238
+    Disasm: _addiu a0,a0,-0x1de0
+
+[*] All References (Address only):
+    .rodata:0x57e220 DATA XREF: FUN_00417440+0x120
+    .rodata:0x57e220 DATA XREF: FUN_00417080+0x1b8

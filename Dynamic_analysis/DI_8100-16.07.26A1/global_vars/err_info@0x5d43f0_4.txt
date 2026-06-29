@@ -1,0 +1,30 @@
+Variable: err_info
+Address:  0x5d43f0
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d43f0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: weblogin_data (0x415860)
+    Xref:     0x415904
+    Disasm: lw v1,0x10(s0)
+
+    Function: jhl_user_login_save (0x415434)
+    Xref:     0x4154c8
+    Disasm: lw v1,0x10(s0)
+
+    Function: jhl_user_login_add (0x415564)
+    Xref:     0x415604
+    Disasm: lw v0,0x10(a2)
+
+[*] All References (Address only):
+    .data:0x5d43f0 DATA XREF: 0x0
+    .data:0x5d43f0 DATA XREF: 0x5d75c8
+    .data:0x5d43f0 DATA XREF: weblogin_data+0xa4
+    .data:0x5d43f0 DATA XREF: jhl_user_login_save+0x94
+    .data:0x5d43f0 DATA XREF: jhl_user_login_add+0xa0

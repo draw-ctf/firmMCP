@@ -1,0 +1,53 @@
+Variable: PTR_get_name_hash_005d7be0
+Address:  0x5d7be0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7be0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_file (0x410c48)
+    Xref:     0x410ccc
+    Disasm: lw t9,-0x7240(gp)
+
+    Function: httpd_do_recv (0x4110e4)
+    Xref:     0x4115e8
+    Disasm: lw t9,-0x7240(gp)
+
+    Function: httpd_file_init (0x40dc98)
+    Xref:     0x40dd24
+    Disasm: lw t9,-0x7240(gp)
+
+    Function: httpd_find_type2_init (0x40c618)
+    Xref:     0x40c678
+    Disasm: lw t9,-0x7240(gp)
+
+    Function: httpd_find_type2 (0x40c6dc)
+    Xref:     0x40c73c
+    Disasm: lw t9,-0x7240(gp)
+
+    Function: httpd_set_xx (0x4176d4)
+    Xref:     0x4176f8
+    Disasm: lw t9,-0x7240(gp)
+
+    Function: org_html (0x425e9c)
+    Xref:     0x425ebc
+    Disasm: lw t9,-0x7240(gp)
+
+    Function: httpd_file_ext_add (0x416f74)
+    Xref:     0x416f94
+    Disasm: lw t9,-0x7240(gp)
+
+[*] All References (Address only):
+    .got:0x5d7be0 DATA XREF: httpd_send_file+0x84
+    .got:0x5d7be0 DATA XREF: httpd_do_recv+0x504
+    .got:0x5d7be0 DATA XREF: httpd_file_init+0x8c
+    .got:0x5d7be0 DATA XREF: httpd_find_type2_init+0x60
+    .got:0x5d7be0 DATA XREF: httpd_find_type2+0x60
+    .got:0x5d7be0 DATA XREF: httpd_set_xx+0x24
+    .got:0x5d7be0 DATA XREF: org_html+0x20
+    .got:0x5d7be0 DATA XREF: httpd_file_ext_add+0x20

@@ -1,0 +1,23 @@
+Variable: PTR_wan_line_detection_timeout_005d8004
+Address:  0x5d8004
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8004 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_line_detection_timeout (0x425188)
+    Xref:     0x4253a4
+    Disasm: lw v1,-0x6e1c(gp)
+
+    Function: wan_line_detection_asp (0x4253f0)
+    Xref:     0x42557c
+    Disasm: lw t9,-0x6e1c(gp)
+
+[*] All References (Address only):
+    .got:0x5d8004 DATA XREF: wan_line_detection_timeout+0x21c
+    .got:0x5d8004 DATA XREF: wan_line_detection_asp+0x18c

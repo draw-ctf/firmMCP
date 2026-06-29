@@ -1,0 +1,18 @@
+Variable: s_{"err":"not_mac"}_00587954
+Address:  0x587954
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x587954 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: macfilter_asp (0x461538)
+    Xref:     0x461ba8
+    Disasm: _lw a0,0x7954(v1)
+
+[*] All References (Address only):
+    .rodata:0x587954 DATA XREF: macfilter_asp+0x670

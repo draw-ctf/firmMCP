@@ -1,0 +1,34 @@
+Variable: s_mac_wan_0057f7fc
+Address:  0x57f7fc
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x57f7fc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: macset_data (0x420410)
+    Xref:     0x42048c
+    Disasm: sw v0,0x74(sp)
+
+    Function: sq_cgi (0x4501f0)
+    Xref:     0x45046c
+    Disasm: addiu a0,s5,-0x804
+
+    Function: FUN_00442e58 (0x442e58)
+    Xref:     0x443238
+    Disasm: _addiu a0,v1,-0x804
+
+    Function: FUN_00442e58 (0x442e58)
+    Xref:     0x443264
+    Disasm: _addiu a0,v1,-0x804
+
+[*] All References (Address only):
+    .rodata:0x57f7fc DATA XREF: macset_data+0x7c
+    .rodata:0x57f7fc DATA XREF: sq_cgi+0x27c
+    .rodata:0x57f7fc DATA XREF: FUN_00442e58+0x3e0
+    .rodata:0x57f7fc DATA XREF: FUN_00442e58+0x40c
+    .rodata:0x57f7fc DATA XREF: 0x5d44e4

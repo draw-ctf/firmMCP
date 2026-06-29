@@ -1,0 +1,18 @@
+Variable: DAT_00585f10
+Address:  0x585f10
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x585f10 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: sq_cgi (0x4501f0)
+    Xref:     0x4504c0
+    Disasm: lw a2,0x5f10(a1)
+
+[*] All References (Address only):
+    .rodata:0x585f10 DATA XREF: sq_cgi+0x2d0

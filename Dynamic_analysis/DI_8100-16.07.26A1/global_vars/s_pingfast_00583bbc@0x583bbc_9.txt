@@ -1,0 +1,28 @@
+Variable: s_pingfast_00583bbc
+Address:  0x583bbc
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x583bbc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043c814 (0x43c814)
+    Xref:     0x43c850
+    Disasm: _addiu a1,s3,0x3bbc
+
+    Function: FUN_0043c814 (0x43c814)
+    Xref:     0x43c8fc
+    Disasm: addiu a0,s3,0x3bbc
+
+    Function: FUN_0043c814 (0x43c814)
+    Xref:     0x43c910
+    Disasm: sw v1,0xe4(sp)
+
+[*] All References (Address only):
+    .rodata:0x583bbc DATA XREF: FUN_0043c814+0x3c
+    .rodata:0x583bbc DATA XREF: FUN_0043c814+0xe8
+    .rodata:0x583bbc DATA XREF: FUN_0043c814+0xfc

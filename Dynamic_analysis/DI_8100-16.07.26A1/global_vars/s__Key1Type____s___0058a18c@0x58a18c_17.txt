@@ -1,0 +1,18 @@
+Variable: s_"Key1Type":"%s",_0058a18c
+Address:  0x58a18c
+Segment:  .rodata
+Size:     17 bytes
+--------------------
+
+Definition:
+.rodata:0x58a18c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a0d4
+    Disasm: _addiu a1,a1,-0x5e74
+
+[*] All References (Address only):
+    .rodata:0x58a18c DATA XREF: rtwl_security_buf+0x2d8

@@ -1,0 +1,18 @@
+Variable: PTR_strtoul_005d7e54
+Address:  0x5d7e54
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7e54 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: base_ddns_data (0x41ec8c)
+    Xref:     0x41f5bc
+    Disasm: lw t9,-0x6fcc(gp)
+
+[*] All References (Address only):
+    .got:0x5d7e54 DATA XREF: base_ddns_data+0x930

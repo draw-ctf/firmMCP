@@ -1,0 +1,108 @@
+Variable: DAT_0058044c
+Address:  0x58044c
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x58044c .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: installfile_cgi (0x44bc2c)
+    Xref:     0x44bd0c
+    Disasm: lw a2,0x4(v0)
+
+    Function: put_file_cgi (0x425cd4)
+    Xref:     0x425e20
+    Disasm: lw a1,0x4(v0)
+
+    Function: tongguang_cgi (0x44ecf8)
+    Xref:     0x44edd8
+    Disasm: lw a2,0x4(v0)
+
+    Function: ddate_notifyfile_cgi (0x44c8a0)
+    Xref:     0x44c980
+    Disasm: lw a2,0x4(v0)
+
+    Function: ddatefile_cgi (0x44c570)
+    Xref:     0x44c650
+    Disasm: lw a2,0x4(v0)
+
+    Function: FUN_004705c4 (0x4705c4)
+    Xref:     0x47068c
+    Disasm: lw a2,0x4(v0)
+
+    Function: FUN_004655e8 (0x4655e8)
+    Xref:     0x465728
+    Disasm: lw a2,0x4(v0)
+
+    Function: tgfile_cgi (0x42759c)
+    Xref:     0x42767c
+    Disasm: lw a2,0x4(v0)
+
+    Function: FUN_00421594 (0x421594)
+    Xref:     0x421720
+    Disasm: lw a2,0x4(v1)
+
+    Function: url_memberfile_cgi (0x481248)
+    Xref:     0x481370
+    Disasm: lw a0,0x4(v0)
+
+    Function: webauthfile_cgi (0x44ba68)
+    Xref:     0x44bb48
+    Disasm: lw a2,0x4(v0)
+
+    Function: thd_memberfile_cgi (0x452a20)
+    Xref:     0x452e1c
+    Disasm: lw a2,0x4(v0)
+
+    Function: spqos_cgi (0x437620)
+    Xref:     0x437a30
+    Disasm: lw a2,0x4(v1)
+
+    Function: FUN_0045cac8 (0x45cac8)
+    Xref:     0x45cd14
+    Disasm: lw a2,0x4(v0)
+
+    Function: mrprot_cgi (0x462b10)
+    Xref:     0x462e60
+    Disasm: lw a2,0x4(v1)
+
+    Function: flow_warn_file_cgi (0x44c304)
+    Xref:     0x44c3e4
+    Disasm: lw a2,0x4(v0)
+
+    Function: usersfile_cgi (0x4477d0)
+    Xref:     0x447ba0
+    Disasm: lw a2,0x4(v0)
+
+    Function: mrclfile_cgi (0x427bbc)
+    Xref:     0x427dd4
+    Disasm: lw a2,0x4(v0)
+
+    Function: arpstsfile_cgi (0x43efb0)
+    Xref:     0x43f174
+    Disasm: lw a2,0x4(v1)
+
+[*] All References (Address only):
+    .rodata:0x58044c DATA XREF: installfile_cgi+0xe0
+    .rodata:0x58044c DATA XREF: put_file_cgi+0x14c
+    .rodata:0x58044c DATA XREF: tongguang_cgi+0xe0
+    .rodata:0x58044c DATA XREF: ddate_notifyfile_cgi+0xe0
+    .rodata:0x58044c DATA XREF: ddatefile_cgi+0xe0
+    .rodata:0x58044c DATA XREF: FUN_004705c4+0xc8
+    .rodata:0x58044c DATA XREF: FUN_004655e8+0x140
+    .rodata:0x58044c DATA XREF: tgfile_cgi+0xe0
+    .rodata:0x58044c DATA XREF: FUN_00421594+0x18c
+    .rodata:0x58044c DATA XREF: url_memberfile_cgi+0x128
+    .rodata:0x58044c DATA XREF: webauthfile_cgi+0xe0
+    .rodata:0x58044c DATA XREF: thd_memberfile_cgi+0x3fc
+    .rodata:0x58044c DATA XREF: spqos_cgi+0x410
+    .rodata:0x58044c DATA XREF: FUN_0045cac8+0x24c
+    .rodata:0x58044c DATA XREF: mrprot_cgi+0x350
+    .rodata:0x58044c DATA XREF: flow_warn_file_cgi+0xe0
+    .rodata:0x58044c DATA XREF: usersfile_cgi+0x3d0
+    .rodata:0x58044c DATA XREF: mrclfile_cgi+0x218
+    .rodata:0x58044c DATA XREF: arpstsfile_cgi+0x1c4

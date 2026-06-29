@@ -1,0 +1,23 @@
+Variable: s_/var/log/messages2_00586260
+Address:  0x586260
+Segment:  .rodata
+Size:     19 bytes
+--------------------
+
+Definition:
+.rodata:0x586260 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: sys_log_asp (0x45356c)
+    Xref:     0x453730
+    Disasm: _addiu a0,a0,0x6260
+
+    Function: sys_log_data (0x453ef8)
+    Xref:     0x45453c
+    Disasm: addiu a0,a0,0x6260
+
+[*] All References (Address only):
+    .rodata:0x586260 DATA XREF: sys_log_asp+0x1c4
+    .rodata:0x586260 DATA XREF: sys_log_data+0x644

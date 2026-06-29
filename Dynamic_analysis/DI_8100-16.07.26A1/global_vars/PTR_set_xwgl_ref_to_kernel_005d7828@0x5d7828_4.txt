@@ -1,0 +1,63 @@
+Variable: PTR_set_xwgl_ref_to_kernel_005d7828
+Address:  0x5d7828
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7828 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: xwgl_ref_asp (0x47598c)
+    Xref:     0x475cb0
+    Disasm: lw t9,-0x75f8(gp)
+
+    Function: xwgl_ref_asp (0x47598c)
+    Xref:     0x4760dc
+    Disasm: lw t9,-0x75f8(gp)
+
+    Function: xwgl_ref_asp (0x47598c)
+    Xref:     0x476020
+    Disasm: lw t9,-0x75f8(gp)
+
+    Function: xwgl_ref_asp (0x47598c)
+    Xref:     0x476064
+    Disasm: lw t9,-0x75f8(gp)
+
+    Function: FUN_00476af4 (0x476af4)
+    Xref:     0x476ce8
+    Disasm: lw t9,-0x75f8(gp)
+
+    Function: FUN_00476af4 (0x476af4)
+    Xref:     0x476d20
+    Disasm: lw t9,-0x75f8(gp)
+
+    Function: FUN_00476af4 (0x476af4)
+    Xref:     0x476ed0
+    Disasm: lw t9,-0x75f8(gp)
+
+    Function: FUN_00476af4 (0x476af4)
+    Xref:     0x476f08
+    Disasm: lw t9,-0x75f8(gp)
+
+    Function: FUN_00476af4 (0x476af4)
+    Xref:     0x4770b8
+    Disasm: lw t9,-0x75f8(gp)
+
+    Function: FUN_00476af4 (0x476af4)
+    Xref:     0x4770f0
+    Disasm: lw t9,-0x75f8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7828 DATA XREF: xwgl_ref_asp+0x324
+    .got:0x5d7828 DATA XREF: xwgl_ref_asp+0x750
+    .got:0x5d7828 DATA XREF: xwgl_ref_asp+0x694
+    .got:0x5d7828 DATA XREF: xwgl_ref_asp+0x6d8
+    .got:0x5d7828 DATA XREF: FUN_00476af4+0x1f4
+    .got:0x5d7828 DATA XREF: FUN_00476af4+0x22c
+    .got:0x5d7828 DATA XREF: FUN_00476af4+0x3dc
+    .got:0x5d7828 DATA XREF: FUN_00476af4+0x414
+    .got:0x5d7828 DATA XREF: FUN_00476af4+0x5c4
+    .got:0x5d7828 DATA XREF: FUN_00476af4+0x5fc

@@ -1,0 +1,18 @@
+Variable: s_endip_00584ce8
+Address:  0x584ce8
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x584ce8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: pppoe_base_asp (0x446024)
+    Xref:     0x4460e8
+    Disasm: _addiu a1,a1,0x4ce8
+
+[*] All References (Address only):
+    .rodata:0x584ce8 DATA XREF: pppoe_base_asp+0xc4

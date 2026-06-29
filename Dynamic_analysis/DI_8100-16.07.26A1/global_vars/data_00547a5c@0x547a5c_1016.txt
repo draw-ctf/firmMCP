@@ -1,0 +1,13 @@
+Variable: data_00547a5c
+Address:  0x547a5c
+Segment:  .rodata
+Size:     1016 bytes
+--------------------
+
+Definition:
+.rodata:0x547a5c .byte 1016
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

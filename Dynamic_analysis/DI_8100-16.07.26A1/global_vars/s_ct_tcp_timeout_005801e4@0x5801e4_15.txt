@@ -1,0 +1,19 @@
+Variable: s_ct_tcp_timeout_005801e4
+Address:  0x5801e4
+Segment:  .rodata
+Size:     15 bytes
+--------------------
+
+Definition:
+.rodata:0x5801e4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: tcgl_data (0x4201f4)
+    Xref:     0x420238
+    Disasm: sw a0,0x20(sp)
+
+[*] All References (Address only):
+    .rodata:0x5801e4 DATA XREF: tcgl_data+0x44
+    .rodata:0x5801e4 DATA XREF: 0x5d44bc

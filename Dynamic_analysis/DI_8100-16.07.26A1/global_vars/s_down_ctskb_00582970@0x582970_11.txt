@@ -1,0 +1,18 @@
+Variable: s_down_ctskb_00582970
+Address:  0x582970
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x582970 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: qos_asp (0x42fc90)
+    Xref:     0x4305ac
+    Disasm: _addiu a1,v0,0x2970
+
+[*] All References (Address only):
+    .rodata:0x582970 DATA XREF: qos_asp+0x91c

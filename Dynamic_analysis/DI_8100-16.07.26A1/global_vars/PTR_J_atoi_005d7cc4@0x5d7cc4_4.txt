@@ -1,0 +1,663 @@
+Variable: PTR_J_atoi_005d7cc4
+Address:  0x5d7cc4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7cc4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043267c (0x43267c)
+    Xref:     0x432780
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: FUN_0042c45c (0x42c45c)
+    Xref:     0x42c5a4
+    Disasm: _lw t9,-0x715c(gp)
+
+    Function: dlink_index_data (0x48305c)
+    Xref:     0x4831ac
+    Disasm: _lw t9,-0x715c(gp)
+
+    Function: thdctlist_data (0x468c54)
+    Xref:     0x468cdc
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: thdctlist_data (0x468c54)
+    Xref:     0x468d38
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: pppoe_list_opt_asp (0x446c48)
+    Xref:     0x446d1c
+    Disasm: _lw t9,-0x715c(gp)
+
+    Function: wan_3g_set (0x455c78)
+    Xref:     0x455df4
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: hictlistxx2_data (0x434814)
+    Xref:     0x434870
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b2c0
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: httpd_do_wwwparm (0x40d83c)
+    Xref:     0x40da90
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: wan_webset (0x41c430)
+    Xref:     0x41c5c4
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: wan_webset (0x41c430)
+    Xref:     0x41c87c
+    Disasm: _lw t9,-0x715c(gp)
+
+    Function: ddns_asp (0x41f82c)
+    Xref:     0x41f91c
+    Disasm: _lw t9,-0x715c(gp)
+
+    Function: ddns_asp (0x41f82c)
+    Xref:     0x41f934
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: ddns_asp (0x41f82c)
+    Xref:     0x41fb78
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: get_vpn_state (0x46dcdc)
+    Xref:     0x46de5c
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: get_vpn_state (0x46dcdc)
+    Xref:     0x46deb0
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: get_vpn_state (0x46dcdc)
+    Xref:     0x46dfd8
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: wanll_tu_data (0x4330cc)
+    Xref:     0x4332c8
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: thdinfo_list_data (0x4674c8)
+    Xref:     0x467528
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: qos_restart_asp (0x4314e4)
+    Xref:     0x43171c
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: urlgidlist_data (0x48289c)
+    Xref:     0x4828dc
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: qos_asp (0x42fc90)
+    Xref:     0x430070
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: trace_data (0x42f08c)
+    Xref:     0x42f0d8
+    Disasm: _lw t9,-0x715c(gp)
+
+    Function: hi_block_asp (0x4358b8)
+    Xref:     0x435918
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: hi_block_asp (0x4358b8)
+    Xref:     0x43595c
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: export_read_log_file_pg2 (0x458cb8)
+    Xref:     0x458e78
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: save_variables (0x42b95c)
+    Xref:     0x42bb88
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: ping_asp (0x42ed4c)
+    Xref:     0x42efbc
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: hictlistxx_data (0x434d78)
+    Xref:     0x434dd4
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x412f94
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x412fcc
+    Disasm: _lw t9,-0x715c(gp)
+
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x4130b0
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x4130c8
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x4130e0
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x4131ec
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: hixx_data (0x435d3c)
+    Xref:     0x435d84
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: mr_asp (0x464530)
+    Xref:     0x4648e8
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: mr_asp (0x464530)
+    Xref:     0x464b24
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: mr_asp (0x464530)
+    Xref:     0x465080
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: thd_member_asp2 (0x452120)
+    Xref:     0x4522b0
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: thd_member_asp2 (0x452120)
+    Xref:     0x4522d8
+    Disasm: _lw t9,-0x715c(gp)
+
+    Function: msg_asp (0x443920)
+    Xref:     0x443994
+    Disasm: _lw t9,-0x715c(gp)
+
+    Function: upgrade_filter_timeout (0x459ddc)
+    Xref:     0x459e18
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: upgrade_filter_timeout (0x459ddc)
+    Xref:     0x459eb4
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: url_group_asp (0x4801d0)
+    Xref:     0x480320
+    Disasm: _lw t9,-0x715c(gp)
+
+    Function: FUN_0042e5d0 (0x42e5d0)
+    Xref:     0x42e7d0
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: httpd_send_big_file (0x40e9d0)
+    Xref:     0x40ecb0
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: httpd_send_big_file (0x40e9d0)
+    Xref:     0x40ed68
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: httpd_send_big_file (0x40e9d0)
+    Xref:     0x40ed80
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: thdname_list_data (0x467988)
+    Xref:     0x467a24
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: thdname_list_data (0x467988)
+    Xref:     0x467df0
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: wan_line_detection_timeout (0x425188)
+    Xref:     0x4251dc
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: rj_read_log_file (0x42c184)
+    Xref:     0x42c2a8
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: menu_nat_asp (0x4221bc)
+    Xref:     0x422814
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: menu_nat_asp (0x4221bc)
+    Xref:     0x422700
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: FUN_004471bc (0x4471bc)
+    Xref:     0x447304
+    Disasm: _lw t9,-0x715c(gp)
+
+    Function: menu_nat_more_asp (0x4241a4)
+    Xref:     0x424998
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: menu_nat_more_asp (0x4241a4)
+    Xref:     0x424868
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: FUN_00442e58 (0x442e58)
+    Xref:     0x442fd0
+    Disasm: _lw t9,-0x715c(gp)
+
+    Function: FUN_00442e58 (0x442e58)
+    Xref:     0x442fec
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: ct_destroy_asp (0x435a54)
+    Xref:     0x435b5c
+    Disasm: _lw t9,-0x715c(gp)
+
+    Function: thd_group_asp (0x451254)
+    Xref:     0x4513dc
+    Disasm: _lw t9,-0x715c(gp)
+
+    Function: upfile_cgi (0x42da50)
+    Xref:     0x42e03c
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: msg_data (0x443a48)
+    Xref:     0x443ad0
+    Disasm: _lw t9,-0x715c(gp)
+
+    Function: web_list_opt_asp (0x448a1c)
+    Xref:     0x448af0
+    Disasm: _lw t9,-0x715c(gp)
+
+    Function: thdgid_list_data (0x451a08)
+    Xref:     0x451a48
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: url_member_asp (0x480a04)
+    Xref:     0x480b90
+    Disasm: _lw t9,-0x715c(gp)
+
+    Function: upgrade_filter_asp (0x45f20c)
+    Xref:     0x45f398
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: pppoe_client_send_msg (0x456e30)
+    Xref:     0x456f60
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: web_user_data (0x448230)
+    Xref:     0x4482d0
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: user_asp (0x44923c)
+    Xref:     0x449600
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: user_asp (0x44923c)
+    Xref:     0x449618
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: user_asp (0x44923c)
+    Xref:     0x449630
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: thd_memberfile_cgi (0x452a20)
+    Xref:     0x452f18
+    Disasm: _lw t9,-0x715c(gp)
+
+    Function: thd_memberfile_cgi (0x452a20)
+    Xref:     0x452f2c
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: thd_memberfile_cgi (0x452a20)
+    Xref:     0x452f48
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: hictlist_data (0x4342fc)
+    Xref:     0x434358
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: sys_log_data (0x453ef8)
+    Xref:     0x453f70
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: FUN_004826ec (0x4826ec)
+    Xref:     0x48272c
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: FUN_00422ae0 (0x422ae0)
+    Xref:     0x423298
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: base_exec_service_asp (0x41fe9c)
+    Xref:     0x41fff0
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: FUN_00422ae0 (0x422ae0)
+    Xref:     0x423250
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: user_list_down_asp (0x45ba98)
+    Xref:     0x45bdc4
+    Disasm: _lw t9,-0x715c(gp)
+
+    Function: stop_wan_reconn_parm (0x41be94)
+    Xref:     0x41bed8
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: stop_wan_reconn_parm (0x41be94)
+    Xref:     0x41bf08
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: stop_wan_reconn_parm (0x41be94)
+    Xref:     0x41bf60
+    Disasm: _lw t9,-0x715c(gp)
+
+    Function: hilist_data (0x433e80)
+    Xref:     0x433f1c
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: hilist_data (0x433e80)
+    Xref:     0x434214
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: dbsrv_data (0x43ce80)
+    Xref:     0x43d000
+    Disasm: _lw t9,-0x715c(gp)
+
+    Function: userinfo_asp (0x44eebc)
+    Xref:     0x44efb8
+    Disasm: _lw t9,-0x715c(gp)
+
+    Function: hi_set_msg_asp (0x4436b0)
+    Xref:     0x443714
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: hi_set_msg_asp (0x4436b0)
+    Xref:     0x443888
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: trace_asp (0x42f2ac)
+    Xref:     0x42f534
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: FUN_00449ea0 (0x449ea0)
+    Xref:     0x44a210
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: FUN_00449ea0 (0x449ea0)
+    Xref:     0x44a224
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: FUN_00449ea0 (0x449ea0)
+    Xref:     0x44a570
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: FUN_00449ea0 (0x449ea0)
+    Xref:     0x44a594
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: FUN_00449ea0 (0x449ea0)
+    Xref:     0x44a5b8
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: FUN_00449ea0 (0x449ea0)
+    Xref:     0x44a5dc
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x4420fc
+    Disasm: _lw t9,-0x715c(gp)
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x441f60
+    Disasm: _lw t9,-0x715c(gp)
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x441f9c
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x44217c
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: flow_warn_data (0x44bf5c)
+    Xref:     0x44c16c
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: flow_warn_data (0x44bf5c)
+    Xref:     0x44c180
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x478d68
+    Disasm: _lw t9,-0x715c(gp)
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x478e20
+    Disasm: _lw t9,-0x715c(gp)
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x478e60
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x478ea8
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: ping_data (0x42eb1c)
+    Xref:     0x42eb64
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x479c54
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: main (0x413b14)
+    Xref:     0x413dc0
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: vpn_client_asp (0x46e300)
+    Xref:     0x46e45c
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: usersfile_cgi (0x4477d0)
+    Xref:     0x447dfc
+    Disasm: _lw t9,-0x715c(gp)
+
+    Function: usersfile_cgi (0x4477d0)
+    Xref:     0x447e3c
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: userinfo_data (0x44f3d4)
+    Xref:     0x44f450
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: usersfile_cgi (0x4477d0)
+    Xref:     0x44803c
+    Disasm: _lw t9,-0x715c(gp)
+
+    Function: usersfile_cgi (0x4477d0)
+    Xref:     0x4480f8
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: FUN_0042e3f8 (0x42e3f8)
+    Xref:     0x42e4b4
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: notify_asp (0x44dbfc)
+    Xref:     0x44dc48
+    Disasm: _lw t9,-0x715c(gp)
+
+    Function: wan_line_detection_asp (0x4253f0)
+    Xref:     0x425438
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: thd_member_asp (0x451be0)
+    Xref:     0x451d80
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: thd_member_asp (0x451be0)
+    Xref:     0x451db0
+    Disasm: _lw t9,-0x715c(gp)
+
+    Function: thd_member_asp (0x451be0)
+    Xref:     0x451dc4
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418cac
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: nthdlist_data (0x466fb4)
+    Xref:     0x467014
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: rd_data (0x4267a8)
+    Xref:     0x426830
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: rd_data (0x4267a8)
+    Xref:     0x42684c
+    Disasm: lw t9,-0x715c(gp)
+
+    Function: FUN_0046c8dc (0x46c8dc)
+    Xref:     0x46c928
+    Disasm: lw t9,-0x715c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7cc4 DATA XREF: FUN_0043267c+0x104
+    .got:0x5d7cc4 DATA XREF: FUN_0042c45c+0x148
+    .got:0x5d7cc4 DATA XREF: dlink_index_data+0x150
+    .got:0x5d7cc4 DATA XREF: thdctlist_data+0x88
+    .got:0x5d7cc4 DATA XREF: thdctlist_data+0xe4
+    .got:0x5d7cc4 DATA XREF: pppoe_list_opt_asp+0xd4
+    .got:0x5d7cc4 DATA XREF: wan_3g_set+0x17c
+    .got:0x5d7cc4 DATA XREF: hictlistxx2_data+0x5c
+    .got:0x5d7cc4 DATA XREF: rzgl_asp+0x2c0
+    .got:0x5d7cc4 DATA XREF: httpd_do_wwwparm+0x254
+    .got:0x5d7cc4 DATA XREF: wan_webset+0x194
+    .got:0x5d7cc4 DATA XREF: wan_webset+0x44c
+    .got:0x5d7cc4 DATA XREF: ddns_asp+0xf0
+    .got:0x5d7cc4 DATA XREF: ddns_asp+0x108
+    .got:0x5d7cc4 DATA XREF: ddns_asp+0x34c
+    .got:0x5d7cc4 DATA XREF: get_vpn_state+0x180
+    .got:0x5d7cc4 DATA XREF: get_vpn_state+0x1d4
+    .got:0x5d7cc4 DATA XREF: get_vpn_state+0x2fc
+    .got:0x5d7cc4 DATA XREF: wanll_tu_data+0x1fc
+    .got:0x5d7cc4 DATA XREF: thdinfo_list_data+0x60
+    .got:0x5d7cc4 DATA XREF: qos_restart_asp+0x238
+    .got:0x5d7cc4 DATA XREF: urlgidlist_data+0x40
+    .got:0x5d7cc4 DATA XREF: qos_asp+0x3e0
+    .got:0x5d7cc4 DATA XREF: trace_data+0x4c
+    .got:0x5d7cc4 DATA XREF: hi_block_asp+0x60
+    .got:0x5d7cc4 DATA XREF: hi_block_asp+0xa4
+    .got:0x5d7cc4 DATA XREF: export_read_log_file_pg2+0x1c0
+    .got:0x5d7cc4 DATA XREF: save_variables+0x22c
+    .got:0x5d7cc4 DATA XREF: ping_asp+0x270
+    .got:0x5d7cc4 DATA XREF: hictlistxx_data+0x5c
+    .got:0x5d7cc4 DATA XREF: set_jhttpd_info+0x228
+    .got:0x5d7cc4 DATA XREF: set_jhttpd_info+0x260
+    .got:0x5d7cc4 DATA XREF: set_jhttpd_info+0x344
+    .got:0x5d7cc4 DATA XREF: set_jhttpd_info+0x35c
+    .got:0x5d7cc4 DATA XREF: set_jhttpd_info+0x374
+    .got:0x5d7cc4 DATA XREF: set_jhttpd_info+0x480
+    .got:0x5d7cc4 DATA XREF: hixx_data+0x48
+    .got:0x5d7cc4 DATA XREF: mr_asp+0x3b8
+    .got:0x5d7cc4 DATA XREF: mr_asp+0x5f4
+    .got:0x5d7cc4 DATA XREF: mr_asp+0xb50
+    .got:0x5d7cc4 DATA XREF: thd_member_asp2+0x190
+    .got:0x5d7cc4 DATA XREF: thd_member_asp2+0x1b8
+    .got:0x5d7cc4 DATA XREF: msg_asp+0x74
+    .got:0x5d7cc4 DATA XREF: upgrade_filter_timeout+0x3c
+    .got:0x5d7cc4 DATA XREF: upgrade_filter_timeout+0xd8
+    .got:0x5d7cc4 DATA XREF: url_group_asp+0x150
+    .got:0x5d7cc4 DATA XREF: FUN_0042e5d0+0x200
+    .got:0x5d7cc4 DATA XREF: httpd_send_big_file+0x2e0
+    .got:0x5d7cc4 DATA XREF: httpd_send_big_file+0x398
+    .got:0x5d7cc4 DATA XREF: httpd_send_big_file+0x3b0
+    .got:0x5d7cc4 DATA XREF: thdname_list_data+0x9c
+    .got:0x5d7cc4 DATA XREF: thdname_list_data+0x468
+    .got:0x5d7cc4 DATA XREF: wan_line_detection_timeout+0x54
+    .got:0x5d7cc4 DATA XREF: rj_read_log_file+0x124
+    .got:0x5d7cc4 DATA XREF: menu_nat_asp+0x658
+    .got:0x5d7cc4 DATA XREF: menu_nat_asp+0x544
+    .got:0x5d7cc4 DATA XREF: FUN_004471bc+0x148
+    .got:0x5d7cc4 DATA XREF: menu_nat_more_asp+0x7f4
+    .got:0x5d7cc4 DATA XREF: menu_nat_more_asp+0x6c4
+    .got:0x5d7cc4 DATA XREF: FUN_00442e58+0x178
+    .got:0x5d7cc4 DATA XREF: FUN_00442e58+0x194
+    .got:0x5d7cc4 DATA XREF: ct_destroy_asp+0x108
+    .got:0x5d7cc4 DATA XREF: thd_group_asp+0x188
+    .got:0x5d7cc4 DATA XREF: upfile_cgi+0x5ec
+    .got:0x5d7cc4 DATA XREF: msg_data+0x88
+    .got:0x5d7cc4 DATA XREF: web_list_opt_asp+0xd4
+    .got:0x5d7cc4 DATA XREF: thdgid_list_data+0x40
+    .got:0x5d7cc4 DATA XREF: url_member_asp+0x18c
+    .got:0x5d7cc4 DATA XREF: upgrade_filter_asp+0x18c
+    .got:0x5d7cc4 DATA XREF: pppoe_client_send_msg+0x130
+    .got:0x5d7cc4 DATA XREF: web_user_data+0xa0
+    .got:0x5d7cc4 DATA XREF: user_asp+0x3c4
+    .got:0x5d7cc4 DATA XREF: user_asp+0x3dc
+    .got:0x5d7cc4 DATA XREF: user_asp+0x3f4
+    .got:0x5d7cc4 DATA XREF: thd_memberfile_cgi+0x4f8
+    .got:0x5d7cc4 DATA XREF: thd_memberfile_cgi+0x50c
+    .got:0x5d7cc4 DATA XREF: thd_memberfile_cgi+0x528
+    .got:0x5d7cc4 DATA XREF: hictlist_data+0x5c
+    .got:0x5d7cc4 DATA XREF: sys_log_data+0x78
+    .got:0x5d7cc4 DATA XREF: FUN_004826ec+0x40
+    .got:0x5d7cc4 DATA XREF: FUN_00422ae0+0x7b8
+    .got:0x5d7cc4 DATA XREF: base_exec_service_asp+0x154
+    .got:0x5d7cc4 DATA XREF: FUN_00422ae0+0x770
+    .got:0x5d7cc4 DATA XREF: user_list_down_asp+0x32c
+    .got:0x5d7cc4 DATA XREF: stop_wan_reconn_parm+0x44
+    .got:0x5d7cc4 DATA XREF: stop_wan_reconn_parm+0x74
+    .got:0x5d7cc4 DATA XREF: stop_wan_reconn_parm+0xcc
+    .got:0x5d7cc4 DATA XREF: hilist_data+0x9c
+    .got:0x5d7cc4 DATA XREF: hilist_data+0x394
+    .got:0x5d7cc4 DATA XREF: dbsrv_data+0x180
+    .got:0x5d7cc4 DATA XREF: userinfo_asp+0xfc
+    .got:0x5d7cc4 DATA XREF: hi_set_msg_asp+0x64
+    .got:0x5d7cc4 DATA XREF: hi_set_msg_asp+0x1d8
+    .got:0x5d7cc4 DATA XREF: trace_asp+0x288
+    .got:0x5d7cc4 DATA XREF: FUN_00449ea0+0x370
+    .got:0x5d7cc4 DATA XREF: FUN_00449ea0+0x384
+    .got:0x5d7cc4 DATA XREF: FUN_00449ea0+0x6d0
+    .got:0x5d7cc4 DATA XREF: FUN_00449ea0+0x6f4
+    .got:0x5d7cc4 DATA XREF: FUN_00449ea0+0x718
+    .got:0x5d7cc4 DATA XREF: FUN_00449ea0+0x73c
+    .got:0x5d7cc4 DATA XREF: restore_usb_cgi+0x11a4
+    .got:0x5d7cc4 DATA XREF: restore_usb_cgi+0x1008
+    .got:0x5d7cc4 DATA XREF: restore_usb_cgi+0x1044
+    .got:0x5d7cc4 DATA XREF: restore_usb_cgi+0x1224
+    .got:0x5d7cc4 DATA XREF: flow_warn_data+0x210
+    .got:0x5d7cc4 DATA XREF: flow_warn_data+0x224
+    .got:0x5d7cc4 DATA XREF: FUN_00478774+0x5f4
+    .got:0x5d7cc4 DATA XREF: FUN_00478774+0x6ac
+    .got:0x5d7cc4 DATA XREF: FUN_00478774+0x6ec
+    .got:0x5d7cc4 DATA XREF: FUN_00478774+0x734
+    .got:0x5d7cc4 DATA XREF: ping_data+0x48
+    .got:0x5d7cc4 DATA XREF: FUN_00478774+0x14e0
+    .got:0x5d7cc4 DATA XREF: main+0x2ac
+    .got:0x5d7cc4 DATA XREF: vpn_client_asp+0x15c
+    .got:0x5d7cc4 DATA XREF: usersfile_cgi+0x62c
+    .got:0x5d7cc4 DATA XREF: usersfile_cgi+0x66c
+    .got:0x5d7cc4 DATA XREF: userinfo_data+0x7c
+    .got:0x5d7cc4 DATA XREF: usersfile_cgi+0x86c
+    .got:0x5d7cc4 DATA XREF: usersfile_cgi+0x928
+    .got:0x5d7cc4 DATA XREF: FUN_0042e3f8+0xbc
+    .got:0x5d7cc4 DATA XREF: notify_asp+0x4c
+    .got:0x5d7cc4 DATA XREF: wan_line_detection_asp+0x48
+    .got:0x5d7cc4 DATA XREF: thd_member_asp+0x1a0
+    .got:0x5d7cc4 DATA XREF: thd_member_asp+0x1d0
+    .got:0x5d7cc4 DATA XREF: thd_member_asp+0x1e4
+    .got:0x5d7cc4 DATA XREF: state_view_data+0x4cc
+    .got:0x5d7cc4 DATA XREF: nthdlist_data+0x60
+    .got:0x5d7cc4 DATA XREF: rd_data+0x88
+    .got:0x5d7cc4 DATA XREF: rd_data+0xa4
+    .got:0x5d7cc4 DATA XREF: FUN_0046c8dc+0x4c

@@ -1,0 +1,18 @@
+Variable: s_dropbear_0057e914
+Address:  0x57e914
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x57e914 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: webgl_data (0x419354)
+    Xref:     0x419424
+    Disasm: _addiu a0,a0,-0x16ec
+
+[*] All References (Address only):
+    .rodata:0x57e914 DATA XREF: webgl_data+0xd0

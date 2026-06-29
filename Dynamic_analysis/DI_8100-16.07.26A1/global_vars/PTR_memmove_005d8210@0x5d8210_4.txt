@@ -1,0 +1,28 @@
+Variable: PTR_memmove_005d8210
+Address:  0x5d8210
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8210 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x45787c
+    Disasm: lw t9,-0x6c10(gp)
+
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x457994
+    Disasm: lw t9,-0x6c10(gp)
+
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x4577e4
+    Disasm: lw t9,-0x6c10(gp)
+
+[*] All References (Address only):
+    .got:0x5d8210 DATA XREF: usb_upload_do_rcv+0x624
+    .got:0x5d8210 DATA XREF: usb_upload_do_rcv+0x73c
+    .got:0x5d8210 DATA XREF: usb_upload_do_rcv+0x58c

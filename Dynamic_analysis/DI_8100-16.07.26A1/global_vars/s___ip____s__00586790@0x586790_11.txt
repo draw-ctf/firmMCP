@@ -1,0 +1,18 @@
+Variable: s_,"ip":"%s"_00586790
+Address:  0x586790
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x586790 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: usb_3g_status_data (0x45621c)
+    Xref:     0x45635c
+    Disasm: _addiu a1,a1,0x6790
+
+[*] All References (Address only):
+    .rodata:0x586790 DATA XREF: usb_3g_status_data+0x140

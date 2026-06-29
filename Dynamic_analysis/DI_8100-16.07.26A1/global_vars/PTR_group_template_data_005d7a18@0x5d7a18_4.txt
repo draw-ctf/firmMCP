@@ -1,0 +1,38 @@
+Variable: PTR_group_template_data_005d7a18
+Address:  0x5d7a18
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7a18 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: user_group_data (0x46ecd0)
+    Xref:     0x46ece0
+    Disasm: lw t9,-0x7408(gp)
+
+    Function: user_group_asp (0x46ecec)
+    Xref:     0x46f018
+    Disasm: lw t9,-0x7408(gp)
+
+    Function: user_group_asp (0x46ecec)
+    Xref:     0x46f1fc
+    Disasm: lw t9,-0x7408(gp)
+
+    Function: ips_group_asp (0x470744)
+    Xref:     0x470c0c
+    Disasm: lw t9,-0x7408(gp)
+
+    Function: ips_group_data (0x470728)
+    Xref:     0x470738
+    Disasm: lw t9,-0x7408(gp)
+
+[*] All References (Address only):
+    .got:0x5d7a18 DATA XREF: user_group_data+0x10
+    .got:0x5d7a18 DATA XREF: user_group_asp+0x32c
+    .got:0x5d7a18 DATA XREF: user_group_asp+0x510
+    .got:0x5d7a18 DATA XREF: ips_group_asp+0x4c8
+    .got:0x5d7a18 DATA XREF: ips_group_data+0x10

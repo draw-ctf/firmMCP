@@ -1,0 +1,16 @@
+Variable: file_6
+Address:  0x5d4180
+Segment:  .data
+Size:     36 bytes
+--------------------
+
+Definition:
+.data:0x5d4180 .byte 36
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    .data:0x5d4180 DATA XREF: 0x0
+    .data:0x5d4180 DATA XREF: 0x5d77e8
+    .data:0x5d4180 DATA XREF: 0x5d1128

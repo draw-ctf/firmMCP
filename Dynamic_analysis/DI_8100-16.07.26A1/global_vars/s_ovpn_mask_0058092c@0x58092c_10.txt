@@ -1,0 +1,19 @@
+Variable: s_ovpn_mask_0058092c
+Address:  0x58092c
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x58092c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ovpn_data (0x425714)
+    Xref:     0x425768
+    Disasm: sw v1,0x4(a3)
+
+[*] All References (Address only):
+    .rodata:0x58092c DATA XREF: ovpn_data+0x54
+    .rodata:0x58092c DATA XREF: 0x5d4550

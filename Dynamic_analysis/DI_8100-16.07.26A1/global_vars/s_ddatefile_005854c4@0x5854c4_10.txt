@@ -1,0 +1,23 @@
+Variable: s_ddatefile_005854c4
+Address:  0x5854c4
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x5854c4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ddatefile_cgi (0x44c570)
+    Xref:     0x44c6b0
+    Disasm: _addiu a2,a2,0x54c4
+
+    Function: ddate_htm (0x44bdf0)
+    Xref:     0x44bec8
+    Disasm: _addiu a2,a2,0x54c4
+
+[*] All References (Address only):
+    .rodata:0x5854c4 DATA XREF: ddatefile_cgi+0x140
+    .rodata:0x5854c4 DATA XREF: ddate_htm+0xd8

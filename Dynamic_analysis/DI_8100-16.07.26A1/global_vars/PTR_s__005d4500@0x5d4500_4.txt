@@ -1,0 +1,18 @@
+Variable: PTR_s__005d4500
+Address:  0x5d4500
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d4500 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042073c (0x42073c)
+    Xref:     0x420770
+    Disasm: lw a3,0x10(v0)
+
+[*] All References (Address only):
+    .data:0x5d4500 DATA XREF: FUN_0042073c+0x34

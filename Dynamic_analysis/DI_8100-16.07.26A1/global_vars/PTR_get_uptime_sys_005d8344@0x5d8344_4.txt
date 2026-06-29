@@ -1,0 +1,18 @@
+Variable: PTR_get_uptime_sys_005d8344
+Address:  0x5d8344
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8344 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: menu_1_1_data (0x482de0)
+    Xref:     0x482e50
+    Disasm: lw t9,-0x6adc(gp)
+
+[*] All References (Address only):
+    .got:0x5d8344 DATA XREF: menu_1_1_data+0x70

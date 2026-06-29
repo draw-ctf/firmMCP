@@ -1,0 +1,28 @@
+Variable: s_guanggao_enable_0058864c
+Address:  0x58864c
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x58864c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wayos_guanggao_asp (0x46a438)
+    Xref:     0x46a47c
+    Disasm: _addiu a1,s1,-0x79b4
+
+    Function: wayos_guanggao_asp (0x46a438)
+    Xref:     0x46a4cc
+    Disasm: _addiu a0,s1,-0x79b4
+
+    Function: wayos_guanggao_data (0x46a26c)
+    Xref:     0x46a2f4
+    Disasm: _addiu a0,a0,-0x79b4
+
+[*] All References (Address only):
+    .rodata:0x58864c DATA XREF: wayos_guanggao_asp+0x44
+    .rodata:0x58864c DATA XREF: wayos_guanggao_asp+0x94
+    .rodata:0x58864c DATA XREF: wayos_guanggao_data+0x88

@@ -1,0 +1,18 @@
+Variable: s_http_gpwd_0048799c
+Address:  0x48799c
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x48799c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x412e0c
+    Disasm: _addiu a0,a0,0x799c
+
+[*] All References (Address only):
+    .rodata:0x48799c DATA XREF: set_jhttpd_info+0xa0

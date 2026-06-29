@@ -1,0 +1,23 @@
+Variable: s_10.0.0.1_00584bd8
+Address:  0x584bd8
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x584bd8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: pppoe_base_data (0x445cb0)
+    Xref:     0x445d80
+    Disasm: sw s0,0x1460(sp)
+
+    Function: pppoe_base_data (0x445cb0)
+    Xref:     0x445eb0
+    Disasm: sw s0,0x10(sp)
+
+[*] All References (Address only):
+    .rodata:0x584bd8 DATA XREF: pppoe_base_data+0xd0
+    .rodata:0x584bd8 DATA XREF: pppoe_base_data+0x200

@@ -1,0 +1,24 @@
+Variable: DWORD_0058dc5c
+Address:  0x58dc5c
+Segment:  .eh_frame
+Size:     4 bytes
+--------------------
+
+Definition:
+.eh_frame:0x58dc5c .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0040c410 (0x40c410)
+    Xref:     0x40c434
+    Disasm: addiu a0,a0,-0x23a4
+
+    Function: FUN_0040c340 (0x40c340)
+    Xref:     0x40c3d4
+    Disasm: addiu a0,a0,-0x23a4
+
+[*] All References (Address only):
+    .eh_frame:0x58dc5c DATA XREF: 0x1ec
+    .eh_frame:0x58dc5c DATA XREF: FUN_0040c410+0x24
+    .eh_frame:0x58dc5c DATA XREF: FUN_0040c340+0x94

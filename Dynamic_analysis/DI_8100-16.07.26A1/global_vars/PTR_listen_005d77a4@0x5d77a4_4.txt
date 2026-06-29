@@ -1,0 +1,23 @@
+Variable: PTR_listen_005d77a4
+Address:  0x5d77a4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d77a4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_tggl_init (0x4128d0)
+    Xref:     0x4129c0
+    Disasm: lw t9,-0x767c(gp)
+
+    Function: httpd_sever_init (0x4126f0)
+    Xref:     0x4127e0
+    Disasm: lw t9,-0x767c(gp)
+
+[*] All References (Address only):
+    .got:0x5d77a4 DATA XREF: httpd_tggl_init+0xf0
+    .got:0x5d77a4 DATA XREF: httpd_sever_init+0xf0

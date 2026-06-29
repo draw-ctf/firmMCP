@@ -1,0 +1,18 @@
+Variable: s_hi_down_00582b78
+Address:  0x582b78
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x582b78 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043085c (0x43085c)
+    Xref:     0x4308f8
+    Disasm: _addiu a1,a1,0x2b78
+
+[*] All References (Address only):
+    .rodata:0x582b78 DATA XREF: FUN_0043085c+0x9c

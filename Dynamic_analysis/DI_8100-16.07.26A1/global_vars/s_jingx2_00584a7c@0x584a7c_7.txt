@@ -1,0 +1,23 @@
+Variable: s_jingx2_00584a7c
+Address:  0x584a7c
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x584a7c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: jingx_asp (0x4454f4)
+    Xref:     0x445620
+    Disasm: _addiu a0,a0,0x4a7c
+
+    Function: jingx_data (0x445320)
+    Xref:     0x44536c
+    Disasm: addiu a0,a0,0x4a7c
+
+[*] All References (Address only):
+    .rodata:0x584a7c DATA XREF: jingx_asp+0x12c
+    .rodata:0x584a7c DATA XREF: jingx_data+0x4c

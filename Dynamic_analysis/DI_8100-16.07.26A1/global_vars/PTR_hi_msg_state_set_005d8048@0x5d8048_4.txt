@@ -1,0 +1,28 @@
+Variable: PTR_hi_msg_state_set_005d8048
+Address:  0x5d8048
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8048 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: hi_msg_set (0x443624)
+    Xref:     0x44366c
+    Disasm: lw t9,-0x6dd8(gp)
+
+    Function: hi_msg_set (0x443624)
+    Xref:     0x443698
+    Disasm: lw t9,-0x6dd8(gp)
+
+    Function: notify_asp (0x44dbfc)
+    Xref:     0x44dc5c
+    Disasm: lw t9,-0x6dd8(gp)
+
+[*] All References (Address only):
+    .got:0x5d8048 DATA XREF: hi_msg_set+0x48
+    .got:0x5d8048 DATA XREF: hi_msg_set+0x74
+    .got:0x5d8048 DATA XREF: notify_asp+0x60

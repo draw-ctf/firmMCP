@@ -1,0 +1,13 @@
+Variable: data_005cfb60
+Address:  0x5cfb60
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5cfb60 .ptr 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

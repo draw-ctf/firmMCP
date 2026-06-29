@@ -1,0 +1,23 @@
+Variable: PTR_radius_data_005d7598
+Address:  0x5d7598
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7598 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: radius_asp (0x454788)
+    Xref:     0x454cf4
+    Disasm: _lw t9,-0x7888(gp)
+
+    Function: radius_asp (0x454788)
+    Xref:     0x454dc0
+    Disasm: lw t9,-0x7888(gp)
+
+[*] All References (Address only):
+    .got:0x5d7598 DATA XREF: radius_asp+0x56c
+    .got:0x5d7598 DATA XREF: radius_asp+0x638

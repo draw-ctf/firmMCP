@@ -1,0 +1,18 @@
+Variable: s_racoonctl_-s_/var/run/racoon.soc_00588ed8
+Address:  0x588ed8
+Segment:  .rodata
+Size:     72 bytes
+--------------------
+
+Definition:
+.rodata:0x588ed8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: show_ipsec_status (0x46c934)
+    Xref:     0x46cd24
+    Disasm: _addiu a0,a0,-0x7128
+
+[*] All References (Address only):
+    .rodata:0x588ed8 DATA XREF: show_ipsec_status+0x3f0

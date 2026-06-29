@@ -1,0 +1,18 @@
+Variable: DAT_00586176
+Address:  0x586176
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x586176 .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: thd_member_get_file (0x452674)
+    Xref:     0x452738
+    Disasm: lbu a0,0x1a(v1)
+
+[*] All References (Address only):
+    .rodata:0x586176 DATA XREF: thd_member_get_file+0xc4

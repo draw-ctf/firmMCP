@@ -1,0 +1,14 @@
+Variable: s_high_admin_0057e294
+Address:  0x57e294
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x57e294 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    .rodata:0x57e294 DATA XREF: 0x5d4424

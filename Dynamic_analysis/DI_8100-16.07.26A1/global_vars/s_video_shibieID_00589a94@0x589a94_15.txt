@@ -1,0 +1,18 @@
+Variable: s_video_shibieID_00589a94
+Address:  0x589a94
+Segment:  .rodata
+Size:     15 bytes
+--------------------
+
+Definition:
+.rodata:0x589a94 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00476af4 (0x476af4)
+    Xref:     0x476e38
+    Disasm: _addiu a1,a1,-0x656c
+
+[*] All References (Address only):
+    .rodata:0x589a94 DATA XREF: FUN_00476af4+0x344

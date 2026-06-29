@@ -1,0 +1,23 @@
+Variable: PTR_change_user_speed_005d8064
+Address:  0x5d8064
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8064 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00449ea0 (0x449ea0)
+    Xref:     0x44a23c
+    Disasm: lw t9,-0x6dbc(gp)
+
+    Function: FUN_00449ea0 (0x449ea0)
+    Xref:     0x44a5f4
+    Disasm: lw t9,-0x6dbc(gp)
+
+[*] All References (Address only):
+    .got:0x5d8064 DATA XREF: FUN_00449ea0+0x39c
+    .got:0x5d8064 DATA XREF: FUN_00449ea0+0x754

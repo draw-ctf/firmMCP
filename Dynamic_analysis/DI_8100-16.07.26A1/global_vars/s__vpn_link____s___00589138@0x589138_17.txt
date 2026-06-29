@@ -1,0 +1,18 @@
+Variable: s_"vpn_link":"%s",_00589138
+Address:  0x589138
+Segment:  .rodata
+Size:     17 bytes
+--------------------
+
+Definition:
+.rodata:0x589138 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: get_vpn_state (0x46dcdc)
+    Xref:     0x46e0e0
+    Disasm: _addiu a1,a1,-0x6ec8
+
+[*] All References (Address only):
+    .rodata:0x589138 DATA XREF: get_vpn_state+0x404

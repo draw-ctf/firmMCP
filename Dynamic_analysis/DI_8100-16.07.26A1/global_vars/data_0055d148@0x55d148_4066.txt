@@ -1,0 +1,13 @@
+Variable: data_0055d148
+Address:  0x55d148
+Segment:  .rodata
+Size:     4066 bytes
+--------------------
+
+Definition:
+.rodata:0x55d148 .byte 4066
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

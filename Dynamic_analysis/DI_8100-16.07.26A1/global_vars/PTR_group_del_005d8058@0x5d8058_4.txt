@@ -1,0 +1,18 @@
+Variable: PTR_group_del_005d8058
+Address:  0x5d8058
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8058 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_004471bc (0x4471bc)
+    Xref:     0x447314
+    Disasm: lw t9,-0x6dc8(gp)
+
+[*] All References (Address only):
+    .got:0x5d8058 DATA XREF: FUN_004471bc+0x158

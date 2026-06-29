@@ -1,0 +1,48 @@
+Variable: s_auth_pic_ext_00487540
+Address:  0x487540
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x487540 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: auth_data (0x44e148)
+    Xref:     0x44e1fc
+    Disasm: _addiu a0,s2,0x7540
+
+    Function: auth_data (0x44e148)
+    Xref:     0x44e454
+    Disasm: _addiu a0,s2,0x7540
+
+    Function: httpd_send_auth_pic_file (0x410534)
+    Xref:     0x410624
+    Disasm: _addiu a0,s2,0x7540
+
+    Function: httpd_send_auth_pic_file (0x410534)
+    Xref:     0x41071c
+    Disasm: _addiu a0,s2,0x7540
+
+    Function: FUN_0045cac8 (0x45cac8)
+    Xref:     0x45cb2c
+    Disasm: addiu a0,s3,0x7540
+
+    Function: FUN_0045cac8 (0x45cac8)
+    Xref:     0x45cb84
+    Disasm: _addiu a0,s3,0x7540
+
+    Function: FUN_0045cac8 (0x45cac8)
+    Xref:     0x45cc20
+    Disasm: _addiu a0,s3,0x7540
+
+[*] All References (Address only):
+    .rodata:0x487540 DATA XREF: auth_data+0xb4
+    .rodata:0x487540 DATA XREF: auth_data+0x30c
+    .rodata:0x487540 DATA XREF: httpd_send_auth_pic_file+0xf0
+    .rodata:0x487540 DATA XREF: httpd_send_auth_pic_file+0x1e8
+    .rodata:0x487540 DATA XREF: FUN_0045cac8+0x64
+    .rodata:0x487540 DATA XREF: FUN_0045cac8+0xbc
+    .rodata:0x487540 DATA XREF: FUN_0045cac8+0x158

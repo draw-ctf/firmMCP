@@ -1,0 +1,23 @@
+Variable: PTR_user_login_init_005d71e0
+Address:  0x5d71e0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d71e0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: jhl_user_login_add (0x415564)
+    Xref:     0x4155c8
+    Disasm: lw v0,-0x7c40(gp)
+
+    Function: jhl_user_login_init (0x41523c)
+    Xref:     0x4153ec
+    Disasm: lw v1,-0x7c40(gp)
+
+[*] All References (Address only):
+    .got:0x5d71e0 DATA XREF: jhl_user_login_add+0x64
+    .got:0x5d71e0 DATA XREF: jhl_user_login_init+0x1b0

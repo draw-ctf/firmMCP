@@ -1,0 +1,18 @@
+Variable: s_in_port_0058061c
+Address:  0x58061c
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x58061c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00422ae0 (0x422ae0)
+    Xref:     0x422bd8
+    Disasm: _addiu a1,a1,0x61c
+
+[*] All References (Address only):
+    .rodata:0x58061c DATA XREF: FUN_00422ae0+0xf8

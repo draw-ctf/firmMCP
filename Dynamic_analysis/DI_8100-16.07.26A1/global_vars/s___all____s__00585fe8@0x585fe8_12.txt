@@ -1,0 +1,28 @@
+Variable: s_{"all":"%s"_00585fe8
+Address:  0x585fe8
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x585fe8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: urlrd_data (0x465c40)
+    Xref:     0x465ccc
+    Disasm: _addiu a1,a1,0x5fe8
+
+    Function: url_group_data (0x480070)
+    Xref:     0x48010c
+    Disasm: _addiu a1,a1,0x5fe8
+
+    Function: thd_group_data (0x450df4)
+    Xref:     0x450e80
+    Disasm: _addiu a1,a1,0x5fe8
+
+[*] All References (Address only):
+    .rodata:0x585fe8 DATA XREF: urlrd_data+0x8c
+    .rodata:0x585fe8 DATA XREF: url_group_data+0x9c
+    .rodata:0x585fe8 DATA XREF: thd_group_data+0x8c

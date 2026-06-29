@@ -1,0 +1,43 @@
+Variable: s_usblogd_en_005862cc
+Address:  0x5862cc
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x5862cc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00469444 (0x469444)
+    Xref:     0x469520
+    Disasm: _addiu a0,a0,0x62cc
+
+    Function: FUN_004696f8 (0x4696f8)
+    Xref:     0x4697ac
+    Disasm: addiu a1,s7,0x62cc
+
+    Function: FUN_004696f8 (0x4696f8)
+    Xref:     0x4699d8
+    Disasm: addiu a0,s7,0x62cc
+
+    Function: FUN_004696f8 (0x4696f8)
+    Xref:     0x469b8c
+    Disasm: addiu a0,s7,0x62cc
+
+    Function: sys_log_data (0x453ef8)
+    Xref:     0x454468
+    Disasm: addiu a0,a0,0x62cc
+
+    Function: sys_log_data (0x453ef8)
+    Xref:     0x454420
+    Disasm: addiu a0,a0,0x62cc
+
+[*] All References (Address only):
+    .rodata:0x5862cc DATA XREF: FUN_00469444+0xdc
+    .rodata:0x5862cc DATA XREF: FUN_004696f8+0xb4
+    .rodata:0x5862cc DATA XREF: FUN_004696f8+0x2e0
+    .rodata:0x5862cc DATA XREF: FUN_004696f8+0x494
+    .rodata:0x5862cc DATA XREF: sys_log_data+0x570
+    .rodata:0x5862cc DATA XREF: sys_log_data+0x528

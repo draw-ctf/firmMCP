@@ -1,0 +1,23 @@
+Variable: PTR_jhl_nat_onebyone_del_iface_005d76d0
+Address:  0x5d76d0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d76d0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: menu_nat_asp (0x4221bc)
+    Xref:     0x422714
+    Disasm: lw t9,-0x7750(gp)
+
+    Function: FUN_00422ae0 (0x422ae0)
+    Xref:     0x423278
+    Disasm: lw t9,-0x7750(gp)
+
+[*] All References (Address only):
+    .got:0x5d76d0 DATA XREF: menu_nat_asp+0x558
+    .got:0x5d76d0 DATA XREF: FUN_00422ae0+0x798

@@ -1,0 +1,48 @@
+Variable: PTR_mrclfile_cgi_005d7ac4
+Address:  0x5d7ac4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7ac4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: mrcl_ziding2_cgi (0x428554)
+    Xref:     0x428568
+    Disasm: lw t9,-0x735c(gp)
+
+    Function: mrcl_dianxin_cgi (0x4281e4)
+    Xref:     0x4281f8
+    Disasm: lw t9,-0x735c(gp)
+
+    Function: mrcl_jiaoyu_cgi (0x428250)
+    Xref:     0x428264
+    Disasm: lw t9,-0x735c(gp)
+
+    Function: mrcl_other_cgi (0x428274)
+    Xref:     0x428288
+    Disasm: lw t9,-0x735c(gp)
+
+    Function: mrcl_wangtong_cgi (0x428208)
+    Xref:     0x42821c
+    Disasm: lw t9,-0x735c(gp)
+
+    Function: mrcl_yidong_cgi (0x42822c)
+    Xref:     0x428240
+    Disasm: lw t9,-0x735c(gp)
+
+    Function: mrcl_ziding1_cgi (0x428298)
+    Xref:     0x4282ac
+    Disasm: lw t9,-0x735c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7ac4 DATA XREF: mrcl_ziding2_cgi+0x14
+    .got:0x5d7ac4 DATA XREF: mrcl_dianxin_cgi+0x14
+    .got:0x5d7ac4 DATA XREF: mrcl_jiaoyu_cgi+0x14
+    .got:0x5d7ac4 DATA XREF: mrcl_other_cgi+0x14
+    .got:0x5d7ac4 DATA XREF: mrcl_wangtong_cgi+0x14
+    .got:0x5d7ac4 DATA XREF: mrcl_yidong_cgi+0x14
+    .got:0x5d7ac4 DATA XREF: mrcl_ziding1_cgi+0x14

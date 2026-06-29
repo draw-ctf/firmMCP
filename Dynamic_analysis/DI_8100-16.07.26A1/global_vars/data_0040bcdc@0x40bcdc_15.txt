@@ -1,0 +1,13 @@
+Variable: data_0040bcdc
+Address:  0x40bcdc
+Segment:  .dynstr
+Size:     15 bytes
+--------------------
+
+Definition:
+.dynstr:0x40bcdc .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

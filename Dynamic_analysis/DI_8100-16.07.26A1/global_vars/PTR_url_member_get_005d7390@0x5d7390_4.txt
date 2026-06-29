@@ -1,0 +1,23 @@
+Variable: PTR_url_member_get_005d7390
+Address:  0x5d7390
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7390 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: url_memberfile_cgi (0x481248)
+    Xref:     0x4812f0
+    Disasm: lw t9,-0x7a90(gp)
+
+    Function: url_member_asp (0x480a04)
+    Xref:     0x480be8
+    Disasm: lw t9,-0x7a90(gp)
+
+[*] All References (Address only):
+    .got:0x5d7390 DATA XREF: url_memberfile_cgi+0xa8
+    .got:0x5d7390 DATA XREF: url_member_asp+0x1e4

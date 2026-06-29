@@ -1,0 +1,18 @@
+Variable: PTR_atol_005d8198
+Address:  0x5d8198
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8198 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: jhl_link_uptime (0x418360)
+    Xref:     0x4183dc
+    Disasm: lw t9,-0x6c88(gp)
+
+[*] All References (Address only):
+    .got:0x5d8198 DATA XREF: jhl_link_uptime+0x7c

@@ -1,0 +1,18 @@
+Variable: PTR_flash_sq_file_set_005d75f4
+Address:  0x5d75f4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d75f4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: sq_asp (0x450a9c)
+    Xref:     0x450b80
+    Disasm: lw t9,-0x782c(gp)
+
+[*] All References (Address only):
+    .got:0x5d75f4 DATA XREF: sq_asp+0xe4

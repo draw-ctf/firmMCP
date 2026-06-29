@@ -1,0 +1,18 @@
+Variable: PTR_s_defaults_005d48e4
+Address:  0x5d48e4
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d48e4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: defaults_asp_timer_fun (0x4426c0)
+    Xref:     0x4427d8
+    Disasm: lw v1,0x4(t2)
+
+[*] All References (Address only):
+    .data:0x5d48e4 DATA XREF: defaults_asp_timer_fun+0x118

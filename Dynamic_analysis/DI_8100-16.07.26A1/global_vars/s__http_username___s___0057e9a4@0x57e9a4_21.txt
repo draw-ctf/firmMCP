@@ -1,0 +1,18 @@
+Variable: s_{http_username:'%s'}_0057e9a4
+Address:  0x57e9a4
+Segment:  .rodata
+Size:     21 bytes
+--------------------
+
+Definition:
+.rodata:0x57e9a4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: huser_data (0x419820)
+    Xref:     0x419868
+    Disasm: _addiu a1,a1,-0x165c
+
+[*] All References (Address only):
+    .rodata:0x57e9a4 DATA XREF: huser_data+0x48

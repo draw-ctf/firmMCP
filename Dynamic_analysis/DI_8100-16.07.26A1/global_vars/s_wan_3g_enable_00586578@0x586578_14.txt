@@ -1,0 +1,33 @@
+Variable: s_wan_3g_enable_00586578
+Address:  0x586578
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x586578 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_3g_set (0x455c78)
+    Xref:     0x455e14
+    Disasm: addiu a0,a0,0x6578
+
+    Function: wan_3g_set (0x455c78)
+    Xref:     0x455f44
+    Disasm: _addiu a0,a0,0x6578
+
+    Function: wan_3g_set (0x455c78)
+    Xref:     0x456020
+    Disasm: addiu a0,a0,0x6578
+
+    Function: wan_3g_data (0x4559e8)
+    Xref:     0x455a4c
+    Disasm: _addiu a0,a0,0x6578
+
+[*] All References (Address only):
+    .rodata:0x586578 DATA XREF: wan_3g_set+0x19c
+    .rodata:0x586578 DATA XREF: wan_3g_set+0x2cc
+    .rodata:0x586578 DATA XREF: wan_3g_set+0x3a8
+    .rodata:0x586578 DATA XREF: wan_3g_data+0x64

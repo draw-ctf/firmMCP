@@ -1,0 +1,23 @@
+Variable: s_defset_0058378c
+Address:  0x58378c
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x58378c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ddos_asp (0x43b484)
+    Xref:     0x43c0a4
+    Disasm: sw v0,0x2278(s0)
+
+    Function: ctxz_asp (0x439fa8)
+    Xref:     0x43a884
+    Disasm: sw v0,0x2270(s0)
+
+[*] All References (Address only):
+    .rodata:0x58378c DATA XREF: ddos_asp+0xc20
+    .rodata:0x58378c DATA XREF: ctxz_asp+0x8dc

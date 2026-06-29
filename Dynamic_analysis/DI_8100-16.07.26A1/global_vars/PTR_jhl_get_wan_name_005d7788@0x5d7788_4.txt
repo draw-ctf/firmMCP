@@ -1,0 +1,38 @@
+Variable: PTR_jhl_get_wan_name_005d7788
+Address:  0x5d7788
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7788 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: qos_parm_apply (0x4318f0)
+    Xref:     0x431ae0
+    Disasm: lw t9,-0x7698(gp)
+
+    Function: qos_restart_asp (0x4314e4)
+    Xref:     0x4315b0
+    Disasm: lw t9,-0x7698(gp)
+
+    Function: qos_restart_asp (0x4314e4)
+    Xref:     0x4316a0
+    Disasm: _lw t9,-0x7698(gp)
+
+    Function: qos_restart_asp (0x4314e4)
+    Xref:     0x431874
+    Disasm: lw t9,-0x7698(gp)
+
+    Function: qos_asp (0x42fc90)
+    Xref:     0x430240
+    Disasm: lw t9,-0x7698(gp)
+
+[*] All References (Address only):
+    .got:0x5d7788 DATA XREF: qos_parm_apply+0x1f0
+    .got:0x5d7788 DATA XREF: qos_restart_asp+0xcc
+    .got:0x5d7788 DATA XREF: qos_restart_asp+0x1bc
+    .got:0x5d7788 DATA XREF: qos_restart_asp+0x390
+    .got:0x5d7788 DATA XREF: qos_asp+0x5b0

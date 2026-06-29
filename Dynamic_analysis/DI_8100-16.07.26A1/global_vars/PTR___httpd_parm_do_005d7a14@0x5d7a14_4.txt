@@ -1,0 +1,18 @@
+Variable: PTR___httpd_parm_do_005d7a14
+Address:  0x5d7a14
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7a14 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_get_parm (0x40cca0)
+    Xref:     0x40ccf0
+    Disasm: _lw t9,-0x740c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7a14 DATA XREF: httpd_get_parm+0x50

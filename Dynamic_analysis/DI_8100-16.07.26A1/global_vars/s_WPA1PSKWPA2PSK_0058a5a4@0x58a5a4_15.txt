@@ -1,0 +1,18 @@
+Variable: s_WPA1PSKWPA2PSK_0058a5a4
+Address:  0x58a5a4
+Segment:  .rodata
+Size:     15 bytes
+--------------------
+
+Definition:
+.rodata:0x58a5a4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: GetAuthMode (0x47be4c)
+    Xref:     0x47bf2c
+    Disasm: _addiu v0,v0,-0x5a5c
+
+[*] All References (Address only):
+    .rodata:0x58a5a4 DATA XREF: GetAuthMode+0xe0

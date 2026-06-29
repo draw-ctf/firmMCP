@@ -1,0 +1,73 @@
+Variable: PTR_mod_timer_005d7964
+Address:  0x5d7964
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7964 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: upgrade_filter_cgi (0x45f4d4)
+    Xref:     0x45f6dc
+    Disasm: lw t9,-0x74bc(gp)
+
+    Function: httpd_do_recv (0x4110e4)
+    Xref:     0x41151c
+    Disasm: lw t9,-0x74bc(gp)
+
+    Function: httpd_do_recv (0x4110e4)
+    Xref:     0x4115a0
+    Disasm: lw t9,-0x74bc(gp)
+
+    Function: httpd_do_recv (0x4110e4)
+    Xref:     0x4113f8
+    Disasm: lw t9,-0x74bc(gp)
+
+    Function: httpd_do_recv (0x4110e4)
+    Xref:     0x411690
+    Disasm: lw t9,-0x74bc(gp)
+
+    Function: httpd_do_recv (0x4110e4)
+    Xref:     0x411778
+    Disasm: lw t9,-0x74bc(gp)
+
+    Function: httpd_do_recv (0x4110e4)
+    Xref:     0x4115dc
+    Disasm: lw t9,-0x74bc(gp)
+
+    Function: httpd_conn_epoll_write (0x4125d0)
+    Xref:     0x412624
+    Disasm: lw t9,-0x74bc(gp)
+
+    Function: httpd_enable_write (0x40e5a4)
+    Xref:     0x40e620
+    Disasm: lw t9,-0x74bc(gp)
+
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x457824
+    Disasm: lw t9,-0x74bc(gp)
+
+    Function: upgrade_filter_asp (0x45f20c)
+    Xref:     0x45f344
+    Disasm: lw t9,-0x74bc(gp)
+
+    Function: FUN_0042e3f8 (0x42e3f8)
+    Xref:     0x42e450
+    Disasm: lw t9,-0x74bc(gp)
+
+[*] All References (Address only):
+    .got:0x5d7964 DATA XREF: upgrade_filter_cgi+0x208
+    .got:0x5d7964 DATA XREF: httpd_do_recv+0x438
+    .got:0x5d7964 DATA XREF: httpd_do_recv+0x4bc
+    .got:0x5d7964 DATA XREF: httpd_do_recv+0x314
+    .got:0x5d7964 DATA XREF: httpd_do_recv+0x5ac
+    .got:0x5d7964 DATA XREF: httpd_do_recv+0x694
+    .got:0x5d7964 DATA XREF: httpd_do_recv+0x4f8
+    .got:0x5d7964 DATA XREF: httpd_conn_epoll_write+0x54
+    .got:0x5d7964 DATA XREF: httpd_enable_write+0x7c
+    .got:0x5d7964 DATA XREF: usb_upload_do_rcv+0x5cc
+    .got:0x5d7964 DATA XREF: upgrade_filter_asp+0x138
+    .got:0x5d7964 DATA XREF: FUN_0042e3f8+0x58

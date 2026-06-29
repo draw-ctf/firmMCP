@@ -1,0 +1,18 @@
+Variable: s_,{"info":"%s","mips":"%s_bogomip_0057e4a8
+Address:  0x57e4a8
+Segment:  .rodata
+Size:     66 bytes
+--------------------
+
+Definition:
+.rodata:0x57e4a8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: state_view_data (0x4187e0)
+    Xref:     0x41893c
+    Disasm: _addiu a1,s6,-0x1b58
+
+[*] All References (Address only):
+    .rodata:0x57e4a8 DATA XREF: state_view_data+0x15c

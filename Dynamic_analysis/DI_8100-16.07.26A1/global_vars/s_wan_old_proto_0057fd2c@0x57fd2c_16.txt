@@ -1,0 +1,28 @@
+Variable: s_wan_old_proto_0057fd2c
+Address:  0x57fd2c
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x57fd2c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_webset (0x41c430)
+    Xref:     0x41cb88
+    Disasm: _addiu a0,a0,-0x2d4
+
+    Function: start_wan_reconn_parm (0x41bf98)
+    Xref:     0x41c38c
+    Disasm: _addiu a0,s3,-0x2d4
+
+    Function: start_wan_reconn_parm (0x41bf98)
+    Xref:     0x41c268
+    Disasm: addiu a0,s3,-0x2d4
+
+[*] All References (Address only):
+    .rodata:0x57fd2c DATA XREF: wan_webset+0x758
+    .rodata:0x57fd2c DATA XREF: start_wan_reconn_parm+0x3f4
+    .rodata:0x57fd2c DATA XREF: start_wan_reconn_parm+0x2d0

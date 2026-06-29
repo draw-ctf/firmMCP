@@ -1,0 +1,28 @@
+Variable: PTR_sq_file_get_id_005d7d34
+Address:  0x5d7d34
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7d34 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: dlink_index_data (0x48305c)
+    Xref:     0x4830d0
+    Disasm: lw t9,-0x70ec(gp)
+
+    Function: menu_1_1_data (0x482de0)
+    Xref:     0x482e84
+    Disasm: lw t9,-0x70ec(gp)
+
+    Function: sq_data (0x450718)
+    Xref:     0x450940
+    Disasm: lw t9,-0x70ec(gp)
+
+[*] All References (Address only):
+    .got:0x5d7d34 DATA XREF: dlink_index_data+0x74
+    .got:0x5d7d34 DATA XREF: menu_1_1_data+0xa4
+    .got:0x5d7d34 DATA XREF: sq_data+0x228

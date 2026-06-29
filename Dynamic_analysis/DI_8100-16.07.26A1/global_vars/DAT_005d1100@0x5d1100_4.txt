@@ -1,0 +1,73 @@
+Variable: DAT_005d1100
+Address:  0x5d1100
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d1100 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_poll (0x413864)
+    Xref:     0x4138dc
+    Disasm: lw v1,0x1100(s1)
+
+    Function: httpd_poll (0x413864)
+    Xref:     0x413900
+    Disasm: lw a0,0x1100(s1)
+
+    Function: httpd_poll (0x413864)
+    Xref:     0x413930
+    Disasm: _lw a2,0x1100(s1)
+
+    Function: httpd_poll (0x413864)
+    Xref:     0x413954
+    Disasm: lw a0,0x1100(s1)
+
+    Function: httpd_tggl_init (0x4128d0)
+    Xref:     0x412938
+    Disasm: _sw v0,0x1100(s2)
+
+    Function: httpd_tggl_init (0x4128d0)
+    Xref:     0x412950
+    Disasm: lw a0,0x1100(s2)
+
+    Function: httpd_tggl_init (0x4128d0)
+    Xref:     0x4129a0
+    Disasm: lw a0,0x1100(s2)
+
+    Function: httpd_tggl_init (0x4128d0)
+    Xref:     0x4129bc
+    Disasm: lw a0,0x1100(s2)
+
+    Function: httpd_tggl_init (0x4128d0)
+    Xref:     0x412a10
+    Disasm: lw a0,0x1100(s2)
+
+    Function: httpd_poll_init (0x412674)
+    Xref:     0x412690
+    Disasm: lw v1,0x1100(v1)
+
+    Function: exit_clean (0x4122a8)
+    Xref:     0x4122f8
+    Disasm: lw v0,0x1100(s2)
+
+    Function: exit_clean (0x4122a8)
+    Xref:     0x412314
+    Disasm: sw s0,0x1100(s2)
+
+[*] All References (Address only):
+    .data:0x5d1100 DATA XREF: httpd_poll+0x78
+    .data:0x5d1100 DATA XREF: httpd_poll+0x9c
+    .data:0x5d1100 DATA XREF: httpd_poll+0xcc
+    .data:0x5d1100 DATA XREF: httpd_poll+0xf0
+    .data:0x5d1100 DATA XREF: httpd_tggl_init+0x68
+    .data:0x5d1100 DATA XREF: httpd_tggl_init+0x80
+    .data:0x5d1100 DATA XREF: httpd_tggl_init+0xd0
+    .data:0x5d1100 DATA XREF: httpd_tggl_init+0xec
+    .data:0x5d1100 DATA XREF: httpd_tggl_init+0x140
+    .data:0x5d1100 DATA XREF: httpd_poll_init+0x1c
+    .data:0x5d1100 DATA XREF: exit_clean+0x50
+    .data:0x5d1100 DATA XREF: exit_clean+0x6c

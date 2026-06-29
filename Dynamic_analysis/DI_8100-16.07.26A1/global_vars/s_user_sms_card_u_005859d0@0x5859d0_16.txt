@@ -1,0 +1,23 @@
+Variable: s_user_sms_card_u_005859d0
+Address:  0x5859d0
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x5859d0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: user_sms_data (0x45c04c)
+    Xref:     0x45c188
+    Disasm: _addiu a0,a0,0x59d0
+
+    Function: user_sms_asp (0x45c2ac)
+    Xref:     0x45c9ec
+    Disasm: _addiu a0,a0,0x59d0
+
+[*] All References (Address only):
+    .rodata:0x5859d0 DATA XREF: user_sms_data+0x13c
+    .rodata:0x5859d0 DATA XREF: user_sms_asp+0x740

@@ -1,0 +1,14 @@
+Variable: s_AuthMode=OPEN_0058ad10
+Address:  0x58ad10
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x58ad10 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    .rodata:0x58ad10 DATA XREF: 0x5d4db8

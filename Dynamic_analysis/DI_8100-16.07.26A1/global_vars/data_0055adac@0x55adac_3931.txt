@@ -1,0 +1,13 @@
+Variable: data_0055adac
+Address:  0x55adac
+Segment:  .rodata
+Size:     3931 bytes
+--------------------
+
+Definition:
+.rodata:0x55adac .byte 3931
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

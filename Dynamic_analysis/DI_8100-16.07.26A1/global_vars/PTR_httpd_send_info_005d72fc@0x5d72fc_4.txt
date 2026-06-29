@@ -1,0 +1,53 @@
+Variable: PTR_httpd_send_info_005d72fc
+Address:  0x5d72fc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d72fc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_file (0x410c48)
+    Xref:     0x410dbc
+    Disasm: lw t9,-0x7b24(gp)
+
+    Function: tgfile_htm (0x426964)
+    Xref:     0x426a00
+    Disasm: lw t9,-0x7b24(gp)
+
+    Function: httpd_dowith_post (0x40e1c8)
+    Xref:     0x40e2c8
+    Disasm: lw t9,-0x7b24(gp)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40f6b0
+    Disasm: lw t9,-0x7b24(gp)
+
+    Function: httpd_check_user (0x40dfd4)
+    Xref:     0x40e0cc
+    Disasm: lw t9,-0x7b24(gp)
+
+    Function: httpd_check_user (0x40dfd4)
+    Xref:     0x40e0f4
+    Disasm: lw t9,-0x7b24(gp)
+
+    Function: httpd_check_user (0x40dfd4)
+    Xref:     0x40e19c
+    Disasm: lw t9,-0x7b24(gp)
+
+    Function: httpd_check_user (0x40dfd4)
+    Xref:     0x40e1b4
+    Disasm: lw t9,-0x7b24(gp)
+
+[*] All References (Address only):
+    .got:0x5d72fc DATA XREF: httpd_send_file+0x174
+    .got:0x5d72fc DATA XREF: tgfile_htm+0x9c
+    .got:0x5d72fc DATA XREF: httpd_dowith_post+0x100
+    .got:0x5d72fc DATA XREF: httpd_cgi_ret+0xbc
+    .got:0x5d72fc DATA XREF: httpd_check_user+0xf8
+    .got:0x5d72fc DATA XREF: httpd_check_user+0x120
+    .got:0x5d72fc DATA XREF: httpd_check_user+0x1c8
+    .got:0x5d72fc DATA XREF: httpd_check_user+0x1e0

@@ -1,0 +1,14 @@
+Variable: s_log/ddos_log/ddos.log_005882fc
+Address:  0x5882fc
+Segment:  .rodata
+Size:     22 bytes
+--------------------
+
+Definition:
+.rodata:0x5882fc .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    .rodata:0x5882fc DATA XREF: 0x5d4ae0

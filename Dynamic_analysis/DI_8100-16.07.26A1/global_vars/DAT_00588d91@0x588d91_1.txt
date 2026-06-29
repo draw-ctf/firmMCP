@@ -1,0 +1,18 @@
+Variable: DAT_00588d91
+Address:  0x588d91
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x588d91 .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_net_data (0x46bd2c)
+    Xref:     0x46be1c
+    Disasm: lbu t0,0x9(v1)
+
+[*] All References (Address only):
+    .rodata:0x588d91 DATA XREF: ipsec_net_data+0xf0

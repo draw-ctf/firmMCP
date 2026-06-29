@@ -1,0 +1,18 @@
+Variable: s_auto_type_0058543c
+Address:  0x58543c
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x58543c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b12c
+    Disasm: _addiu a1,a1,0x543c
+
+[*] All References (Address only):
+    .rodata:0x58543c DATA XREF: rzgl_asp+0x12c

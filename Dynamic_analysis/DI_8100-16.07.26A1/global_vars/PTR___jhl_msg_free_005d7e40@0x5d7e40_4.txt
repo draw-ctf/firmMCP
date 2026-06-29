@@ -1,0 +1,28 @@
+Variable: PTR___jhl_msg_free_005d7e40
+Address:  0x5d7e40
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7e40 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00443d78 (0x443d78)
+    Xref:     0x443e78
+    Disasm: _lw t9,-0x6fe0(gp)
+
+    Function: __ip_msg_del_all (0x443ea8)
+    Xref:     0x443ef8
+    Disasm: lw t9,-0x6fe0(gp)
+
+    Function: FUN_00443f3c (0x443f3c)
+    Xref:     0x4440a8
+    Disasm: lw t9,-0x6fe0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7e40 DATA XREF: FUN_00443d78+0x100
+    .got:0x5d7e40 DATA XREF: __ip_msg_del_all+0x50
+    .got:0x5d7e40 DATA XREF: FUN_00443f3c+0x16c

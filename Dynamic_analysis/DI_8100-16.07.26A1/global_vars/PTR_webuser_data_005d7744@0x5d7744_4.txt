@@ -1,0 +1,28 @@
+Variable: PTR_webuser_data_005d7744
+Address:  0x5d7744
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7744 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_004449d8 (0x4449d8)
+    Xref:     0x444c44
+    Disasm: lw t9,-0x76dc(gp)
+
+    Function: FUN_004449d8 (0x4449d8)
+    Xref:     0x444e20
+    Disasm: _lw t9,-0x76dc(gp)
+
+    Function: FUN_004449d8 (0x4449d8)
+    Xref:     0x444df8
+    Disasm: _lw t9,-0x76dc(gp)
+
+[*] All References (Address only):
+    .got:0x5d7744 DATA XREF: FUN_004449d8+0x26c
+    .got:0x5d7744 DATA XREF: FUN_004449d8+0x448
+    .got:0x5d7744 DATA XREF: FUN_004449d8+0x420

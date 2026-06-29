@@ -1,0 +1,18 @@
+Variable: PTR_get_filter_mem_005d6f48
+Address:  0x5d6f48
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6f48 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: shibie_group_data (0x470f5c)
+    Xref:     0x470fc8
+    Disasm: lw t9,-0x7ed8(gp)
+
+[*] All References (Address only):
+    .got:0x5d6f48 DATA XREF: shibie_group_data+0x6c

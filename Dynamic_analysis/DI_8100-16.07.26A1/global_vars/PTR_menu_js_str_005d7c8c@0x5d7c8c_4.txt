@@ -1,0 +1,18 @@
+Variable: PTR_menu_js_str_005d7c8c
+Address:  0x5d7c8c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7c8c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042a6fc (0x42a6fc)
+    Xref:     0x42a90c
+    Disasm: lw v0,-0x7194(gp)
+
+[*] All References (Address only):
+    .got:0x5d7c8c DATA XREF: FUN_0042a6fc+0x210

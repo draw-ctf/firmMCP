@@ -1,0 +1,23 @@
+Variable: s_/var/log/openvpn2.log_0058628c
+Address:  0x58628c
+Segment:  .rodata
+Size:     22 bytes
+--------------------
+
+Definition:
+.rodata:0x58628c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: sys_log_asp (0x45356c)
+    Xref:     0x453754
+    Disasm: _addiu a0,a0,0x628c
+
+    Function: sys_log_data (0x453ef8)
+    Xref:     0x454570
+    Disasm: addiu a0,a0,0x628c
+
+[*] All References (Address only):
+    .rodata:0x58628c DATA XREF: sys_log_asp+0x1e8
+    .rodata:0x58628c DATA XREF: sys_log_data+0x678

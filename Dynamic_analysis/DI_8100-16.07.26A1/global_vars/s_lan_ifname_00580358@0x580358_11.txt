@@ -1,0 +1,69 @@
+Variable: s_lan_ifname_00580358
+Address:  0x580358
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x580358 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: pppoe_base_asp (0x446024)
+    Xref:     0x4462a4
+    Disasm: addiu a0,a0,0x358
+
+    Function: qj_asp (0x445148)
+    Xref:     0x4451d8
+    Disasm: _addiu a0,a0,0x358
+
+    Function: ping_asp (0x42ed4c)
+    Xref:     0x42f000
+    Disasm: addiu a0,a0,0x358
+
+    Function: jhl_nat_more_add_iface (0x423900)
+    Xref:     0x423954
+    Disasm: _addiu a0,a0,0x358
+
+    Function: jhl_nat_more_del_iface (0x4239f8)
+    Xref:     0x423a4c
+    Disasm: _addiu a0,a0,0x358
+
+    Function: wakeup_asp (0x42f61c)
+    Xref:     0x42f738
+    Disasm: addiu a0,s6,0x358
+
+    Function: router_data (0x420e0c)
+    Xref:     0x420e60
+    Disasm: sw a0,0x24(sp)
+
+    Function: arp_list_data (0x43fe80)
+    Xref:     0x43ffe0
+    Disasm: _addiu a0,a0,0x358
+
+    Function: trace_asp (0x42f2ac)
+    Xref:     0x42f584
+    Disasm: addiu a0,a0,0x358
+
+    Function: dhcp_list_data (0x44f73c)
+    Xref:     0x44f7ec
+    Disasm: addiu a0,a0,0x358
+
+    Function: FUN_0045d390 (0x45d390)
+    Xref:     0x45d4d4
+    Disasm: _addiu a0,a0,0x358
+
+[*] All References (Address only):
+    .rodata:0x580358 DATA XREF: pppoe_base_asp+0x280
+    .rodata:0x580358 DATA XREF: qj_asp+0x90
+    .rodata:0x580358 DATA XREF: ping_asp+0x2b4
+    .rodata:0x580358 DATA XREF: jhl_nat_more_add_iface+0x54
+    .rodata:0x580358 DATA XREF: jhl_nat_more_del_iface+0x54
+    .rodata:0x580358 DATA XREF: wakeup_asp+0x11c
+    .rodata:0x580358 DATA XREF: router_data+0x54
+    .rodata:0x580358 DATA XREF: arp_list_data+0x160
+    .rodata:0x580358 DATA XREF: trace_asp+0x2d8
+    .rodata:0x580358 DATA XREF: dhcp_list_data+0xb0
+    .rodata:0x580358 DATA XREF: FUN_0045d390+0x144
+    .rodata:0x580358 DATA XREF: 0x5d4508

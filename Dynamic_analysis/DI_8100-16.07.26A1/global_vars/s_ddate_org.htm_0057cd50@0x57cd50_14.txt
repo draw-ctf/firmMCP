@@ -1,0 +1,18 @@
+Variable: s_ddate_org.htm_0057cd50
+Address:  0x57cd50
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x57cd50 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ddate_org_html (0x426048)
+    Xref:     0x426060
+    Disasm: _addiu a1,a1,-0x32b0
+
+[*] All References (Address only):
+    .rodata:0x57cd50 DATA XREF: ddate_org_html+0x18

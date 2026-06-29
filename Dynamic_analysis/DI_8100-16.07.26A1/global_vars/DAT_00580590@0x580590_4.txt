@@ -1,0 +1,43 @@
+Variable: DAT_00580590
+Address:  0x580590
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x580590 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: file_exten_asp (0x473d78)
+    Xref:     0x4744bc
+    Disasm: lw v1,0x4(a2)
+
+    Function: menu_nat_asp (0x4221bc)
+    Xref:     0x4227dc
+    Disasm: lw v1,0x4(a2)
+
+    Function: menu_nat_more_asp (0x4241a4)
+    Xref:     0x424944
+    Disasm: lw v1,0x4(a2)
+
+    Function: web_post_asp (0x473628)
+    Xref:     0x473cdc
+    Disasm: lw v1,0x4(a2)
+
+    Function: spqos_asp (0x436680)
+    Xref:     0x437344
+    Disasm: lw v1,0x4(a2)
+
+    Function: xwgl_bwr_asp (0x474aac)
+    Xref:     0x475240
+    Disasm: lw v1,0x4(a2)
+
+[*] All References (Address only):
+    .rodata:0x580590 DATA XREF: file_exten_asp+0x744
+    .rodata:0x580590 DATA XREF: menu_nat_asp+0x620
+    .rodata:0x580590 DATA XREF: menu_nat_more_asp+0x7a0
+    .rodata:0x580590 DATA XREF: web_post_asp+0x6b4
+    .rodata:0x580590 DATA XREF: spqos_asp+0xcc4
+    .rodata:0x580590 DATA XREF: xwgl_bwr_asp+0x794

@@ -1,0 +1,18 @@
+Variable: PTR_asp_dns_005d7754
+Address:  0x5d7754
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7754 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: state_view_data (0x4187e0)
+    Xref:     0x41887c
+    Disasm: lw t9,-0x76cc(gp)
+
+[*] All References (Address only):
+    .got:0x5d7754 DATA XREF: state_view_data+0x9c

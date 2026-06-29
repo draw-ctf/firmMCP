@@ -1,0 +1,23 @@
+Variable: s_ddos_wan_reconn_limit_005838b8
+Address:  0x5838b8
+Segment:  .rodata
+Size:     22 bytes
+--------------------
+
+Definition:
+.rodata:0x5838b8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ddos_asp (0x43b484)
+    Xref:     0x43c250
+    Disasm: _addiu a0,a0,0x38b8
+
+    Function: ddos_data (0x43b274)
+    Xref:     0x43b398
+    Disasm: _addiu a0,a0,0x38b8
+
+[*] All References (Address only):
+    .rodata:0x5838b8 DATA XREF: ddos_asp+0xdcc
+    .rodata:0x5838b8 DATA XREF: ddos_data+0x124

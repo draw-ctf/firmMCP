@@ -1,0 +1,23 @@
+Variable: PTR_get_mrcl_type_data_005d7fdc
+Address:  0x5d7fdc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7fdc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: mrcl_rule_data (0x428de8)
+    Xref:     0x428ea8
+    Disasm: lw t9,-0x6e44(gp)
+
+    Function: mrprot_data (0x462f80)
+    Xref:     0x463174
+    Disasm: lw t9,-0x6e44(gp)
+
+[*] All References (Address only):
+    .got:0x5d7fdc DATA XREF: mrcl_rule_data+0xc0
+    .got:0x5d7fdc DATA XREF: mrprot_data+0x1f4

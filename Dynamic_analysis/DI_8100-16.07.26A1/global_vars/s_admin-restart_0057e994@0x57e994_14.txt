@@ -1,0 +1,18 @@
+Variable: s_admin-restart_0057e994
+Address:  0x57e994
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x57e994 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: webgl_asp (0x419514)
+    Xref:     0x4197dc
+    Disasm: move a0,s0
+
+[*] All References (Address only):
+    .rodata:0x57e994 DATA XREF: webgl_asp+0x2c8

@@ -1,0 +1,18 @@
+Variable: s_upgrade_file_005877c4
+Address:  0x5877c4
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x5877c4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: upgrade_filter_cgi (0x45f4d4)
+    Xref:     0x45f708
+    Disasm: _addiu a1,a1,0x77c4
+
+[*] All References (Address only):
+    .rodata:0x5877c4 DATA XREF: upgrade_filter_cgi+0x234

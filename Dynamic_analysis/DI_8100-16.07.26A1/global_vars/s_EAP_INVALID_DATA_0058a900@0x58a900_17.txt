@@ -1,0 +1,18 @@
+Variable: s_EAP_INVALID_DATA_0058a900
+Address:  0x58a900
+Segment:  .rodata
+Size:     17 bytes
+--------------------
+
+Definition:
+.rodata:0x58a900 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: getWscStatusStr (0x47e1fc)
+    Xref:     0x47e278
+    Disasm: _addiu v0,v0,-0x5700
+
+[*] All References (Address only):
+    .rodata:0x58a900 DATA XREF: getWscStatusStr+0x7c

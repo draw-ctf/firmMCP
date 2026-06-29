@@ -1,0 +1,23 @@
+Variable: PTR_rtwl_security_005d7084
+Address:  0x5d7084
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7084 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047a9b0 (0x47a9b0)
+    Xref:     0x47aa00
+    Disasm: lw t9,-0x7d9c(gp)
+
+    Function: FUN_0047a9b0 (0x47a9b0)
+    Xref:     0x47aa30
+    Disasm: lw t9,-0x7d9c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7084 DATA XREF: FUN_0047a9b0+0x50
+    .got:0x5d7084 DATA XREF: FUN_0047a9b0+0x80

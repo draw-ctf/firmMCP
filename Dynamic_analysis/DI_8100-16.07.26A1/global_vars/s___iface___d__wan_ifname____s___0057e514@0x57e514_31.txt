@@ -1,0 +1,28 @@
+Variable: s_{"iface":%d,"wan_ifname":"%s",_0057e514
+Address:  0x57e514
+Segment:  .rodata
+Size:     31 bytes
+--------------------
+
+Definition:
+.rodata:0x57e514 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: get_wan_nvarms (0x41a8a4)
+    Xref:     0x41aa10
+    Disasm: addiu a1,a1,-0x1aec
+
+    Function: mr_data (0x463d58)
+    Xref:     0x463eb8
+    Disasm: addiu a1,a1,-0x1aec
+
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418ac4
+    Disasm: addiu a1,a1,-0x1aec
+
+[*] All References (Address only):
+    .rodata:0x57e514 DATA XREF: get_wan_nvarms+0x16c
+    .rodata:0x57e514 DATA XREF: mr_data+0x160
+    .rodata:0x57e514 DATA XREF: state_view_data+0x2e4

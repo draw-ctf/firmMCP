@@ -1,0 +1,18 @@
+Variable: s_ddate_notify_org.htm_0057cd30
+Address:  0x57cd30
+Segment:  .rodata
+Size:     21 bytes
+--------------------
+
+Definition:
+.rodata:0x57cd30 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ddate_notify_org_html (0x42602c)
+    Xref:     0x426044
+    Disasm: _addiu a1,a1,-0x32d0
+
+[*] All References (Address only):
+    .rodata:0x57cd30 DATA XREF: ddate_notify_org_html+0x18

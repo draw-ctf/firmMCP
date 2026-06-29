@@ -1,0 +1,19 @@
+Variable: s_urlrd_delall.sh_00587ec4
+Address:  0x587ec4
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x587ec4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: urlrd_asp (0x465db8)
+    Xref:     0x466778
+    Disasm: sw a2,0x2c00(v1)
+
+[*] All References (Address only):
+    .rodata:0x587ec4 DATA XREF: urlrd_asp+0x9c0
+    .rodata:0x587ec4 DATA XREF: 0x5d4ab4

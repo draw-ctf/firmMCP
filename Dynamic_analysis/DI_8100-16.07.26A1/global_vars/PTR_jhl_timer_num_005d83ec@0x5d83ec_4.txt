@@ -1,0 +1,18 @@
+Variable: PTR_jhl_timer_num_005d83ec
+Address:  0x5d83ec
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d83ec .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: main (0x413b14)
+    Xref:     0x413cd8
+    Disasm: lw s1,-0x6a34(gp)
+
+[*] All References (Address only):
+    .got:0x5d83ec DATA XREF: main+0x1c4

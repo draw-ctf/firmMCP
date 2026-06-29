@@ -1,0 +1,13 @@
+Variable: data_0049525e
+Address:  0x49525e
+Segment:  .rodata
+Size:     19 bytes
+--------------------
+
+Definition:
+.rodata:0x49525e .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

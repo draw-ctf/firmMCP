@@ -1,0 +1,23 @@
+Variable: PTR_get_upfile_version_flag_005d7128
+Address:  0x5d7128
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7128 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: upfile_cgi (0x42da50)
+    Xref:     0x42db90
+    Disasm: lw t9,-0x7cf8(gp)
+
+    Function: upfile_cgi (0x42da50)
+    Xref:     0x42dc58
+    Disasm: _lw t9,-0x7cf8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7128 DATA XREF: upfile_cgi+0x140
+    .got:0x5d7128 DATA XREF: upfile_cgi+0x208

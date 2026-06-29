@@ -1,0 +1,63 @@
+Variable: PTR_httpd_ctalive_005d77cc
+Address:  0x5d77cc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d77cc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_big_file (0x40e9d0)
+    Xref:     0x40ead8
+    Disasm: lw v0,-0x7654(gp)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40fe70
+    Disasm: lw v0,-0x7654(gp)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40fc38
+    Disasm: lw v0,-0x7654(gp)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40fa3c
+    Disasm: lw v0,-0x7654(gp)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40f81c
+    Disasm: lw v0,-0x7654(gp)
+
+    Function: httpd_send_info (0x40dd80)
+    Xref:     0x40de04
+    Disasm: lw v0,-0x7654(gp)
+
+    Function: httpd_send_html_file (0x411afc)
+    Xref:     0x411bdc
+    Disasm: lw v0,-0x7654(gp)
+
+    Function: httpd_start (0x40ef18)
+    Xref:     0x40f010
+    Disasm: lw v0,-0x7654(gp)
+
+    Function: httpd_send_mime_file (0x4117d8)
+    Xref:     0x4118b8
+    Disasm: lw v0,-0x7654(gp)
+
+    Function: FUN_0040f398 (0x40f398)
+    Xref:     0x40f440
+    Disasm: lw v0,-0x7654(gp)
+
+[*] All References (Address only):
+    .got:0x5d77cc DATA XREF: httpd_send_big_file+0x108
+    .got:0x5d77cc DATA XREF: httpd_cgi_ret+0x87c
+    .got:0x5d77cc DATA XREF: httpd_cgi_ret+0x644
+    .got:0x5d77cc DATA XREF: httpd_cgi_ret+0x448
+    .got:0x5d77cc DATA XREF: httpd_cgi_ret+0x228
+    .got:0x5d77cc DATA XREF: httpd_send_info+0x84
+    .got:0x5d77cc DATA XREF: httpd_send_html_file+0xe0
+    .got:0x5d77cc DATA XREF: httpd_start+0xf8
+    .got:0x5d77cc DATA XREF: httpd_send_mime_file+0xe0
+    .got:0x5d77cc DATA XREF: FUN_0040f398+0xa8

@@ -1,0 +1,28 @@
+Variable: PTR_httpd_send_big_file_005d7bbc
+Address:  0x5d7bbc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7bbc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_auth_pic_file (0x410534)
+    Xref:     0x4106ac
+    Disasm: lw t9,-0x7264(gp)
+
+    Function: FUN_0040ee58 (0x40ee58)
+    Xref:     0x40eec4
+    Disasm: lw t9,-0x7264(gp)
+
+    Function: httpd_send_usb_file (0x410780)
+    Xref:     0x4108a8
+    Disasm: _lw t9,-0x7264(gp)
+
+[*] All References (Address only):
+    .got:0x5d7bbc DATA XREF: httpd_send_auth_pic_file+0x178
+    .got:0x5d7bbc DATA XREF: FUN_0040ee58+0x6c
+    .got:0x5d7bbc DATA XREF: httpd_send_usb_file+0x128

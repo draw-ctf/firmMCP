@@ -1,0 +1,24 @@
+Variable: s_application/octet-stream_00486e08
+Address:  0x486e08
+Segment:  .rodata
+Size:     25 bytes
+--------------------
+
+Definition:
+.rodata:0x486e08 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_find_type (0x40c4c0)
+    Xref:     0x40c5a0
+    Disasm: _lw v0,0x24(v0)
+
+    Function: httpd_find_type2 (0x40c6dc)
+    Xref:     0x40c7ac
+    Disasm: addiu v0,v0,0x6e08
+
+[*] All References (Address only):
+    .rodata:0x486e08 DATA XREF: httpd_find_type+0xe0
+    .rodata:0x486e08 DATA XREF: httpd_find_type2+0xd0
+    .rodata:0x486e08 DATA XREF: 0x5d10e8

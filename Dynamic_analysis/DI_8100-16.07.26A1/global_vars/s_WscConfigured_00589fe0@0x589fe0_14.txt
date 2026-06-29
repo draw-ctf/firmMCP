@@ -1,0 +1,33 @@
+Variable: s_WscConfigured_00589fe0
+Address:  0x589fe0
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x589fe0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: WPSRestart (0x478424)
+    Xref:     0x4785a0
+    Disasm: _addiu a0,s0,-0x6020
+
+    Function: WPSRestart (0x478424)
+    Xref:     0x47866c
+    Disasm: _addiu a0,s0,-0x6020
+
+    Function: WPSRestart (0x478424)
+    Xref:     0x478720
+    Disasm: _addiu a0,s0,-0x6020
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e6e4
+    Disasm: _addiu a0,a0,-0x6020
+
+[*] All References (Address only):
+    .rodata:0x589fe0 DATA XREF: WPSRestart+0x17c
+    .rodata:0x589fe0 DATA XREF: WPSRestart+0x248
+    .rodata:0x589fe0 DATA XREF: WPSRestart+0x2fc
+    .rodata:0x589fe0 DATA XREF: FUN_0047e48c+0x258

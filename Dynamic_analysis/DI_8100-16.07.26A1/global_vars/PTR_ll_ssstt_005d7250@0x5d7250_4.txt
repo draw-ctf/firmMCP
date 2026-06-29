@@ -1,0 +1,23 @@
+Variable: PTR_ll_ssstt_005d7250
+Address:  0x5d7250
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7250 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: mrclfile_del_asp (0x427f48)
+    Xref:     0x427f98
+    Disasm: lw s2,-0x7bd0(gp)
+
+    Function: mrclfile_del_asp (0x427f48)
+    Xref:     0x427fd0
+    Disasm: _lw a0,-0x7bd0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7250 DATA XREF: mrclfile_del_asp+0x50
+    .got:0x5d7250 DATA XREF: mrclfile_del_asp+0x88

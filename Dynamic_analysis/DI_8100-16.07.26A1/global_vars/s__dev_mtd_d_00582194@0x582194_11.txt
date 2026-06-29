@@ -1,0 +1,18 @@
+Variable: s_/dev/mtd%d_00582194
+Address:  0x582194
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x582194 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042c9bc (0x42c9bc)
+    Xref:     0x42cb14
+    Disasm: addiu a2,a2,0x2194
+
+[*] All References (Address only):
+    .rodata:0x582194 DATA XREF: FUN_0042c9bc+0x158

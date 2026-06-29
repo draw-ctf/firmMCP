@@ -1,0 +1,103 @@
+Variable: s_wan_ifname_0057e4fc
+Address:  0x57e4fc
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x57e4fc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_3g_set (0x455c78)
+    Xref:     0x456134
+    Disasm: _addiu a0,s4,-0x1b04
+
+    Function: FUN_00432c30 (0x432c30)
+    Xref:     0x432d5c
+    Disasm: addiu a0,s5,-0x1b04
+
+    Function: jhl_nat_onebyone_add_iface (0x421cd4)
+    Xref:     0x421d34
+    Disasm: _addiu a0,a0,-0x1b04
+
+    Function: base_ddns_data (0x41ec8c)
+    Xref:     0x41ee48
+    Disasm: _addiu a0,v0,-0x1b04
+
+    Function: qos_data (0x42f880)
+    Xref:     0x42f948
+    Disasm: addiu a0,s5,-0x1b04
+
+    Function: get_wan_nvarms (0x41a8a4)
+    Xref:     0x41a950
+    Disasm: addiu a0,s8,-0x1b04
+
+    Function: mr_data (0x463d58)
+    Xref:     0x463e08
+    Disasm: addiu a0,s8,-0x1b04
+
+    Function: mr_asp (0x464530)
+    Xref:     0x464dc8
+    Disasm: addiu a0,a0,-0x1b04
+
+    Function: ipsec_net_data (0x46bd2c)
+    Xref:     0x46be70
+    Disasm: _addiu a0,s8,-0x1b04
+
+    Function: FUN_00442e58 (0x442e58)
+    Xref:     0x442ec0
+    Disasm: _addiu a0,a0,-0x1b04
+
+    Function: jhl_nat_more_del_wanip (0x423e60)
+    Xref:     0x423ed0
+    Disasm: _addiu a0,a0,-0x1b04
+
+    Function: jhl_nat_more_add_wanip (0x423af0)
+    Xref:     0x423b60
+    Disasm: _addiu a0,a0,-0x1b04
+
+    Function: get_wans_data (0x4322b4)
+    Xref:     0x432370
+    Disasm: _addiu a0,a0,-0x1b04
+
+    Function: FUN_00419aa0 (0x419aa0)
+    Xref:     0x419bf8
+    Disasm: _addiu a0,v0,-0x1b04
+
+    Function: jhl_nat_onebyone_del_iface (0x421f44)
+    Xref:     0x421fa4
+    Disasm: _addiu a0,a0,-0x1b04
+
+    Function: FUN_0041a3c4 (0x41a3c4)
+    Xref:     0x41a440
+    Disasm: addiu a0,s7,-0x1b04
+
+    Function: wan_line_detection_asp (0x4253f0)
+    Xref:     0x42545c
+    Disasm: _addiu a0,a0,-0x1b04
+
+    Function: state_view_data (0x4187e0)
+    Xref:     0x4189fc
+    Disasm: _addiu a0,v0,-0x1b04
+
+[*] All References (Address only):
+    .rodata:0x57e4fc DATA XREF: wan_3g_set+0x4bc
+    .rodata:0x57e4fc DATA XREF: FUN_00432c30+0x12c
+    .rodata:0x57e4fc DATA XREF: jhl_nat_onebyone_add_iface+0x60
+    .rodata:0x57e4fc DATA XREF: base_ddns_data+0x1bc
+    .rodata:0x57e4fc DATA XREF: qos_data+0xc8
+    .rodata:0x57e4fc DATA XREF: get_wan_nvarms+0xac
+    .rodata:0x57e4fc DATA XREF: mr_data+0xb0
+    .rodata:0x57e4fc DATA XREF: mr_asp+0x898
+    .rodata:0x57e4fc DATA XREF: ipsec_net_data+0x144
+    .rodata:0x57e4fc DATA XREF: FUN_00442e58+0x68
+    .rodata:0x57e4fc DATA XREF: jhl_nat_more_del_wanip+0x70
+    .rodata:0x57e4fc DATA XREF: jhl_nat_more_add_wanip+0x70
+    .rodata:0x57e4fc DATA XREF: get_wans_data+0xbc
+    .rodata:0x57e4fc DATA XREF: FUN_00419aa0+0x158
+    .rodata:0x57e4fc DATA XREF: jhl_nat_onebyone_del_iface+0x60
+    .rodata:0x57e4fc DATA XREF: FUN_0041a3c4+0x7c
+    .rodata:0x57e4fc DATA XREF: wan_line_detection_asp+0x6c
+    .rodata:0x57e4fc DATA XREF: state_view_data+0x21c

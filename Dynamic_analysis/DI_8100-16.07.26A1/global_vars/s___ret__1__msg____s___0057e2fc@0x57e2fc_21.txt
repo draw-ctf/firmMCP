@@ -1,0 +1,48 @@
+Variable: s_{"ret":1,"msg":"%s"}_0057e2fc
+Address:  0x57e2fc
+Segment:  .rodata
+Size:     21 bytes
+--------------------
+
+Definition:
+.rodata:0x57e2fc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: nat_base_asp (0x42145c)
+    Xref:     0x42155c
+    Disasm: _addiu a1,a1,-0x1d04
+
+    Function: router_asp (0x421170)
+    Xref:     0x421248
+    Disasm: _addiu a1,a1,-0x1d04
+
+    Function: exec_service_timeout (0x4179dc)
+    Xref:     0x417b64
+    Disasm: _addiu a1,a1,-0x1d04
+
+    Function: ovpn_asp (0x425620)
+    Xref:     0x4256e0
+    Disasm: _addiu a1,a1,-0x1d04
+
+    Function: base_exec_service_asp (0x41fe9c)
+    Xref:     0x41ff98
+    Disasm: _addiu a1,a1,-0x1d04
+
+    Function: base_network1_asp (0x41e374)
+    Xref:     0x41e4f4
+    Disasm: _addiu a1,a1,-0x1d04
+
+    Function: FUN_0042032c (0x42032c)
+    Xref:     0x4203dc
+    Disasm: _addiu a1,a1,-0x1d04
+
+[*] All References (Address only):
+    .rodata:0x57e2fc DATA XREF: nat_base_asp+0x100
+    .rodata:0x57e2fc DATA XREF: router_asp+0xd8
+    .rodata:0x57e2fc DATA XREF: exec_service_timeout+0x188
+    .rodata:0x57e2fc DATA XREF: ovpn_asp+0xc0
+    .rodata:0x57e2fc DATA XREF: base_exec_service_asp+0xfc
+    .rodata:0x57e2fc DATA XREF: base_network1_asp+0x180
+    .rodata:0x57e2fc DATA XREF: FUN_0042032c+0xb0

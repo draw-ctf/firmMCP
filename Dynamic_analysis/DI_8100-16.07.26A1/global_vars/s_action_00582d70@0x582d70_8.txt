@@ -1,0 +1,18 @@
+Variable: s_action_00582d70
+Address:  0x582d70
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x582d70 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: qos_restart_asp (0x4314e4)
+    Xref:     0x43154c
+    Disasm: _addiu a1,a1,0x2d70
+
+[*] All References (Address only):
+    .rodata:0x582d70 DATA XREF: qos_restart_asp+0x68

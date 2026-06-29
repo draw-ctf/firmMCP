@@ -1,0 +1,18 @@
+Variable: PTR_duolan_do_005d7a90
+Address:  0x5d7a90
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7a90 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41bce0
+    Disasm: lw t9,-0x7390(gp)
+
+[*] All References (Address only):
+    .got:0x5d7a90 DATA XREF: lan_webset+0x180

@@ -1,0 +1,13 @@
+Variable: data_004080ee
+Address:  0x4080ee
+Segment:  .dynstr
+Size:     16 bytes
+--------------------
+
+Definition:
+.dynstr:0x4080ee .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

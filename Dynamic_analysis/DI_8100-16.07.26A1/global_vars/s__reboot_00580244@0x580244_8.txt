@@ -1,0 +1,18 @@
+Variable: s__reboot_00580244
+Address:  0x580244
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x580244 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00420874 (0x420874)
+    Xref:     0x4208a4
+    Disasm: _addiu a1,a1,0x244
+
+[*] All References (Address only):
+    .rodata:0x580244 DATA XREF: FUN_00420874+0x30

@@ -1,0 +1,18 @@
+Variable: s_notify_htm_%d_00580c88
+Address:  0x580c88
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x580c88 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: tgfiles_buf (0x426b98)
+    Xref:     0x426c54
+    Disasm: addiu a1,s7,0xc88
+
+[*] All References (Address only):
+    .rodata:0x580c88 DATA XREF: tgfiles_buf+0xbc

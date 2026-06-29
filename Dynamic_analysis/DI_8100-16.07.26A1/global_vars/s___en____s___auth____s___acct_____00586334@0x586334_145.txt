@@ -1,0 +1,18 @@
+Variable: s_{"en":"%s","auth":"%s","acct":"%_00586334
+Address:  0x586334
+Segment:  .rodata
+Size:     145 bytes
+--------------------
+
+Definition:
+.rodata:0x586334 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: radius_data (0x454598)
+    Xref:     0x454734
+    Disasm: _addiu a1,a1,0x6334
+
+[*] All References (Address only):
+    .rodata:0x586334 DATA XREF: radius_data+0x19c

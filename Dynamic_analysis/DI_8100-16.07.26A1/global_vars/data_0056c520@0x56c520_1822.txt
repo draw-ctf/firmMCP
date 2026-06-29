@@ -1,0 +1,13 @@
+Variable: data_0056c520
+Address:  0x56c520
+Segment:  .rodata
+Size:     1822 bytes
+--------------------
+
+Definition:
+.rodata:0x56c520 .byte 1822
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

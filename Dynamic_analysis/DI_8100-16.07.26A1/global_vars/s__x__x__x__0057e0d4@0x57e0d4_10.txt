@@ -1,0 +1,18 @@
+Variable: s_%x|%x|%x<_0057e0d4
+Address:  0x57e0d4
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x57e0d4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: jhl_user_login_save (0x415434)
+    Xref:     0x4154dc
+    Disasm: addiu a1,s5,-0x1f2c
+
+[*] All References (Address only):
+    .rodata:0x57e0d4 DATA XREF: jhl_user_login_save+0xa8

@@ -1,0 +1,18 @@
+Variable: s_devmg_0057fd64
+Address:  0x57fd64
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x57fd64 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_webset (0x41c430)
+    Xref:     0x41c928
+    Disasm: sw v1,-0x353c(s8)
+
+[*] All References (Address only):
+    .rodata:0x57fd64 DATA XREF: wan_webset+0x4f8

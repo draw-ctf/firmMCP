@@ -1,0 +1,18 @@
+Variable: s_{"n":"%s","i":"%s","t":%lu,"d":%_005877f4
+Address:  0x5877f4
+Segment:  .rodata
+Size:     36 bytes
+--------------------
+
+Definition:
+.rodata:0x5877f4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: dnsc_list_data (0x45f834)
+    Xref:     0x45fa58
+    Disasm: _addiu a1,v0,0x77f4
+
+[*] All References (Address only):
+    .rodata:0x5877f4 DATA XREF: dnsc_list_data+0x224

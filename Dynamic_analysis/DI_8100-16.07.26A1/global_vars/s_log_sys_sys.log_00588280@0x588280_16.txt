@@ -1,0 +1,24 @@
+Variable: s_log/sys/sys.log_00588280
+Address:  0x588280
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x588280 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00469444 (0x469444)
+    Xref:     0x469500
+    Disasm: sw v1,0x4(a3)
+
+    Function: FUN_00469444 (0x469444)
+    Xref:     0x469600
+    Disasm: lw a3,0x2a9c(s0)
+
+[*] All References (Address only):
+    .rodata:0x588280 DATA XREF: FUN_00469444+0xbc
+    .rodata:0x588280 DATA XREF: FUN_00469444+0x1bc
+    .rodata:0x588280 DATA XREF: 0x5d4ac0

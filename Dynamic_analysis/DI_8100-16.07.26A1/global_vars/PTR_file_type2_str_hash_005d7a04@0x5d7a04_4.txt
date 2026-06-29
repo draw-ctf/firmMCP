@@ -1,0 +1,23 @@
+Variable: PTR_file_type2_str_hash_005d7a04
+Address:  0x5d7a04
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7a04 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_find_type2_init (0x40c618)
+    Xref:     0x40c640
+    Disasm: lw s3,-0x741c(gp)
+
+    Function: httpd_find_type2 (0x40c6dc)
+    Xref:     0x40c754
+    Disasm: lw v1,-0x741c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7a04 DATA XREF: httpd_find_type2_init+0x28
+    .got:0x5d7a04 DATA XREF: httpd_find_type2+0x78

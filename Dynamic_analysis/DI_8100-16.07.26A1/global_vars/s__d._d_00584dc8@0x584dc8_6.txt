@@ -1,0 +1,23 @@
+Variable: s_%d.%d_00584dc8
+Address:  0x584dc8
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x584dc8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: web_user_data (0x448230)
+    Xref:     0x448454
+    Disasm: addiu a1,a1,0x4dc8
+
+    Function: pppoe_list_data (0x4467b4)
+    Xref:     0x446a10
+    Disasm: addiu a1,a1,0x4dc8
+
+[*] All References (Address only):
+    .rodata:0x584dc8 DATA XREF: web_user_data+0x224
+    .rodata:0x584dc8 DATA XREF: pppoe_list_data+0x25c

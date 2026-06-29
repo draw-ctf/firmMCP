@@ -1,0 +1,18 @@
+Variable: PTR_s_mrcl_6_en_005d4a9c
+Address:  0x5d4a9c
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d4a9c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: mrprot_data (0x462f80)
+    Xref:     0x462fd4
+    Disasm: lw v1,0x4(a2)
+
+[*] All References (Address only):
+    .data:0x5d4a9c DATA XREF: mrprot_data+0x54

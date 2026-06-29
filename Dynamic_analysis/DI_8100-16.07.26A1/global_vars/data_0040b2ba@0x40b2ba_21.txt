@@ -1,0 +1,13 @@
+Variable: data_0040b2ba
+Address:  0x40b2ba
+Segment:  .dynstr
+Size:     21 bytes
+--------------------
+
+Definition:
+.dynstr:0x40b2ba .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

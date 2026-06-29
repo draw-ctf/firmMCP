@@ -1,0 +1,18 @@
+Variable: s_{"mode":"%s","files":%s,"all":"%_00580cb4
+Address:  0x580cb4
+Segment:  .rodata
+Size:     37 bytes
+--------------------
+
+Definition:
+.rodata:0x580cb4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: tggl_data (0x426d7c)
+    Xref:     0x426e38
+    Disasm: addiu a1,a1,0xcb4
+
+[*] All References (Address only):
+    .rodata:0x580cb4 DATA XREF: tggl_data+0xbc

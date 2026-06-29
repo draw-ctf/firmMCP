@@ -1,0 +1,43 @@
+Variable: DAT_00580380
+Address:  0x580380
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x580380 .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: dns_tebie_data (0x45cd80)
+    Xref:     0x45ce4c
+    Disasm: lbu a3,0x8(v1)
+
+    Function: menu_nat_more_data (0x423664)
+    Xref:     0x423744
+    Disasm: lbu a3,0x8(v1)
+
+    Function: wansvpns_data (0x432a10)
+    Xref:     0x432ac8
+    Disasm: lbu a3,0x8(v1)
+
+    Function: router_data (0x420e0c)
+    Xref:     0x420f48
+    Disasm: lbu a3,0x8(v1)
+
+    Function: spqos_data (0x4363e0)
+    Xref:     0x4364fc
+    Disasm: lbu a3,0x8(v1)
+
+    Function: mrprot_data (0x462f80)
+    Xref:     0x463094
+    Disasm: lbu a3,0x8(v1)
+
+[*] All References (Address only):
+    .rodata:0x580380 DATA XREF: dns_tebie_data+0xcc
+    .rodata:0x580380 DATA XREF: menu_nat_more_data+0xe0
+    .rodata:0x580380 DATA XREF: wansvpns_data+0xb8
+    .rodata:0x580380 DATA XREF: router_data+0x13c
+    .rodata:0x580380 DATA XREF: spqos_data+0x11c
+    .rodata:0x580380 DATA XREF: mrprot_data+0x114

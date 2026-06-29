@@ -1,0 +1,33 @@
+Variable: PTR_ledWps_005d6ff4
+Address:  0x5d6ff4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6ff4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e674
+    Disasm: lw t9,-0x7e2c(gp)
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e59c
+    Disasm: lw t9,-0x7e2c(gp)
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e640
+    Disasm: lw t9,-0x7e2c(gp)
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e5dc
+    Disasm: _lw t9,-0x7e2c(gp)
+
+[*] All References (Address only):
+    .got:0x5d6ff4 DATA XREF: FUN_0047e48c+0x1e8
+    .got:0x5d6ff4 DATA XREF: FUN_0047e48c+0x110
+    .got:0x5d6ff4 DATA XREF: FUN_0047e48c+0x1b4
+    .got:0x5d6ff4 DATA XREF: FUN_0047e48c+0x150

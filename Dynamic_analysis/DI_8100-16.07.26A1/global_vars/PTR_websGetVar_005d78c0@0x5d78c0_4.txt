@@ -1,0 +1,23 @@
+Variable: PTR_websGetVar_005d78c0
+Address:  0x5d78c0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d78c0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: AccessPolicyHandle (0x4779fc)
+    Xref:     0x477a34
+    Disasm: lw t9,-0x7560(gp)
+
+    Function: AccessPolicyHandle (0x4779fc)
+    Xref:     0x477ac8
+    Disasm: lw t9,-0x7560(gp)
+
+[*] All References (Address only):
+    .got:0x5d78c0 DATA XREF: AccessPolicyHandle+0x38
+    .got:0x5d78c0 DATA XREF: AccessPolicyHandle+0xcc

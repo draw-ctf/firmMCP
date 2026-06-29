@@ -1,0 +1,28 @@
+Variable: PTR_set_action_005d74b4
+Address:  0x5d74b4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d74b4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: upfile_cgi (0x42da50)
+    Xref:     0x42e178
+    Disasm: lw t9,-0x796c(gp)
+
+    Function: defaults_asp_timer_fun (0x4426c0)
+    Xref:     0x442788
+    Disasm: lw t9,-0x796c(gp)
+
+    Function: defaults_asp_timer_fun (0x4426c0)
+    Xref:     0x442808
+    Disasm: lw t9,-0x796c(gp)
+
+[*] All References (Address only):
+    .got:0x5d74b4 DATA XREF: upfile_cgi+0x728
+    .got:0x5d74b4 DATA XREF: defaults_asp_timer_fun+0xc8
+    .got:0x5d74b4 DATA XREF: defaults_asp_timer_fun+0x148

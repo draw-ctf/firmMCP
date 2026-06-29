@@ -1,0 +1,18 @@
+Variable: s_%d|%s|_005860d4
+Address:  0x5860d4
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x5860d4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: thd_member_get_by_gid (0x4517f0)
+    Xref:     0x451918
+    Disasm: _addiu a1,v0,0x60d4
+
+[*] All References (Address only):
+    .rodata:0x5860d4 DATA XREF: thd_member_get_by_gid+0x128

@@ -1,0 +1,33 @@
+Variable: s_wan_reconn_flag_0057fd04
+Address:  0x57fd04
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x57fd04 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_webset (0x41c430)
+    Xref:     0x41cadc
+    Disasm: addiu a0,a0,-0x2fc
+
+    Function: start_wan_reconn_parm (0x41bf98)
+    Xref:     0x41c0a0
+    Disasm: _addiu a0,s5,-0x2fc
+
+    Function: start_wan_reconn_parm (0x41bf98)
+    Xref:     0x41c224
+    Disasm: _addiu a0,s5,-0x2fc
+
+    Function: start_wan_reconn_parm (0x41bf98)
+    Xref:     0x41c3f8
+    Disasm: addiu a0,s5,-0x2fc
+
+[*] All References (Address only):
+    .rodata:0x57fd04 DATA XREF: wan_webset+0x6ac
+    .rodata:0x57fd04 DATA XREF: start_wan_reconn_parm+0x108
+    .rodata:0x57fd04 DATA XREF: start_wan_reconn_parm+0x28c
+    .rodata:0x57fd04 DATA XREF: start_wan_reconn_parm+0x460

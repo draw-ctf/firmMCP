@@ -1,0 +1,193 @@
+Variable: DAT_0058747c
+Address:  0x58747c
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x58747c .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: urlrd_data (0x465c40)
+    Xref:     0x465d14
+    Disasm: lbu a0,0x747c(a1)
+
+    Function: macset_data (0x420410)
+    Xref:     0x420560
+    Disasm: lbu a0,0x747c(a3)
+
+    Function: FUN_0047d4fc (0x47d4fc)
+    Xref:     0x47d5f8
+    Disasm: lbu a1,0x747c(v1)
+
+    Function: base_network_data (0x41b0f4)
+    Xref:     0x41b424
+    Disasm: lbu t2,0x747c(a3)
+
+    Function: qos_time_data (0x4324f0)
+    Xref:     0x4325d4
+    Disasm: lbu a2,0x747c(a0)
+
+    Function: arp_st_data (0x43f49c)
+    Xref:     0x43f58c
+    Disasm: lbu a0,0x747c(a1)
+
+    Function: auto_reboot_data (0x42a098)
+    Xref:     0x42a140
+    Disasm: lbu a2,0x747c(a0)
+
+    Function: tcgl_data (0x4201f4)
+    Xref:     0x4202b8
+    Disasm: lbu a2,0x747c(a0)
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a82c
+    Disasm: lbu a0,0x747c(a1)
+
+    Function: mrcl_rule_data (0x428de8)
+    Xref:     0x428ed0
+    Disasm: lbu a0,0x747c(a1)
+
+    Function: menu_1_1_data (0x482de0)
+    Xref:     0x482fec
+    Disasm: lbu t0,0x747c(a1)
+
+    Function: rtwl_base_data_buf (0x477594)
+    Xref:     0x477810
+    Disasm: lbu a1,0x747c(a0)
+
+    Function: vpn_client_data (0x46e188)
+    Xref:     0x46e280
+    Disasm: lbu a0,0x747c(a1)
+
+    Function: dns_tebie_data (0x45cd80)
+    Xref:     0x45cf08
+    Disasm: lbu t0,0x747c(a1)
+
+    Function: mr_clips_data (0x428658)
+    Xref:     0x428720
+    Disasm: lbu a2,0x747c(a0)
+
+    Function: vpn_data (0x46aa40)
+    Xref:     0x46ab04
+    Disasm: lbu a1,0x747c(v1)
+
+    Function: nat_base_data (0x42127c)
+    Xref:     0x4213cc
+    Disasm: lbu a0,0x747c(a1)
+
+    Function: menu_nat_more_data (0x423664)
+    Xref:     0x423844
+    Disasm: lbu a0,0x747c(a1)
+
+    Function: usb_3g_status_data (0x45621c)
+    Xref:     0x45637c
+    Disasm: lbu a0,0x747c(a1)
+
+    Function: router_data (0x420e0c)
+    Xref:     0x4210a4
+    Disasm: lbu a3,0x747c(a0)
+
+    Function: rzgl_data (0x44a60c)
+    Xref:     0x44ac60
+    Disasm: lbu a0,0x747c(a1)
+
+    Function: shut_set_data (0x48323c)
+    Xref:     0x4833f0
+    Disasm: lbu a1,0x747c(v1)
+
+    Function: upgrade_filter_auto_data (0x459ad4)
+    Xref:     0x459c34
+    Disasm: lbu a0,0x747c(a1)
+
+    Function: base_ident_data (0x41e6ec)
+    Xref:     0x41e7a4
+    Disasm: lbu a0,0x747c(a1)
+
+    Function: vpn_state_data (0x46e698)
+    Xref:     0x46e738
+    Disasm: lbu a2,0x747c(a0)
+
+    Function: arp_list_data (0x43fe80)
+    Xref:     0x440288
+    Disasm: lbu a0,0x747c(a1)
+
+    Function: FUN_00475758 (0x475758)
+    Xref:     0x4758cc
+    Disasm: lbu a1,0x747c(v1)
+
+    Function: usb_all_data (0x454f4c)
+    Xref:     0x4552c0
+    Disasm: _addiu a2,a2,0x747c
+
+    Function: menu_nat_data (0x421b44)
+    Xref:     0x421c50
+    Disasm: lbu a0,0x747c(a1)
+
+    Function: ovpn_data (0x425714)
+    Xref:     0x4257dc
+    Disasm: lbu a2,0x747c(a0)
+
+    Function: portset_data (0x445708)
+    Xref:     0x4457f4
+    Disasm: lbu a0,0x747c(a1)
+
+    Function: FUN_0042073c (0x42073c)
+    Xref:     0x420800
+    Disasm: lbu a2,0x747c(a0)
+
+    Function: jingx_data (0x445320)
+    Xref:     0x44545c
+    Disasm: lbu a0,0x747c(a1)
+
+    Function: spqos_data (0x4363e0)
+    Xref:     0x4365b4
+    Disasm: lbu t0,0x747c(a1)
+
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418f78
+    Disasm: lbu a0,0x747c(a1)
+
+    Function: mrprot_data (0x462f80)
+    Xref:     0x4631f0
+    Disasm: lbu a1,0x747c(v1)
+
+[*] All References (Address only):
+    .rodata:0x58747c DATA XREF: urlrd_data+0xd4
+    .rodata:0x58747c DATA XREF: macset_data+0x150
+    .rodata:0x58747c DATA XREF: FUN_0047d4fc+0xfc
+    .rodata:0x58747c DATA XREF: base_network_data+0x330
+    .rodata:0x58747c DATA XREF: qos_time_data+0xe4
+    .rodata:0x58747c DATA XREF: arp_st_data+0xf0
+    .rodata:0x58747c DATA XREF: auto_reboot_data+0xa8
+    .rodata:0x58747c DATA XREF: tcgl_data+0xc4
+    .rodata:0x58747c DATA XREF: rtwl_security_buf+0xa30
+    .rodata:0x58747c DATA XREF: mrcl_rule_data+0xe8
+    .rodata:0x58747c DATA XREF: menu_1_1_data+0x20c
+    .rodata:0x58747c DATA XREF: rtwl_base_data_buf+0x27c
+    .rodata:0x58747c DATA XREF: vpn_client_data+0xf8
+    .rodata:0x58747c DATA XREF: dns_tebie_data+0x188
+    .rodata:0x58747c DATA XREF: mr_clips_data+0xc8
+    .rodata:0x58747c DATA XREF: vpn_data+0xc4
+    .rodata:0x58747c DATA XREF: nat_base_data+0x150
+    .rodata:0x58747c DATA XREF: menu_nat_more_data+0x1e0
+    .rodata:0x58747c DATA XREF: usb_3g_status_data+0x160
+    .rodata:0x58747c DATA XREF: router_data+0x298
+    .rodata:0x58747c DATA XREF: rzgl_data+0x654
+    .rodata:0x58747c DATA XREF: shut_set_data+0x1b4
+    .rodata:0x58747c DATA XREF: upgrade_filter_auto_data+0x160
+    .rodata:0x58747c DATA XREF: base_ident_data+0xb8
+    .rodata:0x58747c DATA XREF: vpn_state_data+0xa0
+    .rodata:0x58747c DATA XREF: arp_list_data+0x408
+    .rodata:0x58747c DATA XREF: FUN_00475758+0x174
+    .rodata:0x58747c DATA XREF: usb_all_data+0x374
+    .rodata:0x58747c DATA XREF: menu_nat_data+0x10c
+    .rodata:0x58747c DATA XREF: ovpn_data+0xc8
+    .rodata:0x58747c DATA XREF: portset_data+0xec
+    .rodata:0x58747c DATA XREF: FUN_0042073c+0xc4
+    .rodata:0x58747c DATA XREF: jingx_data+0x13c
+    .rodata:0x58747c DATA XREF: spqos_data+0x1d4
+    .rodata:0x58747c DATA XREF: state_view_data+0x798
+    .rodata:0x58747c DATA XREF: mrprot_data+0x270

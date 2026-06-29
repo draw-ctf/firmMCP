@@ -1,0 +1,23 @@
+Variable: PTR_httpd_errtok_005d7780
+Address:  0x5d7780
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7780 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_realm (0x415d38)
+    Xref:     0x415d78
+    Disasm: lw v0,-0x76a0(gp)
+
+    Function: httpd_send_realm_admin (0x415eb0)
+    Xref:     0x41603c
+    Disasm: lw v0,-0x76a0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7780 DATA XREF: httpd_send_realm+0x40
+    .got:0x5d7780 DATA XREF: httpd_send_realm_admin+0x18c

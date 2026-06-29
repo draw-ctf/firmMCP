@@ -1,0 +1,18 @@
+Variable: PTR___ctype_tolower_005d6f54
+Address:  0x5d6f54
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6f54 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: strlower (0x40c7e4)
+    Xref:     0x40c808
+    Disasm: lw t0,-0x7ecc(gp)
+
+[*] All References (Address only):
+    .got:0x5d6f54 DATA XREF: strlower+0x24

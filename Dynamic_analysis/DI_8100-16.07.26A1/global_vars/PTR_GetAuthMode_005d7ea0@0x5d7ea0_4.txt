@@ -1,0 +1,18 @@
+Variable: PTR_GetAuthMode_005d7ea0
+Address:  0x5d7ea0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7ea0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: get_auth_mode (0x47bf30)
+    Xref:     0x47bf78
+    Disasm: _lw t9,-0x6f80(gp)
+
+[*] All References (Address only):
+    .got:0x5d7ea0 DATA XREF: get_auth_mode+0x48

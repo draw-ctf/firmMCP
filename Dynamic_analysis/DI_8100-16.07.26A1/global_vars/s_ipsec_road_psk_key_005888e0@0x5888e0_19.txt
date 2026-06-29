@@ -1,0 +1,23 @@
+Variable: s_ipsec_road_psk_key_005888e0
+Address:  0x5888e0
+Segment:  .rodata
+Size:     19 bytes
+--------------------
+
+Definition:
+.rodata:0x5888e0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_road_data (0x46ad50)
+    Xref:     0x46ae48
+    Disasm: _addiu a0,a0,-0x7720
+
+    Function: ipsec_road_asp (0x46b17c)
+    Xref:     0x46b46c
+    Disasm: _addiu a0,a0,-0x7720
+
+[*] All References (Address only):
+    .rodata:0x5888e0 DATA XREF: ipsec_road_data+0xf8
+    .rodata:0x5888e0 DATA XREF: ipsec_road_asp+0x2f0

@@ -1,0 +1,43 @@
+Variable: s_http_hadmin_00487a40
+Address:  0x487a40
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x487a40 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: huser_data (0x419820)
+    Xref:     0x41984c
+    Disasm: _addiu a0,a0,0x7a40
+
+    Function: huser_asp (0x4198ac)
+    Xref:     0x419934
+    Disasm: _addiu a0,a0,0x7a40
+
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x41304c
+    Disasm: _addiu a0,a0,0x7a40
+
+    Function: radius_data (0x454598)
+    Xref:     0x45462c
+    Disasm: _addiu a0,a0,0x7a40
+
+    Function: radius_asp (0x454788)
+    Xref:     0x454c14
+    Disasm: _move a0,s1
+
+    Function: radius_asp (0x454788)
+    Xref:     0x454c3c
+    Disasm: move a0,s1
+
+[*] All References (Address only):
+    .rodata:0x487a40 DATA XREF: huser_data+0x2c
+    .rodata:0x487a40 DATA XREF: huser_asp+0x88
+    .rodata:0x487a40 DATA XREF: set_jhttpd_info+0x2e0
+    .rodata:0x487a40 DATA XREF: radius_data+0x94
+    .rodata:0x487a40 DATA XREF: radius_asp+0x48c
+    .rodata:0x487a40 DATA XREF: radius_asp+0x4b4

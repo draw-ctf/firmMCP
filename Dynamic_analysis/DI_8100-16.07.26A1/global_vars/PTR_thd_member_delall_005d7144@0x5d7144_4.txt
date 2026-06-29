@@ -1,0 +1,28 @@
+Variable: PTR_thd_member_delall_005d7144
+Address:  0x5d7144
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7144 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: thd_member_asp2 (0x452120)
+    Xref:     0x452564
+    Disasm: lw t9,-0x7cdc(gp)
+
+    Function: thd_member_asp2 (0x452120)
+    Xref:     0x452518
+    Disasm: lw t9,-0x7cdc(gp)
+
+    Function: thd_member_asp (0x451be0)
+    Xref:     0x451f34
+    Disasm: lw t9,-0x7cdc(gp)
+
+[*] All References (Address only):
+    .got:0x5d7144 DATA XREF: thd_member_asp2+0x444
+    .got:0x5d7144 DATA XREF: thd_member_asp2+0x3f8
+    .got:0x5d7144 DATA XREF: thd_member_asp+0x354

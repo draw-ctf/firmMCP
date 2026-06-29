@@ -1,0 +1,18 @@
+Variable: s_%s_%s_00580868
+Address:  0x580868
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x580868 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: upnp_ctrl_asp (0x425000)
+    Xref:     0x42510c
+    Disasm: addiu a1,a1,0x868
+
+[*] All References (Address only):
+    .rodata:0x580868 DATA XREF: upnp_ctrl_asp+0x10c

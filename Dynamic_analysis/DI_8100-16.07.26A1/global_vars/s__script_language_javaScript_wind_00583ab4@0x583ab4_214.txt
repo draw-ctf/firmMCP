@@ -1,0 +1,18 @@
+Variable: s_<script_language=javaScript>wind_00583ab4
+Address:  0x583ab4
+Segment:  .rodata
+Size:     214 bytes
+--------------------
+
+Definition:
+.rodata:0x583ab4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ip_position_asp (0x43c508)
+    Xref:     0x43c550
+    Disasm: _addiu a1,a1,0x3ab4
+
+[*] All References (Address only):
+    .rodata:0x583ab4 DATA XREF: ip_position_asp+0x48

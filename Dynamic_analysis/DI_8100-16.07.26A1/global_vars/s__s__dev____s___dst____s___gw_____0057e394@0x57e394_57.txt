@@ -1,0 +1,18 @@
+Variable: s_%s{"dev":"%s","dst":"%s","gw":"%_0057e394
+Address:  0x57e394
+Segment:  .rodata
+Size:     57 bytes
+--------------------
+
+Definition:
+.rodata:0x57e394 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: asp_activeroutes (0x417e70)
+    Xref:     0x418028
+    Disasm: addiu a1,a1,-0x1c6c
+
+[*] All References (Address only):
+    .rodata:0x57e394 DATA XREF: asp_activeroutes+0x1b8

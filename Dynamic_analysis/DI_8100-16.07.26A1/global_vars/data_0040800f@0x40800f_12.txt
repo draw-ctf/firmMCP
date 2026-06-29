@@ -1,0 +1,13 @@
+Variable: data_0040800f
+Address:  0x40800f
+Segment:  .dynstr
+Size:     12 bytes
+--------------------
+
+Definition:
+.dynstr:0x40800f .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

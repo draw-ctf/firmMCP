@@ -1,0 +1,23 @@
+Variable: s_IEEE8021X_00589f38
+Address:  0x589f38
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x589f38 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e85c
+    Disasm: _addiu a1,a1,-0x60c8
+
+    Function: confWPA (0x47817c)
+    Xref:     0x478288
+    Disasm: addiu a1,a1,-0x60c8
+
+[*] All References (Address only):
+    .rodata:0x589f38 DATA XREF: FUN_0047e48c+0x3d0
+    .rodata:0x589f38 DATA XREF: confWPA+0x10c

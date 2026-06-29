@@ -1,0 +1,18 @@
+Variable: s_rssi_down_0058a09c
+Address:  0x58a09c
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x58a09c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x4789d4
+    Disasm: _addiu a1,a1,-0x5f64
+
+[*] All References (Address only):
+    .rodata:0x58a09c DATA XREF: FUN_00478774+0x260

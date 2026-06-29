@@ -1,0 +1,18 @@
+Variable: PTR_s_1_005cfaa8
+Address:  0x5cfaa8
+Segment:  .data.rel.ro
+Size:     4 bytes
+--------------------
+
+Definition:
+.data.rel.ro:0x5cfaa8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: get_wan_nvarms (0x41a8a4)
+    Xref:     0x41a9dc
+    Disasm: _lw a1,0x0(v0)
+
+[*] All References (Address only):
+    .data.rel.ro:0x5cfaa8 DATA XREF: get_wan_nvarms+0x138

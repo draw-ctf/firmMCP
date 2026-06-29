@@ -1,0 +1,19 @@
+Variable: s_remote_management_0057e83c
+Address:  0x57e83c
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x57e83c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: webgl_data (0x419354)
+    Xref:     0x4193ac
+    Disasm: sw v1,0x4(a3)
+
+[*] All References (Address only):
+    .rodata:0x57e83c DATA XREF: webgl_data+0x58
+    .rodata:0x57e83c DATA XREF: 0x5d4434

@@ -1,0 +1,18 @@
+Variable: s_/tmp/webdata.gz_00583058
+Address:  0x583058
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x583058 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: jhl_data_giz (0x433d44)
+    Xref:     0x433db8
+    Disasm: _addiu a0,a0,0x3058
+
+[*] All References (Address only):
+    .rodata:0x583058 DATA XREF: jhl_data_giz+0x74

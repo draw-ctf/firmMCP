@@ -1,0 +1,18 @@
+Variable: s_out_addr_00580544
+Address:  0x580544
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x580544 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: menu_nat_asp (0x4221bc)
+    Xref:     0x422298
+    Disasm: _addiu a1,a1,0x544
+
+[*] All References (Address only):
+    .rodata:0x580544 DATA XREF: menu_nat_asp+0xdc

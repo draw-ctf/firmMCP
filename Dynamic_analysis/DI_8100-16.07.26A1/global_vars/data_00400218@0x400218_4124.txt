@@ -1,0 +1,13 @@
+Variable: data_00400218
+Address:  0x400218
+Segment:  .hash
+Size:     4124 bytes
+--------------------
+
+Definition:
+.hash:0x400218 .byte 4124
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

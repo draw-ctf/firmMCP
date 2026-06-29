@@ -1,0 +1,18 @@
+Variable: s_"dw":%lu,"qdw":%lu,"n":"%s","thd_005830e8
+Address:  0x5830e8
+Segment:  .rodata
+Size:     95 bytes
+--------------------
+
+Definition:
+.rodata:0x5830e8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: hilist_data (0x433e80)
+    Xref:     0x434090
+    Disasm: addiu a1,a1,0x30e8
+
+[*] All References (Address only):
+    .rodata:0x5830e8 DATA XREF: hilist_data+0x210

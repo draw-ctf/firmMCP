@@ -1,0 +1,18 @@
+Variable: s_"x86":"%d",_0057fbb8
+Address:  0x57fbb8
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x57fbb8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: base_network_data (0x41b0f4)
+    Xref:     0x41b2d4
+    Disasm: addiu a1,a1,-0x448
+
+[*] All References (Address only):
+    .rodata:0x57fbb8 DATA XREF: base_network_data+0x1e0

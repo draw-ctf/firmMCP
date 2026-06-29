@@ -1,0 +1,13 @@
+Variable: data_005533c8
+Address:  0x5533c8
+Segment:  .rodata
+Size:     4362 bytes
+--------------------
+
+Definition:
+.rodata:0x5533c8 .byte 4362
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

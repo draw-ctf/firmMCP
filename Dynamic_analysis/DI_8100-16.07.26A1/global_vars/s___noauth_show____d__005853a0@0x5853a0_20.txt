@@ -1,0 +1,18 @@
+Variable: s_,"noauth_show":"%d"_005853a0
+Address:  0x5853a0
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x5853a0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: rzgl_data (0x44a60c)
+    Xref:     0x44ab74
+    Disasm: _addiu a1,a1,0x53a0
+
+[*] All References (Address only):
+    .rodata:0x5853a0 DATA XREF: rzgl_data+0x568

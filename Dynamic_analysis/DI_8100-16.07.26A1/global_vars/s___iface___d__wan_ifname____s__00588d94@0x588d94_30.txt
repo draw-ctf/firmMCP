@@ -1,0 +1,18 @@
+Variable: s_{"iface":%d,"wan_ifname":"%s"_00588d94
+Address:  0x588d94
+Segment:  .rodata
+Size:     30 bytes
+--------------------
+
+Definition:
+.rodata:0x588d94 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_net_data (0x46bd2c)
+    Xref:     0x46bf14
+    Disasm: _addiu a1,v1,-0x726c
+
+[*] All References (Address only):
+    .rodata:0x588d94 DATA XREF: ipsec_net_data+0x1e8

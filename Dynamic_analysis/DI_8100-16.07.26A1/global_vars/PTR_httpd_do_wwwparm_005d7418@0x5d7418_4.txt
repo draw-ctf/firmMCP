@@ -1,0 +1,23 @@
+Variable: PTR_httpd_do_wwwparm_005d7418
+Address:  0x5d7418
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7418 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_do_recv (0x4110e4)
+    Xref:     0x41136c
+    Disasm: lw t9,-0x7a08(gp)
+
+    Function: httpd_dowith_get (0x410e48)
+    Xref:     0x411080
+    Disasm: lw t9,-0x7a08(gp)
+
+[*] All References (Address only):
+    .got:0x5d7418 DATA XREF: httpd_do_recv+0x288
+    .got:0x5d7418 DATA XREF: httpd_dowith_get+0x238

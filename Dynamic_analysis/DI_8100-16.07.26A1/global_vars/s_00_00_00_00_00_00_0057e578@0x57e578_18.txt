@@ -1,0 +1,23 @@
+Variable: s_00:00:00:00:00:00_0057e578
+Address:  0x57e578
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x57e578 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418e7c
+    Disasm: move a2,s3
+
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418cfc
+    Disasm: _move a2,s5
+
+[*] All References (Address only):
+    .rodata:0x57e578 DATA XREF: state_view_data+0x69c
+    .rodata:0x57e578 DATA XREF: state_view_data+0x51c

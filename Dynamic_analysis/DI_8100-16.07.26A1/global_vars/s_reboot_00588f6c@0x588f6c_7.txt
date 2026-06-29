@@ -1,0 +1,23 @@
+Variable: s_reboot_00588f6c
+Address:  0x588f6c
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x588f6c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_state_asp (0x46d188)
+    Xref:     0x46d254
+    Disasm: _addiu a1,a1,-0x7094
+
+    Function: ipsec_state_asp (0x46d188)
+    Xref:     0x46d2f4
+    Disasm: _addiu a1,a1,-0x7094
+
+[*] All References (Address only):
+    .rodata:0x588f6c DATA XREF: ipsec_state_asp+0xcc
+    .rodata:0x588f6c DATA XREF: ipsec_state_asp+0x16c

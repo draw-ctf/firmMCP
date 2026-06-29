@@ -1,0 +1,18 @@
+Variable: PTR_run_timers_005d8234
+Address:  0x5d8234
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8234 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: main (0x413b14)
+    Xref:     0x413d00
+    Disasm: _lw t9,-0x6bec(gp)
+
+[*] All References (Address only):
+    .got:0x5d8234 DATA XREF: main+0x1ec

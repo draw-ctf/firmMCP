@@ -1,0 +1,18 @@
+Variable: PTR_ip_old_list_data_005d82fc
+Address:  0x5d82fc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d82fc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00474680 (0x474680)
+    Xref:     0x4746e4
+    Disasm: lw t9,-0x6b24(gp)
+
+[*] All References (Address only):
+    .got:0x5d82fc DATA XREF: FUN_00474680+0x64

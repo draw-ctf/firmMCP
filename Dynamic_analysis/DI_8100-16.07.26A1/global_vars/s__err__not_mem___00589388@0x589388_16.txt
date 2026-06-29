@@ -1,0 +1,18 @@
+Variable: s_{err:'not_mem'}_00589388
+Address:  0x589388
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x589388 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: user_group_asp (0x46ecec)
+    Xref:     0x46f224
+    Disasm: _lw a0,-0x6c78(v1)
+
+[*] All References (Address only):
+    .rodata:0x589388 DATA XREF: user_group_asp+0x538

@@ -1,0 +1,18 @@
+Variable: DAT_0058a3c0
+Address:  0x58a3c0
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x58a3c0 .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: get_auth_mode (0x47bf30)
+    Xref:     0x47c000
+    Disasm: lbu v0,0x4(a1)
+
+[*] All References (Address only):
+    .rodata:0x58a3c0 DATA XREF: get_auth_mode+0xd0

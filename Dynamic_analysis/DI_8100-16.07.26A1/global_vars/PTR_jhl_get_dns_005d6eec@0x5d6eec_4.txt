@@ -1,0 +1,18 @@
+Variable: PTR_jhl_get_dns_005d6eec
+Address:  0x5d6eec
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6eec .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: asp_jhl_dns (0x4186ac)
+    Xref:     0x4186e4
+    Disasm: lw t9,-0x7f34(gp)
+
+[*] All References (Address only):
+    .got:0x5d6eec DATA XREF: asp_jhl_dns+0x38

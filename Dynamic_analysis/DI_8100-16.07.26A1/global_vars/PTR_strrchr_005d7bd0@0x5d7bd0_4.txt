@@ -1,0 +1,38 @@
+Variable: PTR_strrchr_005d7bd0
+Address:  0x5d7bd0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7bd0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: asp_lipp (0x4184d4)
+    Xref:     0x41852c
+    Disasm: lw t9,-0x7250(gp)
+
+    Function: httpd_find_type (0x40c4c0)
+    Xref:     0x40c4d8
+    Disasm: lw t9,-0x7250(gp)
+
+    Function: httpd_find_type2 (0x40c6dc)
+    Xref:     0x40c724
+    Disasm: lw t9,-0x7250(gp)
+
+    Function: FUN_0045cac8 (0x45cac8)
+    Xref:     0x45cb60
+    Disasm: lw t9,-0x7250(gp)
+
+    Function: FUN_00449ea0 (0x449ea0)
+    Xref:     0x449fe0
+    Disasm: _lw t9,-0x7250(gp)
+
+[*] All References (Address only):
+    .got:0x5d7bd0 DATA XREF: asp_lipp+0x58
+    .got:0x5d7bd0 DATA XREF: httpd_find_type+0x18
+    .got:0x5d7bd0 DATA XREF: httpd_find_type2+0x48
+    .got:0x5d7bd0 DATA XREF: FUN_0045cac8+0x98
+    .got:0x5d7bd0 DATA XREF: FUN_00449ea0+0x140

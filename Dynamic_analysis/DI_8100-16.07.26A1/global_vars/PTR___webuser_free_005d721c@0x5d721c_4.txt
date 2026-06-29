@@ -1,0 +1,18 @@
+Variable: PTR___webuser_free_005d721c
+Address:  0x5d721c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d721c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_004449d8 (0x4449d8)
+    Xref:     0x444e60
+    Disasm: lw t9,-0x7c04(gp)
+
+[*] All References (Address only):
+    .got:0x5d721c DATA XREF: FUN_004449d8+0x488

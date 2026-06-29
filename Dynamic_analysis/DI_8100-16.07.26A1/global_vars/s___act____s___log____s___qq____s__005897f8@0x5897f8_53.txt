@@ -1,0 +1,18 @@
+Variable: s_{"act":"%s","log":"%s","qq":"%s"_005897f8
+Address:  0x5897f8
+Segment:  .rodata
+Size:     53 bytes
+--------------------
+
+Definition:
+.rodata:0x5897f8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: xwgl_bwr_data (0x4748b0)
+    Xref:     0x474a48
+    Disasm: _addiu a2,a2,-0x6808
+
+[*] All References (Address only):
+    .rodata:0x5897f8 DATA XREF: xwgl_bwr_data+0x198

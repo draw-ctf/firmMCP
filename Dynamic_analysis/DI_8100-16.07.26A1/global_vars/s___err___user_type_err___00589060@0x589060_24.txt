@@ -1,0 +1,18 @@
+Variable: s_{"err":"user_type_err"}_00589060
+Address:  0x589060
+Segment:  .rodata
+Size:     24 bytes
+--------------------
+
+Definition:
+.rodata:0x589060 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: vpn_user_data (0x46d4c4)
+    Xref:     0x46d634
+    Disasm: lw a1,-0x6fa0(v1)
+
+[*] All References (Address only):
+    .rodata:0x589060 DATA XREF: vpn_user_data+0x170

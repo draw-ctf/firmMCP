@@ -1,0 +1,18 @@
+Variable: s_time_version_upgrade_add.sh_00582698
+Address:  0x582698
+Segment:  .rodata
+Size:     28 bytes
+--------------------
+
+Definition:
+.rodata:0x582698 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042e5d0 (0x42e5d0)
+    Xref:     0x42e904
+    Disasm: sw v0,0x220(sp)
+
+[*] All References (Address only):
+    .rodata:0x582698 DATA XREF: FUN_0042e5d0+0x334

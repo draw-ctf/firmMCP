@@ -1,0 +1,18 @@
+Variable: s_def_time_005839f0
+Address:  0x5839f0
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x5839f0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ddos_asp (0x43b484)
+    Xref:     0x43ba24
+    Disasm: _addiu a1,a1,0x39f0
+
+[*] All References (Address only):
+    .rodata:0x5839f0 DATA XREF: ddos_asp+0x5a0

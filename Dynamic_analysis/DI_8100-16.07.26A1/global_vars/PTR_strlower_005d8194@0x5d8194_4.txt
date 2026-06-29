@@ -1,0 +1,23 @@
+Variable: PTR_strlower_005d8194
+Address:  0x5d8194
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8194 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_do_wwwparm (0x40d83c)
+    Xref:     0x40d928
+    Disasm: lw t9,-0x6c8c(gp)
+
+    Function: httpd_do_wwwparm (0x40d83c)
+    Xref:     0x40dae8
+    Disasm: lw t9,-0x6c8c(gp)
+
+[*] All References (Address only):
+    .got:0x5d8194 DATA XREF: httpd_do_wwwparm+0xec
+    .got:0x5d8194 DATA XREF: httpd_do_wwwparm+0x2ac

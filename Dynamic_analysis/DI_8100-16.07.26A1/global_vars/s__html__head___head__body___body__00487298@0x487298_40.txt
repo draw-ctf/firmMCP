@@ -1,0 +1,18 @@
+Variable: s_<html><head></head><body></body>_00487298
+Address:  0x487298
+Segment:  .rodata
+Size:     40 bytes
+--------------------
+
+Definition:
+.rodata:0x487298 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_check_user (0x40dfd4)
+    Xref:     0x40e1bc
+    Disasm: addiu a1,a1,0x7298
+
+[*] All References (Address only):
+    .rodata:0x487298 DATA XREF: httpd_check_user+0x1e8

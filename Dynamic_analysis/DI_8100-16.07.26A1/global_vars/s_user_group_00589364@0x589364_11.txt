@@ -1,0 +1,63 @@
+Variable: s_user_group_00589364
+Address:  0x589364
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x589364 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: user_group_data (0x46ecd0)
+    Xref:     0x46ece8
+    Disasm: _addiu a1,a1,-0x6c9c
+
+    Function: user_group_asp (0x46ecec)
+    Xref:     0x46eeec
+    Disasm: move a0,s8
+
+    Function: user_group_asp (0x46ecec)
+    Xref:     0x46ef7c
+    Disasm: move a0,s8
+
+    Function: user_group_asp (0x46ecec)
+    Xref:     0x46efe0
+    Disasm: _move a0,s8
+
+    Function: user_group_asp (0x46ecec)
+    Xref:     0x46f024
+    Disasm: _move a1,s8
+
+    Function: user_group_asp (0x46ecec)
+    Xref:     0x46f2b0
+    Disasm: move a0,s8
+
+    Function: user_group_asp (0x46ecec)
+    Xref:     0x46f148
+    Disasm: _move a0,s8
+
+    Function: user_group_asp (0x46ecec)
+    Xref:     0x46f160
+    Disasm: move a0,s8
+
+    Function: user_group_asp (0x46ecec)
+    Xref:     0x46f1b8
+    Disasm: move a0,s8
+
+    Function: user_group_asp (0x46ecec)
+    Xref:     0x46f204
+    Disasm: _move a1,s8
+
+[*] All References (Address only):
+    .rodata:0x589364 DATA XREF: user_group_data+0x18
+    .rodata:0x589364 DATA XREF: user_group_asp+0x200
+    .rodata:0x589364 DATA XREF: user_group_asp+0x290
+    .rodata:0x589364 DATA XREF: user_group_asp+0x2f4
+    .rodata:0x589364 DATA XREF: user_group_asp+0x338
+    .rodata:0x589364 DATA XREF: user_group_asp+0x5c4
+    .rodata:0x589364 DATA XREF: user_group_asp+0x45c
+    .rodata:0x589364 DATA XREF: user_group_asp+0x474
+    .rodata:0x589364 DATA XREF: user_group_asp+0x4cc
+    .rodata:0x589364 DATA XREF: user_group_asp+0x518

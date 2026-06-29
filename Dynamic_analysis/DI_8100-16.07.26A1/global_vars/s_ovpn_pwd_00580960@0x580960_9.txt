@@ -1,0 +1,14 @@
+Variable: s_ovpn_pwd_00580960
+Address:  0x580960
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x580960 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    .rodata:0x580960 DATA XREF: 0x5d4560

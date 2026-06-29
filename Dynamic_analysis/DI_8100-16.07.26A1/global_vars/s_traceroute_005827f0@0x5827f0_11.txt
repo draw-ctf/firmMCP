@@ -1,0 +1,18 @@
+Variable: s_traceroute_005827f0
+Address:  0x5827f0
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x5827f0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: trace_asp (0x42f2ac)
+    Xref:     0x42f448
+    Disasm: sw v0,0x18(sp)
+
+[*] All References (Address only):
+    .rodata:0x5827f0 DATA XREF: trace_asp+0x19c

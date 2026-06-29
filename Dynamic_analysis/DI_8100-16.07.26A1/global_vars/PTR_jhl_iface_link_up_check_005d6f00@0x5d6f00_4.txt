@@ -1,0 +1,88 @@
+Variable: PTR_jhl_iface_link_up_check_005d6f00
+Address:  0x5d6f00
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6f00 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_3g_set (0x455c78)
+    Xref:     0x4561b4
+    Disasm: lw t9,-0x7f20(gp)
+
+    Function: FUN_00432c30 (0x432c30)
+    Xref:     0x432e30
+    Disasm: lw t9,-0x7f20(gp)
+
+    Function: jhl_nat_onebyone_add_iface (0x421cd4)
+    Xref:     0x421e54
+    Disasm: lw t9,-0x7f20(gp)
+
+    Function: base_ddns_data (0x41ec8c)
+    Xref:     0x41eec4
+    Disasm: lw t9,-0x7f20(gp)
+
+    Function: qos_data (0x42f880)
+    Xref:     0x42f9c4
+    Disasm: lw t9,-0x7f20(gp)
+
+    Function: get_wan_nvarms (0x41a8a4)
+    Xref:     0x41a9e8
+    Disasm: lw t9,-0x7f20(gp)
+
+    Function: mr_data (0x463d58)
+    Xref:     0x463e90
+    Disasm: lw t9,-0x7f20(gp)
+
+    Function: ipsec_net_data (0x46bd2c)
+    Xref:     0x46bee8
+    Disasm: lw t9,-0x7f20(gp)
+
+    Function: jhl_nat_more_del_wanip (0x423e60)
+    Xref:     0x423fc4
+    Disasm: lw t9,-0x7f20(gp)
+
+    Function: jhl_nat_more_add_wanip (0x423af0)
+    Xref:     0x423c54
+    Disasm: lw t9,-0x7f20(gp)
+
+    Function: get_wans_data (0x4322b4)
+    Xref:     0x4323f4
+    Disasm: lw t9,-0x7f20(gp)
+
+    Function: FUN_00419aa0 (0x419aa0)
+    Xref:     0x419c84
+    Disasm: lw t9,-0x7f20(gp)
+
+    Function: jhl_nat_onebyone_del_iface (0x421f44)
+    Xref:     0x422088
+    Disasm: lw t9,-0x7f20(gp)
+
+    Function: FUN_0041a3c4 (0x41a3c4)
+    Xref:     0x41a4bc
+    Disasm: lw t9,-0x7f20(gp)
+
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418a7c
+    Disasm: lw t9,-0x7f20(gp)
+
+[*] All References (Address only):
+    .got:0x5d6f00 DATA XREF: wan_3g_set+0x53c
+    .got:0x5d6f00 DATA XREF: FUN_00432c30+0x200
+    .got:0x5d6f00 DATA XREF: jhl_nat_onebyone_add_iface+0x180
+    .got:0x5d6f00 DATA XREF: base_ddns_data+0x238
+    .got:0x5d6f00 DATA XREF: qos_data+0x144
+    .got:0x5d6f00 DATA XREF: get_wan_nvarms+0x144
+    .got:0x5d6f00 DATA XREF: mr_data+0x138
+    .got:0x5d6f00 DATA XREF: ipsec_net_data+0x1bc
+    .got:0x5d6f00 DATA XREF: jhl_nat_more_del_wanip+0x164
+    .got:0x5d6f00 DATA XREF: jhl_nat_more_add_wanip+0x164
+    .got:0x5d6f00 DATA XREF: get_wans_data+0x140
+    .got:0x5d6f00 DATA XREF: FUN_00419aa0+0x1e4
+    .got:0x5d6f00 DATA XREF: jhl_nat_onebyone_del_iface+0x144
+    .got:0x5d6f00 DATA XREF: FUN_0041a3c4+0xf8
+    .got:0x5d6f00 DATA XREF: state_view_data+0x29c

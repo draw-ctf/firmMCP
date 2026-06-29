@@ -1,0 +1,23 @@
+Variable: s_{"iface":%d,_00587b00
+Address:  0x587b00
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x587b00 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mr_data (0x463d58)
+    Xref:     0x4640a8
+    Disasm: _addiu a1,a1,0x7b00
+
+    Function: get_vpn_nvarms (0x46dad0)
+    Xref:     0x46db60
+    Disasm: addiu a1,v0,0x7b00
+
+[*] All References (Address only):
+    .rodata:0x587b00 DATA XREF: mr_data+0x350
+    .rodata:0x587b00 DATA XREF: get_vpn_nvarms+0x90

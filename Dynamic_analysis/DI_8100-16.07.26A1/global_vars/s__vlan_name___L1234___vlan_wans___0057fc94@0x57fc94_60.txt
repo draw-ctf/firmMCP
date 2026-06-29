@@ -1,0 +1,18 @@
+Variable: s_"vlan_name":"L1234","vlan_wans":_0057fc94
+Address:  0x57fc94
+Segment:  .rodata
+Size:     60 bytes
+--------------------
+
+Definition:
+.rodata:0x57fc94 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: base_network_data (0x41b0f4)
+    Xref:     0x41b628
+    Disasm: lw v0,0x0(a1)
+
+[*] All References (Address only):
+    .rodata:0x57fc94 DATA XREF: base_network_data+0x534

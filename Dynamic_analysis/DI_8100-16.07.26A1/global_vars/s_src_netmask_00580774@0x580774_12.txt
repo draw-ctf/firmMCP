@@ -1,0 +1,18 @@
+Variable: s_src_netmask_00580774
+Address:  0x580774
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x580774 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: menu_nat_more_asp (0x4241a4)
+    Xref:     0x424264
+    Disasm: _addiu a1,a1,0x774
+
+[*] All References (Address only):
+    .rodata:0x580774 DATA XREF: menu_nat_more_asp+0xc0

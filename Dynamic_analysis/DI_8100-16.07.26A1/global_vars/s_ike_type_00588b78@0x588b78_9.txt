@@ -1,0 +1,23 @@
+Variable: s_ike_type_00588b78
+Address:  0x588b78
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x588b78 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_net_asp (0x46c054)
+    Xref:     0x46c1a0
+    Disasm: _addiu a1,a1,-0x7488
+
+    Function: ipsec_road_asp (0x46b17c)
+    Xref:     0x46b220
+    Disasm: _addiu a1,a1,-0x7488
+
+[*] All References (Address only):
+    .rodata:0x588b78 DATA XREF: ipsec_net_asp+0x14c
+    .rodata:0x588b78 DATA XREF: ipsec_road_asp+0xa4

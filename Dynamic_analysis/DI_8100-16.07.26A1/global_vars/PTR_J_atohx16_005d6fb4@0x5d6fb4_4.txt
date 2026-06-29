@@ -1,0 +1,63 @@
+Variable: PTR_J_atohx16_005d6fb4
+Address:  0x5d6fb4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6fb4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_cgi_user_check (0x416954)
+    Xref:     0x416c10
+    Disasm: lw t9,-0x7e6c(gp)
+
+    Function: httpd_cgi_user_check (0x416954)
+    Xref:     0x416c58
+    Disasm: _lw t9,-0x7e6c(gp)
+
+    Function: httpd_user_check (0x415a08)
+    Xref:     0x415c0c
+    Disasm: lw t9,-0x7e6c(gp)
+
+    Function: httpd_user_check (0x415a08)
+    Xref:     0x415c54
+    Disasm: _lw t9,-0x7e6c(gp)
+
+    Function: jhl_user_login_init (0x41523c)
+    Xref:     0x415354
+    Disasm: _lw t9,-0x7e6c(gp)
+
+    Function: jhl_user_login_init (0x41523c)
+    Xref:     0x415368
+    Disasm: lw t9,-0x7e6c(gp)
+
+    Function: jhl_user_login_init (0x41523c)
+    Xref:     0x41537c
+    Disasm: lw t9,-0x7e6c(gp)
+
+    Function: shibie_id_data (0x4352e8)
+    Xref:     0x43533c
+    Disasm: lw t9,-0x7e6c(gp)
+
+    Function: httpd_user_check_cookie (0x4162bc)
+    Xref:     0x416458
+    Disasm: lw t9,-0x7e6c(gp)
+
+    Function: httpd_user_check_cookie (0x4162bc)
+    Xref:     0x4164a0
+    Disasm: _lw t9,-0x7e6c(gp)
+
+[*] All References (Address only):
+    .got:0x5d6fb4 DATA XREF: httpd_cgi_user_check+0x2bc
+    .got:0x5d6fb4 DATA XREF: httpd_cgi_user_check+0x304
+    .got:0x5d6fb4 DATA XREF: httpd_user_check+0x204
+    .got:0x5d6fb4 DATA XREF: httpd_user_check+0x24c
+    .got:0x5d6fb4 DATA XREF: jhl_user_login_init+0x118
+    .got:0x5d6fb4 DATA XREF: jhl_user_login_init+0x12c
+    .got:0x5d6fb4 DATA XREF: jhl_user_login_init+0x140
+    .got:0x5d6fb4 DATA XREF: shibie_id_data+0x54
+    .got:0x5d6fb4 DATA XREF: httpd_user_check_cookie+0x19c
+    .got:0x5d6fb4 DATA XREF: httpd_user_check_cookie+0x1e4

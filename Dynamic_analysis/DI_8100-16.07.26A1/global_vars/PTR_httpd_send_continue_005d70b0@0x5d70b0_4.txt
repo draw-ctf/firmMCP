@@ -1,0 +1,28 @@
+Variable: PTR_httpd_send_continue_005d70b0
+Address:  0x5d70b0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d70b0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_enable_write (0x40e5a4)
+    Xref:     0x40e724
+    Disasm: lw t9,-0x7d70(gp)
+
+    Function: httpd_enable_write (0x40e5a4)
+    Xref:     0x40e70c
+    Disasm: _lw t9,-0x7d70(gp)
+
+    Function: httpd_start (0x40ef18)
+    Xref:     0x40f23c
+    Disasm: lw t9,-0x7d70(gp)
+
+[*] All References (Address only):
+    .got:0x5d70b0 DATA XREF: httpd_enable_write+0x180
+    .got:0x5d70b0 DATA XREF: httpd_enable_write+0x168
+    .got:0x5d70b0 DATA XREF: httpd_start+0x324

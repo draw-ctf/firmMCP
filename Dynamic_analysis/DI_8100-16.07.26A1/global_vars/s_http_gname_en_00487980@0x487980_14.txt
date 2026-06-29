@@ -1,0 +1,24 @@
+Variable: s_http_gname_en_00487980
+Address:  0x487980
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x487980 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x412ddc
+    Disasm: _addiu a0,a0,0x7980
+
+    Function: webgl_data (0x419354)
+    Xref:     0x4193a8
+    Disasm: sw v0,0x0(a3)
+
+[*] All References (Address only):
+    .rodata:0x487980 DATA XREF: set_jhttpd_info+0x70
+    .rodata:0x487980 DATA XREF: webgl_data+0x54
+    .rodata:0x487980 DATA XREF: 0x5d4440

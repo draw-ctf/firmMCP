@@ -1,0 +1,23 @@
+Variable: s_ipsec_encrypt_00588bd4
+Address:  0x588bd4
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x588bd4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_net_asp (0x46c054)
+    Xref:     0x46c27c
+    Disasm: _addiu a1,a1,-0x742c
+
+    Function: ipsec_road_asp (0x46b17c)
+    Xref:     0x46b300
+    Disasm: _addiu a1,a1,-0x742c
+
+[*] All References (Address only):
+    .rodata:0x588bd4 DATA XREF: ipsec_net_asp+0x228
+    .rodata:0x588bd4 DATA XREF: ipsec_road_asp+0x184

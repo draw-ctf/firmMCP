@@ -1,0 +1,24 @@
+Variable: s_down_all_005870b4
+Address:  0x5870b4
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x5870b4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: user_list_down_asp (0x45ba98)
+    Xref:     0x45bc3c
+    Disasm: sw v1,0xb8(sp)
+
+    Function: user_list_down_asp (0x45ba98)
+    Xref:     0x45bd14
+    Disasm: sw v1,0xa0(sp)
+
+[*] All References (Address only):
+    .rodata:0x5870b4 DATA XREF: user_list_down_asp+0x1a4
+    .rodata:0x5870b4 DATA XREF: user_list_down_asp+0x27c
+    .rodata:0x5870b4 DATA XREF: 0x5d498c

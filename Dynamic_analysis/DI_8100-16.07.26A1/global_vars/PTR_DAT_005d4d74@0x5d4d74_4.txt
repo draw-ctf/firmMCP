@@ -1,0 +1,18 @@
+Variable: PTR_DAT_005d4d74
+Address:  0x5d4d74
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d4d74 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: WPSAPPBCStartAll (0x47eed4)
+    Xref:     0x47ef8c
+    Disasm: lw a2,0x4(v0)
+
+[*] All References (Address only):
+    .data:0x5d4d74 DATA XREF: WPSAPPBCStartAll+0xb8

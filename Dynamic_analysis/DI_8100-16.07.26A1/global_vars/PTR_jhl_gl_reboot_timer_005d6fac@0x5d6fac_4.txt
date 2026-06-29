@@ -1,0 +1,68 @@
+Variable: PTR_jhl_gl_reboot_timer_005d6fac
+Address:  0x5d6fac
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6fac .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00420874 (0x420874)
+    Xref:     0x42096c
+    Disasm: lw t9,-0x7e74(gp)
+
+    Function: restore_cgi (0x442408)
+    Xref:     0x4425b0
+    Disasm: lw t9,-0x7e74(gp)
+
+    Function: restore_cgi (0x442408)
+    Xref:     0x442534
+    Disasm: _lw t9,-0x7e74(gp)
+
+    Function: shut_set_asp (0x4835f8)
+    Xref:     0x483968
+    Disasm: lw t9,-0x7e74(gp)
+
+    Function: reboot_asp (0x44299c)
+    Xref:     0x4429d8
+    Disasm: lw t9,-0x7e74(gp)
+
+    Function: FUN_00442e58 (0x442e58)
+    Xref:     0x443360
+    Disasm: lw t9,-0x7e74(gp)
+
+    Function: upfile_cgi (0x42da50)
+    Xref:     0x42e188
+    Disasm: lw t9,-0x7e74(gp)
+
+    Function: reboot_bar_asp (0x442a3c)
+    Xref:     0x442b04
+    Disasm: lw t9,-0x7e74(gp)
+
+    Function: reboot_bar_asp (0x442a3c)
+    Xref:     0x442b78
+    Disasm: lw t9,-0x7e74(gp)
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x478c98
+    Disasm: lw t9,-0x7e74(gp)
+
+    Function: FUN_00442bbc (0x442bbc)
+    Xref:     0x442ce8
+    Disasm: lw t9,-0x7e74(gp)
+
+[*] All References (Address only):
+    .got:0x5d6fac DATA XREF: FUN_00420874+0xf8
+    .got:0x5d6fac DATA XREF: restore_cgi+0x1a8
+    .got:0x5d6fac DATA XREF: restore_cgi+0x12c
+    .got:0x5d6fac DATA XREF: shut_set_asp+0x370
+    .got:0x5d6fac DATA XREF: reboot_asp+0x3c
+    .got:0x5d6fac DATA XREF: FUN_00442e58+0x508
+    .got:0x5d6fac DATA XREF: upfile_cgi+0x738
+    .got:0x5d6fac DATA XREF: reboot_bar_asp+0xc8
+    .got:0x5d6fac DATA XREF: reboot_bar_asp+0x13c
+    .got:0x5d6fac DATA XREF: FUN_00478774+0x524
+    .got:0x5d6fac DATA XREF: FUN_00442bbc+0x12c

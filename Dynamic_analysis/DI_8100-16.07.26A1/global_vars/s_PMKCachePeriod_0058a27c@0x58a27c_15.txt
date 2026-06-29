@@ -1,0 +1,18 @@
+Variable: s_PMKCachePeriod_0058a27c
+Address:  0x58a27c
+Segment:  .rodata
+Size:     15 bytes
+--------------------
+
+Definition:
+.rodata:0x58a27c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a510
+    Disasm: _addiu a0,a0,-0x5d84
+
+[*] All References (Address only):
+    .rodata:0x58a27c DATA XREF: rtwl_security_buf+0x714

@@ -1,0 +1,18 @@
+Variable: s_%d_day%s,_%02d:%02d:%02d_0057e3e4
+Address:  0x57e3e4
+Segment:  .rodata
+Size:     25 bytes
+--------------------
+
+Definition:
+.rodata:0x57e3e4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: reltime (0x418228)
+    Xref:     0x4182cc
+    Disasm: addiu a1,a1,-0x1c1c
+
+[*] All References (Address only):
+    .rodata:0x57e3e4 DATA XREF: reltime+0xa4

@@ -1,0 +1,23 @@
+Variable: PTR_pipe_005d7c3c
+Address:  0x5d7c3c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7c3c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00417440 (0x417440)
+    Xref:     0x417464
+    Disasm: lw t9,-0x71e4(gp)
+
+    Function: FUN_00417080 (0x417080)
+    Xref:     0x4170ac
+    Disasm: lw t9,-0x71e4(gp)
+
+[*] All References (Address only):
+    .got:0x5d7c3c DATA XREF: FUN_00417440+0x24
+    .got:0x5d7c3c DATA XREF: FUN_00417080+0x2c

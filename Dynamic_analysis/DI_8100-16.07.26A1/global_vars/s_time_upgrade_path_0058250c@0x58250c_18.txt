@@ -1,0 +1,33 @@
+Variable: s_time_upgrade_path_0058250c
+Address:  0x58250c
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x58250c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042e5d0 (0x42e5d0)
+    Xref:     0x42e648
+    Disasm: addiu a1,s8,0x250c
+
+    Function: FUN_0042e5d0 (0x42e5d0)
+    Xref:     0x42e728
+    Disasm: _move a1,s0
+
+    Function: FUN_0042e5d0 (0x42e5d0)
+    Xref:     0x42e738
+    Disasm: move a0,s0
+
+    Function: FUN_0042e280 (0x42e280)
+    Xref:     0x42e310
+    Disasm: _addiu a0,a0,0x250c
+
+[*] All References (Address only):
+    .rodata:0x58250c DATA XREF: FUN_0042e5d0+0x78
+    .rodata:0x58250c DATA XREF: FUN_0042e5d0+0x158
+    .rodata:0x58250c DATA XREF: FUN_0042e5d0+0x168
+    .rodata:0x58250c DATA XREF: FUN_0042e280+0x90

@@ -1,0 +1,23 @@
+Variable: PTR_defaults_asp_timer_fun_005d75ac
+Address:  0x5d75ac
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d75ac .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: defaults_asp (0x442850)
+    Xref:     0x4428cc
+    Disasm: lw a1,-0x7874(gp)
+
+    Function: FUN_00442bbc (0x442bbc)
+    Xref:     0x442c1c
+    Disasm: _lw t9,-0x7874(gp)
+
+[*] All References (Address only):
+    .got:0x5d75ac DATA XREF: defaults_asp+0x7c
+    .got:0x5d75ac DATA XREF: FUN_00442bbc+0x60

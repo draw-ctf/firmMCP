@@ -1,0 +1,13 @@
+Variable: data_005120f0
+Address:  0x5120f0
+Segment:  .rodata
+Size:     5964 bytes
+--------------------
+
+Definition:
+.rodata:0x5120f0 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

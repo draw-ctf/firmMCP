@@ -1,0 +1,18 @@
+Variable: s_{"u":"%s"_}_00580c5c
+Address:  0x580c5c
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x580c5c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: rd_data (0x4267a8)
+    Xref:     0x42691c
+    Disasm: _addiu a1,a1,0xc5c
+
+[*] All References (Address only):
+    .rodata:0x580c5c DATA XREF: rd_data+0x174

@@ -1,0 +1,13 @@
+Variable: data_0040adbc
+Address:  0x40adbc
+Segment:  .dynstr
+Size:     14 bytes
+--------------------
+
+Definition:
+.dynstr:0x40adbc .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

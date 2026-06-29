@@ -1,0 +1,28 @@
+Variable: s_RekeyInterval_00589f1c
+Address:  0x589f1c
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x589f1c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: confWPA (0x47817c)
+    Xref:     0x4781d8
+    Disasm: _addiu a1,s4,-0x60e4
+
+    Function: confWPA (0x47817c)
+    Xref:     0x478230
+    Disasm: addiu a1,s4,-0x60e4
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a494
+    Disasm: _addiu a0,a0,-0x60e4
+
+[*] All References (Address only):
+    .rodata:0x589f1c DATA XREF: confWPA+0x5c
+    .rodata:0x589f1c DATA XREF: confWPA+0xb4
+    .rodata:0x589f1c DATA XREF: rtwl_security_buf+0x698

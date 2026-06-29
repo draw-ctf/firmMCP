@@ -1,0 +1,18 @@
+Variable: PTR_jhl_ddns_del_005d809c
+Address:  0x5d809c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d809c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: ddns_asp (0x41f82c)
+    Xref:     0x41f9c8
+    Disasm: lw t9,-0x6d84(gp)
+
+[*] All References (Address only):
+    .got:0x5d809c DATA XREF: ddns_asp+0x19c

@@ -1,0 +1,38 @@
+Variable: PTR_wayos_version_005d8068
+Address:  0x5d8068
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8068 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042c45c (0x42c45c)
+    Xref:     0x42c500
+    Disasm: lw v1,-0x6db8(gp)
+
+    Function: dlink_index_data (0x48305c)
+    Xref:     0x483110
+    Disasm: lw v1,-0x6db8(gp)
+
+    Function: upgrade_data (0x42c5c8)
+    Xref:     0x42c6d0
+    Disasm: lw a0,-0x6db8(gp)
+
+    Function: menu_1_1_data (0x482de0)
+    Xref:     0x482ec8
+    Disasm: lw v1,-0x6db8(gp)
+
+    Function: FUN_0042e280 (0x42e280)
+    Xref:     0x42e35c
+    Disasm: lw a0,-0x6db8(gp)
+
+[*] All References (Address only):
+    .got:0x5d8068 DATA XREF: FUN_0042c45c+0xa4
+    .got:0x5d8068 DATA XREF: dlink_index_data+0xb4
+    .got:0x5d8068 DATA XREF: upgrade_data+0x108
+    .got:0x5d8068 DATA XREF: menu_1_1_data+0xe8
+    .got:0x5d8068 DATA XREF: FUN_0042e280+0xdc

@@ -1,0 +1,53 @@
+Variable: PTR_jhl_check_wanup_005d7a80
+Address:  0x5d7a80
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7a80 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: jhl_nat_onebyone_add_iface (0x421cd4)
+    Xref:     0x421e90
+    Disasm: _lw t9,-0x73a0(gp)
+
+    Function: jhl_nat_more_del_wanip (0x423e60)
+    Xref:     0x423ffc
+    Disasm: _lw t9,-0x73a0(gp)
+
+    Function: usb_3g_status_data (0x45621c)
+    Xref:     0x456334
+    Disasm: lw t9,-0x73a0(gp)
+
+    Function: usb_3g_status_data (0x45621c)
+    Xref:     0x456428
+    Disasm: lw t9,-0x73a0(gp)
+
+    Function: jhl_nat_more_add_wanip (0x423af0)
+    Xref:     0x423c8c
+    Disasm: _lw t9,-0x73a0(gp)
+
+    Function: jhl_nat_onebyone_del_iface (0x421f44)
+    Xref:     0x4220c0
+    Disasm: _lw t9,-0x73a0(gp)
+
+    Function: FUN_0041a3c4 (0x41a3c4)
+    Xref:     0x41a580
+    Disasm: lw t9,-0x73a0(gp)
+
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418ba4
+    Disasm: lw t9,-0x73a0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7a80 DATA XREF: jhl_nat_onebyone_add_iface+0x1bc
+    .got:0x5d7a80 DATA XREF: jhl_nat_more_del_wanip+0x19c
+    .got:0x5d7a80 DATA XREF: usb_3g_status_data+0x118
+    .got:0x5d7a80 DATA XREF: usb_3g_status_data+0x20c
+    .got:0x5d7a80 DATA XREF: jhl_nat_more_add_wanip+0x19c
+    .got:0x5d7a80 DATA XREF: jhl_nat_onebyone_del_iface+0x17c
+    .got:0x5d7a80 DATA XREF: FUN_0041a3c4+0x1bc
+    .got:0x5d7a80 DATA XREF: state_view_data+0x3c4

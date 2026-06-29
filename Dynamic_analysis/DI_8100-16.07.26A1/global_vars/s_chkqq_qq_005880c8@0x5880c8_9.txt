@@ -1,0 +1,83 @@
+Variable: s_chkqq_qq_005880c8
+Address:  0x5880c8
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x5880c8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: chk_qq_asp (0x4680c0)
+    Xref:     0x468400
+    Disasm: _addiu a0,s5,-0x7f38
+
+    Function: chk_qq_asp (0x4680c0)
+    Xref:     0x468448
+    Disasm: addiu a0,s5,-0x7f38
+
+    Function: chk_qq_asp (0x4680c0)
+    Xref:     0x46849c
+    Disasm: _addiu a0,s1,-0x7f38
+
+    Function: chk_qq_asp (0x4680c0)
+    Xref:     0x4684d8
+    Disasm: addiu a0,s1,-0x7f38
+
+    Function: chk_qq_asp (0x4680c0)
+    Xref:     0x46865c
+    Disasm: addiu a0,s5,-0x7f38
+
+    Function: chk_qq_asp (0x4680c0)
+    Xref:     0x468674
+    Disasm: addiu a0,s5,-0x7f38
+
+    Function: chk_qq_asp (0x4680c0)
+    Xref:     0x46854c
+    Disasm: _addiu a0,s0,-0x7f38
+
+    Function: chk_qq_asp (0x4680c0)
+    Xref:     0x468594
+    Disasm: addiu a0,s0,-0x7f38
+
+    Function: chk_qq_asp (0x4680c0)
+    Xref:     0x4682b4
+    Disasm: addiu a0,s4,-0x7f38
+
+    Function: chk_qq_asp (0x4680c0)
+    Xref:     0x46830c
+    Disasm: _addiu a0,s4,-0x7f38
+
+    Function: chk_qq_asp (0x4680c0)
+    Xref:     0x468348
+    Disasm: addiu a0,s4,-0x7f38
+
+    Function: chk_qq_asp (0x4680c0)
+    Xref:     0x468644
+    Disasm: addiu a0,s4,-0x7f38
+
+    Function: chk_qq_asp (0x4680c0)
+    Xref:     0x468614
+    Disasm: _addiu a0,a0,-0x7f38
+
+    Function: chk_qq_data (0x467e1c)
+    Xref:     0x467e88
+    Disasm: _addiu a0,a0,-0x7f38
+
+[*] All References (Address only):
+    .rodata:0x5880c8 DATA XREF: chk_qq_asp+0x340
+    .rodata:0x5880c8 DATA XREF: chk_qq_asp+0x388
+    .rodata:0x5880c8 DATA XREF: chk_qq_asp+0x3dc
+    .rodata:0x5880c8 DATA XREF: chk_qq_asp+0x418
+    .rodata:0x5880c8 DATA XREF: chk_qq_asp+0x59c
+    .rodata:0x5880c8 DATA XREF: chk_qq_asp+0x5b4
+    .rodata:0x5880c8 DATA XREF: chk_qq_asp+0x48c
+    .rodata:0x5880c8 DATA XREF: chk_qq_asp+0x4d4
+    .rodata:0x5880c8 DATA XREF: chk_qq_asp+0x1f4
+    .rodata:0x5880c8 DATA XREF: chk_qq_asp+0x24c
+    .rodata:0x5880c8 DATA XREF: chk_qq_asp+0x288
+    .rodata:0x5880c8 DATA XREF: chk_qq_asp+0x584
+    .rodata:0x5880c8 DATA XREF: chk_qq_asp+0x554
+    .rodata:0x5880c8 DATA XREF: chk_qq_data+0x6c

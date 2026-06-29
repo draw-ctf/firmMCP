@@ -1,0 +1,18 @@
+Variable: s_accept_0058786c
+Address:  0x58786c
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x58786c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: acc_asp (0x460324)
+    Xref:     0x460a44
+    Disasm: _addiu a1,a1,0x786c
+
+[*] All References (Address only):
+    .rodata:0x58786c DATA XREF: acc_asp+0x720

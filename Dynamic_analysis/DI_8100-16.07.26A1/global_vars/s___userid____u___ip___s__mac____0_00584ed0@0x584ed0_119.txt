@@ -1,0 +1,18 @@
+Variable: s_{"userid":"%u","ip":%s,"mac":"%0_00584ed0
+Address:  0x584ed0
+Segment:  .rodata
+Size:     119 bytes
+--------------------
+
+Definition:
+.rodata:0x584ed0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00448694 (0x448694)
+    Xref:     0x4487cc
+    Disasm: addiu a1,s6,0x4ed0
+
+[*] All References (Address only):
+    .rodata:0x584ed0 DATA XREF: FUN_00448694+0x138

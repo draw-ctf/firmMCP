@@ -1,0 +1,23 @@
+Variable: s_all:%u_;_TCP:%u;UDP:%u;ICMP:%u;O_00583418
+Address:  0x583418
+Segment:  .rodata
+Size:     40 bytes
+--------------------
+
+Definition:
+.rodata:0x583418 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: hixx_data (0x435d3c)
+    Xref:     0x435ec8
+    Disasm: addiu a1,s1,0x3418
+
+    Function: hixx_data (0x435d3c)
+    Xref:     0x435efc
+    Disasm: addiu a1,s1,0x3418
+
+[*] All References (Address only):
+    .rodata:0x583418 DATA XREF: hixx_data+0x18c
+    .rodata:0x583418 DATA XREF: hixx_data+0x1c0

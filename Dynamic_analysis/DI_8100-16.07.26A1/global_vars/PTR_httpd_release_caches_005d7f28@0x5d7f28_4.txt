@@ -1,0 +1,53 @@
+Variable: PTR_httpd_release_caches_005d7f28
+Address:  0x5d7f28
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7f28 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_enable_write (0x40e5a4)
+    Xref:     0x40e7b0
+    Disasm: lw t9,-0x6ef8(gp)
+
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x4573f0
+    Disasm: lw t9,-0x6ef8(gp)
+
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x4574c8
+    Disasm: lw t9,-0x6ef8(gp)
+
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x457a70
+    Disasm: lw t9,-0x6ef8(gp)
+
+    Function: httpd_conn_send_finish (0x413e2c)
+    Xref:     0x4140fc
+    Disasm: lw t9,-0x6ef8(gp)
+
+    Function: httpd_conn_send_finish (0x413e2c)
+    Xref:     0x414130
+    Disasm: lw t9,-0x6ef8(gp)
+
+    Function: httpd_conn_close (0x413624)
+    Xref:     0x413808
+    Disasm: lw t9,-0x6ef8(gp)
+
+    Function: httpd_conn_close (0x413624)
+    Xref:     0x41382c
+    Disasm: lw t9,-0x6ef8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7f28 DATA XREF: httpd_enable_write+0x20c
+    .got:0x5d7f28 DATA XREF: usb_upload_do_rcv+0x198
+    .got:0x5d7f28 DATA XREF: usb_upload_do_rcv+0x270
+    .got:0x5d7f28 DATA XREF: usb_upload_do_rcv+0x818
+    .got:0x5d7f28 DATA XREF: httpd_conn_send_finish+0x2d0
+    .got:0x5d7f28 DATA XREF: httpd_conn_send_finish+0x304
+    .got:0x5d7f28 DATA XREF: httpd_conn_close+0x1e4
+    .got:0x5d7f28 DATA XREF: httpd_conn_close+0x208

@@ -1,0 +1,19 @@
+Variable: s_image/jpeg_00485adc
+Address:  0x485adc
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x485adc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_find_type (0x40c4c0)
+    Xref:     0x40c614
+    Disasm: _lw v0,0x10(v0)
+
+[*] All References (Address only):
+    .rodata:0x485adc DATA XREF: httpd_find_type+0x154
+    .rodata:0x485adc DATA XREF: 0x5d10d4

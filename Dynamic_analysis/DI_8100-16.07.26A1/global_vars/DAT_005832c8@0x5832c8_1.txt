@@ -1,0 +1,23 @@
+Variable: DAT_005832c8
+Address:  0x5832c8
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x5832c8 .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: hictlistxx2_data (0x434814)
+    Xref:     0x434ce8
+    Disasm: lbu t1,0x14(v0)
+
+    Function: hixx_data (0x435d3c)
+    Xref:     0x436018
+    Disasm: lbu t1,0x14(v0)
+
+[*] All References (Address only):
+    .rodata:0x5832c8 DATA XREF: hictlistxx2_data+0x4d4
+    .rodata:0x5832c8 DATA XREF: hixx_data+0x2dc

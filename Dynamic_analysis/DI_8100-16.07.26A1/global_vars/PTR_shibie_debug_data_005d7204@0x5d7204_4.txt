@@ -1,0 +1,18 @@
+Variable: PTR_shibie_debug_data_005d7204
+Address:  0x5d7204
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7204 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043dadc (0x43dadc)
+    Xref:     0x43dc18
+    Disasm: lw t9,-0x7c1c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7204 DATA XREF: FUN_0043dadc+0x13c

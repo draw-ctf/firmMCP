@@ -1,0 +1,18 @@
+Variable: PTR_httpd_cgi_user_check_admin_005d7bf0
+Address:  0x5d7bf0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7bf0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: login_cgi (0x41a6f4)
+    Xref:     0x41a80c
+    Disasm: _lw t9,-0x7230(gp)
+
+[*] All References (Address only):
+    .got:0x5d7bf0 DATA XREF: login_cgi+0x118

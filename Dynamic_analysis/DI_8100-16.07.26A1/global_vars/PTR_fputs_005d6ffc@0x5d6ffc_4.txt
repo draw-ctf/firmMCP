@@ -1,0 +1,18 @@
+Variable: PTR_fputs_005d6ffc
+Address:  0x5d6ffc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6ffc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00427a64 (0x427a64)
+    Xref:     0x427b54
+    Disasm: lw t9,-0x7e24(gp)
+
+[*] All References (Address only):
+    .got:0x5d6ffc DATA XREF: FUN_00427a64+0xf0

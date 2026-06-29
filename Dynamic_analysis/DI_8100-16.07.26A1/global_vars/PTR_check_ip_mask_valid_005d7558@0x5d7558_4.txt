@@ -1,0 +1,23 @@
+Variable: PTR_check_ip_mask_valid_005d7558
+Address:  0x5d7558
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7558 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: shut_set_asp (0x4835f8)
+    Xref:     0x4836e0
+    Disasm: lw t9,-0x78c8(gp)
+
+    Function: base_network1_asp (0x41e374)
+    Xref:     0x41e3f0
+    Disasm: lw t9,-0x78c8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7558 DATA XREF: shut_set_asp+0xe8
+    .got:0x5d7558 DATA XREF: base_network1_asp+0x7c

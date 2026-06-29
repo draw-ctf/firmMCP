@@ -1,0 +1,18 @@
+Variable: PTR___httpd_conn_m_alloc_005d7728
+Address:  0x5d7728
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7728 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_conn_add (0x413438)
+    Xref:     0x413468
+    Disasm: lw t9,-0x76f8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7728 DATA XREF: httpd_conn_add+0x30

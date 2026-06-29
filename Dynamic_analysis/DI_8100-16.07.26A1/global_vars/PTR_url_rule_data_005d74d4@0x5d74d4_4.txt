@@ -1,0 +1,28 @@
+Variable: PTR_url_rule_data_005d74d4
+Address:  0x5d74d4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d74d4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: url_rule_asp (0x481784)
+    Xref:     0x481b4c
+    Disasm: _lw t9,-0x794c(gp)
+
+    Function: url_rule_asp (0x481784)
+    Xref:     0x481b80
+    Disasm: lw t9,-0x794c(gp)
+
+    Function: url_rule_asp (0x481784)
+    Xref:     0x481dc4
+    Disasm: _lw t9,-0x794c(gp)
+
+[*] All References (Address only):
+    .got:0x5d74d4 DATA XREF: url_rule_asp+0x3c8
+    .got:0x5d74d4 DATA XREF: url_rule_asp+0x3fc
+    .got:0x5d74d4 DATA XREF: url_rule_asp+0x640

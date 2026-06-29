@@ -1,0 +1,18 @@
+Variable: s_{"ret":1,"msg":"mod_is_err"}_00581b6c
+Address:  0x581b6c
+Segment:  .rodata
+Size:     32 bytes
+--------------------
+
+Definition:
+.rodata:0x581b6c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042b08c (0x42b08c)
+    Xref:     0x42b1bc
+    Disasm: lw v1,0x1b6c(v0)
+
+[*] All References (Address only):
+    .rodata:0x581b6c DATA XREF: FUN_0042b08c+0x130

@@ -1,0 +1,23 @@
+Variable: s_vlan1ports_00584688
+Address:  0x584688
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x584688 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00442e58 (0x442e58)
+    Xref:     0x442ee4
+    Disasm: addiu a0,s4,0x4688
+
+    Function: FUN_00442e58 (0x442e58)
+    Xref:     0x443044
+    Disasm: addiu a0,s4,0x4688
+
+[*] All References (Address only):
+    .rodata:0x584688 DATA XREF: FUN_00442e58+0x8c
+    .rodata:0x584688 DATA XREF: FUN_00442e58+0x1ec

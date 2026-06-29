@@ -1,0 +1,23 @@
+Variable: PTR_ip_group_data_005d7510
+Address:  0x5d7510
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7510 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: ip_group_asp (0x439a18)
+    Xref:     0x439cd8
+    Disasm: _lw t9,-0x7910(gp)
+
+    Function: ip_group_asp (0x439a18)
+    Xref:     0x439d20
+    Disasm: lw t9,-0x7910(gp)
+
+[*] All References (Address only):
+    .got:0x5d7510 DATA XREF: ip_group_asp+0x2c0
+    .got:0x5d7510 DATA XREF: ip_group_asp+0x308

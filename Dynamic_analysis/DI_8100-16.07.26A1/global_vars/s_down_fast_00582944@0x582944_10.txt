@@ -1,0 +1,18 @@
+Variable: s_down_fast_00582944
+Address:  0x582944
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x582944 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: qos_asp (0x42fc90)
+    Xref:     0x43051c
+    Disasm: _addiu a1,v0,0x2944
+
+[*] All References (Address only):
+    .rodata:0x582944 DATA XREF: qos_asp+0x88c

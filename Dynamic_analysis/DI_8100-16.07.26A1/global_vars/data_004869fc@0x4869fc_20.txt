@@ -1,0 +1,13 @@
+Variable: data_004869fc
+Address:  0x4869fc
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x4869fc .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

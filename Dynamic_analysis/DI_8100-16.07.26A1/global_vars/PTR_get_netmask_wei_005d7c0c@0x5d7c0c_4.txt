@@ -1,0 +1,23 @@
+Variable: PTR_get_netmask_wei_005d7c0c
+Address:  0x5d7c0c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7c0c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: pppoe_base_asp (0x446024)
+    Xref:     0x44637c
+    Disasm: lw t9,-0x7214(gp)
+
+    Function: pppoe_base_asp (0x446024)
+    Xref:     0x44670c
+    Disasm: lw t9,-0x7214(gp)
+
+[*] All References (Address only):
+    .got:0x5d7c0c DATA XREF: pppoe_base_asp+0x358
+    .got:0x5d7c0c DATA XREF: pppoe_base_asp+0x6e8

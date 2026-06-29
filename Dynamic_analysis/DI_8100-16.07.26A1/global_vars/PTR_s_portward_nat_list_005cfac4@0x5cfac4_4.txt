@@ -1,0 +1,33 @@
+Variable: PTR_s_portward_nat_list_005cfac4
+Address:  0x5cfac4
+Segment:  .data.rel.ro
+Size:     4 bytes
+--------------------
+
+Definition:
+.data.rel.ro:0x5cfac4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00422ae0 (0x422ae0)
+    Xref:     0x4231a0
+    Disasm: _lw a0,0x0(v0)
+
+    Function: FUN_00422ae0 (0x422ae0)
+    Xref:     0x42330c
+    Disasm: lw a0,0x0(v0)
+
+    Function: FUN_00422ae0 (0x422ae0)
+    Xref:     0x422f48
+    Disasm: lw a0,0x0(v0)
+
+    Function: FUN_00422ae0 (0x422ae0)
+    Xref:     0x422fdc
+    Disasm: _lw a0,0x0(v0)
+
+[*] All References (Address only):
+    .data.rel.ro:0x5cfac4 DATA XREF: FUN_00422ae0+0x6c0
+    .data.rel.ro:0x5cfac4 DATA XREF: FUN_00422ae0+0x82c
+    .data.rel.ro:0x5cfac4 DATA XREF: FUN_00422ae0+0x468
+    .data.rel.ro:0x5cfac4 DATA XREF: FUN_00422ae0+0x4fc

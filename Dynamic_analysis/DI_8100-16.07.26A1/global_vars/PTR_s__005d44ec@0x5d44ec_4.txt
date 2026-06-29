@@ -1,0 +1,18 @@
+Variable: PTR_s__005d44ec
+Address:  0x5d44ec
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d44ec .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: macset_data (0x420410)
+    Xref:     0x420454
+    Disasm: lw t3,0xc(v1)
+
+[*] All References (Address only):
+    .data:0x5d44ec DATA XREF: macset_data+0x44

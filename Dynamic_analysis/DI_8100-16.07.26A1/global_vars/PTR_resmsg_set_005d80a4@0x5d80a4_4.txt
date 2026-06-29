@@ -1,0 +1,18 @@
+Variable: PTR_resmsg_set_005d80a4
+Address:  0x5d80a4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d80a4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: save_variables (0x42b95c)
+    Xref:     0x42bce4
+    Disasm: lw t9,-0x6d7c(gp)
+
+[*] All References (Address only):
+    .got:0x5d80a4 DATA XREF: save_variables+0x388

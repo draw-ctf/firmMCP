@@ -1,0 +1,33 @@
+Variable: s_time_upgrade_bb_005824fc
+Address:  0x5824fc
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x5824fc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042e5d0 (0x42e5d0)
+    Xref:     0x42e63c
+    Disasm: _addiu a1,s7,0x24fc
+
+    Function: FUN_0042e5d0 (0x42e5d0)
+    Xref:     0x42e6dc
+    Disasm: _move a1,s2
+
+    Function: FUN_0042e5d0 (0x42e5d0)
+    Xref:     0x42e6ec
+    Disasm: move a0,s2
+
+    Function: FUN_0042e280 (0x42e280)
+    Xref:     0x42e2e8
+    Disasm: _addiu a0,a0,0x24fc
+
+[*] All References (Address only):
+    .rodata:0x5824fc DATA XREF: FUN_0042e5d0+0x6c
+    .rodata:0x5824fc DATA XREF: FUN_0042e5d0+0x10c
+    .rodata:0x5824fc DATA XREF: FUN_0042e5d0+0x11c
+    .rodata:0x5824fc DATA XREF: FUN_0042e280+0x68

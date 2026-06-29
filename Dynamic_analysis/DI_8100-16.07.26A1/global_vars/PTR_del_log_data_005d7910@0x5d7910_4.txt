@@ -1,0 +1,33 @@
+Variable: PTR_del_log_data_005d7910
+Address:  0x5d7910
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7910 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: dlink_sys_log_asp (0x4534d8)
+    Xref:     0x453514
+    Disasm: lw t9,-0x7510(gp)
+
+    Function: sys_log_asp (0x45356c)
+    Xref:     0x453758
+    Disasm: lw t9,-0x7510(gp)
+
+    Function: sys_log_asp (0x45356c)
+    Xref:     0x453770
+    Disasm: _lw t9,-0x7510(gp)
+
+    Function: sys_log_asp (0x45356c)
+    Xref:     0x45369c
+    Disasm: _lw t9,-0x7510(gp)
+
+[*] All References (Address only):
+    .got:0x5d7910 DATA XREF: dlink_sys_log_asp+0x3c
+    .got:0x5d7910 DATA XREF: sys_log_asp+0x1ec
+    .got:0x5d7910 DATA XREF: sys_log_asp+0x204
+    .got:0x5d7910 DATA XREF: sys_log_asp+0x130

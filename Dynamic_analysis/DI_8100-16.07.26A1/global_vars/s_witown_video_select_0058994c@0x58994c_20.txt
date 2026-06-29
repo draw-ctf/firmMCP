@@ -1,0 +1,23 @@
+Variable: s_witown_video_select_0058994c
+Address:  0x58994c
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x58994c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047688c (0x47688c)
+    Xref:     0x476974
+    Disasm: _addiu a0,a0,-0x66b4
+
+    Function: FUN_00476af4 (0x476af4)
+    Xref:     0x476e70
+    Disasm: _addiu a0,a0,-0x66b4
+
+[*] All References (Address only):
+    .rodata:0x58994c DATA XREF: FUN_0047688c+0xe8
+    .rodata:0x58994c DATA XREF: FUN_00476af4+0x37c

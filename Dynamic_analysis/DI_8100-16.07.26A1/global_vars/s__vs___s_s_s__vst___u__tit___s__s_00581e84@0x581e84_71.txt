@@ -1,0 +1,18 @@
+Variable: s_{vs:'%s%s%s',vst:'%u',tit:'%s',s_00581e84
+Address:  0x581e84
+Segment:  .rodata
+Size:     71 bytes
+--------------------
+
+Definition:
+.rodata:0x581e84 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042c45c (0x42c45c)
+    Xref:     0x42c544
+    Disasm: addiu a1,a1,0x1e84
+
+[*] All References (Address only):
+    .rodata:0x581e84 DATA XREF: FUN_0042c45c+0xe8

@@ -1,0 +1,24 @@
+Variable: s_ct_udp_timeout_005801f4
+Address:  0x5801f4
+Segment:  .rodata
+Size:     15 bytes
+--------------------
+
+Definition:
+.rodata:0x5801f4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: tcgl_data (0x4201f4)
+    Xref:     0x42023c
+    Disasm: sw a1,0x24(sp)
+
+    Function: tcgl_data (0x4201f4)
+    Xref:     0x42022c
+    Disasm: lw a1,0x4(v0)
+
+[*] All References (Address only):
+    .rodata:0x5801f4 DATA XREF: tcgl_data+0x48
+    .rodata:0x5801f4 DATA XREF: tcgl_data+0x38
+    .rodata:0x5801f4 DATA XREF: 0x5d44c0

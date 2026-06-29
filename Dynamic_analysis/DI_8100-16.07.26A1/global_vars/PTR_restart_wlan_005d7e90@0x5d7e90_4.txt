@@ -1,0 +1,23 @@
+Variable: PTR_restart_wlan_005d7e90
+Address:  0x5d7e90
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7e90 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047d688 (0x47d688)
+    Xref:     0x47da30
+    Disasm: lw t9,-0x6f90(gp)
+
+    Function: FUN_0047cbd0 (0x47cbd0)
+    Xref:     0x47cd48
+    Disasm: lw t9,-0x6f90(gp)
+
+[*] All References (Address only):
+    .got:0x5d7e90 DATA XREF: FUN_0047d688+0x3a8
+    .got:0x5d7e90 DATA XREF: FUN_0047cbd0+0x178

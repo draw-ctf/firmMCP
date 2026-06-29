@@ -1,0 +1,18 @@
+Variable: s_{"type":%s,"ips":"%s","wayos_xq"_005861c8
+Address:  0x5861c8
+Segment:  .rodata
+Size:     39 bytes
+--------------------
+
+Definition:
+.rodata:0x5861c8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: thdbase_data (0x453028)
+    Xref:     0x4530d8
+    Disasm: _addiu a1,a1,0x61c8
+
+[*] All References (Address only):
+    .rodata:0x5861c8 DATA XREF: thdbase_data+0xb0

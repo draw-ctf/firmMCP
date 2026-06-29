@@ -1,0 +1,18 @@
+Variable: s_"time_type":"%s"}_0057ff88
+Address:  0x57ff88
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x57ff88 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: base_time_data (0x41eb00)
+    Xref:     0x41ec1c
+    Disasm: _addiu a1,a1,-0x78
+
+[*] All References (Address only):
+    .rodata:0x57ff88 DATA XREF: base_time_data+0x11c

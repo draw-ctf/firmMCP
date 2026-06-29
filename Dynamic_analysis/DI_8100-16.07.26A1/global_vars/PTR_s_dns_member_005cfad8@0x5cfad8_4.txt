@@ -1,0 +1,48 @@
+Variable: PTR_s_dns_member_005cfad8
+Address:  0x5cfad8
+Segment:  .data.rel.ro
+Size:     4 bytes
+--------------------
+
+Definition:
+.data.rel.ro:0x5cfad8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: dns_member_asp (0x46fcb4)
+    Xref:     0x46fe64
+    Disasm: lw a0,0x0(a3)
+
+    Function: dns_member_asp (0x46fcb4)
+    Xref:     0x46fe60
+    Disasm: addiu a3,a3,-0x528
+
+    Function: dns_member_asp (0x46fcb4)
+    Xref:     0x46ff34
+    Disasm: lw a0,0x0(v1)
+
+    Function: dns_member_asp (0x46fcb4)
+    Xref:     0x46ffa8
+    Disasm: lw a0,0x0(a3)
+
+    Function: dns_member_asp (0x46fcb4)
+    Xref:     0x46ffa4
+    Disasm: addiu a3,a3,-0x528
+
+    Function: dns_member_asp (0x46fcb4)
+    Xref:     0x470138
+    Disasm: lw a0,0x0(v1)
+
+    Function: dns_member_asp (0x46fcb4)
+    Xref:     0x4701a4
+    Disasm: lw a0,0x0(v0)
+
+[*] All References (Address only):
+    .data.rel.ro:0x5cfad8 DATA XREF: dns_member_asp+0x1b0
+    .data.rel.ro:0x5cfad8 DATA XREF: dns_member_asp+0x1ac
+    .data.rel.ro:0x5cfad8 DATA XREF: dns_member_asp+0x280
+    .data.rel.ro:0x5cfad8 DATA XREF: dns_member_asp+0x2f4
+    .data.rel.ro:0x5cfad8 DATA XREF: dns_member_asp+0x2f0
+    .data.rel.ro:0x5cfad8 DATA XREF: dns_member_asp+0x484
+    .data.rel.ro:0x5cfad8 DATA XREF: dns_member_asp+0x4f0

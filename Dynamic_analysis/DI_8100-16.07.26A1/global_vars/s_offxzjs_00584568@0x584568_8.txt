@@ -1,0 +1,23 @@
+Variable: s_offxzjs_00584568
+Address:  0x584568
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x584568 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x441e20
+    Disasm: addiu a1,a1,0x4568
+
+    Function: usersfile_cgi (0x4477d0)
+    Xref:     0x447cc0
+    Disasm: _addiu a1,a1,0x4568
+
+[*] All References (Address only):
+    .rodata:0x584568 DATA XREF: restore_usb_cgi+0xec8
+    .rodata:0x584568 DATA XREF: usersfile_cgi+0x4f0

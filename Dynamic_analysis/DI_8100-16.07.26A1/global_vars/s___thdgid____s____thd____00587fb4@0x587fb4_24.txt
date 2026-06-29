@@ -1,0 +1,18 @@
+Variable: s_{"thdgid":"%s'","thd":"_00587fb4
+Address:  0x587fb4
+Segment:  .rodata
+Size:     24 bytes
+--------------------
+
+Definition:
+.rodata:0x587fb4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: thdinfo_list_data (0x4674c8)
+    Xref:     0x4676a4
+    Disasm: _addiu a1,a1,0x7fb4
+
+[*] All References (Address only):
+    .rodata:0x587fb4 DATA XREF: thdinfo_list_data+0x1dc

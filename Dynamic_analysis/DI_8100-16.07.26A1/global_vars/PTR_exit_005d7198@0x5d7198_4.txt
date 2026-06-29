@@ -1,0 +1,28 @@
+Variable: PTR_exit_005d7198
+Address:  0x5d7198
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7198 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00417440 (0x417440)
+    Xref:     0x417518
+    Disasm: lw t9,-0x7c88(gp)
+
+    Function: FUN_00417080 (0x417080)
+    Xref:     0x417280
+    Disasm: lw t9,-0x7c88(gp)
+
+    Function: start_wan_reconn_parm (0x41bf98)
+    Xref:     0x41c298
+    Disasm: lw t9,-0x7c88(gp)
+
+[*] All References (Address only):
+    .got:0x5d7198 DATA XREF: FUN_00417440+0xd8
+    .got:0x5d7198 DATA XREF: FUN_00417080+0x200
+    .got:0x5d7198 DATA XREF: start_wan_reconn_parm+0x300

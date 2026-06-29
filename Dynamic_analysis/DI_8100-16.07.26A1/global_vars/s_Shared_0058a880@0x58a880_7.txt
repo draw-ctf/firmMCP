@@ -1,0 +1,18 @@
+Variable: s_Shared_0058a880
+Address:  0x58a880
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x58a880 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: getWPSAuthMode (0x47dfbc)
+    Xref:     0x47e0b4
+    Disasm: _addiu a1,a1,-0x5780
+
+[*] All References (Address only):
+    .rodata:0x58a880 DATA XREF: getWPSAuthMode+0xf8

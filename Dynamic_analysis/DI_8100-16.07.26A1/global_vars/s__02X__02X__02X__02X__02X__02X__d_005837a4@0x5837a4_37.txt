@@ -1,0 +1,18 @@
+Variable: s_%02X:%02X:%02X:%02X:%02X:%02X|%d_005837a4
+Address:  0x5837a4
+Segment:  .rodata
+Size:     37 bytes
+--------------------
+
+Definition:
+.rodata:0x5837a4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ddos_fy_black_list (0x43aaac)
+    Xref:     0x43aba0
+    Disasm: addiu a1,s7,0x37a4
+
+[*] All References (Address only):
+    .rodata:0x5837a4 DATA XREF: ddos_fy_black_list+0xf4

@@ -1,0 +1,23 @@
+Variable: s_SHIBIE_menu_0058169c
+Address:  0x58169c
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x58169c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042a6fc (0x42a6fc)
+    Xref:     0x42a74c
+    Disasm: addiu a0,s0,0x169c
+
+    Function: FUN_0042a6fc (0x42a6fc)
+    Xref:     0x42a9f0
+    Disasm: _addiu a0,s0,0x169c
+
+[*] All References (Address only):
+    .rodata:0x58169c DATA XREF: FUN_0042a6fc+0x50
+    .rodata:0x58169c DATA XREF: FUN_0042a6fc+0x2f4

@@ -1,0 +1,18 @@
+Variable: s_speed_down_00584ffc
+Address:  0x584ffc
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x584ffc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: user_asp (0x44923c)
+    Xref:     0x4493dc
+    Disasm: _addiu a1,a1,0x4ffc
+
+[*] All References (Address only):
+    .rodata:0x584ffc DATA XREF: user_asp+0x1a0

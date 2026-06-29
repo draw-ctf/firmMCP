@@ -1,0 +1,28 @@
+Variable: PTR_nvram_commit_005d75f0
+Address:  0x5d75f0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d75f0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042c88c (0x42c88c)
+    Xref:     0x42c960
+    Disasm: lw t9,-0x7830(gp)
+
+    Function: switch_port_speed_asp (0x45bec8)
+    Xref:     0x45bfd8
+    Disasm: lw t9,-0x7830(gp)
+
+    Function: FUN_0045cac8 (0x45cac8)
+    Xref:     0x45cb8c
+    Disasm: lw t9,-0x7830(gp)
+
+[*] All References (Address only):
+    .got:0x5d75f0 DATA XREF: FUN_0042c88c+0xd4
+    .got:0x5d75f0 DATA XREF: switch_port_speed_asp+0x110
+    .got:0x5d75f0 DATA XREF: FUN_0045cac8+0xc4

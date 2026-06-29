@@ -1,0 +1,13 @@
+Variable: data_004096ef
+Address:  0x4096ef
+Segment:  .dynstr
+Size:     20 bytes
+--------------------
+
+Definition:
+.dynstr:0x4096ef .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

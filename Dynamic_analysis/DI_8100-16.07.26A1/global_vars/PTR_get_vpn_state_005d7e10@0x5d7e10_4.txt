@@ -1,0 +1,18 @@
+Variable: PTR_get_vpn_state_005d7e10
+Address:  0x5d7e10
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7e10 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: vpn_state_data (0x46e698)
+    Xref:     0x46e6e0
+    Disasm: lw t9,-0x7010(gp)
+
+[*] All References (Address only):
+    .got:0x5d7e10 DATA XREF: vpn_state_data+0x48

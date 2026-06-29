@@ -1,0 +1,28 @@
+Variable: s_urlto_0058b3f4
+Address:  0x58b3f4
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x58b3f4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: url_rule_data (0x481410)
+    Xref:     0x481508
+    Disasm: _addiu a0,a0,-0x4c0c
+
+    Function: FUN_0048161c (0x48161c)
+    Xref:     0x4816a8
+    Disasm: _addiu a0,a0,-0x4c0c
+
+    Function: url_rule_asp (0x481784)
+    Xref:     0x481d74
+    Disasm: _addiu a0,a0,-0x4c0c
+
+[*] All References (Address only):
+    .rodata:0x58b3f4 DATA XREF: url_rule_data+0xf8
+    .rodata:0x58b3f4 DATA XREF: FUN_0048161c+0x8c
+    .rodata:0x58b3f4 DATA XREF: url_rule_asp+0x5f0

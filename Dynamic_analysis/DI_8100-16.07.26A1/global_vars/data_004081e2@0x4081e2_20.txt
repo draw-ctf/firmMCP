@@ -1,0 +1,13 @@
+Variable: data_004081e2
+Address:  0x4081e2
+Segment:  .dynstr
+Size:     20 bytes
+--------------------
+
+Definition:
+.dynstr:0x4081e2 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

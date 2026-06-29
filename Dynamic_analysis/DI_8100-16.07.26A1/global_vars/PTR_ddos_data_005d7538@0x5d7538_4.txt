@@ -1,0 +1,28 @@
+Variable: PTR_ddos_data_005d7538
+Address:  0x5d7538
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7538 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: ddos_asp (0x43b484)
+    Xref:     0x43b894
+    Disasm: _lw t9,-0x78e8(gp)
+
+    Function: ddos_asp (0x43b484)
+    Xref:     0x43b8cc
+    Disasm: lw t9,-0x78e8(gp)
+
+    Function: ddos_asp (0x43b484)
+    Xref:     0x43c4f0
+    Disasm: _lw t9,-0x78e8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7538 DATA XREF: ddos_asp+0x410
+    .got:0x5d7538 DATA XREF: ddos_asp+0x448
+    .got:0x5d7538 DATA XREF: ddos_asp+0x106c

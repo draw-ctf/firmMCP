@@ -1,0 +1,18 @@
+Variable: s_ct_wait_tm_00582c1c
+Address:  0x582c1c
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x582c1c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043085c (0x43085c)
+    Xref:     0x430ad4
+    Disasm: _addiu a1,a1,0x2c1c
+
+[*] All References (Address only):
+    .rodata:0x582c1c DATA XREF: FUN_0043085c+0x278

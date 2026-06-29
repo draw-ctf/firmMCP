@@ -1,0 +1,68 @@
+Variable: PTR_f_read_005d78ac
+Address:  0x5d78ac
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d78ac .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: jhl_vpn_link_uptime (0x41841c)
+    Xref:     0x418478
+    Disasm: lw t9,-0x7574(gp)
+
+    Function: trace_data (0x42f08c)
+    Xref:     0x42f124
+    Disasm: lw t9,-0x7574(gp)
+
+    Function: jhl_data_giz (0x433d44)
+    Xref:     0x433db0
+    Disasm: lw t9,-0x7574(gp)
+
+    Function: wan_line_detection_timeout (0x425188)
+    Xref:     0x425268
+    Disasm: lw t9,-0x7574(gp)
+
+    Function: wan_line_detection_timeout (0x425188)
+    Xref:     0x425354
+    Disasm: lw t9,-0x7574(gp)
+
+    Function: get_dns_member_mem_by_id (0x46f9a8)
+    Xref:     0x46fb4c
+    Disasm: lw t9,-0x7574(gp)
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x4415e4
+    Disasm: lw t9,-0x7574(gp)
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x441210
+    Disasm: lw t9,-0x7574(gp)
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x441348
+    Disasm: lw t9,-0x7574(gp)
+
+    Function: msp_info_htm (0x44d74c)
+    Xref:     0x44d998
+    Disasm: _lw t9,-0x7574(gp)
+
+    Function: ping_data (0x42eb1c)
+    Xref:     0x42eba4
+    Disasm: lw t9,-0x7574(gp)
+
+[*] All References (Address only):
+    .got:0x5d78ac DATA XREF: jhl_vpn_link_uptime+0x5c
+    .got:0x5d78ac DATA XREF: trace_data+0x98
+    .got:0x5d78ac DATA XREF: jhl_data_giz+0x6c
+    .got:0x5d78ac DATA XREF: wan_line_detection_timeout+0xe0
+    .got:0x5d78ac DATA XREF: wan_line_detection_timeout+0x1cc
+    .got:0x5d78ac DATA XREF: get_dns_member_mem_by_id+0x1a4
+    .got:0x5d78ac DATA XREF: restore_usb_cgi+0x68c
+    .got:0x5d78ac DATA XREF: restore_usb_cgi+0x2b8
+    .got:0x5d78ac DATA XREF: restore_usb_cgi+0x3f0
+    .got:0x5d78ac DATA XREF: msp_info_htm+0x24c
+    .got:0x5d78ac DATA XREF: ping_data+0x88

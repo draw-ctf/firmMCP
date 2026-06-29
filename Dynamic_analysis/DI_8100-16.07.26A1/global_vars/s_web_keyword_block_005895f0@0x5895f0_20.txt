@@ -1,0 +1,23 @@
+Variable: s_web_keyword_block_005895f0
+Address:  0x5895f0
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x5895f0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: web_keyword_data (0x47250c)
+    Xref:     0x472598
+    Disasm: _addiu a0,a0,-0x6a10
+
+    Function: web_keyword_asp (0x472664)
+    Xref:     0x472c34
+    Disasm: _addiu a0,a0,-0x6a10
+
+[*] All References (Address only):
+    .rodata:0x5895f0 DATA XREF: web_keyword_data+0x8c
+    .rodata:0x5895f0 DATA XREF: web_keyword_asp+0x5d0

@@ -1,0 +1,28 @@
+Variable: PTR_jhl_stop_3g_005d801c
+Address:  0x5d801c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d801c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_3g_set (0x455c78)
+    Xref:     0x4561fc
+    Disasm: lw t9,-0x6e04(gp)
+
+    Function: wan_3g_set (0x455c78)
+    Xref:     0x4560d8
+    Disasm: lw t9,-0x6e04(gp)
+
+    Function: usb_3g_connect_asp (0x4564c8)
+    Xref:     0x456558
+    Disasm: _lw t9,-0x6e04(gp)
+
+[*] All References (Address only):
+    .got:0x5d801c DATA XREF: wan_3g_set+0x584
+    .got:0x5d801c DATA XREF: wan_3g_set+0x460
+    .got:0x5d801c DATA XREF: usb_3g_connect_asp+0x90

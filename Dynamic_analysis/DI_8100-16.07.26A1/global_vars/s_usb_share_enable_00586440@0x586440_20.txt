@@ -1,0 +1,23 @@
+Variable: s_usb_share_enable_00586440
+Address:  0x586440
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x586440 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: usb_paswd_asp (0x455754)
+    Xref:     0x455888
+    Disasm: _addiu a0,a0,0x6440
+
+    Function: usb_all_data (0x454f4c)
+    Xref:     0x4551d4
+    Disasm: _addiu a0,a0,0x6440
+
+[*] All References (Address only):
+    .rodata:0x586440 DATA XREF: usb_paswd_asp+0x134
+    .rodata:0x586440 DATA XREF: usb_all_data+0x288

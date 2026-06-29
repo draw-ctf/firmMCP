@@ -1,0 +1,23 @@
+Variable: s_filename=_00586954
+Address:  0x586954
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x586954 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x457690
+    Disasm: addiu a2,a2,0x6954
+
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x457780
+    Disasm: addiu a2,a2,0x6954
+
+[*] All References (Address only):
+    .rodata:0x586954 DATA XREF: usb_upload_do_rcv+0x438
+    .rodata:0x586954 DATA XREF: usb_upload_do_rcv+0x528

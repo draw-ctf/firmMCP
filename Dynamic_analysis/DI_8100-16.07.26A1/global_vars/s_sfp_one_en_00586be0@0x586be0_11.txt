@@ -1,0 +1,28 @@
+Variable: s_sfp_one_en_00586be0
+Address:  0x586be0
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x586be0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00458b20 (0x458b20)
+    Xref:     0x458b80
+    Disasm: _addiu a1,s2,0x6be0
+
+    Function: FUN_00458b20 (0x458b20)
+    Xref:     0x458ba8
+    Disasm: addiu a0,s2,0x6be0
+
+    Function: FUN_00458b20 (0x458b20)
+    Xref:     0x458bc4
+    Disasm: addiu a0,s2,0x6be0
+
+[*] All References (Address only):
+    .rodata:0x586be0 DATA XREF: FUN_00458b20+0x60
+    .rodata:0x586be0 DATA XREF: FUN_00458b20+0x88
+    .rodata:0x586be0 DATA XREF: FUN_00458b20+0xa4

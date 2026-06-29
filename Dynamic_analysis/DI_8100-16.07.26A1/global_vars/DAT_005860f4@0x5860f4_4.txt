@@ -1,0 +1,23 @@
+Variable: DAT_005860f4
+Address:  0x5860f4
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x5860f4 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: urlgidlist_data (0x48289c)
+    Xref:     0x4829a8
+    Disasm: lw a2,0x4(v0)
+
+    Function: thdgid_list_data (0x451a08)
+    Xref:     0x451b34
+    Disasm: lw a2,0x4(v0)
+
+[*] All References (Address only):
+    .rodata:0x5860f4 DATA XREF: urlgidlist_data+0x10c
+    .rodata:0x5860f4 DATA XREF: thdgid_list_data+0x12c

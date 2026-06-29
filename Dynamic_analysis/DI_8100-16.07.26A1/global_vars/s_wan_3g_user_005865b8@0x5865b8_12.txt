@@ -1,0 +1,28 @@
+Variable: s_wan_3g_user_005865b8
+Address:  0x5865b8
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x5865b8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_3g_set (0x455c78)
+    Xref:     0x455d34
+    Disasm: _addiu a1,v0,0x65b8
+
+    Function: wan_3g_set (0x455c78)
+    Xref:     0x455ebc
+    Disasm: _addiu a0,v0,0x65b8
+
+    Function: wan_3g_data (0x4559e8)
+    Xref:     0x455ae0
+    Disasm: _addiu a0,a0,0x65b8
+
+[*] All References (Address only):
+    .rodata:0x5865b8 DATA XREF: wan_3g_set+0xbc
+    .rodata:0x5865b8 DATA XREF: wan_3g_set+0x244
+    .rodata:0x5865b8 DATA XREF: wan_3g_data+0xf8

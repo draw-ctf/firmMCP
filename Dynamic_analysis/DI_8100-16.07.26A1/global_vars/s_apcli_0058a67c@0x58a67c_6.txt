@@ -1,0 +1,18 @@
+Variable: s_apcli_0058a67c
+Address:  0x58a67c
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x58a67c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: getWlanClientStatus (0x47c758)
+    Xref:     0x47c7ac
+    Disasm: _addiu a2,a2,-0x5984
+
+[*] All References (Address only):
+    .rodata:0x58a67c DATA XREF: getWlanClientStatus+0x54

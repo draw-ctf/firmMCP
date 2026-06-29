@@ -1,0 +1,13 @@
+Variable: data_0049751e
+Address:  0x49751e
+Segment:  .rodata
+Size:     15 bytes
+--------------------
+
+Definition:
+.rodata:0x49751e .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

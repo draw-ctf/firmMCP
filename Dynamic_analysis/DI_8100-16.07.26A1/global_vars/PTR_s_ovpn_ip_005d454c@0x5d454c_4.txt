@@ -1,0 +1,18 @@
+Variable: PTR_s_ovpn_ip_005d454c
+Address:  0x5d454c
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d454c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: ovpn_data (0x425714)
+    Xref:     0x425750
+    Disasm: lw v0,0x0(a2)
+
+[*] All References (Address only):
+    .data:0x5d454c DATA XREF: ovpn_data+0x3c

@@ -1,0 +1,18 @@
+Variable: s_{"err":"malloc_mem_err"}_0058b370
+Address:  0x58b370
+Segment:  .rodata
+Size:     28 bytes
+--------------------
+
+Definition:
+.rodata:0x58b370 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: url_member_asp (0x480a04)
+    Xref:     0x480eb0
+    Disasm: _lw a0,-0x4c90(v1)
+
+[*] All References (Address only):
+    .rodata:0x58b370 DATA XREF: url_member_asp+0x4ac

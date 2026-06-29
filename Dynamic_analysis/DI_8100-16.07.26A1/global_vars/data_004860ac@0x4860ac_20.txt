@@ -1,0 +1,13 @@
+Variable: data_004860ac
+Address:  0x4860ac
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x4860ac .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

@@ -1,0 +1,18 @@
+Variable: PTR_DAT_005d4970
+Address:  0x5d4970
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d4970 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: radius_asp (0x454788)
+    Xref:     0x454d68
+    Disasm: lw a1,0x4970(v1)
+
+[*] All References (Address only):
+    .data:0x5d4970 DATA XREF: radius_asp+0x5e0

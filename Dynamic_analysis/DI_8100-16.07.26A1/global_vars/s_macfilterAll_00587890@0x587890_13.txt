@@ -1,0 +1,38 @@
+Variable: s_macfilterAll_00587890
+Address:  0x587890
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x587890 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: macfilter_asp (0x461538)
+    Xref:     0x461950
+    Disasm: addiu a0,a0,0x7890
+
+    Function: macfilter_asp (0x461538)
+    Xref:     0x461bc0
+    Disasm: _addiu a0,a0,0x7890
+
+    Function: macfilter_asp (0x461538)
+    Xref:     0x461be8
+    Disasm: addiu a0,a0,0x7890
+
+    Function: macfilter_asp (0x461538)
+    Xref:     0x461b2c
+    Disasm: addiu a0,a0,0x7890
+
+    Function: macfilter_data (0x461308)
+    Xref:     0x461390
+    Disasm: addiu a0,a0,0x7890
+
+[*] All References (Address only):
+    .rodata:0x587890 DATA XREF: macfilter_asp+0x418
+    .rodata:0x587890 DATA XREF: macfilter_asp+0x688
+    .rodata:0x587890 DATA XREF: macfilter_asp+0x6b0
+    .rodata:0x587890 DATA XREF: macfilter_asp+0x5f4
+    .rodata:0x587890 DATA XREF: macfilter_data+0x88

@@ -1,0 +1,33 @@
+Variable: PTR_jhl_get_3g_iface_005d7ab4
+Address:  0x5d7ab4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7ab4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_3g_set (0x455c78)
+    Xref:     0x455db0
+    Disasm: lw t9,-0x736c(gp)
+
+    Function: usb_3g_connect_asp (0x4564c8)
+    Xref:     0x45650c
+    Disasm: _lw t9,-0x736c(gp)
+
+    Function: usb_3g_status_data (0x45621c)
+    Xref:     0x456250
+    Disasm: lw t9,-0x736c(gp)
+
+    Function: flow_warn_data (0x44bf5c)
+    Xref:     0x44bfc8
+    Disasm: lw t9,-0x736c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7ab4 DATA XREF: wan_3g_set+0x138
+    .got:0x5d7ab4 DATA XREF: usb_3g_connect_asp+0x44
+    .got:0x5d7ab4 DATA XREF: usb_3g_status_data+0x34
+    .got:0x5d7ab4 DATA XREF: flow_warn_data+0x6c

@@ -1,0 +1,23 @@
+Variable: PTR___httpd_out_hash_005d76d4
+Address:  0x5d76d4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d76d4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_conn_close (0x413624)
+    Xref:     0x4136d8
+    Disasm: _lw t9,-0x774c(gp)
+
+    Function: httpd_conn_close (0x413624)
+    Xref:     0x413780
+    Disasm: lw t9,-0x774c(gp)
+
+[*] All References (Address only):
+    .got:0x5d76d4 DATA XREF: httpd_conn_close+0xb4
+    .got:0x5d76d4 DATA XREF: httpd_conn_close+0x15c

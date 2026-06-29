@@ -1,0 +1,28 @@
+Variable: s_wangtong_update_path_0058127c
+Address:  0x58127c
+Segment:  .rodata
+Size:     24 bytes
+--------------------
+
+Definition:
+.rodata:0x58127c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mr_addr_update_asp (0x429590)
+    Xref:     0x4296f4
+    Disasm: _move a0,s0
+
+    Function: mr_addr_update_asp (0x429590)
+    Xref:     0x42971c
+    Disasm: move a0,s0
+
+    Function: mr_addr_update_data (0x42932c)
+    Xref:     0x4293d8
+    Disasm: _addiu a0,a0,0x127c
+
+[*] All References (Address only):
+    .rodata:0x58127c DATA XREF: mr_addr_update_asp+0x164
+    .rodata:0x58127c DATA XREF: mr_addr_update_asp+0x18c
+    .rodata:0x58127c DATA XREF: mr_addr_update_data+0xac

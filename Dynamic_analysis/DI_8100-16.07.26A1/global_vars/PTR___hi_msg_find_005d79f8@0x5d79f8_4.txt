@@ -1,0 +1,28 @@
+Variable: PTR___hi_msg_find_005d79f8
+Address:  0x5d79f8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d79f8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: __hi_msg_add (0x4434d0)
+    Xref:     0x4434f4
+    Disasm: lw t9,-0x7428(gp)
+
+    Function: __hi_msg_del (0x4435a4)
+    Xref:     0x4435bc
+    Disasm: lw t9,-0x7428(gp)
+
+    Function: msg_data (0x443a48)
+    Xref:     0x443ae4
+    Disasm: lw t9,-0x7428(gp)
+
+[*] All References (Address only):
+    .got:0x5d79f8 DATA XREF: __hi_msg_add+0x24
+    .got:0x5d79f8 DATA XREF: __hi_msg_del+0x18
+    .got:0x5d79f8 DATA XREF: msg_data+0x9c

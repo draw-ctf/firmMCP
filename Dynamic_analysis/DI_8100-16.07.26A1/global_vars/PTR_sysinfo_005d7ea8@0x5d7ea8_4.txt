@@ -1,0 +1,23 @@
+Variable: PTR_sysinfo_005d7ea8
+Address:  0x5d7ea8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7ea8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: jhl_vpn_link_uptime (0x41841c)
+    Xref:     0x41843c
+    Disasm: lw t9,-0x6f78(gp)
+
+    Function: jhl_link_uptime (0x418360)
+    Xref:     0x4183c4
+    Disasm: lw t9,-0x6f78(gp)
+
+[*] All References (Address only):
+    .got:0x5d7ea8 DATA XREF: jhl_vpn_link_uptime+0x20
+    .got:0x5d7ea8 DATA XREF: jhl_link_uptime+0x64

@@ -1,0 +1,18 @@
+Variable: s_hictxz_del.sh_00583794
+Address:  0x583794
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x583794 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ctxz_asp (0x439fa8)
+    Xref:     0x43a8f4
+    Disasm: sw v0,0x22b8(v1)
+
+[*] All References (Address only):
+    .rodata:0x583794 DATA XREF: ctxz_asp+0x94c

@@ -1,0 +1,28 @@
+Variable: s_vpnmr_parm_00587b10
+Address:  0x587b10
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x587b10 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mr_data (0x463d58)
+    Xref:     0x4640c4
+    Disasm: _addiu a0,a0,0x7b10
+
+    Function: mr_asp (0x464530)
+    Xref:     0x465064
+    Disasm: _addiu a0,a0,0x7b10
+
+    Function: mr_asp (0x464530)
+    Xref:     0x464eb8
+    Disasm: _addiu a0,a0,0x7b10
+
+[*] All References (Address only):
+    .rodata:0x587b10 DATA XREF: mr_data+0x36c
+    .rodata:0x587b10 DATA XREF: mr_asp+0xb34
+    .rodata:0x587b10 DATA XREF: mr_asp+0x988

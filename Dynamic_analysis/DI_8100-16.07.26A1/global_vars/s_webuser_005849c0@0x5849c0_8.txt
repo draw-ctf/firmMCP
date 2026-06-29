@@ -1,0 +1,18 @@
+Variable: s_webuser_005849c0
+Address:  0x5849c0
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x5849c0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_004449d8 (0x4449d8)
+    Xref:     0x444db0
+    Disasm: sw v1,0x281c(sp)
+
+[*] All References (Address only):
+    .rodata:0x5849c0 DATA XREF: FUN_004449d8+0x3d8

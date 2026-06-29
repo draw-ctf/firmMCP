@@ -1,0 +1,23 @@
+Variable: s_duolanlist_0057f89c
+Address:  0x57f89c
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x57f89c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41bc84
+    Disasm: addiu a1,s0,-0x764
+
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41bcb4
+    Disasm: addiu a1,s0,-0x764
+
+[*] All References (Address only):
+    .rodata:0x57f89c DATA XREF: lan_webset+0x124
+    .rodata:0x57f89c DATA XREF: lan_webset+0x154

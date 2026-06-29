@@ -1,0 +1,18 @@
+Variable: s_{n:%s,i:%s,d:%s,g:%s}_00586184
+Address:  0x586184
+Segment:  .rodata
+Size:     24 bytes
+--------------------
+
+Definition:
+.rodata:0x586184 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: thd_member_get_file (0x452674)
+    Xref:     0x452894
+    Disasm: _addiu a1,s7,0x6184
+
+[*] All References (Address only):
+    .rodata:0x586184 DATA XREF: thd_member_get_file+0x220

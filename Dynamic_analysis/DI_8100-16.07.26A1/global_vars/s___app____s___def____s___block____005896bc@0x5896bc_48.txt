@@ -1,0 +1,18 @@
+Variable: s_{"app":"%s","def":"%s","block":"_005896bc
+Address:  0x5896bc
+Segment:  .rodata
+Size:     48 bytes
+--------------------
+
+Definition:
+.rodata:0x5896bc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: file_exten_data (0x4734fc)
+    Xref:     0x4735b0
+    Disasm: addiu a2,a2,-0x6944
+
+[*] All References (Address only):
+    .rodata:0x5896bc DATA XREF: file_exten_data+0xb4

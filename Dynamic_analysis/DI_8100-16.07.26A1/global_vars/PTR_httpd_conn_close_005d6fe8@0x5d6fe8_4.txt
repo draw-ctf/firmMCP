@@ -1,0 +1,148 @@
+Variable: PTR_httpd_conn_close_005d6fe8
+Address:  0x5d6fe8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6fe8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_file (0x410c48)
+    Xref:     0x410c88
+    Disasm: lw t9,-0x7e38(gp)
+
+    Function: httpd_poll (0x413864)
+    Xref:     0x413a0c
+    Disasm: lw t9,-0x7e38(gp)
+
+    Function: httpd_send_data_not_alloc (0x40d004)
+    Xref:     0x40d0e0
+    Disasm: _lw t9,-0x7e38(gp)
+
+    Function: httpd_send_data_not_alloc (0x40d004)
+    Xref:     0x40d104
+    Disasm: lw t9,-0x7e38(gp)
+
+    Function: httpd_do_recv (0x4110e4)
+    Xref:     0x411174
+    Disasm: lw t9,-0x7e38(gp)
+
+    Function: httpd_do_recv (0x4110e4)
+    Xref:     0x4113bc
+    Disasm: _lw t9,-0x7e38(gp)
+
+    Function: httpd_keep_alive_timeout (0x414148)
+    Xref:     0x414158
+    Disasm: _lw t9,-0x7e38(gp)
+
+    Function: httpd_send_data_const (0x40d11c)
+    Xref:     0x40d178
+    Disasm: _lw t9,-0x7e38(gp)
+
+    Function: httpd_send_data_const (0x40d11c)
+    Xref:     0x40d1d8
+    Disasm: _lw t9,-0x7e38(gp)
+
+    Function: httpd_send_realm (0x415d38)
+    Xref:     0x415e64
+    Disasm: lw t9,-0x7e38(gp)
+
+    Function: httpd_dowith_post (0x40e1c8)
+    Xref:     0x40e210
+    Disasm: _lw t9,-0x7e38(gp)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40fb98
+    Disasm: lw t9,-0x7e38(gp)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40f660
+    Disasm: lw t9,-0x7e38(gp)
+
+    Function: httpd_send_data_file (0x40d1f0)
+    Xref:     0x40d258
+    Disasm: _lw t9,-0x7e38(gp)
+
+    Function: httpd_send_data_file (0x40d1f0)
+    Xref:     0x40d2a8
+    Disasm: _lw t9,-0x7e38(gp)
+
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x457404
+    Disasm: lw t9,-0x7e38(gp)
+
+    Function: httpd_send_data (0x40ce38)
+    Xref:     0x40ce8c
+    Disasm: _lw t9,-0x7e38(gp)
+
+    Function: httpd_send_data (0x40ce38)
+    Xref:     0x40cec8
+    Disasm: _lw t9,-0x7e38(gp)
+
+    Function: httpd_conn_send_finish (0x413e2c)
+    Xref:     0x413fc4
+    Disasm: lw t9,-0x7e38(gp)
+
+    Function: httpd_send_html_file (0x411afc)
+    Xref:     0x411d9c
+    Disasm: lw t9,-0x7e38(gp)
+
+    Function: httpd_send_data_alloc (0x40cef8)
+    Xref:     0x40cf54
+    Disasm: lw t9,-0x7e38(gp)
+
+    Function: httpd_send_data_alloc (0x40cef8)
+    Xref:     0x40cfec
+    Disasm: _lw t9,-0x7e38(gp)
+
+    Function: httpd_send_referer (0x40d2e4)
+    Xref:     0x40d370
+    Disasm: lw t9,-0x7e38(gp)
+
+    Function: httpd_send_continue (0x40e2e4)
+    Xref:     0x40e524
+    Disasm: lw t9,-0x7e38(gp)
+
+    Function: httpd_send_continue (0x40e2e4)
+    Xref:     0x40e57c
+    Disasm: _lw t9,-0x7e38(gp)
+
+    Function: httpd_send_realm_admin (0x415eb0)
+    Xref:     0x416114
+    Disasm: _lw t9,-0x7e38(gp)
+
+    Function: httpd_send_mime_file (0x4117d8)
+    Xref:     0x411acc
+    Disasm: lw t9,-0x7e38(gp)
+
+[*] All References (Address only):
+    .got:0x5d6fe8 DATA XREF: httpd_send_file+0x40
+    .got:0x5d6fe8 DATA XREF: httpd_poll+0x1a8
+    .got:0x5d6fe8 DATA XREF: httpd_send_data_not_alloc+0xdc
+    .got:0x5d6fe8 DATA XREF: httpd_send_data_not_alloc+0x100
+    .got:0x5d6fe8 DATA XREF: httpd_do_recv+0x90
+    .got:0x5d6fe8 DATA XREF: httpd_do_recv+0x2d8
+    .got:0x5d6fe8 DATA XREF: httpd_keep_alive_timeout+0x10
+    .got:0x5d6fe8 DATA XREF: httpd_send_data_const+0x5c
+    .got:0x5d6fe8 DATA XREF: httpd_send_data_const+0xbc
+    .got:0x5d6fe8 DATA XREF: httpd_send_realm+0x12c
+    .got:0x5d6fe8 DATA XREF: httpd_dowith_post+0x48
+    .got:0x5d6fe8 DATA XREF: httpd_cgi_ret+0x5a4
+    .got:0x5d6fe8 DATA XREF: httpd_cgi_ret+0x6c
+    .got:0x5d6fe8 DATA XREF: httpd_send_data_file+0x68
+    .got:0x5d6fe8 DATA XREF: httpd_send_data_file+0xb8
+    .got:0x5d6fe8 DATA XREF: usb_upload_do_rcv+0x1ac
+    .got:0x5d6fe8 DATA XREF: httpd_send_data+0x54
+    .got:0x5d6fe8 DATA XREF: httpd_send_data+0x90
+    .got:0x5d6fe8 DATA XREF: httpd_conn_send_finish+0x198
+    .got:0x5d6fe8 DATA XREF: httpd_send_html_file+0x2a0
+    .got:0x5d6fe8 DATA XREF: httpd_send_data_alloc+0x5c
+    .got:0x5d6fe8 DATA XREF: httpd_send_data_alloc+0xf4
+    .got:0x5d6fe8 DATA XREF: httpd_send_referer+0x8c
+    .got:0x5d6fe8 DATA XREF: httpd_send_continue+0x240
+    .got:0x5d6fe8 DATA XREF: httpd_send_continue+0x298
+    .got:0x5d6fe8 DATA XREF: httpd_send_realm_admin+0x264
+    .got:0x5d6fe8 DATA XREF: httpd_send_mime_file+0x2f4

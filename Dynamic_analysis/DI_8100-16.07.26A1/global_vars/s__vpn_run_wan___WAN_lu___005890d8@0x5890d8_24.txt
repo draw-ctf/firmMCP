@@ -1,0 +1,23 @@
+Variable: s_"vpn_run_wan":"WAN%lu",_005890d8
+Address:  0x5890d8
+Segment:  .rodata
+Size:     24 bytes
+--------------------
+
+Definition:
+.rodata:0x5890d8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: get_vpn_state (0x46dcdc)
+    Xref:     0x46ded4
+    Disasm: _addiu a1,v1,-0x6f28
+
+    Function: get_vpn_state (0x46dcdc)
+    Xref:     0x46dffc
+    Disasm: _addiu a1,v1,-0x6f28
+
+[*] All References (Address only):
+    .rodata:0x5890d8 DATA XREF: get_vpn_state+0x1f8
+    .rodata:0x5890d8 DATA XREF: get_vpn_state+0x320

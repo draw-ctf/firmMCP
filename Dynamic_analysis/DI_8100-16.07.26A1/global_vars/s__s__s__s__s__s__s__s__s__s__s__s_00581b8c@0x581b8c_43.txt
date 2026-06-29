@@ -1,0 +1,33 @@
+Variable: s_%s|%s|%s|%s|%s|%s|%s|%s|%s|%s|%s_00581b8c
+Address:  0x581b8c
+Segment:  .rodata
+Size:     43 bytes
+--------------------
+
+Definition:
+.rodata:0x581b8c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042b08c (0x42b08c)
+    Xref:     0x42b360
+    Disasm: addiu a2,v1,0x1b8c
+
+    Function: FUN_0042b08c (0x42b08c)
+    Xref:     0x42b3dc
+    Disasm: addiu a2,a2,0x1b8c
+
+    Function: FUN_0042b08c (0x42b08c)
+    Xref:     0x42b2e4
+    Disasm: _addiu a2,t9,0x1b8c
+
+    Function: mrprot_asp (0x4632d4)
+    Xref:     0x46390c
+    Disasm: addiu a1,a1,0x1b8c
+
+[*] All References (Address only):
+    .rodata:0x581b8c DATA XREF: FUN_0042b08c+0x2d4
+    .rodata:0x581b8c DATA XREF: FUN_0042b08c+0x350
+    .rodata:0x581b8c DATA XREF: FUN_0042b08c+0x258
+    .rodata:0x581b8c DATA XREF: mrprot_asp+0x638

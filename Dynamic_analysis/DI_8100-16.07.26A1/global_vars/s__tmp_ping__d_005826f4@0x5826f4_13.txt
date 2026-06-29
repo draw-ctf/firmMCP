@@ -1,0 +1,18 @@
+Variable: s_/tmp/ping_%d_005826f4
+Address:  0x5826f4
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x5826f4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ping_data (0x42eb1c)
+    Xref:     0x42eb88
+    Disasm: addiu a1,a1,0x26f4
+
+[*] All References (Address only):
+    .rodata:0x5826f4 DATA XREF: ping_data+0x6c

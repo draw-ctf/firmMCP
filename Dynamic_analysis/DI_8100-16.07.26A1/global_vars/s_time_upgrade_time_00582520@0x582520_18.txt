@@ -1,0 +1,28 @@
+Variable: s_time_upgrade_time_00582520
+Address:  0x582520
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x582520 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042e5d0 (0x42e5d0)
+    Xref:     0x42e778
+    Disasm: _move a1,s0
+
+    Function: FUN_0042e5d0 (0x42e5d0)
+    Xref:     0x42e788
+    Disasm: move a0,s0
+
+    Function: FUN_0042e280 (0x42e280)
+    Xref:     0x42e338
+    Disasm: _addiu a0,a0,0x2520
+
+[*] All References (Address only):
+    .rodata:0x582520 DATA XREF: FUN_0042e5d0+0x1a8
+    .rodata:0x582520 DATA XREF: FUN_0042e5d0+0x1b8
+    .rodata:0x582520 DATA XREF: FUN_0042e280+0xb8

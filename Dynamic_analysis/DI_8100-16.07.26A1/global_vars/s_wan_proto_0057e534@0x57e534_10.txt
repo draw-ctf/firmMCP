@@ -1,0 +1,84 @@
+Variable: s_wan_proto_0057e534
+Address:  0x57e534
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x57e534 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_3g_set (0x455c78)
+    Xref:     0x455fc8
+    Disasm: _addiu a0,a0,-0x1acc
+
+    Function: wan_3g_set (0x455c78)
+    Xref:     0x45609c
+    Disasm: _addiu a0,a0,-0x1acc
+
+    Function: wan_webset (0x41c430)
+    Xref:     0x41cb5c
+    Disasm: _addiu a0,v0,-0x1acc
+
+    Function: wan_webset (0x41c430)
+    Xref:     0x41cbb4
+    Disasm: _addiu a0,v1,-0x1acc
+
+    Function: wan_webset (0x41c430)
+    Xref:     0x41cdec
+    Disasm: _addiu a1,v0,-0x1acc
+
+    Function: qos_time_data (0x4324f0)
+    Xref:     0x432538
+    Disasm: sw a1,0x40(sp)
+
+    Function: qos_time_data (0x4324f0)
+    Xref:     0x43252c
+    Disasm: lw a1,0x8(v0)
+
+    Function: get_wan_nvarms (0x41a8a4)
+    Xref:     0x41aadc
+    Disasm: addiu a1,v1,-0x1acc
+
+    Function: get_wan_nvarms (0x41a8a4)
+    Xref:     0x41aa70
+    Disasm: _addiu a0,v1,-0x1acc
+
+    Function: mr_asp (0x464530)
+    Xref:     0x464c60
+    Disasm: addiu a0,a0,-0x1acc
+
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418ae8
+    Disasm: _addiu a0,a0,-0x1acc
+
+    Function: start_wan_reconn_parm (0x41bf98)
+    Xref:     0x41c2d0
+    Disasm: _addiu a0,s4,-0x1acc
+
+    Function: start_wan_reconn_parm (0x41bf98)
+    Xref:     0x41c32c
+    Disasm: _addiu a0,s4,-0x1acc
+
+    Function: start_wan_reconn_parm (0x41bf98)
+    Xref:     0x41c364
+    Disasm: _addiu a0,s4,-0x1acc
+
+[*] All References (Address only):
+    .rodata:0x57e534 DATA XREF: wan_3g_set+0x350
+    .rodata:0x57e534 DATA XREF: wan_3g_set+0x424
+    .rodata:0x57e534 DATA XREF: wan_webset+0x72c
+    .rodata:0x57e534 DATA XREF: wan_webset+0x784
+    .rodata:0x57e534 DATA XREF: wan_webset+0x9bc
+    .rodata:0x57e534 DATA XREF: qos_time_data+0x48
+    .rodata:0x57e534 DATA XREF: qos_time_data+0x3c
+    .rodata:0x57e534 DATA XREF: get_wan_nvarms+0x238
+    .rodata:0x57e534 DATA XREF: get_wan_nvarms+0x1cc
+    .rodata:0x57e534 DATA XREF: mr_asp+0x730
+    .rodata:0x57e534 DATA XREF: state_view_data+0x308
+    .rodata:0x57e534 DATA XREF: start_wan_reconn_parm+0x338
+    .rodata:0x57e534 DATA XREF: start_wan_reconn_parm+0x394
+    .rodata:0x57e534 DATA XREF: start_wan_reconn_parm+0x3cc
+    .rodata:0x57e534 DATA XREF: 0x5d4838

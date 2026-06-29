@@ -1,0 +1,23 @@
+Variable: PTR_start_wan_reconn_parm_005d82ac
+Address:  0x5d82ac
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d82ac .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: base_network1_asp (0x41e374)
+    Xref:     0x41e584
+    Disasm: lw t9,-0x6b74(gp)
+
+    Function: FUN_0042abdc (0x42abdc)
+    Xref:     0x42ad24
+    Disasm: lw t9,-0x6b74(gp)
+
+[*] All References (Address only):
+    .got:0x5d82ac DATA XREF: base_network1_asp+0x210
+    .got:0x5d82ac DATA XREF: FUN_0042abdc+0x148

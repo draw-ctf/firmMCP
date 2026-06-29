@@ -1,0 +1,28 @@
+Variable: s_yidong_update_path_005812ac
+Address:  0x5812ac
+Segment:  .rodata
+Size:     19 bytes
+--------------------
+
+Definition:
+.rodata:0x5812ac .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mr_addr_update_asp (0x429590)
+    Xref:     0x429744
+    Disasm: _move a0,s0
+
+    Function: mr_addr_update_asp (0x429590)
+    Xref:     0x42976c
+    Disasm: move a0,s0
+
+    Function: mr_addr_update_data (0x42932c)
+    Xref:     0x429408
+    Disasm: _addiu a0,a0,0x12ac
+
+[*] All References (Address only):
+    .rodata:0x5812ac DATA XREF: mr_addr_update_asp+0x1b4
+    .rodata:0x5812ac DATA XREF: mr_addr_update_asp+0x1dc
+    .rodata:0x5812ac DATA XREF: mr_addr_update_data+0xdc

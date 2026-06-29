@@ -1,0 +1,13 @@
+Variable: data_0040ac22
+Address:  0x40ac22
+Segment:  .dynstr
+Size:     12 bytes
+--------------------
+
+Definition:
+.dynstr:0x40ac22 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

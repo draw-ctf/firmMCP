@@ -1,0 +1,18 @@
+Variable: PTR_ipsec_road_data_005d79d4
+Address:  0x5d79d4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d79d4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_road_asp (0x46b17c)
+    Xref:     0x46b638
+    Disasm: lw t9,-0x744c(gp)
+
+[*] All References (Address only):
+    .got:0x5d79d4 DATA XREF: ipsec_road_asp+0x4bc

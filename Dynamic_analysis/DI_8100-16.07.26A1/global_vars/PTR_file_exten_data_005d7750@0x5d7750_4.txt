@@ -1,0 +1,28 @@
+Variable: PTR_file_exten_data_005d7750
+Address:  0x5d7750
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7750 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: file_exten_asp (0x473d78)
+    Xref:     0x4740a8
+    Disasm: _lw t9,-0x76d0(gp)
+
+    Function: file_exten_asp (0x473d78)
+    Xref:     0x4740e0
+    Disasm: lw t9,-0x76d0(gp)
+
+    Function: file_exten_asp (0x473d78)
+    Xref:     0x4742cc
+    Disasm: _lw t9,-0x76d0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7750 DATA XREF: file_exten_asp+0x330
+    .got:0x5d7750 DATA XREF: file_exten_asp+0x368
+    .got:0x5d7750 DATA XREF: file_exten_asp+0x554

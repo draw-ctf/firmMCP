@@ -1,0 +1,28 @@
+Variable: s_addall_00583f00
+Address:  0x583f00
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x583f00 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: arp_st_addall (0x43e8dc)
+    Xref:     0x43e968
+    Disasm: sw v0,0x20(sp)
+
+    Function: arp_list_st_asp (0x4402f0)
+    Xref:     0x4403dc
+    Disasm: addiu a1,s5,0x3f00
+
+    Function: arp_list_st_asp (0x4402f0)
+    Xref:     0x440520
+    Disasm: _addiu a1,s5,0x3f00
+
+[*] All References (Address only):
+    .rodata:0x583f00 DATA XREF: arp_st_addall+0x8c
+    .rodata:0x583f00 DATA XREF: arp_list_st_asp+0xec
+    .rodata:0x583f00 DATA XREF: arp_list_st_asp+0x230

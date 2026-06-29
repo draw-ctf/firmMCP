@@ -1,0 +1,23 @@
+Variable: PTR_s__005d4aa8
+Address:  0x5d4aa8
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d4aa8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: mrprot_data (0x462f80)
+    Xref:     0x462ffc
+    Disasm: lw v0,0x0(a2)
+
+    Function: mrprot_data (0x462f80)
+    Xref:     0x462fe0
+    Disasm: addiu a2,a2,0x10
+
+[*] All References (Address only):
+    .data:0x5d4aa8 DATA XREF: mrprot_data+0x7c
+    .data:0x5d4aa8 DATA XREF: mrprot_data+0x60

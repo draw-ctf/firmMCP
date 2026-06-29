@@ -1,0 +1,43 @@
+Variable: s_DI-8100-_005815bc
+Address:  0x5815bc
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x5815bc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042c45c (0x42c45c)
+    Xref:     0x42c548
+    Disasm: addiu a2,a2,0x15bc
+
+    Function: dlink_index_data (0x48305c)
+    Xref:     0x483150
+    Disasm: addiu a3,a3,0x15bc
+
+    Function: upgrade_data (0x42c5c8)
+    Xref:     0x42c6f8
+    Disasm: sw v1,0x10(sp)
+
+    Function: menu_1_1_data (0x482de0)
+    Xref:     0x482f10
+    Disasm: sw v0,0x28(sp)
+
+    Function: FUN_0042e280 (0x42e280)
+    Xref:     0x42e3b0
+    Disasm: _sw v0,0x10(sp)
+
+    Function: sq_data (0x450718)
+    Xref:     0x450850
+    Disasm: addiu a2,a2,0x15bc
+
+[*] All References (Address only):
+    .rodata:0x5815bc DATA XREF: FUN_0042c45c+0xec
+    .rodata:0x5815bc DATA XREF: dlink_index_data+0xf4
+    .rodata:0x5815bc DATA XREF: upgrade_data+0x130
+    .rodata:0x5815bc DATA XREF: menu_1_1_data+0x130
+    .rodata:0x5815bc DATA XREF: FUN_0042e280+0x130
+    .rodata:0x5815bc DATA XREF: sq_data+0x138

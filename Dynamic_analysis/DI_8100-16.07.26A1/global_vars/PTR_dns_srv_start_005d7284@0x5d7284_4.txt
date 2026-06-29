@@ -1,0 +1,18 @@
+Variable: PTR_dns_srv_start_005d7284
+Address:  0x5d7284
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7284 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41be54
+    Disasm: lw t9,-0x7b9c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7284 DATA XREF: lan_webset+0x2f4

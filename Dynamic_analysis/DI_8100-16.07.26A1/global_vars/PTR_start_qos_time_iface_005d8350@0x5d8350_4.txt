@@ -1,0 +1,18 @@
+Variable: PTR_start_qos_time_iface_005d8350
+Address:  0x5d8350
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8350 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043267c (0x43267c)
+    Xref:     0x432850
+    Disasm: _lw t9,-0x6ad0(gp)
+
+[*] All References (Address only):
+    .got:0x5d8350 DATA XREF: FUN_0043267c+0x1d4

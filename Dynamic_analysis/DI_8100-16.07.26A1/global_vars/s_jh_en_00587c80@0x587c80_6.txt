@@ -1,0 +1,18 @@
+Variable: s_jh_en_00587c80
+Address:  0x587c80
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x587c80 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mr_asp (0x464530)
+    Xref:     0x464fe8
+    Disasm: _addiu a1,v1,0x7c80
+
+[*] All References (Address only):
+    .rodata:0x587c80 DATA XREF: mr_asp+0xab8

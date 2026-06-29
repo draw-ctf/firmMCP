@@ -1,0 +1,13 @@
+Variable: data_0040becd
+Address:  0x40becd
+Segment:  .dynstr
+Size:     12 bytes
+--------------------
+
+Definition:
+.dynstr:0x40becd .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

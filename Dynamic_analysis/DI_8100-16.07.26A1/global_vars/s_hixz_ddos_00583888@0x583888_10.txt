@@ -1,0 +1,33 @@
+Variable: s_hixz_ddos_00583888
+Address:  0x583888
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x583888 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ddos_asp (0x43b484)
+    Xref:     0x43b8b4
+    Disasm: _addiu a0,a0,0x3888
+
+    Function: ddos_asp (0x43b484)
+    Xref:     0x43c428
+    Disasm: addiu a0,a0,0x3888
+
+    Function: ddos_asp (0x43b484)
+    Xref:     0x43c340
+    Disasm: _addiu a0,a0,0x3888
+
+    Function: ddos_data (0x43b274)
+    Xref:     0x43b310
+    Disasm: _addiu a0,a0,0x3888
+
+[*] All References (Address only):
+    .rodata:0x583888 DATA XREF: ddos_asp+0x430
+    .rodata:0x583888 DATA XREF: ddos_asp+0xfa4
+    .rodata:0x583888 DATA XREF: ddos_asp+0xebc
+    .rodata:0x583888 DATA XREF: ddos_data+0x9c

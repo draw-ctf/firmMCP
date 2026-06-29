@@ -1,0 +1,18 @@
+Variable: s_target_addr_00580794
+Address:  0x580794
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x580794 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: menu_nat_more_asp (0x4241a4)
+    Xref:     0x42429c
+    Disasm: _addiu a1,a1,0x794
+
+[*] All References (Address only):
+    .rodata:0x580794 DATA XREF: menu_nat_more_asp+0xf8

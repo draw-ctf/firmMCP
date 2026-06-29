@@ -1,0 +1,33 @@
+Variable: PTR_fcntl_005d6f88
+Address:  0x5d6f88
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6f88 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: setnonblocking (0x411f50)
+    Xref:     0x411f6c
+    Disasm: lw t9,-0x7e98(gp)
+
+    Function: setnonblocking (0x411f50)
+    Xref:     0x411f8c
+    Disasm: lw t9,-0x7e98(gp)
+
+    Function: FUN_00411fb8 (0x411fb8)
+    Xref:     0x411fd4
+    Disasm: lw t9,-0x7e98(gp)
+
+    Function: FUN_00411fb8 (0x411fb8)
+    Xref:     0x411ff4
+    Disasm: lw t9,-0x7e98(gp)
+
+[*] All References (Address only):
+    .got:0x5d6f88 DATA XREF: setnonblocking+0x1c
+    .got:0x5d6f88 DATA XREF: setnonblocking+0x3c
+    .got:0x5d6f88 DATA XREF: FUN_00411fb8+0x1c
+    .got:0x5d6f88 DATA XREF: FUN_00411fb8+0x3c

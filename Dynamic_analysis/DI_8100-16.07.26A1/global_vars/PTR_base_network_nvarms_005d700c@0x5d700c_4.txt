@@ -1,0 +1,18 @@
+Variable: PTR_base_network_nvarms_005d700c
+Address:  0x5d700c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d700c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: shut_set_data (0x48323c)
+    Xref:     0x483300
+    Disasm: lw a0,-0x7e14(gp)
+
+[*] All References (Address only):
+    .got:0x5d700c DATA XREF: shut_set_data+0xc4

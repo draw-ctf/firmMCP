@@ -1,0 +1,18 @@
+Variable: switchdataD_00487858
+Address:  0x487858
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x487858 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40f650
+    Disasm: lw a0,0x0(v0)
+
+[*] All References (Address only):
+    .rodata:0x487858 DATA XREF: httpd_cgi_ret+0x5c

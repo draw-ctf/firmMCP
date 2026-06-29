@@ -1,0 +1,33 @@
+Variable: PTR_LAB_005d6e54
+Address:  0x5d6e54
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6e54 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: flash_Uboot_read (0x42d15c)
+    Xref:     0x42d18c
+    Disasm: lw v0,-0x7fcc(gp)
+
+    Function: flash_Kernel_write (0x42cd44)
+    Xref:     0x42cd80
+    Disasm: lw t9,-0x7fcc(gp)
+
+    Function: flash_Uboot_write (0x42d35c)
+    Xref:     0x42d398
+    Disasm: lw t9,-0x7fcc(gp)
+
+    Function: flash_Kernel_read (0x42cb44)
+    Xref:     0x42cb74
+    Disasm: lw v0,-0x7fcc(gp)
+
+[*] All References (Address only):
+    .got:0x5d6e54 DATA XREF: flash_Uboot_read+0x30
+    .got:0x5d6e54 DATA XREF: flash_Kernel_write+0x3c
+    .got:0x5d6e54 DATA XREF: flash_Uboot_write+0x3c
+    .got:0x5d6e54 DATA XREF: flash_Kernel_read+0x30

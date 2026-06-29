@@ -1,0 +1,23 @@
+Variable: PTR__Jv_RegisterClasses_005d6fb8
+Address:  0x5d6fb8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6fb8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0040c410 (0x40c410)
+    Xref:     0x40c480
+    Disasm: lw v0,-0x7e68(gp)
+
+    Function: FUN_0040c410 (0x40c410)
+    Xref:     0x40c498
+    Disasm: lw t9,-0x7e68(gp)
+
+[*] All References (Address only):
+    .got:0x5d6fb8 DATA XREF: FUN_0040c410+0x70
+    .got:0x5d6fb8 DATA XREF: FUN_0040c410+0x88

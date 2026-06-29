@@ -1,0 +1,18 @@
+Variable: DAT_0058b3ad
+Address:  0x58b3ad
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x58b3ad .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: url_member_get_file (0x480f48)
+    Xref:     0x481074
+    Disasm: lbu a0,0x1(a2)
+
+[*] All References (Address only):
+    .rodata:0x58b3ad DATA XREF: url_member_get_file+0x12c

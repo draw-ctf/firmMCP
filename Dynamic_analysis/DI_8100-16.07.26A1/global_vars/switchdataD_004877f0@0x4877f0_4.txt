@@ -1,0 +1,18 @@
+Variable: switchdataD_004877f0
+Address:  0x4877f0
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x4877f0 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_find_type (0x40c4c0)
+    Xref:     0x40c510
+    Disasm: lw a0,0x0(v0)
+
+[*] All References (Address only):
+    .rodata:0x4877f0 DATA XREF: httpd_find_type+0x50

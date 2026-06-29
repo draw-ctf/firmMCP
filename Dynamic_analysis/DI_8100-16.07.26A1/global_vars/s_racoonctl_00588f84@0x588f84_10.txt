@@ -1,0 +1,33 @@
+Variable: s_racoonctl_00588f84
+Address:  0x588f84
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x588f84 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_state_asp (0x46d188)
+    Xref:     0x46d438
+    Disasm: sw s2,0x448(sp)
+
+    Function: ipsec_state_asp (0x46d188)
+    Xref:     0x46d464
+    Disasm: sw s2,0x460(sp)
+
+    Function: ipsec_state_asp (0x46d188)
+    Xref:     0x46d3dc
+    Disasm: sw v0,0x430(sp)
+
+    Function: ipsec_state_asp (0x46d188)
+    Xref:     0x46d384
+    Disasm: sw v0,0x418(sp)
+
+[*] All References (Address only):
+    .rodata:0x588f84 DATA XREF: ipsec_state_asp+0x2b0
+    .rodata:0x588f84 DATA XREF: ipsec_state_asp+0x2dc
+    .rodata:0x588f84 DATA XREF: ipsec_state_asp+0x254
+    .rodata:0x588f84 DATA XREF: ipsec_state_asp+0x1fc

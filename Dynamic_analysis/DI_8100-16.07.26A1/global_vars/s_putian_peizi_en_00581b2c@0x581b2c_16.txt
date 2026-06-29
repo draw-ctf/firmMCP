@@ -1,0 +1,18 @@
+Variable: s_putian_peizi_en_00581b2c
+Address:  0x581b2c
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x581b2c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042abdc (0x42abdc)
+    Xref:     0x42ad04
+    Disasm: addiu a0,a0,0x1b2c
+
+[*] All References (Address only):
+    .rodata:0x581b2c DATA XREF: FUN_0042abdc+0x128

@@ -1,0 +1,28 @@
+Variable: s_time_type_0057ff7c
+Address:  0x57ff7c
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x57ff7c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: base_exec_service_asp (0x41fe9c)
+    Xref:     0x41ff00
+    Disasm: _addiu a1,s1,-0x84
+
+    Function: base_exec_service_asp (0x41fe9c)
+    Xref:     0x420024
+    Disasm: addiu a0,s1,-0x84
+
+    Function: base_time_data (0x41eb00)
+    Xref:     0x41ec00
+    Disasm: _addiu a0,a0,-0x84
+
+[*] All References (Address only):
+    .rodata:0x57ff7c DATA XREF: base_exec_service_asp+0x64
+    .rodata:0x57ff7c DATA XREF: base_exec_service_asp+0x188
+    .rodata:0x57ff7c DATA XREF: base_time_data+0x100

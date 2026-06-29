@@ -1,0 +1,13 @@
+Variable: data_0040918a
+Address:  0x40918a
+Segment:  .dynstr
+Size:     9 bytes
+--------------------
+
+Definition:
+.dynstr:0x40918a .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

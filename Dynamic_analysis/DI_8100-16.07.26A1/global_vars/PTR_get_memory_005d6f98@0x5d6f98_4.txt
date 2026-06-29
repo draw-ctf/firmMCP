@@ -1,0 +1,23 @@
+Variable: PTR_get_memory_005d6f98
+Address:  0x5d6f98
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6f98 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: upgrade_data (0x42c5c8)
+    Xref:     0x42c618
+    Disasm: lw t9,-0x7e88(gp)
+
+    Function: menu_1_1_data (0x482de0)
+    Xref:     0x482e6c
+    Disasm: lw t9,-0x7e88(gp)
+
+[*] All References (Address only):
+    .got:0x5d6f98 DATA XREF: upgrade_data+0x50
+    .got:0x5d6f98 DATA XREF: menu_1_1_data+0x8c

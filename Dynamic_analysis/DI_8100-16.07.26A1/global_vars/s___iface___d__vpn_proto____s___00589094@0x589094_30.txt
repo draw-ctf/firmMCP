@@ -1,0 +1,18 @@
+Variable: s_{"iface":%d,"vpn_proto":"%s",_00589094
+Address:  0x589094
+Segment:  .rodata
+Size:     30 bytes
+--------------------
+
+Definition:
+.rodata:0x589094 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: get_vpn_state (0x46dcdc)
+    Xref:     0x46ddcc
+    Disasm: addiu a1,s6,-0x6f6c
+
+[*] All References (Address only):
+    .rodata:0x589094 DATA XREF: get_vpn_state+0xf0

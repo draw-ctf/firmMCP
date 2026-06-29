@@ -1,0 +1,48 @@
+Variable: DAT_0057fbb6
+Address:  0x57fbb6
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x57fbb6 .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: get_vpn_state (0x46dcdc)
+    Xref:     0x46df24
+    Disasm: lbu a0,0x2(v1)
+
+    Function: base_network_data (0x41b0f4)
+    Xref:     0x41b284
+    Disasm: lbu a2,0xa(v1)
+
+    Function: get_wan_nvarms (0x41a8a4)
+    Xref:     0x41ab5c
+    Disasm: lbu a0,0x2(v1)
+
+    Function: mr_data (0x463d58)
+    Xref:     0x46421c
+    Disasm: lbu a0,0x2(v0)
+
+    Function: shut_set_data (0x48323c)
+    Xref:     0x48330c
+    Disasm: lbu a1,0x2(v1)
+
+    Function: get_vpn_nvarms (0x46dad0)
+    Xref:     0x46dc90
+    Disasm: lbu a0,0x2(v1)
+
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418f7c
+    Disasm: lbu t0,0x2(v1)
+
+[*] All References (Address only):
+    .rodata:0x57fbb6 DATA XREF: get_vpn_state+0x248
+    .rodata:0x57fbb6 DATA XREF: base_network_data+0x190
+    .rodata:0x57fbb6 DATA XREF: get_wan_nvarms+0x2b8
+    .rodata:0x57fbb6 DATA XREF: mr_data+0x4c4
+    .rodata:0x57fbb6 DATA XREF: shut_set_data+0xd0
+    .rodata:0x57fbb6 DATA XREF: get_vpn_nvarms+0x1c0
+    .rodata:0x57fbb6 DATA XREF: state_view_data+0x79c

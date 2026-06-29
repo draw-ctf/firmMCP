@@ -1,0 +1,38 @@
+Variable: PTR_gmtime_005d70c0
+Address:  0x5d70c0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d70c0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0040f278 (0x40f278)
+    Xref:     0x40f2a8
+    Disasm: _lw t9,-0x7d60(gp)
+
+    Function: FUN_0040f278 (0x40f278)
+    Xref:     0x40f328
+    Disasm: lw t9,-0x7d60(gp)
+
+    Function: flow_warn_data (0x44bf5c)
+    Xref:     0x44c028
+    Disasm: lw t9,-0x7d60(gp)
+
+    Function: GetDateString (0x40e7fc)
+    Xref:     0x40e8a0
+    Disasm: _lw t9,-0x7d60(gp)
+
+    Function: GetDateString (0x40e7fc)
+    Xref:     0x40e940
+    Disasm: lw t9,-0x7d60(gp)
+
+[*] All References (Address only):
+    .got:0x5d70c0 DATA XREF: FUN_0040f278+0x30
+    .got:0x5d70c0 DATA XREF: FUN_0040f278+0xb0
+    .got:0x5d70c0 DATA XREF: flow_warn_data+0xcc
+    .got:0x5d70c0 DATA XREF: GetDateString+0xa4
+    .got:0x5d70c0 DATA XREF: GetDateString+0x144

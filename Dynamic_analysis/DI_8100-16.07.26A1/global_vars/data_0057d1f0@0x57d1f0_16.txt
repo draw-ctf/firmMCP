@@ -1,0 +1,13 @@
+Variable: data_0057d1f0
+Address:  0x57d1f0
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x57d1f0 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

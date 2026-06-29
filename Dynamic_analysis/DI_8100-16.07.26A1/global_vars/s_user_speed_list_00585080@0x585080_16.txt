@@ -1,0 +1,28 @@
+Variable: s_user_speed_list_00585080
+Address:  0x585080
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x585080 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: user_speed_data (0x449de0)
+    Xref:     0x449e34
+    Disasm: _addiu a0,a0,0x5080
+
+    Function: FUN_00449ea0 (0x449ea0)
+    Xref:     0x449fac
+    Disasm: _addiu a0,v0,0x5080
+
+    Function: FUN_00449ea0 (0x449ea0)
+    Xref:     0x44a030
+    Disasm: _addiu a0,v1,0x5080
+
+[*] All References (Address only):
+    .rodata:0x585080 DATA XREF: user_speed_data+0x54
+    .rodata:0x585080 DATA XREF: FUN_00449ea0+0x10c
+    .rodata:0x585080 DATA XREF: FUN_00449ea0+0x190

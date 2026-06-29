@@ -1,0 +1,18 @@
+Variable: PTR_flash_erase_mtd_005d6ef0
+Address:  0x5d6ef0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6ef0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: upfile_cgi (0x42da50)
+    Xref:     0x42e018
+    Disasm: lw t9,-0x7f30(gp)
+
+[*] All References (Address only):
+    .got:0x5d6ef0 DATA XREF: upfile_cgi+0x5c8

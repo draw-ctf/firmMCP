@@ -1,0 +1,133 @@
+Variable: s_0.0.0.0_0057e540
+Address:  0x57e540
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x57e540 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: pppoe_base_data (0x445cb0)
+    Xref:     0x445e70
+    Disasm: sw a0,0x1488(sp)
+
+    Function: pppoe_base_data (0x445cb0)
+    Xref:     0x445e88
+    Disasm: sw v1,0x148c(sp)
+
+    Function: pppoe_base_data (0x445cb0)
+    Xref:     0x445ed4
+    Disasm: sw a0,0x38(sp)
+
+    Function: pppoe_base_data (0x445cb0)
+    Xref:     0x445ed8
+    Disasm: sw v1,0x3c(sp)
+
+    Function: mr_asp (0x464530)
+    Xref:     0x465164
+    Disasm: _addiu a1,v0,-0x1ac0
+
+    Function: menu_nat_asp (0x4221bc)
+    Xref:     0x4224cc
+    Disasm: _sw s7,0x5038(sp)
+
+    Function: menu_nat_asp (0x4221bc)
+    Xref:     0x4224b4
+    Disasm: _sw s3,0x5034(sp)
+
+    Function: menu_nat_more_asp (0x4241a4)
+    Xref:     0x4247d4
+    Disasm: _sw v0,0x507c(sp)
+
+    Function: menu_nat_more_asp (0x4241a4)
+    Xref:     0x42455c
+    Disasm: _sw s1,0x5050(sp)
+
+    Function: menu_nat_more_asp (0x4241a4)
+    Xref:     0x424544
+    Disasm: _sw s6,0x504c(sp)
+
+    Function: menu_nat_more_asp (0x4241a4)
+    Xref:     0x4247fc
+    Disasm: _sw v0,0x5078(sp)
+
+    Function: menu_nat_more_asp (0x4241a4)
+    Xref:     0x424514
+    Disasm: _sw s5,0x5044(sp)
+
+    Function: menu_nat_more_asp (0x4241a4)
+    Xref:     0x42480c
+    Disasm: _sw v0,0x5074(sp)
+
+    Function: menu_nat_more_asp (0x4241a4)
+    Xref:     0x4244fc
+    Disasm: _sw s7,0x5040(sp)
+
+    Function: usb_3g_status_data (0x45621c)
+    Xref:     0x456354
+    Disasm: move a2,s5
+
+    Function: FUN_0041a3c4 (0x41a3c4)
+    Xref:     0x41a5e0
+    Disasm: move a0,s5
+
+    Function: FUN_0041a3c4 (0x41a3c4)
+    Xref:     0x41a5e8
+    Disasm: _addiu a1,s2,-0x1ac0
+
+    Function: FUN_0041a3c4 (0x41a3c4)
+    Xref:     0x41a5f8
+    Disasm: move a0,s0
+
+    Function: FUN_0041a3c4 (0x41a3c4)
+    Xref:     0x41a600
+    Disasm: _addiu a1,s2,-0x1ac0
+
+    Function: FUN_0041a3c4 (0x41a3c4)
+    Xref:     0x41a610
+    Disasm: move a0,s4
+
+    Function: FUN_0041a3c4 (0x41a3c4)
+    Xref:     0x41a618
+    Disasm: _addiu a1,s2,-0x1ac0
+
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418ce0
+    Disasm: sw s8,0x10(sp)
+
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418ce4
+    Disasm: sw s3,0x14(sp)
+
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418ce8
+    Disasm: sw s6,0x18(sp)
+
+[*] All References (Address only):
+    .rodata:0x57e540 DATA XREF: pppoe_base_data+0x1c0
+    .rodata:0x57e540 DATA XREF: pppoe_base_data+0x1d8
+    .rodata:0x57e540 DATA XREF: pppoe_base_data+0x224
+    .rodata:0x57e540 DATA XREF: pppoe_base_data+0x228
+    .rodata:0x57e540 DATA XREF: mr_asp+0xc34
+    .rodata:0x57e540 DATA XREF: menu_nat_asp+0x310
+    .rodata:0x57e540 DATA XREF: menu_nat_asp+0x2f8
+    .rodata:0x57e540 DATA XREF: menu_nat_more_asp+0x630
+    .rodata:0x57e540 DATA XREF: menu_nat_more_asp+0x3b8
+    .rodata:0x57e540 DATA XREF: menu_nat_more_asp+0x3a0
+    .rodata:0x57e540 DATA XREF: menu_nat_more_asp+0x658
+    .rodata:0x57e540 DATA XREF: menu_nat_more_asp+0x370
+    .rodata:0x57e540 DATA XREF: menu_nat_more_asp+0x668
+    .rodata:0x57e540 DATA XREF: menu_nat_more_asp+0x358
+    .rodata:0x57e540 DATA XREF: usb_3g_status_data+0x138
+    .rodata:0x57e540 DATA XREF: FUN_0041a3c4+0x21c
+    .rodata:0x57e540 DATA XREF: FUN_0041a3c4+0x224
+    .rodata:0x57e540 DATA XREF: FUN_0041a3c4+0x234
+    .rodata:0x57e540 DATA XREF: FUN_0041a3c4+0x23c
+    .rodata:0x57e540 DATA XREF: FUN_0041a3c4+0x24c
+    .rodata:0x57e540 DATA XREF: FUN_0041a3c4+0x254
+    .rodata:0x57e540 DATA XREF: state_view_data+0x500
+    .rodata:0x57e540 DATA XREF: state_view_data+0x504
+    .rodata:0x57e540 DATA XREF: state_view_data+0x508

@@ -1,0 +1,18 @@
+Variable: s_{"enable":"%s","max":"%s","psk_k_00588ccc
+Address:  0x588ccc
+Segment:  .rodata
+Size:     108 bytes
+--------------------
+
+Definition:
+.rodata:0x588ccc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_l2tp_data (0x46b6c8)
+    Xref:     0x46b868
+    Disasm: _addiu a1,a1,-0x7334
+
+[*] All References (Address only):
+    .rodata:0x588ccc DATA XREF: ipsec_l2tp_data+0x1a0

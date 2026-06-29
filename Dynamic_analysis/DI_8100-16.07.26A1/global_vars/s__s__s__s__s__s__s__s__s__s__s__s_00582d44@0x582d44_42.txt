@@ -1,0 +1,23 @@
+Variable: s_%s|%s|%s|%s|%s|%s|%s|%s|%s|%s|%s_00582d44
+Address:  0x582d44
+Segment:  .rodata
+Size:     42 bytes
+--------------------
+
+Definition:
+.rodata:0x582d44 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: qos_parm_apply (0x4318f0)
+    Xref:     0x431c5c
+    Disasm: addiu a1,a1,0x2d44
+
+    Function: qos_asp (0x42fc90)
+    Xref:     0x430198
+    Disasm: addiu a1,a1,0x2d44
+
+[*] All References (Address only):
+    .rodata:0x582d44 DATA XREF: qos_parm_apply+0x36c
+    .rodata:0x582d44 DATA XREF: qos_asp+0x508

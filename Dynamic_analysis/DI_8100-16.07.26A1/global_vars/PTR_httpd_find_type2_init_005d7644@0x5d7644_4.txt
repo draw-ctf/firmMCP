@@ -1,0 +1,18 @@
+Variable: PTR_httpd_find_type2_init_005d7644
+Address:  0x5d7644
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7644 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: main (0x413b14)
+    Xref:     0x413c78
+    Disasm: lw t9,-0x77dc(gp)
+
+[*] All References (Address only):
+    .got:0x5d7644 DATA XREF: main+0x164

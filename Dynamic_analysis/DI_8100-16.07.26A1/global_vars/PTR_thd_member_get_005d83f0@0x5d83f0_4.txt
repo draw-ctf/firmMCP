@@ -1,0 +1,28 @@
+Variable: PTR_thd_member_get_005d83f0
+Address:  0x5d83f0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d83f0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: thd_member_asp2 (0x452120)
+    Xref:     0x452330
+    Disasm: lw t9,-0x6a30(gp)
+
+    Function: thd_memberfile_cgi (0x452a20)
+    Xref:     0x452bf4
+    Disasm: lw t9,-0x6a30(gp)
+
+    Function: thd_member_asp (0x451be0)
+    Xref:     0x451e20
+    Disasm: lw t9,-0x6a30(gp)
+
+[*] All References (Address only):
+    .got:0x5d83f0 DATA XREF: thd_member_asp2+0x210
+    .got:0x5d83f0 DATA XREF: thd_memberfile_cgi+0x1d4
+    .got:0x5d83f0 DATA XREF: thd_member_asp+0x240

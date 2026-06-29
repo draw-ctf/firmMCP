@@ -1,0 +1,38 @@
+Variable: PTR_user_login_list_005d7070
+Address:  0x5d7070
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7070 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: weblogin_data (0x415860)
+    Xref:     0x4158bc
+    Disasm: lw s3,-0x7db0(gp)
+
+    Function: jhl_user_login_save (0x415434)
+    Xref:     0x415478
+    Disasm: lw s3,-0x7db0(gp)
+
+    Function: jhl_user_login_add (0x415564)
+    Xref:     0x415598
+    Disasm: lw s1,-0x7db0(gp)
+
+    Function: jhl_user_login_init (0x41523c)
+    Xref:     0x4152dc
+    Disasm: lw s8,-0x7db0(gp)
+
+    Function: weblogin_asp (0x41573c)
+    Xref:     0x415768
+    Disasm: lw s1,-0x7db0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7070 DATA XREF: weblogin_data+0x5c
+    .got:0x5d7070 DATA XREF: jhl_user_login_save+0x44
+    .got:0x5d7070 DATA XREF: jhl_user_login_add+0x34
+    .got:0x5d7070 DATA XREF: jhl_user_login_init+0xa0
+    .got:0x5d7070 DATA XREF: weblogin_asp+0x2c

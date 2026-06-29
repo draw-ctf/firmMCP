@@ -1,0 +1,18 @@
+Variable: s_OperationMode_00589f4c
+Address:  0x589f4c
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x589f4c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: WPSRestart (0x478424)
+    Xref:     0x478454
+    Disasm: _addiu a0,a0,-0x60b4
+
+[*] All References (Address only):
+    .rodata:0x589f4c DATA XREF: WPSRestart+0x30

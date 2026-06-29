@@ -1,0 +1,23 @@
+Variable: DAT_0058024c
+Address:  0x58024c
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x58024c .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: upgrade_filter_auto_asp (0x459c78)
+    Xref:     0x459da0
+    Disasm: lw a2,0x24c(a1)
+
+    Function: FUN_00420874 (0x420874)
+    Xref:     0x42090c
+    Disasm: lw a0,0x24c(a1)
+
+[*] All References (Address only):
+    .rodata:0x58024c DATA XREF: upgrade_filter_auto_asp+0x128
+    .rodata:0x58024c DATA XREF: FUN_00420874+0x98

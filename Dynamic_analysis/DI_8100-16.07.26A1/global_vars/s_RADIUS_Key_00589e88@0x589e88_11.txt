@@ -1,0 +1,43 @@
+Variable: s_RADIUS_Key_00589e88
+Address:  0x589e88
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x589e88 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a684
+    Disasm: _addiu a0,a0,-0x6178
+
+    Function: clearRadiusSetting (0x4782cc)
+    Xref:     0x478340
+    Disasm: addiu a0,s5,-0x6178
+
+    Function: clearRadiusSetting (0x4782cc)
+    Xref:     0x4783f4
+    Disasm: addiu a0,s5,-0x6178
+
+    Function: conf8021x (0x477b58)
+    Xref:     0x477bf0
+    Disasm: _addiu a1,s7,-0x6178
+
+    Function: conf8021x (0x477b58)
+    Xref:     0x477c6c
+    Disasm: addiu a1,s7,-0x6178
+
+    Function: conf8021x (0x477b58)
+    Xref:     0x477d18
+    Disasm: addiu a1,s7,-0x6178
+
+[*] All References (Address only):
+    .rodata:0x589e88 DATA XREF: rtwl_security_buf+0x888
+    .rodata:0x589e88 DATA XREF: clearRadiusSetting+0x74
+    .rodata:0x589e88 DATA XREF: clearRadiusSetting+0x128
+    .rodata:0x589e88 DATA XREF: conf8021x+0x98
+    .rodata:0x589e88 DATA XREF: conf8021x+0x114
+    .rodata:0x589e88 DATA XREF: conf8021x+0x1c0

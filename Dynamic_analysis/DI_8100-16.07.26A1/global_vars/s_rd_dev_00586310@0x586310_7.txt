@@ -1,0 +1,28 @@
+Variable: s_rd_dev_00586310
+Address:  0x586310
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x586310 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: radius_data (0x454598)
+    Xref:     0x4546bc
+    Disasm: _addiu a0,a0,0x6310
+
+    Function: radius_asp (0x454788)
+    Xref:     0x4549f8
+    Disasm: _move a0,s1
+
+    Function: radius_asp (0x454788)
+    Xref:     0x454a20
+    Disasm: move a0,s1
+
+[*] All References (Address only):
+    .rodata:0x586310 DATA XREF: radius_data+0x124
+    .rodata:0x586310 DATA XREF: radius_asp+0x270
+    .rodata:0x586310 DATA XREF: radius_asp+0x298

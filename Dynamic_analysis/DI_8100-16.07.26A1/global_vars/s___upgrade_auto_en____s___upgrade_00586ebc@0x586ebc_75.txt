@@ -1,0 +1,18 @@
+Variable: s_{"upgrade_auto_en":"%s","upgrade_00586ebc
+Address:  0x586ebc
+Segment:  .rodata
+Size:     75 bytes
+--------------------
+
+Definition:
+.rodata:0x586ebc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0045a624 (0x45a624)
+    Xref:     0x45a6dc
+    Disasm: addiu a1,a1,0x6ebc
+
+[*] All References (Address only):
+    .rodata:0x586ebc DATA XREF: FUN_0045a624+0xb8

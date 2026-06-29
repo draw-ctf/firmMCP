@@ -1,0 +1,13 @@
+Variable: data_0040990f
+Address:  0x40990f
+Segment:  .dynstr
+Size:     24 bytes
+--------------------
+
+Definition:
+.dynstr:0x40990f .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

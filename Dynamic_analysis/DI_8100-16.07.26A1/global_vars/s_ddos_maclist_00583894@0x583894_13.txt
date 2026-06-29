@@ -1,0 +1,28 @@
+Variable: s_ddos_maclist_00583894
+Address:  0x583894
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x583894 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ddos_asp (0x43b484)
+    Xref:     0x43c124
+    Disasm: _move a0,s0
+
+    Function: ddos_asp (0x43b484)
+    Xref:     0x43c16c
+    Disasm: _move a0,s0
+
+    Function: ddos_data (0x43b274)
+    Xref:     0x43b368
+    Disasm: _addiu a0,a0,0x3894
+
+[*] All References (Address only):
+    .rodata:0x583894 DATA XREF: ddos_asp+0xca0
+    .rodata:0x583894 DATA XREF: ddos_asp+0xce8
+    .rodata:0x583894 DATA XREF: ddos_data+0xf4

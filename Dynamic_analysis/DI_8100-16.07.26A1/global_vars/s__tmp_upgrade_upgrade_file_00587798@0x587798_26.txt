@@ -1,0 +1,18 @@
+Variable: s_/tmp/upgrade/upgrade_file_00587798
+Address:  0x587798
+Segment:  .rodata
+Size:     26 bytes
+--------------------
+
+Definition:
+.rodata:0x587798 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: upgrade_filter_cgi (0x45f4d4)
+    Xref:     0x45f680
+    Disasm: addiu a0,a0,0x7798
+
+[*] All References (Address only):
+    .rodata:0x587798 DATA XREF: upgrade_filter_cgi+0x1ac

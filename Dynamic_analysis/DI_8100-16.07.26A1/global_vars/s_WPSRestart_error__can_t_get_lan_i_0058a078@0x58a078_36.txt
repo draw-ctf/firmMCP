@@ -1,0 +1,18 @@
+Variable: s_WPSRestart_error,_can't_get_lan_i_0058a078
+Address:  0x58a078
+Segment:  .rodata
+Size:     36 bytes
+--------------------
+
+Definition:
+.rodata:0x58a078 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: WPSRestart (0x478424)
+    Xref:     0x478754
+    Disasm: _addiu a0,a0,-0x5f88
+
+[*] All References (Address only):
+    .rodata:0x58a078 DATA XREF: WPSRestart+0x330

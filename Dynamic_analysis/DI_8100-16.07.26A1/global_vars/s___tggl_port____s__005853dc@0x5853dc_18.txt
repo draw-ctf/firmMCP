@@ -1,0 +1,18 @@
+Variable: s_,"tggl_port":"%s"_005853dc
+Address:  0x5853dc
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x5853dc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: rzgl_data (0x44a60c)
+    Xref:     0x44ac18
+    Disasm: _addiu a1,a1,0x53dc
+
+[*] All References (Address only):
+    .rodata:0x5853dc DATA XREF: rzgl_data+0x60c

@@ -1,0 +1,18 @@
+Variable: PTR_qos_time_data_005d6f08
+Address:  0x5d6f08
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6f08 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043267c (0x43267c)
+    Xref:     0x43271c
+    Disasm: lw t9,-0x7f18(gp)
+
+[*] All References (Address only):
+    .got:0x5d6f08 DATA XREF: FUN_0043267c+0xa0

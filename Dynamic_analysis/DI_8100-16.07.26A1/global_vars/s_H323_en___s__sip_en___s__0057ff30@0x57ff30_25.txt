@@ -1,0 +1,18 @@
+Variable: s_H323_en:'%s',sip_en:'%s'_0057ff30
+Address:  0x57ff30
+Segment:  .rodata
+Size:     25 bytes
+--------------------
+
+Definition:
+.rodata:0x57ff30 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: base_ident_data (0x41e6ec)
+    Xref:     0x41e784
+    Disasm: _addiu a1,a1,-0xd0
+
+[*] All References (Address only):
+    .rodata:0x57ff30 DATA XREF: base_ident_data+0x98

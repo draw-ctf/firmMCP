@@ -1,0 +1,48 @@
+Variable: PTR_jhl_realm_str_005d75b8
+Address:  0x5d75b8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d75b8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_cgi_user_check (0x416954)
+    Xref:     0x416bcc
+    Disasm: lw a1,-0x7868(gp)
+
+    Function: httpd_cgi_user_check_admin (0x416d14)
+    Xref:     0x416d34
+    Disasm: lw s0,-0x7868(gp)
+
+    Function: httpd_cgi_user_check_admin (0x416d14)
+    Xref:     0x416da4
+    Disasm: lw a1,-0x7868(gp)
+
+    Function: httpd_user_check (0x415a08)
+    Xref:     0x415bd4
+    Disasm: lw a1,-0x7868(gp)
+
+    Function: httpd_user_check_cookie (0x4162bc)
+    Xref:     0x416420
+    Disasm: lw a1,-0x7868(gp)
+
+    Function: httpd_send_realm_admin (0x415eb0)
+    Xref:     0x415efc
+    Disasm: _lw s2,-0x7868(gp)
+
+    Function: httpd_send_realm_admin (0x415eb0)
+    Xref:     0x415f54
+    Disasm: lw a1,-0x7868(gp)
+
+[*] All References (Address only):
+    .got:0x5d75b8 DATA XREF: httpd_cgi_user_check+0x278
+    .got:0x5d75b8 DATA XREF: httpd_cgi_user_check_admin+0x20
+    .got:0x5d75b8 DATA XREF: httpd_cgi_user_check_admin+0x90
+    .got:0x5d75b8 DATA XREF: httpd_user_check+0x1cc
+    .got:0x5d75b8 DATA XREF: httpd_user_check_cookie+0x164
+    .got:0x5d75b8 DATA XREF: httpd_send_realm_admin+0x4c
+    .got:0x5d75b8 DATA XREF: httpd_send_realm_admin+0xa4

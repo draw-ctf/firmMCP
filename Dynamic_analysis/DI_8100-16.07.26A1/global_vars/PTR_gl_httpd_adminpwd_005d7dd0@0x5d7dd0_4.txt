@@ -1,0 +1,28 @@
+Variable: PTR_gl_httpd_adminpwd_005d7dd0
+Address:  0x5d7dd0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7dd0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_cgi_user_check (0x416954)
+    Xref:     0x416b04
+    Disasm: lw a1,-0x7050(gp)
+
+    Function: jhl_httpd_reset_user (0x413264)
+    Xref:     0x41327c
+    Disasm: lw v0,-0x7050(gp)
+
+    Function: httpd_user_check (0x415a08)
+    Xref:     0x415b70
+    Disasm: lw a1,-0x7050(gp)
+
+[*] All References (Address only):
+    .got:0x5d7dd0 DATA XREF: httpd_cgi_user_check+0x1b0
+    .got:0x5d7dd0 DATA XREF: jhl_httpd_reset_user+0x18
+    .got:0x5d7dd0 DATA XREF: httpd_user_check+0x168

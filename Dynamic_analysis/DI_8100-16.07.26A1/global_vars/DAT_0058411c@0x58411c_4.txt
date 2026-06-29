@@ -1,0 +1,18 @@
+Variable: DAT_0058411c
+Address:  0x58411c
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x58411c .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: arp_st_asp (0x43f658)
+    Xref:     0x43fb68
+    Disasm: lw v1,0x8(v0)
+
+[*] All References (Address only):
+    .rodata:0x58411c DATA XREF: arp_st_asp+0x510

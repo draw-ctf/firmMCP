@@ -1,0 +1,68 @@
+Variable: s_{err:'not_name'}_00580670
+Address:  0x580670
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x580670 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: user_group_asp (0x46ecec)
+    Xref:     0x46f234
+    Disasm: lw a0,0x670(v1)
+
+    Function: dns_group_asp (0x46f484)
+    Xref:     0x46f93c
+    Disasm: lw a0,0x670(v1)
+
+    Function: dns_member_asp (0x46fcb4)
+    Xref:     0x470240
+    Disasm: lw a0,0x670(v1)
+
+    Function: FUN_00465938 (0x465938)
+    Xref:     0x465bfc
+    Disasm: _lw a0,0x670(v1)
+
+    Function: ip_group_asp (0x439a18)
+    Xref:     0x439dd8
+    Disasm: lw a0,0x670(v1)
+
+    Function: qos_type_asp (0x461efc)
+    Xref:     0x4629b0
+    Disasm: lw a0,0x670(v1)
+
+    Function: time_group_asp (0x471298)
+    Xref:     0x471718
+    Disasm: lw a0,0x670(v1)
+
+    Function: FUN_00422ae0 (0x422ae0)
+    Xref:     0x423224
+    Disasm: lw a0,0x670(v1)
+
+    Function: ips_group_asp (0x470744)
+    Xref:     0x470f30
+    Disasm: lw a0,0x670(v1)
+
+    Function: thd_member_asp (0x451be0)
+    Xref:     0x452088
+    Disasm: lw a0,0x670(v1)
+
+    Function: url_rule_asp (0x481784)
+    Xref:     0x48208c
+    Disasm: lw a0,0x670(v1)
+
+[*] All References (Address only):
+    .rodata:0x580670 DATA XREF: user_group_asp+0x548
+    .rodata:0x580670 DATA XREF: dns_group_asp+0x4b8
+    .rodata:0x580670 DATA XREF: dns_member_asp+0x58c
+    .rodata:0x580670 DATA XREF: FUN_00465938+0x2c4
+    .rodata:0x580670 DATA XREF: ip_group_asp+0x3c0
+    .rodata:0x580670 DATA XREF: qos_type_asp+0xab4
+    .rodata:0x580670 DATA XREF: time_group_asp+0x480
+    .rodata:0x580670 DATA XREF: FUN_00422ae0+0x744
+    .rodata:0x580670 DATA XREF: ips_group_asp+0x7ec
+    .rodata:0x580670 DATA XREF: thd_member_asp+0x4a8
+    .rodata:0x580670 DATA XREF: url_rule_asp+0x908

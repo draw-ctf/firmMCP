@@ -1,0 +1,18 @@
+Variable: DAT_005d4920
+Address:  0x5d4920
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d4920 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: wayosparm_cfg (0x4421c4)
+    Xref:     0x442274
+    Disasm: _sw s2,0x8(s0)
+
+[*] All References (Address only):
+    .data:0x5d4920 DATA XREF: wayosparm_cfg+0xb0

@@ -1,0 +1,18 @@
+Variable: PTR_get_wans_num_005d70ec
+Address:  0x5d70ec
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d70ec .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042a6fc (0x42a6fc)
+    Xref:     0x42a8f4
+    Disasm: lw t9,-0x7d34(gp)
+
+[*] All References (Address only):
+    .got:0x5d70ec DATA XREF: FUN_0042a6fc+0x1f8

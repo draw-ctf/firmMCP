@@ -1,0 +1,18 @@
+Variable: s_FILTER_%s_00589544
+Address:  0x589544
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x589544 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: filter_data (0x4717b4)
+    Xref:     0x471ad4
+    Disasm: addiu a2,a2,-0x6abc
+
+[*] All References (Address only):
+    .rodata:0x589544 DATA XREF: filter_data+0x320

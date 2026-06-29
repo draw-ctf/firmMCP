@@ -1,0 +1,18 @@
+Variable: PTR_httpd_find_ext_cgi_005d7e44
+Address:  0x5d7e44
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7e44 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_do_recv (0x4110e4)
+    Xref:     0x4115fc
+    Disasm: lw t9,-0x6fdc(gp)
+
+[*] All References (Address only):
+    .got:0x5d7e44 DATA XREF: httpd_do_recv+0x518

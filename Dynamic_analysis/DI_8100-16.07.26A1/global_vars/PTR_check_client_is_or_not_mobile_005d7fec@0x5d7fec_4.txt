@@ -1,0 +1,23 @@
+Variable: PTR_check_client_is_or_not_mobile_005d7fec
+Address:  0x5d7fec
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7fec .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: auth_asp (0x44e740)
+    Xref:     0x44e84c
+    Disasm: lw t9,-0x6e34(gp)
+
+    Function: userinfo_data (0x44f3d4)
+    Xref:     0x44f5ec
+    Disasm: lw t9,-0x6e34(gp)
+
+[*] All References (Address only):
+    .got:0x5d7fec DATA XREF: auth_asp+0x10c
+    .got:0x5d7fec DATA XREF: userinfo_data+0x218

@@ -1,0 +1,18 @@
+Variable: s_hictlist_show_005833ec
+Address:  0x5833ec
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x5833ec .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00435780 (0x435780)
+    Xref:     0x435840
+    Disasm: sw v1,0x1c(sp)
+
+[*] All References (Address only):
+    .rodata:0x5833ec DATA XREF: FUN_00435780+0xc0

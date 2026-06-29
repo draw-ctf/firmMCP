@@ -1,0 +1,93 @@
+Variable: PTR_jhl_parm_commit_real_005d7bb0
+Address:  0x5d7bb0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7bb0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: restore_cgi (0x442408)
+    Xref:     0x4425c0
+    Disasm: lw t9,-0x7270(gp)
+
+    Function: wayos_guanggao_asp (0x46a438)
+    Xref:     0x46a528
+    Disasm: lw t9,-0x7270(gp)
+
+    Function: jhl_user_login_save (0x415434)
+    Xref:     0x41551c
+    Disasm: lw t9,-0x7270(gp)
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e864
+    Disasm: lw t9,-0x7270(gp)
+
+    Function: thd_update_asp (0x4510b8)
+    Xref:     0x4511d0
+    Disasm: lw t9,-0x7270(gp)
+
+    Function: sq_cgi (0x4501f0)
+    Xref:     0x45049c
+    Disasm: lw t9,-0x7270(gp)
+
+    Function: mr_addr_update_asp (0x429590)
+    Xref:     0x4297e0
+    Disasm: lw t9,-0x7270(gp)
+
+    Function: FUN_00442e58 (0x442e58)
+    Xref:     0x443350
+    Disasm: lw t9,-0x7270(gp)
+
+    Function: FUN_0046a6d0 (0x46a6d0)
+    Xref:     0x46a7d4
+    Disasm: lw t9,-0x7270(gp)
+
+    Function: sq_asp (0x450a9c)
+    Xref:     0x450b90
+    Disasm: lw t9,-0x7270(gp)
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x4410d8
+    Disasm: lw t9,-0x7270(gp)
+
+    Function: reinit_yun_hi_name_list (0x433374)
+    Xref:     0x433420
+    Disasm: lw t9,-0x7270(gp)
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x478c88
+    Disasm: lw t9,-0x7270(gp)
+
+    Function: FUN_00450bfc (0x450bfc)
+    Xref:     0x450c18
+    Disasm: lw t9,-0x7270(gp)
+
+    Function: FUN_00435780 (0x435780)
+    Xref:     0x435880
+    Disasm: lw t9,-0x7270(gp)
+
+    Function: url_update_asp (0x482bbc)
+    Xref:     0x482cd4
+    Disasm: lw t9,-0x7270(gp)
+
+[*] All References (Address only):
+    .got:0x5d7bb0 DATA XREF: restore_cgi+0x1b8
+    .got:0x5d7bb0 DATA XREF: wayos_guanggao_asp+0xf0
+    .got:0x5d7bb0 DATA XREF: jhl_user_login_save+0xe8
+    .got:0x5d7bb0 DATA XREF: FUN_0047e48c+0x3d8
+    .got:0x5d7bb0 DATA XREF: thd_update_asp+0x118
+    .got:0x5d7bb0 DATA XREF: sq_cgi+0x2ac
+    .got:0x5d7bb0 DATA XREF: mr_addr_update_asp+0x250
+    .got:0x5d7bb0 DATA XREF: FUN_00442e58+0x4f8
+    .got:0x5d7bb0 DATA XREF: FUN_0046a6d0+0x104
+    .got:0x5d7bb0 DATA XREF: sq_asp+0xf4
+    .got:0x5d7bb0 DATA XREF: restore_usb_cgi+0x180
+    .got:0x5d7bb0 DATA XREF: reinit_yun_hi_name_list+0xac
+    .got:0x5d7bb0 DATA XREF: FUN_00478774+0x514
+    .got:0x5d7bb0 DATA XREF: FUN_00450bfc+0x1c
+    .got:0x5d7bb0 DATA XREF: FUN_00435780+0x100
+    .got:0x5d7bb0 DATA XREF: url_update_asp+0x118

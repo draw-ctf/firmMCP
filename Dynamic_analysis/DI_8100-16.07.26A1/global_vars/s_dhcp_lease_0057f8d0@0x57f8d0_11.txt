@@ -1,0 +1,19 @@
+Variable: s_dhcp_lease_0057f8d0
+Address:  0x57f8d0
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x57f8d0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41bbd0
+    Disasm: sw a1,0xc(a3)
+
+[*] All References (Address only):
+    .rodata:0x57f8d0 DATA XREF: lan_webset+0x70
+    .rodata:0x57f8d0 DATA XREF: 0x5d449c

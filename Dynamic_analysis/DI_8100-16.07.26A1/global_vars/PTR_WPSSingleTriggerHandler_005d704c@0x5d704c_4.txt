@@ -1,0 +1,18 @@
+Variable: PTR_WPSSingleTriggerHandler_005d704c
+Address:  0x5d704c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d704c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: main (0x413b14)
+    Xref:     0x413c48
+    Disasm: lw a1,-0x7dd4(gp)
+
+[*] All References (Address only):
+    .got:0x5d704c DATA XREF: main+0x134

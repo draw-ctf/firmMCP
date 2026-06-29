@@ -1,0 +1,23 @@
+Variable: PTR_thd_member_add_005d7578
+Address:  0x5d7578
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7578 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: thd_memberfile_cgi (0x452a20)
+    Xref:     0x452f60
+    Disasm: lw t9,-0x78a8(gp)
+
+    Function: thd_member_asp (0x451be0)
+    Xref:     0x451ddc
+    Disasm: lw t9,-0x78a8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7578 DATA XREF: thd_memberfile_cgi+0x540
+    .got:0x5d7578 DATA XREF: thd_member_asp+0x1fc

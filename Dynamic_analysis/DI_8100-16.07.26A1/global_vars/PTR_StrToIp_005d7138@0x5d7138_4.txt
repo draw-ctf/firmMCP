@@ -1,0 +1,68 @@
+Variable: PTR_StrToIp_005d7138
+Address:  0x5d7138
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7138 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0044447c (0x44447c)
+    Xref:     0x444688
+    Disasm: lw t9,-0x7ce8(gp)
+
+    Function: pppoe_base_asp (0x446024)
+    Xref:     0x446308
+    Disasm: lw t9,-0x7ce8(gp)
+
+    Function: pppoe_base_asp (0x446024)
+    Xref:     0x446324
+    Disasm: lw t9,-0x7ce8(gp)
+
+    Function: pppoe_base_asp (0x446024)
+    Xref:     0x446730
+    Disasm: lw t9,-0x7ce8(gp)
+
+    Function: pppoe_base_asp (0x446024)
+    Xref:     0x446694
+    Disasm: lw t9,-0x7ce8(gp)
+
+    Function: pppoe_base_asp (0x446024)
+    Xref:     0x446758
+    Disasm: lw t9,-0x7ce8(gp)
+
+    Function: mr_asp (0x464530)
+    Xref:     0x465110
+    Disasm: lw t9,-0x7ce8(gp)
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x442110
+    Disasm: lw t9,-0x7ce8(gp)
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x4421ac
+    Disasm: lw t9,-0x7ce8(gp)
+
+    Function: usersfile_cgi (0x4477d0)
+    Xref:     0x448074
+    Disasm: lw t9,-0x7ce8(gp)
+
+    Function: usersfile_cgi (0x4477d0)
+    Xref:     0x4480bc
+    Disasm: lw t9,-0x7ce8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7138 DATA XREF: FUN_0044447c+0x20c
+    .got:0x5d7138 DATA XREF: pppoe_base_asp+0x2e4
+    .got:0x5d7138 DATA XREF: pppoe_base_asp+0x300
+    .got:0x5d7138 DATA XREF: pppoe_base_asp+0x70c
+    .got:0x5d7138 DATA XREF: pppoe_base_asp+0x670
+    .got:0x5d7138 DATA XREF: pppoe_base_asp+0x734
+    .got:0x5d7138 DATA XREF: mr_asp+0xbe0
+    .got:0x5d7138 DATA XREF: restore_usb_cgi+0x11b8
+    .got:0x5d7138 DATA XREF: restore_usb_cgi+0x1254
+    .got:0x5d7138 DATA XREF: usersfile_cgi+0x8a4
+    .got:0x5d7138 DATA XREF: usersfile_cgi+0x8ec

@@ -1,0 +1,19 @@
+Variable: s_/usr/openvpn/dh1024.pem_00580c0c
+Address:  0x580c0c
+Segment:  .rodata
+Size:     24 bytes
+--------------------
+
+Definition:
+.rodata:0x580c0c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ovpn_def_asp (0x4264b0)
+    Xref:     0x426548
+    Disasm: sw v1,0x238(sp)
+
+[*] All References (Address only):
+    .rodata:0x580c0c DATA XREF: ovpn_def_asp+0x98
+    .rodata:0x580c0c DATA XREF: 0x5d459c

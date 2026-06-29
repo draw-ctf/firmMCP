@@ -1,0 +1,18 @@
+Variable: s_{mid:%d,nip:%u,fip:%u,iport:%u,n_005832dc
+Address:  0x5832dc
+Segment:  .rodata
+Size:     95 bytes
+--------------------
+
+Definition:
+.rodata:0x5832dc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: hictlistxx_data (0x434d78)
+    Xref:     0x434f9c
+    Disasm: addiu a1,a1,0x32dc
+
+[*] All References (Address only):
+    .rodata:0x5832dc DATA XREF: hictlistxx_data+0x224

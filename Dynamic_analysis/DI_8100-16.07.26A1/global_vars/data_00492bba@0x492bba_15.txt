@@ -1,0 +1,13 @@
+Variable: data_00492bba
+Address:  0x492bba
+Segment:  .rodata
+Size:     15 bytes
+--------------------
+
+Definition:
+.rodata:0x492bba .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

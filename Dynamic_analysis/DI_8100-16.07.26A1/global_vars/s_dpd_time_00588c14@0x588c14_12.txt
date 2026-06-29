@@ -1,0 +1,23 @@
+Variable: s_dpd_time_00588c14
+Address:  0x588c14
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x588c14 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_net_asp (0x46c054)
+    Xref:     0x46c308
+    Disasm: _addiu a1,a1,-0x73ec
+
+    Function: ipsec_road_asp (0x46b17c)
+    Xref:     0x46b38c
+    Disasm: _addiu a1,a1,-0x73ec
+
+[*] All References (Address only):
+    .rodata:0x588c14 DATA XREF: ipsec_net_asp+0x2b4
+    .rodata:0x588c14 DATA XREF: ipsec_road_asp+0x210

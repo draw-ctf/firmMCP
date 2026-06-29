@@ -1,0 +1,43 @@
+Variable: PTR_recv_005d82d8
+Address:  0x5d82d8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d82d8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_do_recv (0x4110e4)
+    Xref:     0x4114b0
+    Disasm: lw t9,-0x6b48(gp)
+
+    Function: httpd_do_recv (0x4110e4)
+    Xref:     0x411420
+    Disasm: lw t9,-0x6b48(gp)
+
+    Function: httpd_do_recv (0x4110e4)
+    Xref:     0x4111b8
+    Disasm: lw t9,-0x6b48(gp)
+
+    Function: httpd_do_recv (0x4110e4)
+    Xref:     0x411790
+    Disasm: lw t9,-0x6b48(gp)
+
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x457940
+    Disasm: lw t9,-0x6b48(gp)
+
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x457728
+    Disasm: lw t9,-0x6b48(gp)
+
+[*] All References (Address only):
+    .got:0x5d82d8 DATA XREF: httpd_do_recv+0x3cc
+    .got:0x5d82d8 DATA XREF: httpd_do_recv+0x33c
+    .got:0x5d82d8 DATA XREF: httpd_do_recv+0xd4
+    .got:0x5d82d8 DATA XREF: httpd_do_recv+0x6ac
+    .got:0x5d82d8 DATA XREF: usb_upload_do_rcv+0x6e8
+    .got:0x5d82d8 DATA XREF: usb_upload_do_rcv+0x4d0

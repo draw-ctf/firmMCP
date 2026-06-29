@@ -1,0 +1,18 @@
+Variable: s_,type:%s_00581234
+Address:  0x581234
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x581234 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mrcl_rule_data (0x428de8)
+    Xref:     0x428e98
+    Disasm: _addiu a1,a1,0x1234
+
+[*] All References (Address only):
+    .rodata:0x581234 DATA XREF: mrcl_rule_data+0xb0

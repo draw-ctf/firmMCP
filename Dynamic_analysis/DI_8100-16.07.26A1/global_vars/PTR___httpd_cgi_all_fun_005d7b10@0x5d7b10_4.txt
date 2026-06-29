@@ -1,0 +1,18 @@
+Variable: PTR___httpd_cgi_all_fun_005d7b10
+Address:  0x5d7b10
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7b10 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_file_ext_init (0x482d60)
+    Xref:     0x482d80
+    Disasm: lw s0,-0x7310(gp)
+
+[*] All References (Address only):
+    .got:0x5d7b10 DATA XREF: httpd_file_ext_init+0x20

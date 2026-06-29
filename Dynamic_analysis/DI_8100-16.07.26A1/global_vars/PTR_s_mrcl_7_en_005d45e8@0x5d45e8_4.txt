@@ -1,0 +1,18 @@
+Variable: PTR_s_mrcl_7_en_005d45e8
+Address:  0x5d45e8
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d45e8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: mr_clips_data (0x428658)
+    Xref:     0x42869c
+    Disasm: lw a0,0x8(a2)
+
+[*] All References (Address only):
+    .data:0x5d45e8 DATA XREF: mr_clips_data+0x44

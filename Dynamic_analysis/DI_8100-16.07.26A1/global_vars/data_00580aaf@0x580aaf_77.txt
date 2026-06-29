@@ -1,0 +1,13 @@
+Variable: data_00580aaf
+Address:  0x580aaf
+Segment:  .rodata
+Size:     77 bytes
+--------------------
+
+Definition:
+.rodata:0x580aaf .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

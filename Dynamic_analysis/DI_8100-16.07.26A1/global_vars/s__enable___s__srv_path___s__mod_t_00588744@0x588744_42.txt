@@ -1,0 +1,18 @@
+Variable: s_{enable:'%s',srv_path:'%s',mod_t_00588744
+Address:  0x588744
+Segment:  .rodata
+Size:     42 bytes
+--------------------
+
+Definition:
+.rodata:0x588744 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: shibie_fbr_check_data (0x46a568)
+    Xref:     0x46a630
+    Disasm: _addiu a1,a1,-0x78bc
+
+[*] All References (Address only):
+    .rodata:0x588744 DATA XREF: shibie_fbr_check_data+0xc8

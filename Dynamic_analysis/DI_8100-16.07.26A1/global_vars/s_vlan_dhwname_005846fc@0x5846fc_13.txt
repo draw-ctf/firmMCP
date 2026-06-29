@@ -1,0 +1,23 @@
+Variable: s_vlan%dhwname_005846fc
+Address:  0x5846fc
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x5846fc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00442e58 (0x442e58)
+    Xref:     0x4431c4
+    Disasm: _addiu a1,v1,0x46fc
+
+    Function: FUN_00442e58 (0x442e58)
+    Xref:     0x443304
+    Disasm: _addiu a1,v1,0x46fc
+
+[*] All References (Address only):
+    .rodata:0x5846fc DATA XREF: FUN_00442e58+0x36c
+    .rodata:0x5846fc DATA XREF: FUN_00442e58+0x4ac

@@ -1,0 +1,33 @@
+Variable: s_url_rules_0058b3e8
+Address:  0x58b3e8
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x58b3e8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: url_rule_data (0x481410)
+    Xref:     0x4814e0
+    Disasm: _addiu a0,a0,-0x4c18
+
+    Function: url_rule_asp (0x481784)
+    Xref:     0x481b68
+    Disasm: _addiu a0,a0,-0x4c18
+
+    Function: url_rule_asp (0x481784)
+    Xref:     0x481f74
+    Disasm: addiu a0,a0,-0x4c18
+
+    Function: url_rule_asp (0x481784)
+    Xref:     0x481e1c
+    Disasm: _addiu a0,a0,-0x4c18
+
+[*] All References (Address only):
+    .rodata:0x58b3e8 DATA XREF: url_rule_data+0xd0
+    .rodata:0x58b3e8 DATA XREF: url_rule_asp+0x3e4
+    .rodata:0x58b3e8 DATA XREF: url_rule_asp+0x7f0
+    .rodata:0x58b3e8 DATA XREF: url_rule_asp+0x698

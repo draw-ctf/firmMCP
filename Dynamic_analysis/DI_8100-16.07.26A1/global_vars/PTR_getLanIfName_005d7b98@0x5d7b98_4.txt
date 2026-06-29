@@ -1,0 +1,18 @@
+Variable: PTR_getLanIfName_005d7b98
+Address:  0x5d7b98
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7b98 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: WPSRestart (0x478424)
+    Xref:     0x478530
+    Disasm: lw t9,-0x7288(gp)
+
+[*] All References (Address only):
+    .got:0x5d7b98 DATA XREF: WPSRestart+0x10c

@@ -1,0 +1,23 @@
+Variable: PTR_webauth_data_timeout_005d80f4
+Address:  0x5d80f4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d80f4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: webauth_data (0x44e108)
+    Xref:     0x44e120
+    Disasm: lw t9,-0x6d2c(gp)
+
+    Function: webauth_data_timeout (0x44df98)
+    Xref:     0x44e0c8
+    Disasm: lw v1,-0x6d2c(gp)
+
+[*] All References (Address only):
+    .got:0x5d80f4 DATA XREF: webauth_data+0x18
+    .got:0x5d80f4 DATA XREF: webauth_data_timeout+0x130

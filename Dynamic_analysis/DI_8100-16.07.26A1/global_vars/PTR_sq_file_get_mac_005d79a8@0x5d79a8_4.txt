@@ -1,0 +1,18 @@
+Variable: PTR_sq_file_get_mac_005d79a8
+Address:  0x5d79a8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d79a8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: sq_cgi (0x4501f0)
+    Xref:     0x450348
+    Disasm: lw t9,-0x7478(gp)
+
+[*] All References (Address only):
+    .got:0x5d79a8 DATA XREF: sq_cgi+0x158

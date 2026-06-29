@@ -1,0 +1,18 @@
+Variable: PTR_re_boot_005d829c
+Address:  0x5d829c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d829c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: __reboot_timer_fun (0x42b668)
+    Xref:     0x42b698
+    Disasm: lw t9,-0x6b84(gp)
+
+[*] All References (Address only):
+    .got:0x5d829c DATA XREF: __reboot_timer_fun+0x30

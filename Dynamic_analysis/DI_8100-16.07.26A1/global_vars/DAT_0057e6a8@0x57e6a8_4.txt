@@ -1,0 +1,18 @@
+Variable: DAT_0057e6a8
+Address:  0x57e6a8
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x57e6a8 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418eb8
+    Disasm: lw a1,0x4(v1)
+
+[*] All References (Address only):
+    .rodata:0x57e6a8 DATA XREF: state_view_data+0x6d8

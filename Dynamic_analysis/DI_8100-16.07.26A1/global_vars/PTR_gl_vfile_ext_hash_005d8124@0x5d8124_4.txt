@@ -1,0 +1,28 @@
+Variable: PTR_gl_vfile_ext_hash_005d8124
+Address:  0x5d8124
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8124 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_file_init (0x40dc98)
+    Xref:     0x40dcc0
+    Disasm: lw v0,-0x6cfc(gp)
+
+    Function: httpd_find_ext_file (0x416eec)
+    Xref:     0x416f0c
+    Disasm: lw v0,-0x6cfc(gp)
+
+    Function: httpd_file_ext_add (0x416f74)
+    Xref:     0x416fc8
+    Disasm: lw v1,-0x6cfc(gp)
+
+[*] All References (Address only):
+    .got:0x5d8124 DATA XREF: httpd_file_init+0x28
+    .got:0x5d8124 DATA XREF: httpd_find_ext_file+0x20
+    .got:0x5d8124 DATA XREF: httpd_file_ext_add+0x54

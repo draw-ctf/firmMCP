@@ -1,0 +1,18 @@
+Variable: s_"compmac":"%s",_0057fcd8
+Address:  0x57fcd8
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x57fcd8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: base_network_data (0x41b0f4)
+    Xref:     0x41b6f8
+    Disasm: _addiu a1,a1,-0x328
+
+[*] All References (Address only):
+    .rodata:0x57fcd8 DATA XREF: base_network_data+0x604

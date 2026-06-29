@@ -1,0 +1,18 @@
+Variable: s_def_udp_time_00583a24
+Address:  0x583a24
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x583a24 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ddos_asp (0x43b484)
+    Xref:     0x43ba9c
+    Disasm: addiu a1,a1,0x3a24
+
+[*] All References (Address only):
+    .rodata:0x583a24 DATA XREF: ddos_asp+0x618

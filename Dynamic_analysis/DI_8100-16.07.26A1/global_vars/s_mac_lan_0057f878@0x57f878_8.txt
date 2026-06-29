@@ -1,0 +1,24 @@
+Variable: s_mac_lan_0057f878
+Address:  0x57f878
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x57f878 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: macset_data (0x420410)
+    Xref:     0x420474
+    Disasm: sw t0,0x64(sp)
+
+    Function: sq_cgi (0x4501f0)
+    Xref:     0x45040c
+    Disasm: _addiu a0,a0,-0x788
+
+[*] All References (Address only):
+    .rodata:0x57f878 DATA XREF: macset_data+0x64
+    .rodata:0x57f878 DATA XREF: sq_cgi+0x21c
+    .rodata:0x57f878 DATA XREF: 0x5d44d4

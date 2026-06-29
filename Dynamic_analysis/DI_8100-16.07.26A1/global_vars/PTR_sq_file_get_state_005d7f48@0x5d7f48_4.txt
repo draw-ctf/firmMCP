@@ -1,0 +1,18 @@
+Variable: PTR_sq_file_get_state_005d7f48
+Address:  0x5d7f48
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7f48 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042c45c (0x42c45c)
+    Xref:     0x42c4f0
+    Disasm: lw t9,-0x6ed8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7f48 DATA XREF: FUN_0042c45c+0x94

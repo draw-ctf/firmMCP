@@ -1,0 +1,23 @@
+Variable: PTR_duolan_undo_005d80f8
+Address:  0x5d80f8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d80f8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41bc9c
+    Disasm: lw t9,-0x6d28(gp)
+
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41be50
+    Disasm: _lw t9,-0x6d28(gp)
+
+[*] All References (Address only):
+    .got:0x5d80f8 DATA XREF: lan_webset+0x13c
+    .got:0x5d80f8 DATA XREF: lan_webset+0x2f0

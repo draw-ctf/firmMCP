@@ -1,0 +1,18 @@
+Variable: s_,"all_url":"%d"_00587e38
+Address:  0x587e38
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x587e38 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: urlrd_data (0x465c40)
+    Xref:     0x465cf4
+    Disasm: _addiu a1,a1,0x7e38
+
+[*] All References (Address only):
+    .rodata:0x587e38 DATA XREF: urlrd_data+0xb4

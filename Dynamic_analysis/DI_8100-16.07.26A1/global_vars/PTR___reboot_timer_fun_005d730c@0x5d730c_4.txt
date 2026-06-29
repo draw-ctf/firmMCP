@@ -1,0 +1,18 @@
+Variable: PTR___reboot_timer_fun_005d730c
+Address:  0x5d730c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d730c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: jhl_gl_reboot_timer (0x42b73c)
+    Xref:     0x42b78c
+    Disasm: lw v0,-0x7b14(gp)
+
+[*] All References (Address only):
+    .got:0x5d730c DATA XREF: jhl_gl_reboot_timer+0x50

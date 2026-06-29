@@ -1,0 +1,18 @@
+Variable: s_{en:'%s',val:%s,id:%s}_00584a60
+Address:  0x584a60
+Segment:  .rodata
+Size:     23 bytes
+--------------------
+
+Definition:
+.rodata:0x584a60 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: qj_data (0x444fd0)
+    Xref:     0x445090
+    Disasm: addiu a1,a1,0x4a60
+
+[*] All References (Address only):
+    .rodata:0x584a60 DATA XREF: qj_data+0xc0

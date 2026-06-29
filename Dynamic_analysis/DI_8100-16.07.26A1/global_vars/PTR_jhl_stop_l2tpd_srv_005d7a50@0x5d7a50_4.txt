@@ -1,0 +1,23 @@
+Variable: PTR_jhl_stop_l2tpd_srv_005d7a50
+Address:  0x5d7a50
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7a50 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_l2tp_asp (0x46b954)
+    Xref:     0x46bc18
+    Disasm: lw t9,-0x73d0(gp)
+
+    Function: vpn_asp (0x46ab7c)
+    Xref:     0x46abdc
+    Disasm: _lw t9,-0x73d0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7a50 DATA XREF: ipsec_l2tp_asp+0x2c4
+    .got:0x5d7a50 DATA XREF: vpn_asp+0x60

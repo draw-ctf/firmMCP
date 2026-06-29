@@ -1,0 +1,53 @@
+Variable: PTR_tgfile_cgi_005d838c
+Address:  0x5d838c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d838c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: tgfile6_cgi (0x427844)
+    Xref:     0x427854
+    Disasm: lw t9,-0x6a94(gp)
+
+    Function: tgfile7_cgi (0x427860)
+    Xref:     0x427870
+    Disasm: lw t9,-0x6a94(gp)
+
+    Function: tgfile4_cgi (0x42780c)
+    Xref:     0x42781c
+    Disasm: lw t9,-0x6a94(gp)
+
+    Function: tgfile5_cgi (0x427828)
+    Xref:     0x427838
+    Disasm: lw t9,-0x6a94(gp)
+
+    Function: tgfile2_cgi (0x4277d4)
+    Xref:     0x4277e4
+    Disasm: lw t9,-0x6a94(gp)
+
+    Function: tgfile3_cgi (0x4277f0)
+    Xref:     0x427800
+    Disasm: lw t9,-0x6a94(gp)
+
+    Function: tgfile0_cgi (0x42779c)
+    Xref:     0x4277ac
+    Disasm: lw t9,-0x6a94(gp)
+
+    Function: tgfile1_cgi (0x4277b8)
+    Xref:     0x4277c8
+    Disasm: lw t9,-0x6a94(gp)
+
+[*] All References (Address only):
+    .got:0x5d838c DATA XREF: tgfile6_cgi+0x10
+    .got:0x5d838c DATA XREF: tgfile7_cgi+0x10
+    .got:0x5d838c DATA XREF: tgfile4_cgi+0x10
+    .got:0x5d838c DATA XREF: tgfile5_cgi+0x10
+    .got:0x5d838c DATA XREF: tgfile2_cgi+0x10
+    .got:0x5d838c DATA XREF: tgfile3_cgi+0x10
+    .got:0x5d838c DATA XREF: tgfile0_cgi+0x10
+    .got:0x5d838c DATA XREF: tgfile1_cgi+0x10

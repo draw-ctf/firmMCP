@@ -1,0 +1,23 @@
+Variable: s_%s|%s|%s|%s|%s|%s|%s|%s<_00587850
+Address:  0x587850
+Segment:  .rodata
+Size:     25 bytes
+--------------------
+
+Definition:
+.rodata:0x587850 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: xwgl_ref_asp (0x47598c)
+    Xref:     0x475d28
+    Disasm: addiu a1,a1,0x7850
+
+    Function: url_rule_asp (0x481784)
+    Xref:     0x481af4
+    Disasm: addiu a1,a1,0x7850
+
+[*] All References (Address only):
+    .rodata:0x587850 DATA XREF: xwgl_ref_asp+0x39c
+    .rodata:0x587850 DATA XREF: url_rule_asp+0x370

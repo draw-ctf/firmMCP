@@ -1,0 +1,23 @@
+Variable: PTR_urlrd_data_005d77dc
+Address:  0x5d77dc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d77dc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: urlrd_asp (0x465db8)
+    Xref:     0x4666d4
+    Disasm: _lw t9,-0x7644(gp)
+
+    Function: urlrd_asp (0x465db8)
+    Xref:     0x466708
+    Disasm: lw t9,-0x7644(gp)
+
+[*] All References (Address only):
+    .got:0x5d77dc DATA XREF: urlrd_asp+0x91c
+    .got:0x5d77dc DATA XREF: urlrd_asp+0x950

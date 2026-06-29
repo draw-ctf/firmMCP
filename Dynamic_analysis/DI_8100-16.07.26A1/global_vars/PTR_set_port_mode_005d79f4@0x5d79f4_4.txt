@@ -1,0 +1,18 @@
+Variable: PTR_set_port_mode_005d79f4
+Address:  0x5d79f4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d79f4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_webset (0x41c430)
+    Xref:     0x41c898
+    Disasm: lw t9,-0x742c(gp)
+
+[*] All References (Address only):
+    .got:0x5d79f4 DATA XREF: wan_webset+0x468

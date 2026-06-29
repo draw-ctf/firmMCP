@@ -1,0 +1,53 @@
+Variable: s_action_service_0057e2a0
+Address:  0x57e2a0
+Segment:  .rodata
+Size:     15 bytes
+--------------------
+
+Definition:
+.rodata:0x57e2a0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: exec_service (0x4178b0)
+    Xref:     0x417904
+    Disasm: _addiu a0,s1,-0x1d60
+
+    Function: exec_service (0x4178b0)
+    Xref:     0x417944
+    Disasm: addiu a0,s1,-0x1d60
+
+    Function: exec_service (0x4178b0)
+    Xref:     0x4179a8
+    Disasm: _addiu a0,s1,-0x1d60
+
+    Function: exec_service_timeout (0x4179dc)
+    Xref:     0x417a48
+    Disasm: _addiu a0,s0,-0x1d60
+
+    Function: exec_service_timeout (0x4179dc)
+    Xref:     0x417b8c
+    Disasm: _move a0,s0
+
+    Function: exec_service_timeout (0x4179dc)
+    Xref:     0x417ca8
+    Disasm: move a0,s0
+
+    Function: exec_service_timeout (0x4179dc)
+    Xref:     0x417b04
+    Disasm: _addiu a0,a0,-0x1d60
+
+    Function: prepare_upgrade (0x42bfd0)
+    Xref:     0x42c040
+    Disasm: _addiu a0,s2,-0x1d60
+
+[*] All References (Address only):
+    .rodata:0x57e2a0 DATA XREF: exec_service+0x54
+    .rodata:0x57e2a0 DATA XREF: exec_service+0x94
+    .rodata:0x57e2a0 DATA XREF: exec_service+0xf8
+    .rodata:0x57e2a0 DATA XREF: exec_service_timeout+0x6c
+    .rodata:0x57e2a0 DATA XREF: exec_service_timeout+0x1b0
+    .rodata:0x57e2a0 DATA XREF: exec_service_timeout+0x2cc
+    .rodata:0x57e2a0 DATA XREF: exec_service_timeout+0x128
+    .rodata:0x57e2a0 DATA XREF: prepare_upgrade+0x70

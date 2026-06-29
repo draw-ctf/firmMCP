@@ -1,0 +1,18 @@
+Variable: s_%s_is_modify_!_004872d4
+Address:  0x4872d4
+Segment:  .rodata
+Size:     15 bytes
+--------------------
+
+Definition:
+.rodata:0x4872d4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_continue (0x40e2e4)
+    Xref:     0x40e58c
+    Disasm: _addiu a1,a1,0x72d4
+
+[*] All References (Address only):
+    .rodata:0x4872d4 DATA XREF: httpd_send_continue+0x2a8

@@ -1,0 +1,38 @@
+Variable: s_except_005875c8
+Address:  0x5875c8
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x5875c8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0045e83c (0x45e83c)
+    Xref:     0x45e9e0
+    Disasm: sw s2,0x2438(s0)
+
+    Function: FUN_0045e83c (0x45e83c)
+    Xref:     0x45ea10
+    Disasm: sw s2,0x2450(s0)
+
+    Function: FUN_0045e83c (0x45e83c)
+    Xref:     0x45ed48
+    Disasm: sw v0,0x2468(a1)
+
+    Function: FUN_0045e83c (0x45e83c)
+    Xref:     0x45edf8
+    Disasm: sw v0,0x2420(a1)
+
+    Function: FUN_0045e83c (0x45e83c)
+    Xref:     0x45ec98
+    Disasm: sw v0,0x2408(a1)
+
+[*] All References (Address only):
+    .rodata:0x5875c8 DATA XREF: FUN_0045e83c+0x1a4
+    .rodata:0x5875c8 DATA XREF: FUN_0045e83c+0x1d4
+    .rodata:0x5875c8 DATA XREF: FUN_0045e83c+0x50c
+    .rodata:0x5875c8 DATA XREF: FUN_0045e83c+0x5bc
+    .rodata:0x5875c8 DATA XREF: FUN_0045e83c+0x45c

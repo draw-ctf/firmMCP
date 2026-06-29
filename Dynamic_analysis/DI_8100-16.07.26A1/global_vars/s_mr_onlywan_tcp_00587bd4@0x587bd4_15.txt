@@ -1,0 +1,28 @@
+Variable: s_mr_onlywan_tcp_00587bd4
+Address:  0x587bd4
+Segment:  .rodata
+Size:     15 bytes
+--------------------
+
+Definition:
+.rodata:0x587bd4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mr_data (0x463d58)
+    Xref:     0x46428c
+    Disasm: _addiu a0,a0,0x7bd4
+
+    Function: mr_asp (0x464530)
+    Xref:     0x464734
+    Disasm: addiu a0,s3,0x7bd4
+
+    Function: mr_asp (0x464530)
+    Xref:     0x4651cc
+    Disasm: _addiu a0,s3,0x7bd4
+
+[*] All References (Address only):
+    .rodata:0x587bd4 DATA XREF: mr_data+0x534
+    .rodata:0x587bd4 DATA XREF: mr_asp+0x204
+    .rodata:0x587bd4 DATA XREF: mr_asp+0xc9c

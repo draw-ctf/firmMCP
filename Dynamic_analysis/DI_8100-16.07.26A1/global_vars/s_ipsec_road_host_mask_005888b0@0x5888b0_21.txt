@@ -1,0 +1,23 @@
+Variable: s_ipsec_road_host_mask_005888b0
+Address:  0x5888b0
+Segment:  .rodata
+Size:     21 bytes
+--------------------
+
+Definition:
+.rodata:0x5888b0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_road_data (0x46ad50)
+    Xref:     0x46adf8
+    Disasm: _addiu a0,a0,-0x7750
+
+    Function: ipsec_road_asp (0x46b17c)
+    Xref:     0x46b424
+    Disasm: _addiu a0,a0,-0x7750
+
+[*] All References (Address only):
+    .rodata:0x5888b0 DATA XREF: ipsec_road_data+0xa8
+    .rodata:0x5888b0 DATA XREF: ipsec_road_asp+0x2a8

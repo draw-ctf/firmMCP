@@ -1,0 +1,18 @@
+Variable: s_wan_err_00584a14
+Address:  0x584a14
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x584a14 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: sys_log_data (0x453ef8)
+    Xref:     0x4542b4
+    Disasm: _addiu a1,a1,0x4a14
+
+[*] All References (Address only):
+    .rodata:0x584a14 DATA XREF: sys_log_data+0x3bc

@@ -1,0 +1,13 @@
+Variable: data_00493b8e
+Address:  0x493b8e
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x493b8e .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

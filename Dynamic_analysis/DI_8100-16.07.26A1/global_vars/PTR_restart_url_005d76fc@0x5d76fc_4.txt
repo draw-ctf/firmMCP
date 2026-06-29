@@ -1,0 +1,23 @@
+Variable: PTR_restart_url_005d76fc
+Address:  0x5d76fc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d76fc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: user_group_asp (0x46ecec)
+    Xref:     0x46f008
+    Disasm: lw t9,-0x7724(gp)
+
+    Function: user_group_asp (0x46ecec)
+    Xref:     0x46f1e8
+    Disasm: lw t9,-0x7724(gp)
+
+[*] All References (Address only):
+    .got:0x5d76fc DATA XREF: user_group_asp+0x31c
+    .got:0x5d76fc DATA XREF: user_group_asp+0x4fc

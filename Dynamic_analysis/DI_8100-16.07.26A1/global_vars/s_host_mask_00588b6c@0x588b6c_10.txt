@@ -1,0 +1,23 @@
+Variable: s_host_mask_00588b6c
+Address:  0x588b6c
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x588b6c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_net_asp (0x46c054)
+    Xref:     0x46c130
+    Disasm: _addiu a1,a1,-0x7494
+
+    Function: ipsec_road_asp (0x46b17c)
+    Xref:     0x46b204
+    Disasm: _addiu a1,a1,-0x7494
+
+[*] All References (Address only):
+    .rodata:0x588b6c DATA XREF: ipsec_net_asp+0xdc
+    .rodata:0x588b6c DATA XREF: ipsec_road_asp+0x88

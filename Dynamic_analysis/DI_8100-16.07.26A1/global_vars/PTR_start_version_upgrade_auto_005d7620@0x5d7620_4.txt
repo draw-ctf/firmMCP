@@ -1,0 +1,23 @@
+Variable: PTR_start_version_upgrade_auto_005d7620
+Address:  0x5d7620
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7620 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0045a438 (0x45a438)
+    Xref:     0x45a528
+    Disasm: lw t9,-0x7800(gp)
+
+    Function: FUN_0045a438 (0x45a438)
+    Xref:     0x45a5c4
+    Disasm: _lw t9,-0x7800(gp)
+
+[*] All References (Address only):
+    .got:0x5d7620 DATA XREF: FUN_0045a438+0xf0
+    .got:0x5d7620 DATA XREF: FUN_0045a438+0x18c

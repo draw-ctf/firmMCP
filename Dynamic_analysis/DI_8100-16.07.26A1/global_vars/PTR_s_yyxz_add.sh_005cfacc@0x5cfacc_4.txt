@@ -1,0 +1,18 @@
+Variable: PTR_s_yyxz_add.sh_005cfacc
+Address:  0x5cfacc
+Segment:  .data.rel.ro
+Size:     4 bytes
+--------------------
+
+Definition:
+.data.rel.ro:0x5cfacc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: restart_yyxz (0x438f70)
+    Xref:     0x4390a8
+    Disasm: _lw s8,0x0(v0)
+
+[*] All References (Address only):
+    .data.rel.ro:0x5cfacc DATA XREF: restart_yyxz+0x138

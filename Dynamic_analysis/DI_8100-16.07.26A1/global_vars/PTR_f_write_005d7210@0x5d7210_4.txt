@@ -1,0 +1,63 @@
+Variable: PTR_f_write_005d7210
+Address:  0x5d7210
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7210 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: restore_cgi (0x442408)
+    Xref:     0x4424fc
+    Disasm: lw t9,-0x7c10(gp)
+
+    Function: put_file_cgi (0x425cd4)
+    Xref:     0x425d6c
+    Disasm: lw t9,-0x7c10(gp)
+
+    Function: jhl_data_giz (0x433d44)
+    Xref:     0x433d70
+    Disasm: lw t9,-0x7c10(gp)
+
+    Function: FUN_004655e8 (0x4655e8)
+    Xref:     0x4656d4
+    Disasm: lw t9,-0x7c10(gp)
+
+    Function: saveparm_usb_asp (0x440a60)
+    Xref:     0x440ea4
+    Disasm: lw t9,-0x7c10(gp)
+
+    Function: saveparm_usb_asp (0x440a60)
+    Xref:     0x440d80
+    Disasm: lw t9,-0x7c10(gp)
+
+    Function: saveparm_usb_asp (0x440a60)
+    Xref:     0x440df0
+    Disasm: lw t9,-0x7c10(gp)
+
+    Function: FUN_0045cac8 (0x45cac8)
+    Xref:     0x45cc54
+    Disasm: lw t9,-0x7c10(gp)
+
+    Function: mrclfile_cgi (0x427bbc)
+    Xref:     0x427cb4
+    Disasm: lw t9,-0x7c10(gp)
+
+    Function: mrclfile_cgi (0x427bbc)
+    Xref:     0x427d38
+    Disasm: lw t9,-0x7c10(gp)
+
+[*] All References (Address only):
+    .got:0x5d7210 DATA XREF: restore_cgi+0xf4
+    .got:0x5d7210 DATA XREF: put_file_cgi+0x98
+    .got:0x5d7210 DATA XREF: jhl_data_giz+0x2c
+    .got:0x5d7210 DATA XREF: FUN_004655e8+0xec
+    .got:0x5d7210 DATA XREF: saveparm_usb_asp+0x444
+    .got:0x5d7210 DATA XREF: saveparm_usb_asp+0x320
+    .got:0x5d7210 DATA XREF: saveparm_usb_asp+0x390
+    .got:0x5d7210 DATA XREF: FUN_0045cac8+0x18c
+    .got:0x5d7210 DATA XREF: mrclfile_cgi+0xf8
+    .got:0x5d7210 DATA XREF: mrclfile_cgi+0x17c

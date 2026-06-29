@@ -1,0 +1,34 @@
+Variable: s_SSID5_00589b40
+Address:  0x589b40
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x589b40 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: rtwl_base_data_buf (0x477594)
+    Xref:     0x47760c
+    Disasm: sw v0,0x0(a3)
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x47884c
+    Disasm: _addiu a1,v0,-0x64c0
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x479068
+    Disasm: addiu a0,v1,-0x64c0
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x4798f8
+    Disasm: _addiu a0,v0,-0x64c0
+
+[*] All References (Address only):
+    .rodata:0x589b40 DATA XREF: rtwl_base_data_buf+0x78
+    .rodata:0x589b40 DATA XREF: FUN_00478774+0xd8
+    .rodata:0x589b40 DATA XREF: FUN_00478774+0x8f4
+    .rodata:0x589b40 DATA XREF: FUN_00478774+0x1184
+    .rodata:0x589b40 DATA XREF: 0x5d4bf0

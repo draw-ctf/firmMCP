@@ -1,0 +1,18 @@
+Variable: DAT_0057e0f8
+Address:  0x57e0f8
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x57e0f8 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: weblogin_data (0x415860)
+    Xref:     0x4158c4
+    Disasm: lw v1,-0x1f08(v0)
+
+[*] All References (Address only):
+    .rodata:0x57e0f8 DATA XREF: weblogin_data+0x64

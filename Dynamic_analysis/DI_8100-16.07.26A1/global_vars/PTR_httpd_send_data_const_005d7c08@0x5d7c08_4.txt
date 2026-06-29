@@ -1,0 +1,18 @@
+Variable: PTR_httpd_send_data_const_005d7c08
+Address:  0x5d7c08
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7c08 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_html_file (0x411afc)
+    Xref:     0x411cd8
+    Disasm: _lw t9,-0x7218(gp)
+
+[*] All References (Address only):
+    .got:0x5d7c08 DATA XREF: httpd_send_html_file+0x1dc

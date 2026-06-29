@@ -1,0 +1,18 @@
+Variable: s_ioctl_->_RTPRIV_IOCTL_WDS_GET_CO_0058a560
+Address:  0x58a560
+Segment:  .rodata
+Size:     51 bytes
+--------------------
+
+Definition:
+.rodata:0x58a560 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: getWlanWdsInfo (0x47bc20)
+    Xref:     0x47be20
+    Disasm: addiu a0,a0,-0x5aa0
+
+[*] All References (Address only):
+    .rodata:0x58a560 DATA XREF: getWlanWdsInfo+0x200

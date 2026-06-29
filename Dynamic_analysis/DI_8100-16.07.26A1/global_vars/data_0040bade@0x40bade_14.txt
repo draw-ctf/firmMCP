@@ -1,0 +1,13 @@
+Variable: data_0040bade
+Address:  0x40bade
+Segment:  .dynstr
+Size:     14 bytes
+--------------------
+
+Definition:
+.dynstr:0x40bade .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

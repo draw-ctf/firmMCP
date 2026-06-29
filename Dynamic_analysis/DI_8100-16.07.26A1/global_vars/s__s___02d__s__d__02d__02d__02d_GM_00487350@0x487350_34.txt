@@ -1,0 +1,23 @@
+Variable: s_%s,_%02d_%s_%d_%02d:%02d:%02d_GM_00487350
+Address:  0x487350
+Segment:  .rodata
+Size:     34 bytes
+--------------------
+
+Definition:
+.rodata:0x487350 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: GetDateString (0x40e7fc)
+    Xref:     0x40e90c
+    Disasm: addiu a1,a1,0x7350
+
+    Function: GetDateString (0x40e7fc)
+    Xref:     0x40e9ac
+    Disasm: addiu a1,a1,0x7350
+
+[*] All References (Address only):
+    .rodata:0x487350 DATA XREF: GetDateString+0x110
+    .rodata:0x487350 DATA XREF: GetDateString+0x1b0

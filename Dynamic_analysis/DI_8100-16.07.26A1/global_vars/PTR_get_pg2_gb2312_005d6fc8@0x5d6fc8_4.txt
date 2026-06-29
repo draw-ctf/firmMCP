@@ -1,0 +1,18 @@
+Variable: PTR_get_pg2_gb2312_005d6fc8
+Address:  0x5d6fc8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6fc8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: export_read_log_file_pg2 (0x458cb8)
+    Xref:     0x458e90
+    Disasm: lw t9,-0x7e58(gp)
+
+[*] All References (Address only):
+    .got:0x5d6fc8 DATA XREF: export_read_log_file_pg2+0x1d8

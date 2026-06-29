@@ -1,0 +1,18 @@
+Variable: s_{"mode":"%s","lr":{_0058099c
+Address:  0x58099c
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x58099c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ovpn_state_data (0x425868)
+    Xref:     0x425928
+    Disasm: addiu a1,a1,0x99c
+
+[*] All References (Address only):
+    .rodata:0x58099c DATA XREF: ovpn_state_data+0xc0

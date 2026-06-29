@@ -1,0 +1,47 @@
+Variable: s_iwpriv_0058a030
+Address:  0x58a030
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x58a030 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047d460 (0x47d460)
+    Xref:     0x47d4a4
+    Disasm: sw a0,0x18(sp)
+
+    Function: WPSRestart (0x478424)
+    Xref:     0x4786d4
+    Disasm: sw a1,0xb0(sp)
+
+    Function: WPSAPPBCStartAll (0x47eed4)
+    Xref:     0x47ef6c
+    Disasm: _sw v0,0x18(sp)
+
+    Function: WPSAPPBCStartAll (0x47eed4)
+    Xref:     0x47efa0
+    Disasm: sw a1,0x30(sp)
+
+    Function: FUN_0047c680 (0x47c680)
+    Xref:     0x47c6c4
+    Disasm: sw a0,0x218(sp)
+
+[*] All References (Address only):
+    .rodata:0x58a030 DATA XREF: FUN_0047d460+0x44
+    .rodata:0x58a030 DATA XREF: WPSRestart+0x2b0
+    .rodata:0x58a030 DATA XREF: WPSAPPBCStartAll+0x98
+    .rodata:0x58a030 DATA XREF: WPSAPPBCStartAll+0xcc
+    .rodata:0x58a030 DATA XREF: FUN_0047c680+0x44
+    .rodata:0x58a030 DATA XREF: 0x5d4ca4
+    .rodata:0x58a030 DATA XREF: 0x5d4cb8
+    .rodata:0x58a030 DATA XREF: 0x5d4d5c
+    .rodata:0x58a030 DATA XREF: 0x5d4d70
+    .rodata:0x58a030 DATA XREF: 0x5d4d84
+    .rodata:0x58a030 DATA XREF: 0x5d4d98
+    .rodata:0x58a030 DATA XREF: 0x5d4dac
+    .rodata:0x58a030 DATA XREF: 0x5d4dc0
+    .rodata:0x58a030 DATA XREF: 0x5d4dd4

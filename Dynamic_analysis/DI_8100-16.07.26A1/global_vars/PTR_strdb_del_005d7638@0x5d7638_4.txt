@@ -1,0 +1,38 @@
+Variable: PTR_strdb_del_005d7638
+Address:  0x5d7638
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7638 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_net_asp (0x46c054)
+    Xref:     0x46c420
+    Disasm: lw t9,-0x77e8(gp)
+
+    Function: chk_qq_asp (0x4680c0)
+    Xref:     0x468410
+    Disasm: lw t9,-0x77e8(gp)
+
+    Function: chk_qq_asp (0x4680c0)
+    Xref:     0x468460
+    Disasm: lw t9,-0x77e8(gp)
+
+    Function: chk_qq_asp (0x4680c0)
+    Xref:     0x46855c
+    Disasm: lw t9,-0x77e8(gp)
+
+    Function: chk_qq_asp (0x4680c0)
+    Xref:     0x4682d0
+    Disasm: lw t9,-0x77e8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7638 DATA XREF: ipsec_net_asp+0x3cc
+    .got:0x5d7638 DATA XREF: chk_qq_asp+0x350
+    .got:0x5d7638 DATA XREF: chk_qq_asp+0x3a0
+    .got:0x5d7638 DATA XREF: chk_qq_asp+0x49c
+    .got:0x5d7638 DATA XREF: chk_qq_asp+0x210

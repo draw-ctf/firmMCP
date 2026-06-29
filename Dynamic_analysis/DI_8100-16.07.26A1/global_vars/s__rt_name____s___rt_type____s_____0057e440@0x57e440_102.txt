@@ -1,0 +1,18 @@
+Variable: s_"rt_name":"%s","rt_type":"%s",_"_0057e440
+Address:  0x57e440
+Segment:  .rodata
+Size:     102 bytes
+--------------------
+
+Definition:
+.rodata:0x57e440 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: state_view_data (0x4187e0)
+    Xref:     0x4188ec
+    Disasm: addiu a1,a1,-0x1bc0
+
+[*] All References (Address only):
+    .rodata:0x57e440 DATA XREF: state_view_data+0x10c

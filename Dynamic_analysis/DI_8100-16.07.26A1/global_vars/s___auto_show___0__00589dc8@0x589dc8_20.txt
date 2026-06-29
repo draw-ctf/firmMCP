@@ -1,0 +1,18 @@
+Variable: s_,"auto_show":"0"_00589dc8
+Address:  0x589dc8
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x589dc8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: rtwl_base_data_buf (0x477594)
+    Xref:     0x47776c
+    Disasm: lw v0,-0x6238(a0)
+
+[*] All References (Address only):
+    .rodata:0x589dc8 DATA XREF: rtwl_base_data_buf+0x1d8

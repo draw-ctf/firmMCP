@@ -1,0 +1,43 @@
+Variable: PTR_f_exists_005d73d4
+Address:  0x5d73d4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d73d4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: upnp_data_timeout (0x424d50)
+    Xref:     0x424d88
+    Disasm: lw t9,-0x7a4c(gp)
+
+    Function: wayosparm_cfg (0x4421c4)
+    Xref:     0x442298
+    Disasm: lw t9,-0x7a4c(gp)
+
+    Function: saveparm_usb_asp (0x440a60)
+    Xref:     0x440cd8
+    Disasm: lw t9,-0x7a4c(gp)
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x44116c
+    Disasm: lw t9,-0x7a4c(gp)
+
+    Function: mrclfile_del_asp (0x427f48)
+    Xref:     0x4280bc
+    Disasm: lw t9,-0x7a4c(gp)
+
+    Function: upnp_ctrl_file_exists (0x424f18)
+    Xref:     0x424f50
+    Disasm: lw t9,-0x7a4c(gp)
+
+[*] All References (Address only):
+    .got:0x5d73d4 DATA XREF: upnp_data_timeout+0x38
+    .got:0x5d73d4 DATA XREF: wayosparm_cfg+0xd4
+    .got:0x5d73d4 DATA XREF: saveparm_usb_asp+0x278
+    .got:0x5d73d4 DATA XREF: restore_usb_cgi+0x214
+    .got:0x5d73d4 DATA XREF: mrclfile_del_asp+0x174
+    .got:0x5d73d4 DATA XREF: upnp_ctrl_file_exists+0x38

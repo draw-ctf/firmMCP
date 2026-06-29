@@ -1,0 +1,18 @@
+Variable: DAT_005cfb90
+Address:  0x5cfb90
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5cfb90 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_find_type2_init (0x40c618)
+    Xref:     0x40c6b4
+    Disasm: sw a0,0x4(v1)
+
+[*] All References (Address only):
+    .data:0x5cfb90 DATA XREF: httpd_find_type2_init+0x9c

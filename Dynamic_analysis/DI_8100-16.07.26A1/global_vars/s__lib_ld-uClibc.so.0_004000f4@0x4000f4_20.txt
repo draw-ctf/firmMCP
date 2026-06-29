@@ -1,0 +1,15 @@
+Variable: s_/lib/ld-uClibc.so.0_004000f4
+Address:  0x4000f4
+Segment:  .interp
+Size:     20 bytes
+--------------------
+
+Definition:
+.interp:0x4000f4 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    .interp:0x4000f4 DATA XREF: 0x40005c
+    .interp:0x4000f4 DATA XREF: 0x34

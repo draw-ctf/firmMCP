@@ -1,0 +1,23 @@
+Variable: s_homepage_push_new_00587d88
+Address:  0x587d88
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x587d88 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00465938 (0x465938)
+    Xref:     0x465aec
+    Disasm: _addiu a0,a0,0x7d88
+
+    Function: homepage_push_data (0x4657e0)
+    Xref:     0x465854
+    Disasm: _addiu a0,a0,0x7d88
+
+[*] All References (Address only):
+    .rodata:0x587d88 DATA XREF: FUN_00465938+0x1b4
+    .rodata:0x587d88 DATA XREF: homepage_push_data+0x74

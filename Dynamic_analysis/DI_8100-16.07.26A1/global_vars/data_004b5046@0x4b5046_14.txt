@@ -1,0 +1,13 @@
+Variable: data_004b5046
+Address:  0x4b5046
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x4b5046 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

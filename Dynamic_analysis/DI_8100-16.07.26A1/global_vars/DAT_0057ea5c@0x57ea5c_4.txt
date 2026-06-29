@@ -1,0 +1,23 @@
+Variable: DAT_0057ea5c
+Address:  0x57ea5c
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x57ea5c .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_net_data (0x46bd2c)
+    Xref:     0x46bf64
+    Disasm: lw a1,-0x15a4(v1)
+
+    Function: FUN_00419aa0 (0x419aa0)
+    Xref:     0x419d68
+    Disasm: lw a1,-0x15a4(v1)
+
+[*] All References (Address only):
+    .rodata:0x57ea5c DATA XREF: ipsec_net_data+0x238
+    .rodata:0x57ea5c DATA XREF: FUN_00419aa0+0x2c8

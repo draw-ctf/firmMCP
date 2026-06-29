@@ -1,0 +1,18 @@
+Variable: s_{msg:'%s',lx:'%s'}_00585418
+Address:  0x585418
+Segment:  .rodata
+Size:     19 bytes
+--------------------
+
+Definition:
+.rodata:0x585418 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ddate_data (0x44ad2c)
+    Xref:     0x44ade4
+    Disasm: addiu a1,a1,0x5418
+
+[*] All References (Address only):
+    .rodata:0x585418 DATA XREF: ddate_data+0xb8

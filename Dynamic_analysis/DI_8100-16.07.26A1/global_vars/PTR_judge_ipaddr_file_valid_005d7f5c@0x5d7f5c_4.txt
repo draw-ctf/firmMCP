@@ -1,0 +1,18 @@
+Variable: PTR_judge_ipaddr_file_valid_005d7f5c
+Address:  0x5d7f5c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7f5c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: mrclfile_cgi (0x427bbc)
+    Xref:     0x427cd0
+    Disasm: lw t9,-0x6ec4(gp)
+
+[*] All References (Address only):
+    .got:0x5d7f5c DATA XREF: mrclfile_cgi+0x114

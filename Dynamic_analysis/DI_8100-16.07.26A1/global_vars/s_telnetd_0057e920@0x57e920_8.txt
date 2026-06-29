@@ -1,0 +1,18 @@
+Variable: s_telnetd_0057e920
+Address:  0x57e920
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x57e920 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: webgl_data (0x419354)
+    Xref:     0x41943c
+    Disasm: _addiu a0,a0,-0x16e0
+
+[*] All References (Address only):
+    .rodata:0x57e920 DATA XREF: webgl_data+0xe8

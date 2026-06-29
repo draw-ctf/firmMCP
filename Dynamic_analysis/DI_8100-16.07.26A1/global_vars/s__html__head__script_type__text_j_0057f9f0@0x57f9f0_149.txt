@@ -1,0 +1,18 @@
+Variable: s_<html><head><script_type='text/j_0057f9f0
+Address:  0x57f9f0
+Segment:  .rodata
+Size:     149 bytes
+--------------------
+
+Definition:
+.rodata:0x57f9f0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: login_cgi (0x41a6f4)
+    Xref:     0x41a828
+    Disasm: addiu a1,a1,-0x610
+
+[*] All References (Address only):
+    .rodata:0x57f9f0 DATA XREF: login_cgi+0x134

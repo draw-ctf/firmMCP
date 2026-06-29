@@ -1,0 +1,23 @@
+Variable: s_/tmp/wan_detection_pppoe_%d_00580870
+Address:  0x580870
+Segment:  .rodata
+Size:     28 bytes
+--------------------
+
+Definition:
+.rodata:0x580870 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_line_detection_timeout (0x425188)
+    Xref:     0x42520c
+    Disasm: _addiu a1,a1,0x870
+
+    Function: wan_line_detection_asp (0x4253f0)
+    Xref:     0x425524
+    Disasm: _addiu a1,a1,0x870
+
+[*] All References (Address only):
+    .rodata:0x580870 DATA XREF: wan_line_detection_timeout+0x84
+    .rodata:0x580870 DATA XREF: wan_line_detection_asp+0x134

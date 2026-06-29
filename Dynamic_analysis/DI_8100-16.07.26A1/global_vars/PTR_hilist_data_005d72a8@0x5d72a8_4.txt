@@ -1,0 +1,18 @@
+Variable: PTR_hilist_data_005d72a8
+Address:  0x5d72a8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d72a8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: hi_block_asp (0x4358b8)
+    Xref:     0x4359b0
+    Disasm: lw t9,-0x7b78(gp)
+
+[*] All References (Address only):
+    .got:0x5d72a8 DATA XREF: hi_block_asp+0xf8

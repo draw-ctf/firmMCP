@@ -1,0 +1,13 @@
+Variable: data_0055e824
+Address:  0x55e824
+Segment:  .rodata
+Size:     5102 bytes
+--------------------
+
+Definition:
+.rodata:0x55e824 .byte 5102
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

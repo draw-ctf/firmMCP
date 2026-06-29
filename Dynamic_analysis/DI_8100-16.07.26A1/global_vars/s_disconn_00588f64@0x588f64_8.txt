@@ -1,0 +1,28 @@
+Variable: s_disconn_00588f64
+Address:  0x588f64
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x588f64 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_state_asp (0x46d188)
+    Xref:     0x46d200
+    Disasm: _addiu a1,s1,-0x709c
+
+    Function: ipsec_state_asp (0x46d188)
+    Xref:     0x46d214
+    Disasm: addiu a1,s1,-0x709c
+
+    Function: ipsec_state_data (0x46cf88)
+    Xref:     0x46d048
+    Disasm: _sw t0,0x10(sp)
+
+[*] All References (Address only):
+    .rodata:0x588f64 DATA XREF: ipsec_state_asp+0x78
+    .rodata:0x588f64 DATA XREF: ipsec_state_asp+0x8c
+    .rodata:0x588f64 DATA XREF: ipsec_state_data+0xc0

@@ -1,0 +1,33 @@
+Variable: PTR_gl_httpd_adminpwd_md5_005d7248
+Address:  0x5d7248
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7248 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_cgi_user_check (0x416954)
+    Xref:     0x416cf0
+    Disasm: lw a3,-0x7bd8(gp)
+
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x413100
+    Disasm: lw a0,-0x7bd8(gp)
+
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x413144
+    Disasm: lw a0,-0x7bd8(gp)
+
+    Function: httpd_user_check_cookie (0x4162bc)
+    Xref:     0x41652c
+    Disasm: lw a1,-0x7bd8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7248 DATA XREF: httpd_cgi_user_check+0x39c
+    .got:0x5d7248 DATA XREF: set_jhttpd_info+0x394
+    .got:0x5d7248 DATA XREF: set_jhttpd_info+0x3d8
+    .got:0x5d7248 DATA XREF: httpd_user_check_cookie+0x270

@@ -1,0 +1,63 @@
+Variable: PTR_read_005d78dc
+Address:  0x5d78dc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d78dc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00417080 (0x417080)
+    Xref:     0x417188
+    Disasm: lw t9,-0x7544(gp)
+
+    Function: flash_Uboot_read (0x42d15c)
+    Xref:     0x42d234
+    Disasm: lw t9,-0x7544(gp)
+
+    Function: flash_Kernel_write (0x42cd44)
+    Xref:     0x42ce3c
+    Disasm: lw t9,-0x7544(gp)
+
+    Function: exec_wait_child_timeout (0x42e930)
+    Xref:     0x42e994
+    Disasm: _lw t9,-0x7544(gp)
+
+    Function: show_ipsec_status (0x46c934)
+    Xref:     0x46cae8
+    Disasm: lw t9,-0x7544(gp)
+
+    Function: show_ipsec_status (0x46c934)
+    Xref:     0x46cbc8
+    Disasm: lw t9,-0x7544(gp)
+
+    Function: show_ipsec_status (0x46c934)
+    Xref:     0x46cef4
+    Disasm: lw t9,-0x7544(gp)
+
+    Function: usb_3g_status_data (0x45621c)
+    Xref:     0x4562c0
+    Disasm: lw t9,-0x7544(gp)
+
+    Function: flash_Uboot_write (0x42d35c)
+    Xref:     0x42d46c
+    Disasm: lw t9,-0x7544(gp)
+
+    Function: flash_Kernel_read (0x42cb44)
+    Xref:     0x42cc1c
+    Disasm: lw t9,-0x7544(gp)
+
+[*] All References (Address only):
+    .got:0x5d78dc DATA XREF: FUN_00417080+0x108
+    .got:0x5d78dc DATA XREF: flash_Uboot_read+0xd8
+    .got:0x5d78dc DATA XREF: flash_Kernel_write+0xf8
+    .got:0x5d78dc DATA XREF: exec_wait_child_timeout+0x64
+    .got:0x5d78dc DATA XREF: show_ipsec_status+0x1b4
+    .got:0x5d78dc DATA XREF: show_ipsec_status+0x294
+    .got:0x5d78dc DATA XREF: show_ipsec_status+0x5c0
+    .got:0x5d78dc DATA XREF: usb_3g_status_data+0xa4
+    .got:0x5d78dc DATA XREF: flash_Uboot_write+0x110
+    .got:0x5d78dc DATA XREF: flash_Kernel_read+0xd8

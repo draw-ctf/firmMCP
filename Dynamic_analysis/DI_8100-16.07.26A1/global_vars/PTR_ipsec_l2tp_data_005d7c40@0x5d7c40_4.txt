@@ -1,0 +1,18 @@
+Variable: PTR_ipsec_l2tp_data_005d7c40
+Address:  0x5d7c40
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7c40 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_l2tp_asp (0x46b954)
+    Xref:     0x46bcb8
+    Disasm: lw t9,-0x71e0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7c40 DATA XREF: ipsec_l2tp_asp+0x364

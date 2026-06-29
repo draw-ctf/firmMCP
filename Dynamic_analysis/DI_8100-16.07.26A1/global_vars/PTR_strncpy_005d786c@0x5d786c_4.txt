@@ -1,0 +1,408 @@
+Variable: PTR_strncpy_005d786c
+Address:  0x5d786c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d786c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043267c (0x43267c)
+    Xref:     0x4326a8
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: FUN_0043085c (0x43085c)
+    Xref:     0x430cac
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: FUN_0043085c (0x43085c)
+    Xref:     0x4312dc
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: namedown_set (0x44b854)
+    Xref:     0x44b89c
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: FUN_0044447c (0x44447c)
+    Xref:     0x44457c
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: FUN_0044447c (0x44447c)
+    Xref:     0x44459c
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: FUN_0044447c (0x44447c)
+    Xref:     0x4445c8
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: getIfMac (0x477460)
+    Xref:     0x4774ac
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: FUN_0047dc64 (0x47dc64)
+    Xref:     0x47dcb0
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: FUN_00432c30 (0x432c30)
+    Xref:     0x432dcc
+    Disasm: _lw t9,-0x75b4(gp)
+
+    Function: wan_webset (0x41c430)
+    Xref:     0x41c4cc
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: getWlanWdsInfo (0x47bc20)
+    Xref:     0x47bc84
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: pppoe_base_asp (0x446024)
+    Xref:     0x44624c
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: __hi_msg_add (0x4434d0)
+    Xref:     0x44352c
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: qos_parm_apply (0x4318f0)
+    Xref:     0x431978
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: qos_parm_apply (0x4318f0)
+    Xref:     0x431a44
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: qos_parm_apply (0x4318f0)
+    Xref:     0x431cf8
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: qos_asp (0x42fc90)
+    Xref:     0x42ff30
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: base_ddns_data (0x41ec8c)
+    Xref:     0x41ef6c
+    Disasm: _lw t9,-0x75b4(gp)
+
+    Function: ddos_asp (0x43b484)
+    Xref:     0x43bc2c
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: __auth_check_card_pwd (0x44e4bc)
+    Xref:     0x44e598
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: save_variables (0x42b95c)
+    Xref:     0x42b9dc
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: mr_data (0x463d58)
+    Xref:     0x463f1c
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: mr_data (0x463d58)
+    Xref:     0x4640f0
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: arp_sys_asp (0x43e550)
+    Xref:     0x43e634
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: FUN_00443d78 (0x443d78)
+    Xref:     0x443df8
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: getWlanStaInfo2 (0x47b564)
+    Xref:     0x47b5b4
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: mr_asp (0x464530)
+    Xref:     0x4647b4
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: mr_asp (0x464530)
+    Xref:     0x464970
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: mr_asp (0x464530)
+    Xref:     0x465190
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: mr_asp (0x464530)
+    Xref:     0x464ee8
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: FUN_004449d8 (0x4449d8)
+    Xref:     0x444be0
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: FUN_004449d8 (0x4449d8)
+    Xref:     0x444c00
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: FUN_004449d8 (0x4449d8)
+    Xref:     0x444f58
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: get_site_survey_data (0x47c1c4)
+    Xref:     0x47c22c
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40f71c
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: get_dns_member_mem_by_id (0x46f9a8)
+    Xref:     0x46fa08
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: get_dns_member_mem_by_id (0x46f9a8)
+    Xref:     0x46fa90
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: get_dns_member_mem_by_id (0x46f9a8)
+    Xref:     0x46fbbc
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: ddos_data (0x43b274)
+    Xref:     0x43b320
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: wifi_debug_conf (0x47b660)
+    Xref:     0x47b6ac
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: web_keyword_asp (0x472664)
+    Xref:     0x472854
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: web_keyword_asp (0x472664)
+    Xref:     0x4728a4
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: ctxz_data (0x439e04)
+    Xref:     0x439e88
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: jhl_user_login_init (0x41523c)
+    Xref:     0x4152b4
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: FUN_0041a23c (0x41a23c)
+    Xref:     0x41a328
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: pppoe_client_send_msg (0x456e30)
+    Xref:     0x456ee0
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: pppoe_client_send_msg (0x456e30)
+    Xref:     0x456f7c
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: spqos_cgi (0x437620)
+    Xref:     0x43789c
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: FUN_0045aadc (0x45aadc)
+    Xref:     0x45ac8c
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: FUN_0045aadc (0x45aadc)
+    Xref:     0x45adb4
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: FUN_0045aadc (0x45aadc)
+    Xref:     0x45aedc
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: FUN_0045aadc (0x45aadc)
+    Xref:     0x45b004
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: arp_getWlanStaInfo (0x47b2f4)
+    Xref:     0x47b358
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: get_site_survey_info (0x47cee8)
+    Xref:     0x47cf70
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: user_list_down_asp (0x45ba98)
+    Xref:     0x45bd5c
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: dbsrv_data (0x43ce80)
+    Xref:     0x43cf58
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: userinfo_asp (0x44eebc)
+    Xref:     0x44f02c
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: userinfo_asp (0x44eebc)
+    Xref:     0x44f064
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: userinfo_asp (0x44eebc)
+    Xref:     0x44f07c
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: flow_warn_data (0x44bf5c)
+    Xref:     0x44c074
+    Disasm: _lw t9,-0x75b4(gp)
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x4413dc
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: auth_asp (0x44e740)
+    Xref:     0x44e800
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: auth_asp (0x44e740)
+    Xref:     0x44e838
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: restart_yyxz (0x438f70)
+    Xref:     0x439074
+    Disasm: _lw t9,-0x75b4(gp)
+
+    Function: arp_sys_data (0x43e370)
+    Xref:     0x43e3d0
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: delete_all_default_mr (0x41d318)
+    Xref:     0x41d4a4
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: delete_all_default_mr (0x41d318)
+    Xref:     0x41d520
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: delete_all_default_mr (0x41d318)
+    Xref:     0x41d594
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: mrprot_cgi (0x462b10)
+    Xref:     0x462ccc
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: vpn_client_asp (0x46e300)
+    Xref:     0x46e384
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: dhcp_list_data (0x44f73c)
+    Xref:     0x44f804
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: userinfo_data (0x44f3d4)
+    Xref:     0x44f490
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: userinfo_data (0x44f3d4)
+    Xref:     0x44f5d0
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: userinfo_data (0x44f3d4)
+    Xref:     0x44f69c
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: group_add (0x446fe4)
+    Xref:     0x44702c
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: start_wan_reconn_parm (0x41bf98)
+    Xref:     0x41c2f8
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: start_wan_reconn_parm (0x41bf98)
+    Xref:     0x41c310
+    Disasm: lw t9,-0x75b4(gp)
+
+    Function: ctxz_asp (0x439fa8)
+    Xref:     0x43a628
+    Disasm: lw t9,-0x75b4(gp)
+
+[*] All References (Address only):
+    .got:0x5d786c DATA XREF: FUN_0043267c+0x2c
+    .got:0x5d786c DATA XREF: FUN_0043085c+0x450
+    .got:0x5d786c DATA XREF: FUN_0043085c+0xa80
+    .got:0x5d786c DATA XREF: namedown_set+0x48
+    .got:0x5d786c DATA XREF: FUN_0044447c+0x100
+    .got:0x5d786c DATA XREF: FUN_0044447c+0x120
+    .got:0x5d786c DATA XREF: FUN_0044447c+0x14c
+    .got:0x5d786c DATA XREF: getIfMac+0x4c
+    .got:0x5d786c DATA XREF: FUN_0047dc64+0x4c
+    .got:0x5d786c DATA XREF: FUN_00432c30+0x19c
+    .got:0x5d786c DATA XREF: wan_webset+0x9c
+    .got:0x5d786c DATA XREF: getWlanWdsInfo+0x64
+    .got:0x5d786c DATA XREF: pppoe_base_asp+0x228
+    .got:0x5d786c DATA XREF: __hi_msg_add+0x5c
+    .got:0x5d786c DATA XREF: qos_parm_apply+0x88
+    .got:0x5d786c DATA XREF: qos_parm_apply+0x154
+    .got:0x5d786c DATA XREF: qos_parm_apply+0x408
+    .got:0x5d786c DATA XREF: qos_asp+0x2a0
+    .got:0x5d786c DATA XREF: base_ddns_data+0x2e0
+    .got:0x5d786c DATA XREF: ddos_asp+0x7a8
+    .got:0x5d786c DATA XREF: __auth_check_card_pwd+0xdc
+    .got:0x5d786c DATA XREF: save_variables+0x80
+    .got:0x5d786c DATA XREF: mr_data+0x1c4
+    .got:0x5d786c DATA XREF: mr_data+0x398
+    .got:0x5d786c DATA XREF: arp_sys_asp+0xe4
+    .got:0x5d786c DATA XREF: FUN_00443d78+0x80
+    .got:0x5d786c DATA XREF: getWlanStaInfo2+0x50
+    .got:0x5d786c DATA XREF: mr_asp+0x284
+    .got:0x5d786c DATA XREF: mr_asp+0x440
+    .got:0x5d786c DATA XREF: mr_asp+0xc60
+    .got:0x5d786c DATA XREF: mr_asp+0x9b8
+    .got:0x5d786c DATA XREF: FUN_004449d8+0x208
+    .got:0x5d786c DATA XREF: FUN_004449d8+0x228
+    .got:0x5d786c DATA XREF: FUN_004449d8+0x580
+    .got:0x5d786c DATA XREF: get_site_survey_data+0x68
+    .got:0x5d786c DATA XREF: httpd_cgi_ret+0x128
+    .got:0x5d786c DATA XREF: get_dns_member_mem_by_id+0x60
+    .got:0x5d786c DATA XREF: get_dns_member_mem_by_id+0xe8
+    .got:0x5d786c DATA XREF: get_dns_member_mem_by_id+0x214
+    .got:0x5d786c DATA XREF: ddos_data+0xac
+    .got:0x5d786c DATA XREF: wifi_debug_conf+0x4c
+    .got:0x5d786c DATA XREF: web_keyword_asp+0x1f0
+    .got:0x5d786c DATA XREF: web_keyword_asp+0x240
+    .got:0x5d786c DATA XREF: ctxz_data+0x84
+    .got:0x5d786c DATA XREF: jhl_user_login_init+0x78
+    .got:0x5d786c DATA XREF: FUN_0041a23c+0xec
+    .got:0x5d786c DATA XREF: pppoe_client_send_msg+0xb0
+    .got:0x5d786c DATA XREF: pppoe_client_send_msg+0x14c
+    .got:0x5d786c DATA XREF: spqos_cgi+0x27c
+    .got:0x5d786c DATA XREF: FUN_0045aadc+0x1b0
+    .got:0x5d786c DATA XREF: FUN_0045aadc+0x2d8
+    .got:0x5d786c DATA XREF: FUN_0045aadc+0x400
+    .got:0x5d786c DATA XREF: FUN_0045aadc+0x528
+    .got:0x5d786c DATA XREF: arp_getWlanStaInfo+0x64
+    .got:0x5d786c DATA XREF: get_site_survey_info+0x88
+    .got:0x5d786c DATA XREF: user_list_down_asp+0x2c4
+    .got:0x5d786c DATA XREF: dbsrv_data+0xd8
+    .got:0x5d786c DATA XREF: userinfo_asp+0x170
+    .got:0x5d786c DATA XREF: userinfo_asp+0x1a8
+    .got:0x5d786c DATA XREF: userinfo_asp+0x1c0
+    .got:0x5d786c DATA XREF: flow_warn_data+0x118
+    .got:0x5d786c DATA XREF: restore_usb_cgi+0x484
+    .got:0x5d786c DATA XREF: auth_asp+0xc0
+    .got:0x5d786c DATA XREF: auth_asp+0xf8
+    .got:0x5d786c DATA XREF: restart_yyxz+0x104
+    .got:0x5d786c DATA XREF: arp_sys_data+0x60
+    .got:0x5d786c DATA XREF: delete_all_default_mr+0x18c
+    .got:0x5d786c DATA XREF: delete_all_default_mr+0x208
+    .got:0x5d786c DATA XREF: delete_all_default_mr+0x27c
+    .got:0x5d786c DATA XREF: mrprot_cgi+0x1bc
+    .got:0x5d786c DATA XREF: vpn_client_asp+0x84
+    .got:0x5d786c DATA XREF: dhcp_list_data+0xc8
+    .got:0x5d786c DATA XREF: userinfo_data+0xbc
+    .got:0x5d786c DATA XREF: userinfo_data+0x1fc
+    .got:0x5d786c DATA XREF: userinfo_data+0x2c8
+    .got:0x5d786c DATA XREF: group_add+0x48
+    .got:0x5d786c DATA XREF: start_wan_reconn_parm+0x360
+    .got:0x5d786c DATA XREF: start_wan_reconn_parm+0x378
+    .got:0x5d786c DATA XREF: ctxz_asp+0x680

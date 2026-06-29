@@ -1,0 +1,23 @@
+Variable: PTR_user_mod_005d7190
+Address:  0x5d7190
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7190 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: user_asp (0x44923c)
+    Xref:     0x44992c
+    Disasm: lw t9,-0x7c90(gp)
+
+    Function: change_user_speed (0x449ab8)
+    Xref:     0x449d38
+    Disasm: lw t9,-0x7c90(gp)
+
+[*] All References (Address only):
+    .got:0x5d7190 DATA XREF: user_asp+0x6f0
+    .got:0x5d7190 DATA XREF: change_user_speed+0x280

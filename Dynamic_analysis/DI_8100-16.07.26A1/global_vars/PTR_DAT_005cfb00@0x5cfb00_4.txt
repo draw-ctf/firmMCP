@@ -1,0 +1,23 @@
+Variable: PTR_DAT_005cfb00
+Address:  0x5cfb00
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5cfb00 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0040c340 (0x40c340)
+    Xref:     0x40c3a4
+    Disasm: lw v0,0x0(v0)
+
+    Function: FUN_0040c340 (0x40c340)
+    Xref:     0x40c38c
+    Disasm: _sw v0,0x0(at)
+
+[*] All References (Address only):
+    .data:0x5cfb00 DATA XREF: FUN_0040c340+0x64
+    .data:0x5cfb00 DATA XREF: FUN_0040c340+0x4c

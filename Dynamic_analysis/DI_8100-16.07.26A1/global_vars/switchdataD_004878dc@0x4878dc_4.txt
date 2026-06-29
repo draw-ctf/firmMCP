@@ -1,0 +1,18 @@
+Variable: switchdataD_004878dc
+Address:  0x4878dc
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x4878dc .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_do_recv (0x4110e4)
+    Xref:     0x411130
+    Disasm: lw a0,0x0(v0)
+
+[*] All References (Address only):
+    .rodata:0x4878dc DATA XREF: httpd_do_recv+0x4c

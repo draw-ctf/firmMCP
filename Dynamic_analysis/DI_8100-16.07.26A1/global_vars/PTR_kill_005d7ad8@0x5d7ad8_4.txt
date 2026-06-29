@@ -1,0 +1,53 @@
+Variable: PTR_kill_005d7ad8
+Address:  0x5d7ad8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7ad8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: trace_data (0x42f08c)
+    Xref:     0x42f13c
+    Disasm: lw t9,-0x7348(gp)
+
+    Function: exec_service (0x4178b0)
+    Xref:     0x41795c
+    Disasm: lw t9,-0x7348(gp)
+
+    Function: ping_asp (0x42ed4c)
+    Xref:     0x42efd0
+    Disasm: lw t9,-0x7348(gp)
+
+    Function: exec_service_timeout (0x4179dc)
+    Xref:     0x417cc0
+    Disasm: lw t9,-0x7348(gp)
+
+    Function: __retset_timer_fun (0x42b64c)
+    Xref:     0x42b658
+    Disasm: lw t9,-0x7348(gp)
+
+    Function: stop_wan_reconn_parm (0x41be94)
+    Xref:     0x41bf24
+    Disasm: lw t9,-0x7348(gp)
+
+    Function: trace_asp (0x42f2ac)
+    Xref:     0x42f548
+    Disasm: lw t9,-0x7348(gp)
+
+    Function: ping_data (0x42eb1c)
+    Xref:     0x42ebc0
+    Disasm: lw t9,-0x7348(gp)
+
+[*] All References (Address only):
+    .got:0x5d7ad8 DATA XREF: trace_data+0xb0
+    .got:0x5d7ad8 DATA XREF: exec_service+0xac
+    .got:0x5d7ad8 DATA XREF: ping_asp+0x284
+    .got:0x5d7ad8 DATA XREF: exec_service_timeout+0x2e4
+    .got:0x5d7ad8 DATA XREF: __retset_timer_fun+0xc
+    .got:0x5d7ad8 DATA XREF: stop_wan_reconn_parm+0x90
+    .got:0x5d7ad8 DATA XREF: trace_asp+0x29c
+    .got:0x5d7ad8 DATA XREF: ping_data+0xa4

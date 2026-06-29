@@ -1,0 +1,28 @@
+Variable: s_putian_phone_00581ad0
+Address:  0x581ad0
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x581ad0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042aa88 (0x42aa88)
+    Xref:     0x42ab60
+    Disasm: _addiu a0,a0,0x1ad0
+
+    Function: FUN_0042abdc (0x42abdc)
+    Xref:     0x42ace4
+    Disasm: _addiu a0,s0,0x1ad0
+
+    Function: FUN_0042abdc (0x42abdc)
+    Xref:     0x42adcc
+    Disasm: addiu a0,s0,0x1ad0
+
+[*] All References (Address only):
+    .rodata:0x581ad0 DATA XREF: FUN_0042aa88+0xd8
+    .rodata:0x581ad0 DATA XREF: FUN_0042abdc+0x108
+    .rodata:0x581ad0 DATA XREF: FUN_0042abdc+0x1f0

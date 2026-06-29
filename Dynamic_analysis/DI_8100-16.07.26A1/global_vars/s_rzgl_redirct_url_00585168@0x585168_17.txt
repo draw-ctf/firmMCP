@@ -1,0 +1,33 @@
+Variable: s_rzgl_redirct_url_00585168
+Address:  0x585168
+Segment:  .rodata
+Size:     17 bytes
+--------------------
+
+Definition:
+.rodata:0x585168 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b3dc
+    Disasm: _addiu a0,a0,0x5168
+
+    Function: webauth_data_send (0x44dcd4)
+    Xref:     0x44defc
+    Disasm: _addiu a0,a0,0x5168
+
+    Function: rzgl_data (0x44a60c)
+    Xref:     0x44a978
+    Disasm: _addiu a0,a0,0x5168
+
+    Function: auth_asp (0x44e740)
+    Xref:     0x44ea6c
+    Disasm: _addiu a0,a0,0x5168
+
+[*] All References (Address only):
+    .rodata:0x585168 DATA XREF: rzgl_asp+0x3dc
+    .rodata:0x585168 DATA XREF: webauth_data_send+0x228
+    .rodata:0x585168 DATA XREF: rzgl_data+0x36c
+    .rodata:0x585168 DATA XREF: auth_asp+0x32c

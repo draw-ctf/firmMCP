@@ -1,0 +1,18 @@
+Variable: DAT_005cf22c
+Address:  0x5cf22c
+Segment:  .data.rel.ro
+Size:     4 bytes
+--------------------
+
+Definition:
+.data.rel.ro:0x5cf22c .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: save_variables (0x42b95c)
+    Xref:     0x42bd0c
+    Disasm: lw v0,0x8(s2)
+
+[*] All References (Address only):
+    .data.rel.ro:0x5cf22c DATA XREF: save_variables+0x3b0

@@ -1,0 +1,18 @@
+Variable: PTR_httpd_enable_write_005d7208
+Address:  0x5d7208
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7208 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_poll (0x413864)
+    Xref:     0x413a08
+    Disasm: _lw t9,-0x7c18(gp)
+
+[*] All References (Address only):
+    .got:0x5d7208 DATA XREF: httpd_poll+0x1a4

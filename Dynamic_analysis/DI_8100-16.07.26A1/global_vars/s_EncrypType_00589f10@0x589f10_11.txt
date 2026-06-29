@@ -1,0 +1,63 @@
+Variable: s_EncrypType_00589f10
+Address:  0x589f10
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x589f10 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e7e8
+    Disasm: addiu a1,a1,-0x60f0
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e988
+    Disasm: addiu a1,a1,-0x60f0
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ec80
+    Disasm: addiu a1,a1,-0x60f0
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47eb98
+    Disasm: addiu a1,a1,-0x60f0
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ea6c
+    Disasm: addiu a1,a1,-0x60f0
+
+    Function: confWPA (0x47817c)
+    Xref:     0x4781b4
+    Disasm: addiu a1,s3,-0x60f0
+
+    Function: confWPA (0x47817c)
+    Xref:     0x4781ec
+    Disasm: addiu a1,s3,-0x60f0
+
+    Function: confWPA (0x47817c)
+    Xref:     0x4782ac
+    Disasm: addiu a1,s3,-0x60f0
+
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x479f80
+    Disasm: _addiu a0,a0,-0x60f0
+
+    Function: FUN_0047d688 (0x47d688)
+    Xref:     0x47d760
+    Disasm: _addiu a1,a1,-0x60f0
+
+[*] All References (Address only):
+    .rodata:0x589f10 DATA XREF: FUN_0047e48c+0x35c
+    .rodata:0x589f10 DATA XREF: FUN_0047e48c+0x4fc
+    .rodata:0x589f10 DATA XREF: FUN_0047e48c+0x7f4
+    .rodata:0x589f10 DATA XREF: FUN_0047e48c+0x70c
+    .rodata:0x589f10 DATA XREF: FUN_0047e48c+0x5e0
+    .rodata:0x589f10 DATA XREF: confWPA+0x38
+    .rodata:0x589f10 DATA XREF: confWPA+0x70
+    .rodata:0x589f10 DATA XREF: confWPA+0x130
+    .rodata:0x589f10 DATA XREF: rtwl_security_buf+0x184
+    .rodata:0x589f10 DATA XREF: FUN_0047d688+0xd8

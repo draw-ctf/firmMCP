@@ -1,0 +1,23 @@
+Variable: s_ipsec_road_dpd_time_005889fc
+Address:  0x5889fc
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x5889fc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_road_data (0x46ad50)
+    Xref:     0x46afe4
+    Disasm: _addiu a0,a0,-0x7604
+
+    Function: ipsec_road_asp (0x46b17c)
+    Xref:     0x46b574
+    Disasm: _addiu a0,a0,-0x7604
+
+[*] All References (Address only):
+    .rodata:0x5889fc DATA XREF: ipsec_road_data+0x294
+    .rodata:0x5889fc DATA XREF: ipsec_road_asp+0x3f8

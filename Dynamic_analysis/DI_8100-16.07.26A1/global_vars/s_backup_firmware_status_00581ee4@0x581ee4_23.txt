@@ -1,0 +1,18 @@
+Variable: s_backup_firmware_status_00581ee4
+Address:  0x581ee4
+Segment:  .rodata
+Size:     23 bytes
+--------------------
+
+Definition:
+.rodata:0x581ee4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: upgrade_data (0x42c5c8)
+    Xref:     0x42c65c
+    Disasm: _addiu a0,a0,0x1ee4
+
+[*] All References (Address only):
+    .rodata:0x581ee4 DATA XREF: upgrade_data+0x94

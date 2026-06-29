@@ -1,0 +1,88 @@
+Variable: DAT_00580480
+Address:  0x580480
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x580480 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0045fc0c (0x45fc0c)
+    Xref:     0x45fcf0
+    Disasm: lw t0,0xc(t1)
+
+    Function: FUN_00421804 (0x421804)
+    Xref:     0x4218e8
+    Disasm: lw t0,0xc(t1)
+
+    Function: spqos_txt (0x43749c)
+    Xref:     0x4375c8
+    Disasm: lw t0,0xc(t1)
+
+    Function: read_file_asp (0x42609c)
+    Xref:     0x4261bc
+    Disasm: lw a2,0xc(v0)
+
+    Function: dns_member_txt (0x4704bc)
+    Xref:     0x470574
+    Disasm: lw a1,0xc(t0)
+
+    Function: url_member_txt (0x481140)
+    Xref:     0x4811f8
+    Disasm: lw a1,0xc(t0)
+
+    Function: thd_member_txt (0x452918)
+    Xref:     0x4529d0
+    Disasm: lw a1,0xc(t0)
+
+    Function: users_txt (0x447514)
+    Xref:     0x4475ec
+    Disasm: lw a1,0xc(t1)
+
+    Function: mrprot_txt (0x4629dc)
+    Xref:     0x462ac0
+    Disasm: lw t0,0xc(t1)
+
+    Function: wayosparm_cfg (0x4421c4)
+    Xref:     0x4423ac
+    Disasm: lw a3,0xc(v0)
+
+    Function: FUN_0045aadc (0x45aadc)
+    Xref:     0x45b184
+    Disasm: lw a3,0xc(v0)
+
+    Function: arpsts_txt (0x43eea8)
+    Xref:     0x43ef60
+    Disasm: lw a1,0xc(t0)
+
+    Function: msp_info_htm (0x44d74c)
+    Xref:     0x44daac
+    Disasm: lw a3,0xc(v0)
+
+    Function: FUN_00425b40 (0x425b40)
+    Xref:     0x425c68
+    Disasm: lw a1,0xc(a2)
+
+    Function: arpstsfile_cgi (0x43efb0)
+    Xref:     0x43f394
+    Disasm: lw a3,0xc(v0)
+
+[*] All References (Address only):
+    .rodata:0x580480 DATA XREF: FUN_0045fc0c+0xe4
+    .rodata:0x580480 DATA XREF: FUN_00421804+0xe4
+    .rodata:0x580480 DATA XREF: spqos_txt+0x12c
+    .rodata:0x580480 DATA XREF: read_file_asp+0x120
+    .rodata:0x580480 DATA XREF: dns_member_txt+0xb8
+    .rodata:0x580480 DATA XREF: url_member_txt+0xb8
+    .rodata:0x580480 DATA XREF: thd_member_txt+0xb8
+    .rodata:0x580480 DATA XREF: users_txt+0xd8
+    .rodata:0x580480 DATA XREF: mrprot_txt+0xe4
+    .rodata:0x580480 DATA XREF: wayosparm_cfg+0x1e8
+    .rodata:0x580480 DATA XREF: FUN_0045aadc+0x6a8
+    .rodata:0x580480 DATA XREF: arpsts_txt+0xb8
+    .rodata:0x580480 DATA XREF: msp_info_htm+0x360
+    .rodata:0x580480 DATA XREF: FUN_00425b40+0x128
+    .rodata:0x580480 DATA XREF: arpstsfile_cgi+0x3e4

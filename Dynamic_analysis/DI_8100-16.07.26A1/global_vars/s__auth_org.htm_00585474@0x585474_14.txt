@@ -1,0 +1,18 @@
+Variable: s_/auth_org.htm_00585474
+Address:  0x585474
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x585474 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: auth_htm (0x44b8fc)
+    Xref:     0x44b98c
+    Disasm: addiu a1,a1,0x5474
+
+[*] All References (Address only):
+    .rodata:0x585474 DATA XREF: auth_htm+0x90

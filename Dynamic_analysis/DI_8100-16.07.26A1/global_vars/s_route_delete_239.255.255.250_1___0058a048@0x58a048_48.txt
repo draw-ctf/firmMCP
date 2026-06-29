@@ -1,0 +1,18 @@
+Variable: s_route_delete_239.255.255.250_1>/_0058a048
+Address:  0x58a048
+Segment:  .rodata
+Size:     48 bytes
+--------------------
+
+Definition:
+.rodata:0x58a048 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: WPSRestart (0x478424)
+    Xref:     0x478710
+    Disasm: _addiu a0,a0,-0x5fb8
+
+[*] All References (Address only):
+    .rodata:0x58a048 DATA XREF: WPSRestart+0x2ec

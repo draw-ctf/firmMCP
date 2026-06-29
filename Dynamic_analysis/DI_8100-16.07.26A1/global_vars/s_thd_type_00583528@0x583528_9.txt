@@ -1,0 +1,33 @@
+Variable: s_thd_type_00583528
+Address:  0x583528
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x583528 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mrprot_asp (0x4632d4)
+    Xref:     0x4634ec
+    Disasm: _addiu a1,a1,0x3528
+
+    Function: qos_type_asp (0x461efc)
+    Xref:     0x462090
+    Disasm: _addiu a1,a1,0x3528
+
+    Function: spqos_asp (0x436680)
+    Xref:     0x4367fc
+    Disasm: _addiu a1,a1,0x3528
+
+    Function: acc_asp (0x460324)
+    Xref:     0x460508
+    Disasm: _addiu a1,a1,0x3528
+
+[*] All References (Address only):
+    .rodata:0x583528 DATA XREF: mrprot_asp+0x218
+    .rodata:0x583528 DATA XREF: qos_type_asp+0x194
+    .rodata:0x583528 DATA XREF: spqos_asp+0x17c
+    .rodata:0x583528 DATA XREF: acc_asp+0x1e4

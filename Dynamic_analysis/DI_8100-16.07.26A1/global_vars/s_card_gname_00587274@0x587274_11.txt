@@ -1,0 +1,18 @@
+Variable: s_card_gname_00587274
+Address:  0x587274
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x587274 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: user_sms_asp (0x45c2ac)
+    Xref:     0x45c488
+    Disasm: _addiu a1,a1,0x7274
+
+[*] All References (Address only):
+    .rodata:0x587274 DATA XREF: user_sms_asp+0x1dc

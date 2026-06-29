@@ -1,0 +1,18 @@
+Variable: s_notify_org.htm_0057cd20
+Address:  0x57cd20
+Segment:  .rodata
+Size:     15 bytes
+--------------------
+
+Definition:
+.rodata:0x57cd20 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: notify_org_html (0x426064)
+    Xref:     0x42607c
+    Disasm: _addiu a1,a1,-0x32e0
+
+[*] All References (Address only):
+    .rodata:0x57cd20 DATA XREF: notify_org_html+0x18

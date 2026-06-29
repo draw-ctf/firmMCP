@@ -1,0 +1,28 @@
+Variable: PTR_gl_httpd_guest_pwd_005d79d8
+Address:  0x5d79d8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d79d8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_cgi_user_check (0x416954)
+    Xref:     0x416aa8
+    Disasm: lw a1,-0x7448(gp)
+
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x4131dc
+    Disasm: lw a0,-0x7448(gp)
+
+    Function: httpd_user_check (0x415a08)
+    Xref:     0x415afc
+    Disasm: lw a1,-0x7448(gp)
+
+[*] All References (Address only):
+    .got:0x5d79d8 DATA XREF: httpd_cgi_user_check+0x154
+    .got:0x5d79d8 DATA XREF: set_jhttpd_info+0x470
+    .got:0x5d79d8 DATA XREF: httpd_user_check+0xf4

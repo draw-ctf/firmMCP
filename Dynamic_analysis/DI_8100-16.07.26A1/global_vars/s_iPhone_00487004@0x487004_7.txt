@@ -1,0 +1,18 @@
+Variable: s_iPhone_00487004
+Address:  0x487004
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x487004 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d4fc
+    Disasm: _addiu a1,a1,0x7004
+
+[*] All References (Address only):
+    .rodata:0x487004 DATA XREF: check_client_is_or_not_mobile+0x54

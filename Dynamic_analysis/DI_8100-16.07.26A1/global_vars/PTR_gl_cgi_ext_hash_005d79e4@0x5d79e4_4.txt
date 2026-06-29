@@ -1,0 +1,18 @@
+Variable: PTR_gl_cgi_ext_hash_005d79e4
+Address:  0x5d79e4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d79e4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_file_init (0x40dc98)
+    Xref:     0x40dcf4
+    Disasm: lw v0,-0x743c(gp)
+
+[*] All References (Address only):
+    .got:0x5d79e4 DATA XREF: httpd_file_init+0x5c

@@ -1,0 +1,23 @@
+Variable: s_hbmd_log_%s_005897e0
+Address:  0x5897e0
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x5897e0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: xwgl_bwr_data (0x4748b0)
+    Xref:     0x4749ac
+    Disasm: addiu a2,a2,-0x6820
+
+    Function: xwgl_bwr_asp (0x474aac)
+    Xref:     0x474d08
+    Disasm: addiu a2,a2,-0x6820
+
+[*] All References (Address only):
+    .rodata:0x5897e0 DATA XREF: xwgl_bwr_data+0xfc
+    .rodata:0x5897e0 DATA XREF: xwgl_bwr_asp+0x25c

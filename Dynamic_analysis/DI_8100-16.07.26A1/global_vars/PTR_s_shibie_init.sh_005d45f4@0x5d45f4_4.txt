@@ -1,0 +1,18 @@
+Variable: PTR_s_shibie_init.sh_005d45f4
+Address:  0x5d45f4
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d45f4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042a6fc (0x42a6fc)
+    Xref:     0x42a9c4
+    Disasm: lw a2,0x45f4(a1)
+
+[*] All References (Address only):
+    .data:0x5d45f4 DATA XREF: FUN_0042a6fc+0x2c8

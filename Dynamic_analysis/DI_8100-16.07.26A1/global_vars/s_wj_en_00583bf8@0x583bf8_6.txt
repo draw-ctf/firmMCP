@@ -1,0 +1,23 @@
+Variable: s_wj_en_00583bf8
+Address:  0x583bf8
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x583bf8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043cbb0 (0x43cbb0)
+    Xref:     0x43cbfc
+    Disasm: _addiu a1,v0,0x3bf8
+
+    Function: FUN_0043cbb0 (0x43cbb0)
+    Xref:     0x43cd00
+    Disasm: _addiu a0,v0,0x3bf8
+
+[*] All References (Address only):
+    .rodata:0x583bf8 DATA XREF: FUN_0043cbb0+0x4c
+    .rodata:0x583bf8 DATA XREF: FUN_0043cbb0+0x150

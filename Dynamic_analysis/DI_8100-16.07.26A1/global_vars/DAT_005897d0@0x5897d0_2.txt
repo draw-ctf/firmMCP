@@ -1,0 +1,23 @@
+Variable: DAT_005897d0
+Address:  0x5897d0
+Segment:  .rodata
+Size:     2 bytes
+--------------------
+
+Definition:
+.rodata:0x5897d0 .byte 2
+
+
+[*] Usage Context:
+--------------------
+    Function: xwgl_ref_asp (0x47598c)
+    Xref:     0x475f60
+    Disasm: lhu v0,0x0(a2)
+
+    Function: xwgl_ref_asp (0x47598c)
+    Xref:     0x475f44
+    Disasm: addiu a2,a2,0x10
+
+[*] All References (Address only):
+    .rodata:0x5897d0 DATA XREF: xwgl_ref_asp+0x5d4
+    .rodata:0x5897d0 DATA XREF: xwgl_ref_asp+0x5b8

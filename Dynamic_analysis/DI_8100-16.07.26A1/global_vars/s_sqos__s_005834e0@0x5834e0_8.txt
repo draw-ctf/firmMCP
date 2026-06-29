@@ -1,0 +1,33 @@
+Variable: s_sqos_%s_005834e0
+Address:  0x5834e0
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x5834e0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: spqos_txt (0x43749c)
+    Xref:     0x4374d4
+    Disasm: addiu a2,a2,0x34e0
+
+    Function: spqos_cgi (0x437620)
+    Xref:     0x4376d4
+    Disasm: addiu a2,a2,0x34e0
+
+    Function: spqos_asp (0x436680)
+    Xref:     0x4369f8
+    Disasm: addiu a2,a2,0x34e0
+
+    Function: spqos_data (0x4363e0)
+    Xref:     0x43645c
+    Disasm: addiu a2,a2,0x34e0
+
+[*] All References (Address only):
+    .rodata:0x5834e0 DATA XREF: spqos_txt+0x38
+    .rodata:0x5834e0 DATA XREF: spqos_cgi+0xb4
+    .rodata:0x5834e0 DATA XREF: spqos_asp+0x378
+    .rodata:0x5834e0 DATA XREF: spqos_data+0x7c

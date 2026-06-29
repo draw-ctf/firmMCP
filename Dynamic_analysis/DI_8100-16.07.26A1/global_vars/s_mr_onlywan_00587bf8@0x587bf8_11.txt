@@ -1,0 +1,28 @@
+Variable: s_mr_onlywan_00587bf8
+Address:  0x587bf8
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x587bf8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mr_data (0x463d58)
+    Xref:     0x4642d4
+    Disasm: _addiu a0,a0,0x7bf8
+
+    Function: mr_asp (0x464530)
+    Xref:     0x464744
+    Disasm: addiu a0,s0,0x7bf8
+
+    Function: mr_asp (0x464530)
+    Xref:     0x4651b4
+    Disasm: _addiu a0,s0,0x7bf8
+
+[*] All References (Address only):
+    .rodata:0x587bf8 DATA XREF: mr_data+0x57c
+    .rodata:0x587bf8 DATA XREF: mr_asp+0x214
+    .rodata:0x587bf8 DATA XREF: mr_asp+0xc84

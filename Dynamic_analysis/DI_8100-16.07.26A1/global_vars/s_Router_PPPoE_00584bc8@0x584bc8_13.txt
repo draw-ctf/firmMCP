@@ -1,0 +1,28 @@
+Variable: s_Router_PPPoE_00584bc8
+Address:  0x584bc8
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x584bc8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: pppoe_base_asp (0x446024)
+    Xref:     0x446798
+    Disasm: _sw v0,0x28fc(sp)
+
+    Function: pppoe_base_data (0x445cb0)
+    Xref:     0x445d68
+    Disasm: sw a3,0x145c(sp)
+
+    Function: pppoe_base_data (0x445cb0)
+    Xref:     0x445d64
+    Disasm: addiu a3,v0,0x4bc8
+
+[*] All References (Address only):
+    .rodata:0x584bc8 DATA XREF: pppoe_base_asp+0x774
+    .rodata:0x584bc8 DATA XREF: pppoe_base_data+0xb8
+    .rodata:0x584bc8 DATA XREF: pppoe_base_data+0xb4

@@ -1,0 +1,18 @@
+Variable: DAT_0058452c
+Address:  0x58452c
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x58452c .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x441abc
+    Disasm: lw v0,0x0(a2)
+
+[*] All References (Address only):
+    .rodata:0x58452c DATA XREF: restore_usb_cgi+0xb64

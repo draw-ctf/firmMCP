@@ -1,0 +1,43 @@
+Variable: s_xwgl_all_00589878
+Address:  0x589878
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x589878 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047688c (0x47688c)
+    Xref:     0x4769ec
+    Disasm: _addiu a0,a0,-0x6788
+
+    Function: xwgl_ref_asp (0x47598c)
+    Xref:     0x475bb0
+    Disasm: addiu a3,a3,-0x6788
+
+    Function: xwgl_ref_asp (0x47598c)
+    Xref:     0x475d8c
+    Disasm: _addiu a0,a0,-0x6788
+
+    Function: xwgl_ref_data (0x475600)
+    Xref:     0x475690
+    Disasm: _addiu a0,a0,-0x6788
+
+    Function: FUN_00476af4 (0x476af4)
+    Xref:     0x476bec
+    Disasm: addiu a3,a3,-0x6788
+
+    Function: FUN_00475758 (0x475758)
+    Xref:     0x475868
+    Disasm: addiu a0,a0,-0x6788
+
+[*] All References (Address only):
+    .rodata:0x589878 DATA XREF: FUN_0047688c+0x160
+    .rodata:0x589878 DATA XREF: xwgl_ref_asp+0x224
+    .rodata:0x589878 DATA XREF: xwgl_ref_asp+0x400
+    .rodata:0x589878 DATA XREF: xwgl_ref_data+0x90
+    .rodata:0x589878 DATA XREF: FUN_00476af4+0xf8
+    .rodata:0x589878 DATA XREF: FUN_00475758+0x110

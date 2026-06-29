@@ -1,0 +1,18 @@
+Variable: s_filename="_00587288
+Address:  0x587288
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x587288 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: get_rcv_file_name (0x45c9f8)
+    Xref:     0x45ca2c
+    Disasm: addiu a1,a1,0x7288
+
+[*] All References (Address only):
+    .rodata:0x587288 DATA XREF: get_rcv_file_name+0x34

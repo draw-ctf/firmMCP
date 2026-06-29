@@ -1,0 +1,23 @@
+Variable: s_ovpn_server_key_00580bd4
+Address:  0x580bd4
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x580bd4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: server_key_cgi (0x426430)
+    Xref:     0x426478
+    Disasm: _addiu a0,a0,0xbd4
+
+    Function: ovpn_def_asp (0x4264b0)
+    Xref:     0x426648
+    Disasm: _addiu a0,a0,0xbd4
+
+[*] All References (Address only):
+    .rodata:0x580bd4 DATA XREF: server_key_cgi+0x48
+    .rodata:0x580bd4 DATA XREF: ovpn_def_asp+0x198

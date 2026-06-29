@@ -1,0 +1,28 @@
+Variable: PTR_base_time_nvarms_005d7f98
+Address:  0x5d7f98
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7f98 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: shut_set_data (0x48323c)
+    Xref:     0x48339c
+    Disasm: lw a0,-0x6e88(gp)
+
+    Function: base_time_webset (0x41eac4)
+    Xref:     0x41eae0
+    Disasm: lw a1,-0x6e88(gp)
+
+    Function: base_time_data (0x41eb00)
+    Xref:     0x41ebb4
+    Disasm: lw a0,-0x6e88(gp)
+
+[*] All References (Address only):
+    .got:0x5d7f98 DATA XREF: shut_set_data+0x160
+    .got:0x5d7f98 DATA XREF: base_time_webset+0x1c
+    .got:0x5d7f98 DATA XREF: base_time_data+0xb4

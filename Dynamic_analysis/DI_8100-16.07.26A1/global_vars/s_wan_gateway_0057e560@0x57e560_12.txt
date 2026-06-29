@@ -1,0 +1,28 @@
+Variable: s_wan_gateway_0057e560
+Address:  0x57e560
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x57e560 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mr_asp (0x464530)
+    Xref:     0x464e0c
+    Disasm: _addiu a0,a0,-0x1aa0
+
+    Function: FUN_0041a3c4 (0x41a3c4)
+    Xref:     0x41a564
+    Disasm: _addiu a0,a0,-0x1aa0
+
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418b88
+    Disasm: _addiu a0,a0,-0x1aa0
+
+[*] All References (Address only):
+    .rodata:0x57e560 DATA XREF: mr_asp+0x8dc
+    .rodata:0x57e560 DATA XREF: FUN_0041a3c4+0x1a0
+    .rodata:0x57e560 DATA XREF: state_view_data+0x3a8

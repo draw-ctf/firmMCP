@@ -1,0 +1,33 @@
+Variable: s_user_sms_card_lname_005858e8
+Address:  0x5858e8
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x5858e8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: user_sms_data (0x45c04c)
+    Xref:     0x45c1b8
+    Disasm: _addiu a0,a0,0x58e8
+
+    Function: auth_data (0x44e148)
+    Xref:     0x44e354
+    Disasm: _addiu a0,a0,0x58e8
+
+    Function: user_sms_asp (0x45c2ac)
+    Xref:     0x45c618
+    Disasm: _addiu a0,s1,0x58e8
+
+    Function: user_sms_asp (0x45c2ac)
+    Xref:     0x45c810
+    Disasm: _addiu a0,s1,0x58e8
+
+[*] All References (Address only):
+    .rodata:0x5858e8 DATA XREF: user_sms_data+0x16c
+    .rodata:0x5858e8 DATA XREF: auth_data+0x20c
+    .rodata:0x5858e8 DATA XREF: user_sms_asp+0x36c
+    .rodata:0x5858e8 DATA XREF: user_sms_asp+0x564

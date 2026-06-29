@@ -1,0 +1,43 @@
+Variable: PTR_printf_005d832c
+Address:  0x5d832c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d832c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: getIfMac (0x477460)
+    Xref:     0x4774c0
+    Disasm: _lw t9,-0x6af4(gp)
+
+    Function: upgrade_filter_cgi (0x45f4d4)
+    Xref:     0x45f5ac
+    Disasm: lw t9,-0x6af4(gp)
+
+    Function: AccessPolicyHandle (0x4779fc)
+    Xref:     0x477a78
+    Disasm: _lw t9,-0x6af4(gp)
+
+    Function: upfile_cgi (0x42da50)
+    Xref:     0x42dda4
+    Disasm: lw t9,-0x6af4(gp)
+
+    Function: upfile_cgi (0x42da50)
+    Xref:     0x42dd88
+    Disasm: lw t9,-0x6af4(gp)
+
+    Function: FUN_004696f8 (0x4696f8)
+    Xref:     0x4697cc
+    Disasm: lw t9,-0x6af4(gp)
+
+[*] All References (Address only):
+    .got:0x5d832c DATA XREF: getIfMac+0x60
+    .got:0x5d832c DATA XREF: upgrade_filter_cgi+0xd8
+    .got:0x5d832c DATA XREF: AccessPolicyHandle+0x7c
+    .got:0x5d832c DATA XREF: upfile_cgi+0x354
+    .got:0x5d832c DATA XREF: upfile_cgi+0x338
+    .got:0x5d832c DATA XREF: FUN_004696f8+0xd4

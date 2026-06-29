@@ -1,0 +1,28 @@
+Variable: PTR_waitpid_005d837c
+Address:  0x5d837c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d837c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00417080 (0x417080)
+    Xref:     0x4171c0
+    Disasm: lw t9,-0x6aa4(gp)
+
+    Function: httpd_exec_check_child (0x4175a4)
+    Xref:     0x4175c0
+    Disasm: lw t9,-0x6aa4(gp)
+
+    Function: start_wan_reconn_parm (0x41bf98)
+    Xref:     0x41c0f8
+    Disasm: lw t9,-0x6aa4(gp)
+
+[*] All References (Address only):
+    .got:0x5d837c DATA XREF: FUN_00417080+0x140
+    .got:0x5d837c DATA XREF: httpd_exec_check_child+0x1c
+    .got:0x5d837c DATA XREF: start_wan_reconn_parm+0x160

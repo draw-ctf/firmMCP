@@ -1,0 +1,23 @@
+Variable: PTR_xwgl_bwr_data_005d7b58
+Address:  0x5d7b58
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7b58 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: xwgl_bwr_asp (0x474aac)
+    Xref:     0x474d60
+    Disasm: lw t9,-0x72c8(gp)
+
+    Function: xwgl_bwr_asp (0x474aac)
+    Xref:     0x475048
+    Disasm: lw t9,-0x72c8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7b58 DATA XREF: xwgl_bwr_asp+0x2b4
+    .got:0x5d7b58 DATA XREF: xwgl_bwr_asp+0x59c

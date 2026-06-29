@@ -1,0 +1,33 @@
+Variable: PTR_put_file_cgi_005d8034
+Address:  0x5d8034
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8034 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: server_key_cgi (0x426430)
+    Xref:     0x426450
+    Disasm: lw t9,-0x6dec(gp)
+
+    Function: ca_crt_cgi (0x426250)
+    Xref:     0x426270
+    Disasm: lw t9,-0x6dec(gp)
+
+    Function: dh1024_pem_cgi (0x4262f0)
+    Xref:     0x426310
+    Disasm: lw t9,-0x6dec(gp)
+
+    Function: server_crt_cgi (0x426390)
+    Xref:     0x4263b0
+    Disasm: lw t9,-0x6dec(gp)
+
+[*] All References (Address only):
+    .got:0x5d8034 DATA XREF: server_key_cgi+0x20
+    .got:0x5d8034 DATA XREF: ca_crt_cgi+0x20
+    .got:0x5d8034 DATA XREF: dh1024_pem_cgi+0x20
+    .got:0x5d8034 DATA XREF: server_crt_cgi+0x20

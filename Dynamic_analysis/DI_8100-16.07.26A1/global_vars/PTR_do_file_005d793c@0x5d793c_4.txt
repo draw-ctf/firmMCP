@@ -1,0 +1,48 @@
+Variable: PTR_do_file_005d793c
+Address:  0x5d793c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d793c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: ovpn_state_data (0x425868)
+    Xref:     0x425944
+    Disasm: lw t9,-0x74e4(gp)
+
+    Function: restore_cgi (0x442408)
+    Xref:     0x44268c
+    Disasm: lw t9,-0x74e4(gp)
+
+    Function: wayosparm_cfg (0x4421c4)
+    Xref:     0x4422ac
+    Disasm: lw t9,-0x74e4(gp)
+
+    Function: wayosparm_cfg (0x4421c4)
+    Xref:     0x442328
+    Disasm: lw t9,-0x74e4(gp)
+
+    Function: httpd_send_continue (0x40e2e4)
+    Xref:     0x40e374
+    Disasm: lw t9,-0x74e4(gp)
+
+    Function: read_file_buf (0x425a84)
+    Xref:     0x425af8
+    Disasm: lw t9,-0x74e4(gp)
+
+    Function: upnp_data_send (0x424b04)
+    Xref:     0x424c04
+    Disasm: lw t9,-0x74e4(gp)
+
+[*] All References (Address only):
+    .got:0x5d793c DATA XREF: ovpn_state_data+0xdc
+    .got:0x5d793c DATA XREF: restore_cgi+0x284
+    .got:0x5d793c DATA XREF: wayosparm_cfg+0xe8
+    .got:0x5d793c DATA XREF: wayosparm_cfg+0x164
+    .got:0x5d793c DATA XREF: httpd_send_continue+0x90
+    .got:0x5d793c DATA XREF: read_file_buf+0x74
+    .got:0x5d793c DATA XREF: upnp_data_send+0x100

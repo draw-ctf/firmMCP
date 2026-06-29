@@ -1,0 +1,18 @@
+Variable: s_"name":"%s","en":"%s","user_id":_00589898
+Address:  0x589898
+Segment:  .rodata
+Size:     103 bytes
+--------------------
+
+Definition:
+.rodata:0x589898 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00475758 (0x475758)
+    Xref:     0x47593c
+    Disasm: addiu a2,a2,-0x6768
+
+[*] All References (Address only):
+    .rodata:0x589898 DATA XREF: FUN_00475758+0x1e4

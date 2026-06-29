@@ -1,0 +1,24 @@
+Variable: s_TxPreamble_00589ca8
+Address:  0x589ca8
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x589ca8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x47933c
+    Disasm: _addiu a1,v0,-0x6358
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x4795ec
+    Disasm: _addiu a0,v0,-0x6358
+
+[*] All References (Address only):
+    .rodata:0x589ca8 DATA XREF: FUN_00478774+0xbc8
+    .rodata:0x589ca8 DATA XREF: FUN_00478774+0xe78
+    .rodata:0x589ca8 DATA XREF: 0x5d4c5c

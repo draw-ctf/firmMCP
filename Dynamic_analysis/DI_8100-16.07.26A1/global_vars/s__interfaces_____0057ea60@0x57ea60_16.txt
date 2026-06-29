@@ -1,0 +1,18 @@
+Variable: s_{interfaces:[]}_0057ea60
+Address:  0x57ea60
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x57ea60 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00419aa0 (0x419aa0)
+    Xref:     0x419dd8
+    Disasm: lw v1,-0x15a0(a2)
+
+[*] All References (Address only):
+    .rodata:0x57ea60 DATA XREF: FUN_00419aa0+0x338

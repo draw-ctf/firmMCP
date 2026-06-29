@@ -1,0 +1,18 @@
+Variable: s_/tmp/wxwifi/%s_00487450
+Address:  0x487450
+Segment:  .rodata
+Size:     15 bytes
+--------------------
+
+Definition:
+.rodata:0x487450 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0040ee58 (0x40ee58)
+    Xref:     0x40ee88
+    Disasm: addiu a2,a2,0x7450
+
+[*] All References (Address only):
+    .rodata:0x487450 DATA XREF: FUN_0040ee58+0x30

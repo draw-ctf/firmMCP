@@ -1,0 +1,13 @@
+Variable: data_005cfb58
+Address:  0x5cfb58
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5cfb58 .ptr 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

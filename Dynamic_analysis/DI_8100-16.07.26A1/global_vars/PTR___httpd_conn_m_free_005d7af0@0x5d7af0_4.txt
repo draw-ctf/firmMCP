@@ -1,0 +1,23 @@
+Variable: PTR___httpd_conn_m_free_005d7af0
+Address:  0x5d7af0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7af0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_conn_close (0x413624)
+    Xref:     0x413708
+    Disasm: lw t9,-0x7330(gp)
+
+    Function: httpd_conn_close (0x413624)
+    Xref:     0x4137ac
+    Disasm: lw t9,-0x7330(gp)
+
+[*] All References (Address only):
+    .got:0x5d7af0 DATA XREF: httpd_conn_close+0xe4
+    .got:0x5d7af0 DATA XREF: httpd_conn_close+0x188

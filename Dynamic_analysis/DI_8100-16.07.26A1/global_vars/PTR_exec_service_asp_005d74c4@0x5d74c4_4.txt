@@ -1,0 +1,48 @@
+Variable: PTR_exec_service_asp_005d74c4
+Address:  0x5d74c4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d74c4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: nat_base_asp (0x42145c)
+    Xref:     0x4214c4
+    Disasm: lw t9,-0x795c(gp)
+
+    Function: exec_service_asp (0x4194fc)
+    Xref:     0x419508
+    Disasm: lw t9,-0x795c(gp)
+
+    Function: router_asp (0x421170)
+    Xref:     0x4211f4
+    Disasm: lw t9,-0x795c(gp)
+
+    Function: ovpn_asp (0x425620)
+    Xref:     0x42568c
+    Disasm: lw t9,-0x795c(gp)
+
+    Function: base_exec_service_asp (0x41fe9c)
+    Xref:     0x41ff38
+    Disasm: lw t9,-0x795c(gp)
+
+    Function: base_exec_service_asp (0x41fe9c)
+    Xref:     0x420010
+    Disasm: lw t9,-0x795c(gp)
+
+    Function: FUN_0042032c (0x42032c)
+    Xref:     0x420388
+    Disasm: lw t9,-0x795c(gp)
+
+[*] All References (Address only):
+    .got:0x5d74c4 DATA XREF: nat_base_asp+0x68
+    .got:0x5d74c4 DATA XREF: exec_service_asp+0xc
+    .got:0x5d74c4 DATA XREF: router_asp+0x84
+    .got:0x5d74c4 DATA XREF: ovpn_asp+0x6c
+    .got:0x5d74c4 DATA XREF: base_exec_service_asp+0x9c
+    .got:0x5d74c4 DATA XREF: base_exec_service_asp+0x174
+    .got:0x5d74c4 DATA XREF: FUN_0042032c+0x5c

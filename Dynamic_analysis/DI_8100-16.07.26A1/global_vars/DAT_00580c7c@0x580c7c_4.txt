@@ -1,0 +1,58 @@
+Variable: DAT_00580c7c
+Address:  0x580c7c
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x580c7c .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0045a438 (0x45a438)
+    Xref:     0x45a558
+    Disasm: lw a1,0xc7c(a3)
+
+    Function: FUN_0045a438 (0x45a438)
+    Xref:     0x45a5d8
+    Disasm: lw a1,0xc7c(a3)
+
+    Function: FUN_0045a0d0 (0x45a0d0)
+    Xref:     0x45a1f0
+    Disasm: lw a1,0xc7c(a3)
+
+    Function: FUN_0045a0d0 (0x45a0d0)
+    Xref:     0x45a270
+    Disasm: lw a1,0xc7c(a3)
+
+    Function: FUN_0042e5d0 (0x42e5d0)
+    Xref:     0x42e808
+    Disasm: lw a1,0xc7c(a3)
+
+    Function: FUN_0042e5d0 (0x42e5d0)
+    Xref:     0x42e898
+    Disasm: lw a1,0xc7c(a3)
+
+    Function: filegl_asp (0x44ca64)
+    Xref:     0x44cb18
+    Disasm: lw a1,0xc7c(a3)
+
+    Function: tgfile_asp (0x426ae4)
+    Xref:     0x426b60
+    Disasm: lw t0,0xc7c(t2)
+
+    Function: mrclen_asp (0x4287ac)
+    Xref:     0x4288f4
+    Disasm: lw t0,0xc7c(t2)
+
+[*] All References (Address only):
+    .rodata:0x580c7c DATA XREF: FUN_0045a438+0x120
+    .rodata:0x580c7c DATA XREF: FUN_0045a438+0x1a0
+    .rodata:0x580c7c DATA XREF: FUN_0045a0d0+0x120
+    .rodata:0x580c7c DATA XREF: FUN_0045a0d0+0x1a0
+    .rodata:0x580c7c DATA XREF: FUN_0042e5d0+0x238
+    .rodata:0x580c7c DATA XREF: FUN_0042e5d0+0x2c8
+    .rodata:0x580c7c DATA XREF: filegl_asp+0xb4
+    .rodata:0x580c7c DATA XREF: tgfile_asp+0x7c
+    .rodata:0x580c7c DATA XREF: mrclen_asp+0x148

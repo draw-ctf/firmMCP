@@ -1,0 +1,18 @@
+Variable: PTR_thd_member_get_by_gid_005d7c50
+Address:  0x5d7c50
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7c50 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: thdgid_list_data (0x451a08)
+    Xref:     0x451a84
+    Disasm: lw t9,-0x71d0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7c50 DATA XREF: thdgid_list_data+0x7c

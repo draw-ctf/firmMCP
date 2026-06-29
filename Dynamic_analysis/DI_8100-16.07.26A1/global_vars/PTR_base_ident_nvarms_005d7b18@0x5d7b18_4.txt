@@ -1,0 +1,23 @@
+Variable: PTR_base_ident_nvarms_005d7b18
+Address:  0x5d7b18
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7b18 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: ident_webset (0x41b9d0)
+    Xref:     0x41ba30
+    Disasm: lw a1,-0x7308(gp)
+
+    Function: base_ident_data (0x41e6ec)
+    Xref:     0x41e71c
+    Disasm: lw a0,-0x7308(gp)
+
+[*] All References (Address only):
+    .got:0x5d7b18 DATA XREF: ident_webset+0x60
+    .got:0x5d7b18 DATA XREF: base_ident_data+0x30

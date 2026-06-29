@@ -1,0 +1,18 @@
+Variable: s_%s:%08x,_00589860
+Address:  0x589860
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x589860 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: xwgl_get_node_data (0x4752f4)
+    Xref:     0x4753fc
+    Disasm: addiu a1,s8,-0x67a0
+
+[*] All References (Address only):
+    .rodata:0x589860 DATA XREF: xwgl_get_node_data+0x108

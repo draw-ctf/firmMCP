@@ -1,0 +1,13 @@
+Variable: data_0040a775
+Address:  0x40a775
+Segment:  .dynstr
+Size:     15 bytes
+--------------------
+
+Definition:
+.dynstr:0x40a775 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

@@ -1,0 +1,28 @@
+Variable: s_web_name_00589acc
+Address:  0x589acc
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x589acc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00476af4 (0x476af4)
+    Xref:     0x477084
+    Disasm: sw v0,0x170(sp)
+
+    Function: FUN_00476af4 (0x476af4)
+    Xref:     0x47712c
+    Disasm: lw a2,0x170(sp)
+
+    Function: FUN_00476af4 (0x476af4)
+    Xref:     0x477420
+    Disasm: lw a3,0x170(sp)
+
+[*] All References (Address only):
+    .rodata:0x589acc DATA XREF: FUN_00476af4+0x590
+    .rodata:0x589acc DATA XREF: FUN_00476af4+0x638
+    .rodata:0x589acc DATA XREF: FUN_00476af4+0x92c

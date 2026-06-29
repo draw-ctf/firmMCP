@@ -1,0 +1,213 @@
+Variable: PTR_strcpy_005d83c8
+Address:  0x5d83c8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d83c8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: port_mode_data (0x42987c)
+    Xref:     0x4298f0
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: FUN_0040c860 (0x40c860)
+    Xref:     0x40c960
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: user_get_state (0x448c34)
+    Xref:     0x448df4
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: user_get_state (0x448c34)
+    Xref:     0x448e18
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: user_get_state (0x448c34)
+    Xref:     0x448e3c
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: asp_lipp (0x4184d4)
+    Xref:     0x418510
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: dbsrv_asp (0x43d0c4)
+    Xref:     0x43d284
+    Disasm: _lw t9,-0x6a58(gp)
+
+    Function: base_ddns_data (0x41ec8c)
+    Xref:     0x41f548
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: base_ddns_data (0x41ec8c)
+    Xref:     0x41f814
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: base_ddns_data (0x41ec8c)
+    Xref:     0x41f73c
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: jhl_gl_restart_jhttpd (0x42b880)
+    Xref:     0x42b8b4
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: export_read_log_file_pg2 (0x458cb8)
+    Xref:     0x458d84
+    Disasm: _lw t9,-0x6a58(gp)
+
+    Function: getWscStatus (0x47dd48)
+    Xref:     0x47dd90
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: resmsg_set (0x42b940)
+    Xref:     0x42b950
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x412f48
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x412f5c
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x412f70
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x412f84
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x413088
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x41309c
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x4131c4
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x4131d8
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: getCurrentWscProfile (0x47ddf8)
+    Xref:     0x47de50
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: get_usb_mount_dir (0x4691b8)
+    Xref:     0x469390
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: asp_activeroutes (0x417e70)
+    Xref:     0x417ffc
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: asp_activeroutes (0x417e70)
+    Xref:     0x4180ec
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: asp_activeroutes (0x417e70)
+    Xref:     0x418114
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: upgrade_filter_asp (0x45f20c)
+    Xref:     0x45f2b0
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: web_user_data (0x448230)
+    Xref:     0x448424
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: getAPPIN (0x47dac4)
+    Xref:     0x47db0c
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: getWscProfile (0x47dee8)
+    Xref:     0x47df34
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: FUN_00448694 (0x448694)
+    Xref:     0x448794
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: FUN_00449ea0 (0x449ea0)
+    Xref:     0x449fc4
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: FUN_00449ea0 (0x449ea0)
+    Xref:     0x44a1cc
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: FUN_00449ea0 (0x449ea0)
+    Xref:     0x44a428
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: FUN_00449ea0 (0x449ea0)
+    Xref:     0x44a50c
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: usb_all_data (0x454f4c)
+    Xref:     0x455114
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: FUN_0045d390 (0x45d390)
+    Xref:     0x45d978
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: FUN_0045d390 (0x45d390)
+    Xref:     0x45d9a0
+    Disasm: lw t9,-0x6a58(gp)
+
+    Function: FUN_0045d390 (0x45d390)
+    Xref:     0x45da20
+    Disasm: lw t9,-0x6a58(gp)
+
+[*] All References (Address only):
+    .got:0x5d83c8 DATA XREF: port_mode_data+0x74
+    .got:0x5d83c8 DATA XREF: FUN_0040c860+0x100
+    .got:0x5d83c8 DATA XREF: user_get_state+0x1c0
+    .got:0x5d83c8 DATA XREF: user_get_state+0x1e4
+    .got:0x5d83c8 DATA XREF: user_get_state+0x208
+    .got:0x5d83c8 DATA XREF: asp_lipp+0x3c
+    .got:0x5d83c8 DATA XREF: dbsrv_asp+0x1c0
+    .got:0x5d83c8 DATA XREF: base_ddns_data+0x8bc
+    .got:0x5d83c8 DATA XREF: base_ddns_data+0xb88
+    .got:0x5d83c8 DATA XREF: base_ddns_data+0xab0
+    .got:0x5d83c8 DATA XREF: jhl_gl_restart_jhttpd+0x34
+    .got:0x5d83c8 DATA XREF: export_read_log_file_pg2+0xcc
+    .got:0x5d83c8 DATA XREF: getWscStatus+0x48
+    .got:0x5d83c8 DATA XREF: resmsg_set+0x10
+    .got:0x5d83c8 DATA XREF: set_jhttpd_info+0x1dc
+    .got:0x5d83c8 DATA XREF: set_jhttpd_info+0x1f0
+    .got:0x5d83c8 DATA XREF: set_jhttpd_info+0x204
+    .got:0x5d83c8 DATA XREF: set_jhttpd_info+0x218
+    .got:0x5d83c8 DATA XREF: set_jhttpd_info+0x31c
+    .got:0x5d83c8 DATA XREF: set_jhttpd_info+0x330
+    .got:0x5d83c8 DATA XREF: set_jhttpd_info+0x458
+    .got:0x5d83c8 DATA XREF: set_jhttpd_info+0x46c
+    .got:0x5d83c8 DATA XREF: getCurrentWscProfile+0x58
+    .got:0x5d83c8 DATA XREF: get_usb_mount_dir+0x1d8
+    .got:0x5d83c8 DATA XREF: asp_activeroutes+0x18c
+    .got:0x5d83c8 DATA XREF: asp_activeroutes+0x27c
+    .got:0x5d83c8 DATA XREF: asp_activeroutes+0x2a4
+    .got:0x5d83c8 DATA XREF: upgrade_filter_asp+0xa4
+    .got:0x5d83c8 DATA XREF: web_user_data+0x1f4
+    .got:0x5d83c8 DATA XREF: getAPPIN+0x48
+    .got:0x5d83c8 DATA XREF: getWscProfile+0x4c
+    .got:0x5d83c8 DATA XREF: FUN_00448694+0x100
+    .got:0x5d83c8 DATA XREF: FUN_00449ea0+0x124
+    .got:0x5d83c8 DATA XREF: FUN_00449ea0+0x32c
+    .got:0x5d83c8 DATA XREF: FUN_00449ea0+0x588
+    .got:0x5d83c8 DATA XREF: FUN_00449ea0+0x66c
+    .got:0x5d83c8 DATA XREF: usb_all_data+0x1c8
+    .got:0x5d83c8 DATA XREF: FUN_0045d390+0x5e8
+    .got:0x5d83c8 DATA XREF: FUN_0045d390+0x610
+    .got:0x5d83c8 DATA XREF: FUN_0045d390+0x690

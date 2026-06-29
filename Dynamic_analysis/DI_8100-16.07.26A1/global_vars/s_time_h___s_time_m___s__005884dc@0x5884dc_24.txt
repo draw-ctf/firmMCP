@@ -1,0 +1,18 @@
+Variable: s_time_h=[%s]time_m=[%s]_005884dc
+Address:  0x5884dc
+Segment:  .rodata
+Size:     24 bytes
+--------------------
+
+Definition:
+.rodata:0x5884dc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_004696f8 (0x4696f8)
+    Xref:     0x4697d8
+    Disasm: _addiu a0,a0,-0x7b24
+
+[*] All References (Address only):
+    .rodata:0x5884dc DATA XREF: FUN_004696f8+0xe0

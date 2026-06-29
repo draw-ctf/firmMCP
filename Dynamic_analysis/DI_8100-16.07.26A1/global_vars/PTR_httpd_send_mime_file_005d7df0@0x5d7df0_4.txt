@@ -1,0 +1,118 @@
+Variable: PTR_httpd_send_mime_file_005d7df0
+Address:  0x5d7df0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7df0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0045fc0c (0x45fc0c)
+    Xref:     0x45fcac
+    Disasm: lw t9,-0x7030(gp)
+
+    Function: FUN_00421804 (0x421804)
+    Xref:     0x4218a4
+    Disasm: lw t9,-0x7030(gp)
+
+    Function: notify_htm (0x44cc2c)
+    Xref:     0x44cd34
+    Disasm: _lw t9,-0x7030(gp)
+
+    Function: auth_htm (0x44b8fc)
+    Xref:     0x44ba04
+    Disasm: _lw t9,-0x7030(gp)
+
+    Function: spqos_txt (0x43749c)
+    Xref:     0x43757c
+    Disasm: lw t9,-0x7030(gp)
+
+    Function: read_file_asp (0x42609c)
+    Xref:     0x4260f0
+    Disasm: lw t9,-0x7030(gp)
+
+    Function: dns_member_txt (0x4704bc)
+    Xref:     0x470538
+    Disasm: lw t9,-0x7030(gp)
+
+    Function: url_member_txt (0x481140)
+    Xref:     0x4811bc
+    Disasm: lw t9,-0x7030(gp)
+
+    Function: tgfile_htm (0x426964)
+    Xref:     0x426ab4
+    Disasm: lw t9,-0x7030(gp)
+
+    Function: thd_member_txt (0x452918)
+    Xref:     0x452994
+    Disasm: lw t9,-0x7030(gp)
+
+    Function: users_txt (0x447514)
+    Xref:     0x4475ac
+    Disasm: lw t9,-0x7030(gp)
+
+    Function: mrprot_txt (0x4629dc)
+    Xref:     0x462a7c
+    Disasm: lw t9,-0x7030(gp)
+
+    Function: wayosparm_cfg (0x4421c4)
+    Xref:     0x4422f4
+    Disasm: lw t9,-0x7030(gp)
+
+    Function: ddate_htm (0x44bdf0)
+    Xref:     0x44bef8
+    Disasm: _lw t9,-0x7030(gp)
+
+    Function: flow_warn_htm (0x44c198)
+    Xref:     0x44c2a0
+    Disasm: _lw t9,-0x7030(gp)
+
+    Function: install_htm (0x44cd98)
+    Xref:     0x44cea0
+    Disasm: _lw t9,-0x7030(gp)
+
+    Function: FUN_0045aadc (0x45aadc)
+    Xref:     0x45b0e8
+    Disasm: lw t9,-0x7030(gp)
+
+    Function: arpsts_txt (0x43eea8)
+    Xref:     0x43ef24
+    Disasm: lw t9,-0x7030(gp)
+
+    Function: msp_info_htm (0x44d74c)
+    Xref:     0x44d9d4
+    Disasm: lw t9,-0x7030(gp)
+
+    Function: FUN_00425b40 (0x425b40)
+    Xref:     0x425b9c
+    Disasm: lw t9,-0x7030(gp)
+
+    Function: ddate_notify_htm (0x44c734)
+    Xref:     0x44c83c
+    Disasm: _lw t9,-0x7030(gp)
+
+[*] All References (Address only):
+    .got:0x5d7df0 DATA XREF: FUN_0045fc0c+0xa0
+    .got:0x5d7df0 DATA XREF: FUN_00421804+0xa0
+    .got:0x5d7df0 DATA XREF: notify_htm+0x108
+    .got:0x5d7df0 DATA XREF: auth_htm+0x108
+    .got:0x5d7df0 DATA XREF: spqos_txt+0xe0
+    .got:0x5d7df0 DATA XREF: read_file_asp+0x54
+    .got:0x5d7df0 DATA XREF: dns_member_txt+0x7c
+    .got:0x5d7df0 DATA XREF: url_member_txt+0x7c
+    .got:0x5d7df0 DATA XREF: tgfile_htm+0x150
+    .got:0x5d7df0 DATA XREF: thd_member_txt+0x7c
+    .got:0x5d7df0 DATA XREF: users_txt+0x98
+    .got:0x5d7df0 DATA XREF: mrprot_txt+0xa0
+    .got:0x5d7df0 DATA XREF: wayosparm_cfg+0x130
+    .got:0x5d7df0 DATA XREF: ddate_htm+0x108
+    .got:0x5d7df0 DATA XREF: flow_warn_htm+0x108
+    .got:0x5d7df0 DATA XREF: install_htm+0x108
+    .got:0x5d7df0 DATA XREF: FUN_0045aadc+0x60c
+    .got:0x5d7df0 DATA XREF: arpsts_txt+0x7c
+    .got:0x5d7df0 DATA XREF: msp_info_htm+0x288
+    .got:0x5d7df0 DATA XREF: FUN_00425b40+0x5c
+    .got:0x5d7df0 DATA XREF: ddate_notify_htm+0x108

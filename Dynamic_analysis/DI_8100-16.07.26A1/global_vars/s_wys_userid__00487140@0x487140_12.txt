@@ -1,0 +1,28 @@
+Variable: s_wys_userid=_00487140
+Address:  0x487140
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x487140 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_user_auth_cookie (0x416810)
+    Xref:     0x41685c
+    Disasm: _addiu a1,a1,0x7140
+
+    Function: httpd_do_wwwparm (0x40d83c)
+    Xref:     0x40dac8
+    Disasm: _addiu a1,a1,0x7140
+
+    Function: httpd_conn_check_user (0x41660c)
+    Xref:     0x416738
+    Disasm: _addiu a1,a1,0x7140
+
+[*] All References (Address only):
+    .rodata:0x487140 DATA XREF: httpd_user_auth_cookie+0x4c
+    .rodata:0x487140 DATA XREF: httpd_do_wwwparm+0x28c
+    .rodata:0x487140 DATA XREF: httpd_conn_check_user+0x12c

@@ -1,0 +1,38 @@
+Variable: DAT_005831d8
+Address:  0x5831d8
+Segment:  .rodata
+Size:     2 bytes
+--------------------
+
+Definition:
+.rodata:0x5831d8 .byte 2
+
+
+[*] Usage Context:
+--------------------
+    Function: thdctlist_data (0x468c54)
+    Xref:     0x469074
+    Disasm: lhu t0,0x10(v0)
+
+    Function: thdinfo_list_data (0x4674c8)
+    Xref:     0x46794c
+    Disasm: lhu t0,0x10(v0)
+
+    Function: hictlistxx_data (0x434d78)
+    Xref:     0x435264
+    Disasm: lhu t0,0x10(v0)
+
+    Function: hictlist_data (0x4342fc)
+    Xref:     0x43478c
+    Disasm: lhu t0,0x10(v0)
+
+    Function: hi_set_msg_asp (0x4436b0)
+    Xref:     0x443840
+    Disasm: lhu t0,0x10(v0)
+
+[*] All References (Address only):
+    .rodata:0x5831d8 DATA XREF: thdctlist_data+0x420
+    .rodata:0x5831d8 DATA XREF: thdinfo_list_data+0x484
+    .rodata:0x5831d8 DATA XREF: hictlistxx_data+0x4ec
+    .rodata:0x5831d8 DATA XREF: hictlist_data+0x490
+    .rodata:0x5831d8 DATA XREF: hi_set_msg_asp+0x190

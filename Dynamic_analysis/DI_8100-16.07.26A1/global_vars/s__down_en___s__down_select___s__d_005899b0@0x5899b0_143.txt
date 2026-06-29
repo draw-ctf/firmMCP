@@ -1,0 +1,18 @@
+Variable: s_{down_en:'%s',down_select:'%s',d_005899b0
+Address:  0x5899b0
+Segment:  .rodata
+Size:     143 bytes
+--------------------
+
+Definition:
+.rodata:0x5899b0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047688c (0x47688c)
+    Xref:     0x476a08
+    Disasm: addiu a2,a2,-0x6650
+
+[*] All References (Address only):
+    .rodata:0x5899b0 DATA XREF: FUN_0047688c+0x17c

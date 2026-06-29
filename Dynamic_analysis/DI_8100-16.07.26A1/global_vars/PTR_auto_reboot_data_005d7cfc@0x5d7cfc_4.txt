@@ -1,0 +1,23 @@
+Variable: PTR_auto_reboot_data_005d7cfc
+Address:  0x5d7cfc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7cfc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: auto_reboot_asp (0x42a180)
+    Xref:     0x42a250
+    Disasm: _lw t9,-0x7124(gp)
+
+    Function: auto_reboot_asp (0x42a180)
+    Xref:     0x42a274
+    Disasm: lw t9,-0x7124(gp)
+
+[*] All References (Address only):
+    .got:0x5d7cfc DATA XREF: auto_reboot_asp+0xd0
+    .got:0x5d7cfc DATA XREF: auto_reboot_asp+0xf4

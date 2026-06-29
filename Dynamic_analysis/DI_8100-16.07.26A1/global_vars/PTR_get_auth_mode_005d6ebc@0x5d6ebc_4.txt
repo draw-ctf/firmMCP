@@ -1,0 +1,23 @@
+Variable: PTR_get_auth_mode_005d6ebc
+Address:  0x5d6ebc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6ebc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: get_site_survey_data (0x47c1c4)
+    Xref:     0x47c35c
+    Disasm: lw t9,-0x7f64(gp)
+
+    Function: get_site_survey_info (0x47cee8)
+    Xref:     0x47d0c4
+    Disasm: lw t9,-0x7f64(gp)
+
+[*] All References (Address only):
+    .got:0x5d6ebc DATA XREF: get_site_survey_data+0x198
+    .got:0x5d6ebc DATA XREF: get_site_survey_info+0x1dc

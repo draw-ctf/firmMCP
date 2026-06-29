@@ -1,0 +1,23 @@
+Variable: PTR_acc_data_005d783c
+Address:  0x5d783c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d783c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: acc_asp (0x460324)
+    Xref:     0x4608f0
+    Disasm: _lw t9,-0x75e4(gp)
+
+    Function: acc_asp (0x460324)
+    Xref:     0x46092c
+    Disasm: lw t9,-0x75e4(gp)
+
+[*] All References (Address only):
+    .got:0x5d783c DATA XREF: acc_asp+0x5cc
+    .got:0x5d783c DATA XREF: acc_asp+0x608

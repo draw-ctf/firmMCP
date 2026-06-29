@@ -1,0 +1,38 @@
+Variable: DAT_0057fee9
+Address:  0x57fee9
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x57fee9 .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00469444 (0x469444)
+    Xref:     0x4696a0
+    Disasm: lbu a2,0x1(v1)
+
+    Function: port_mode_data (0x42987c)
+    Xref:     0x429a34
+    Disasm: lbu a2,0x1(v1)
+
+    Function: thdgid_list_data (0x451a08)
+    Xref:     0x451adc
+    Disasm: lbu a3,0x1(a0)
+
+    Function: xwgl_get_node_data (0x4752f4)
+    Xref:     0x475498
+    Disasm: lbu a2,0x1(v0)
+
+    Function: ipsec_state_data (0x46cf88)
+    Xref:     0x46d0a4
+    Disasm: lbu a2,0x1(v1)
+
+[*] All References (Address only):
+    .rodata:0x57fee9 DATA XREF: FUN_00469444+0x25c
+    .rodata:0x57fee9 DATA XREF: port_mode_data+0x1b8
+    .rodata:0x57fee9 DATA XREF: thdgid_list_data+0xd4
+    .rodata:0x57fee9 DATA XREF: xwgl_get_node_data+0x1a4
+    .rodata:0x57fee9 DATA XREF: ipsec_state_data+0x11c

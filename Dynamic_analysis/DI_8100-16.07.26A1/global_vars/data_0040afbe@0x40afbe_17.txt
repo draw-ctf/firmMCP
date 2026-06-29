@@ -1,0 +1,13 @@
+Variable: data_0040afbe
+Address:  0x40afbe
+Segment:  .dynstr
+Size:     17 bytes
+--------------------
+
+Definition:
+.dynstr:0x40afbe .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

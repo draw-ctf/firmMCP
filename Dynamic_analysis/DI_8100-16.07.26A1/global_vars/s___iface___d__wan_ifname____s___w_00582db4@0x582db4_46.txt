@@ -1,0 +1,18 @@
+Variable: s_{"iface":%d,"wan_ifname":"%s","w_00582db4
+Address:  0x582db4
+Segment:  .rodata
+Size:     46 bytes
+--------------------
+
+Definition:
+.rodata:0x582db4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: get_wans_data (0x4322b4)
+    Xref:     0x432450
+    Disasm: addiu a1,a1,0x2db4
+
+[*] All References (Address only):
+    .rodata:0x582db4 DATA XREF: get_wans_data+0x19c

@@ -1,0 +1,18 @@
+Variable: s_Start_WSC_Process_0058abd8
+Address:  0x58abd8
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x58abd8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: getWscStatusStr (0x47e1fc)
+    Xref:     0x47e464
+    Disasm: _addiu v0,v0,-0x5428
+
+[*] All References (Address only):
+    .rodata:0x58abd8 DATA XREF: getWscStatusStr+0x268

@@ -1,0 +1,13 @@
+Variable: data_0054e90c
+Address:  0x54e90c
+Segment:  .rodata
+Size:     10153 bytes
+--------------------
+
+Definition:
+.rodata:0x54e90c .byte 10153
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

@@ -1,0 +1,19 @@
+Variable: s_rd_down_all_005863ec
+Address:  0x5863ec
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x5863ec .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: radius_asp (0x454788)
+    Xref:     0x454d7c
+    Disasm: sw v1,0x80(sp)
+
+[*] All References (Address only):
+    .rodata:0x5863ec DATA XREF: radius_asp+0x5f4
+    .rodata:0x5863ec DATA XREF: 0x5d4978

@@ -1,0 +1,18 @@
+Variable: DAT_00584b60
+Address:  0x584b60
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x584b60 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: portset_data (0x445708)
+    Xref:     0x445888
+    Disasm: lw a3,0x8(v1)
+
+[*] All References (Address only):
+    .rodata:0x584b60 DATA XREF: portset_data+0x180

@@ -1,0 +1,18 @@
+Variable: s_{"pppoe_br":"%d","wans":[_00587a2c
+Address:  0x587a2c
+Segment:  .rodata
+Size:     26 bytes
+--------------------
+
+Definition:
+.rodata:0x587a2c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mr_data (0x463d58)
+    Xref:     0x463dd8
+    Disasm: _addiu a1,a1,0x7a2c
+
+[*] All References (Address only):
+    .rodata:0x587a2c DATA XREF: mr_data+0x80

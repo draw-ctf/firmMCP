@@ -1,0 +1,23 @@
+Variable: s_urlBlock_0058b3dc
+Address:  0x58b3dc
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x58b3dc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: url_rule_data (0x481410)
+    Xref:     0x4814b0
+    Disasm: _addiu a0,a0,-0x4c24
+
+    Function: url_rule_asp (0x481784)
+    Xref:     0x481da4
+    Disasm: _addiu a0,a0,-0x4c24
+
+[*] All References (Address only):
+    .rodata:0x58b3dc DATA XREF: url_rule_data+0xa0
+    .rodata:0x58b3dc DATA XREF: url_rule_asp+0x620

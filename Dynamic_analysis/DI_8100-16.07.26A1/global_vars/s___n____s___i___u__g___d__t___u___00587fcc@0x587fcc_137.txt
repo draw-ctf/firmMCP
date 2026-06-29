@@ -1,0 +1,18 @@
+Variable: s_{"n":"%s","i":%u,"g":%d,"t":%u,"_00587fcc
+Address:  0x587fcc
+Segment:  .rodata
+Size:     137 bytes
+--------------------
+
+Definition:
+.rodata:0x587fcc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: thdinfo_list_data (0x4674c8)
+    Xref:     0x4677b4
+    Disasm: addiu a1,a1,0x7fcc
+
+[*] All References (Address only):
+    .rodata:0x587fcc DATA XREF: thdinfo_list_data+0x2ec

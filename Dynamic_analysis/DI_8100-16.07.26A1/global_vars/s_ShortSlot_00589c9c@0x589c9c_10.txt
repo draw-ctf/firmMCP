@@ -1,0 +1,24 @@
+Variable: s_ShortSlot_00589c9c
+Address:  0x589c9c
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x589c9c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x479320
+    Disasm: _addiu a1,v1,-0x6364
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x4795cc
+    Disasm: _addiu a0,v0,-0x6364
+
+[*] All References (Address only):
+    .rodata:0x589c9c DATA XREF: FUN_00478774+0xbac
+    .rodata:0x589c9c DATA XREF: FUN_00478774+0xe58
+    .rodata:0x589c9c DATA XREF: 0x5d4c58

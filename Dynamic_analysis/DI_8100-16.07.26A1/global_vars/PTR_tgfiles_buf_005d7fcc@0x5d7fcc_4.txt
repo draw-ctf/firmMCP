@@ -1,0 +1,23 @@
+Variable: PTR_tgfiles_buf_005d7fcc
+Address:  0x5d7fcc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7fcc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: tggl_data (0x426d7c)
+    Xref:     0x426e00
+    Disasm: _lw t9,-0x6e54(gp)
+
+    Function: tgfiles_data (0x426d20)
+    Xref:     0x426d3c
+    Disasm: lw t9,-0x6e54(gp)
+
+[*] All References (Address only):
+    .got:0x5d7fcc DATA XREF: tggl_data+0x84
+    .got:0x5d7fcc DATA XREF: tgfiles_data+0x1c

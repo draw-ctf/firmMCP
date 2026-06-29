@@ -1,0 +1,18 @@
+Variable: s_remove_ext_port_00580858
+Address:  0x580858
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x580858 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: upnp_ctrl_asp (0x425000)
+    Xref:     0x4250dc
+    Disasm: addiu a1,a1,0x858
+
+[*] All References (Address only):
+    .rodata:0x580858 DATA XREF: upnp_ctrl_asp+0xdc

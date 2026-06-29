@@ -1,0 +1,18 @@
+Variable: PTR_cgi_signal_to_kernel_005d8120
+Address:  0x5d8120
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8120 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: mr_list_data (0x4654b0)
+    Xref:     0x4654f8
+    Disasm: lw t9,-0x6d00(gp)
+
+[*] All References (Address only):
+    .got:0x5d8120 DATA XREF: mr_list_data+0x48

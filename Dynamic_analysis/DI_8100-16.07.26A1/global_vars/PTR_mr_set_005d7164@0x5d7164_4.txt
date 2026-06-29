@@ -1,0 +1,28 @@
+Variable: PTR_mr_set_005d7164
+Address:  0x5d7164
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7164 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_3g_set (0x455c78)
+    Xref:     0x4561d0
+    Disasm: _lw t9,-0x7cbc(gp)
+
+    Function: qos_parm_apply (0x4318f0)
+    Xref:     0x431bd8
+    Disasm: lw t9,-0x7cbc(gp)
+
+    Function: qos_asp (0x42fc90)
+    Xref:     0x430324
+    Disasm: lw t9,-0x7cbc(gp)
+
+[*] All References (Address only):
+    .got:0x5d7164 DATA XREF: wan_3g_set+0x558
+    .got:0x5d7164 DATA XREF: qos_parm_apply+0x2e8
+    .got:0x5d7164 DATA XREF: qos_asp+0x694

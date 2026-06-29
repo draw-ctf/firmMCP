@@ -1,0 +1,23 @@
+Variable: s_tcpwin_00582984
+Address:  0x582984
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x582984 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043085c (0x43085c)
+    Xref:     0x430a80
+    Disasm: _addiu a1,a1,0x2984
+
+    Function: qos_asp (0x42fc90)
+    Xref:     0x4305f4
+    Disasm: _addiu a1,v0,0x2984
+
+[*] All References (Address only):
+    .rodata:0x582984 DATA XREF: FUN_0043085c+0x224
+    .rodata:0x582984 DATA XREF: qos_asp+0x964

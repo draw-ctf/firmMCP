@@ -1,0 +1,23 @@
+Variable: s_ether-wake_00582838
+Address:  0x582838
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x582838 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wakeup_asp (0x42f61c)
+    Xref:     0x42f73c
+    Disasm: sw s4,0x98(sp)
+
+    Function: wakeup_asp (0x42f61c)
+    Xref:     0x42f77c
+    Disasm: sw v0,0x80(sp)
+
+[*] All References (Address only):
+    .rodata:0x582838 DATA XREF: wakeup_asp+0x120
+    .rodata:0x582838 DATA XREF: wakeup_asp+0x160

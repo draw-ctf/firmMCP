@@ -1,0 +1,33 @@
+Variable: PTR__xstart_005d8378
+Address:  0x5d8378
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8378 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_net_asp (0x46c054)
+    Xref:     0x46c674
+    Disasm: lw t9,-0x6aa8(gp)
+
+    Function: ipsec_l2tp_asp (0x46b954)
+    Xref:     0x46bca8
+    Disasm: lw t9,-0x6aa8(gp)
+
+    Function: ipsec_road_asp (0x46b17c)
+    Xref:     0x46b628
+    Disasm: lw t9,-0x6aa8(gp)
+
+    Function: usb_paswd_asp (0x455754)
+    Xref:     0x455994
+    Disasm: lw t9,-0x6aa8(gp)
+
+[*] All References (Address only):
+    .got:0x5d8378 DATA XREF: ipsec_net_asp+0x620
+    .got:0x5d8378 DATA XREF: ipsec_l2tp_asp+0x354
+    .got:0x5d8378 DATA XREF: ipsec_road_asp+0x4ac
+    .got:0x5d8378 DATA XREF: usb_paswd_asp+0x240

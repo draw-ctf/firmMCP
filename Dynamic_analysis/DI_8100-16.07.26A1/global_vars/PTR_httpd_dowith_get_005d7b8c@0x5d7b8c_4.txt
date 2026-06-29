@@ -1,0 +1,18 @@
+Variable: PTR_httpd_dowith_get_005d7b8c
+Address:  0x5d7b8c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7b8c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_do_recv (0x4110e4)
+    Xref:     0x411574
+    Disasm: lw t9,-0x7294(gp)
+
+[*] All References (Address only):
+    .got:0x5d7b8c DATA XREF: httpd_do_recv+0x490

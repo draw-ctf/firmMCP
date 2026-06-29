@@ -1,0 +1,18 @@
+Variable: s_jhttpd_stop_00487b08
+Address:  0x487b08
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x487b08 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: main (0x413b14)
+    Xref:     0x413d34
+    Disasm: _addiu a0,s4,0x7b08
+
+[*] All References (Address only):
+    .rodata:0x487b08 DATA XREF: main+0x220

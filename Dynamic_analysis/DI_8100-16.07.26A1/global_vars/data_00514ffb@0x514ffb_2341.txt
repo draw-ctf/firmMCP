@@ -1,0 +1,13 @@
+Variable: data_00514ffb
+Address:  0x514ffb
+Segment:  .rodata
+Size:     2341 bytes
+--------------------
+
+Definition:
+.rodata:0x514ffb .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

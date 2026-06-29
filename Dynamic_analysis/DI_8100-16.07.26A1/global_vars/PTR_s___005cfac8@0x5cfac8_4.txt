@@ -1,0 +1,23 @@
+Variable: PTR_s_,_005cfac8
+Address:  0x5cfac8
+Segment:  .data.rel.ro
+Size:     4 bytes
+--------------------
+
+Definition:
+.data.rel.ro:0x5cfac8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00432c30 (0x432c30)
+    Xref:     0x432e58
+    Disasm: lw a3,0x0(v0)
+
+    Function: FUN_00432c30 (0x432c30)
+    Xref:     0x432cf4
+    Disasm: lw a3,0x0(v0)
+
+[*] All References (Address only):
+    .data.rel.ro:0x5cfac8 DATA XREF: FUN_00432c30+0x228
+    .data.rel.ro:0x5cfac8 DATA XREF: FUN_00432c30+0xc4

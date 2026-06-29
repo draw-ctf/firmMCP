@@ -1,0 +1,18 @@
+Variable: PTR_s_erase_005d4968
+Address:  0x5d4968
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d4968 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: errinfo_asp (0x44d5d0)
+    Xref:     0x44d608
+    Disasm: lw a1,0x8(v0)
+
+[*] All References (Address only):
+    .data:0x5d4968 DATA XREF: errinfo_asp+0x38

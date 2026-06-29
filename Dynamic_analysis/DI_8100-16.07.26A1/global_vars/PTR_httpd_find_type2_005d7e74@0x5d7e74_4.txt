@@ -1,0 +1,18 @@
+Variable: PTR_httpd_find_type2_005d7e74
+Address:  0x5d7e74
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7e74 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_big_file (0x40e9d0)
+    Xref:     0x40eba4
+    Disasm: lw t9,-0x6fac(gp)
+
+[*] All References (Address only):
+    .got:0x5d7e74 DATA XREF: httpd_send_big_file+0x1d4

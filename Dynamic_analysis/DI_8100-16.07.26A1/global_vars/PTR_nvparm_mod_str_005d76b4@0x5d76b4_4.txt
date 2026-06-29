@@ -1,0 +1,23 @@
+Variable: PTR_nvparm_mod_str_005d76b4
+Address:  0x5d76b4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d76b4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00449ea0 (0x449ea0)
+    Xref:     0x44a3ac
+    Disasm: lw t9,-0x776c(gp)
+
+    Function: FUN_00449ea0 (0x449ea0)
+    Xref:     0x44a4bc
+    Disasm: lw t9,-0x776c(gp)
+
+[*] All References (Address only):
+    .got:0x5d76b4 DATA XREF: FUN_00449ea0+0x50c
+    .got:0x5d76b4 DATA XREF: FUN_00449ea0+0x61c

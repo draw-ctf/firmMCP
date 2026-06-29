@@ -1,0 +1,18 @@
+Variable: s_{"all":"%s","def":"%s","defTcp":_005836b0
+Address:  0x5836b0
+Segment:  .rodata
+Size:     97 bytes
+--------------------
+
+Definition:
+.rodata:0x5836b0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ctxz_data (0x439e04)
+    Xref:     0x439f0c
+    Disasm: addiu a2,a2,0x36b0
+
+[*] All References (Address only):
+    .rodata:0x5836b0 DATA XREF: ctxz_data+0x108

@@ -1,0 +1,13 @@
+Variable: data_0048a59a
+Address:  0x48a59a
+Segment:  .rodata
+Size:     23 bytes
+--------------------
+
+Definition:
+.rodata:0x48a59a .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

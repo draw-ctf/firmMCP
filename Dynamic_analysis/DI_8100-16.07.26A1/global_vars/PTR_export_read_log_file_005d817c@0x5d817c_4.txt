@@ -1,0 +1,23 @@
+Variable: PTR_export_read_log_file_005d817c
+Address:  0x5d817c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d817c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: export_log_data (0x459264)
+    Xref:     0x4592cc
+    Disasm: lw t9,-0x6ca4(gp)
+
+    Function: export_log_data (0x459264)
+    Xref:     0x4592f4
+    Disasm: lw t9,-0x6ca4(gp)
+
+[*] All References (Address only):
+    .got:0x5d817c DATA XREF: export_log_data+0x68
+    .got:0x5d817c DATA XREF: export_log_data+0x90

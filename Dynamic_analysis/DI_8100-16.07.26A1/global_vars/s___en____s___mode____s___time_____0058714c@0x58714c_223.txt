@@ -1,0 +1,18 @@
+Variable: s_{"en":"%s","mode":"%s","time":"%_0058714c
+Address:  0x58714c
+Segment:  .rodata
+Size:     223 bytes
+--------------------
+
+Definition:
+.rodata:0x58714c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: user_sms_data (0x45c04c)
+    Xref:     0x45c248
+    Disasm: addiu a2,a2,0x714c
+
+[*] All References (Address only):
+    .rodata:0x58714c DATA XREF: user_sms_data+0x1fc

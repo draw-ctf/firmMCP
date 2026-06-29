@@ -1,0 +1,18 @@
+Variable: PTR_find_hs_mac_005d7bdc
+Address:  0x5d7bdc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7bdc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0045a864 (0x45a864)
+    Xref:     0x45a8b0
+    Disasm: lw t9,-0x7244(gp)
+
+[*] All References (Address only):
+    .got:0x5d7bdc DATA XREF: FUN_0045a864+0x4c

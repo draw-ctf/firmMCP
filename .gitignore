@@ -45,12 +45,24 @@ venv/
 .DS_Store
 Thumbs.db
 
-# Large local datasets and extracted analysis artifacts
-/Dynamic_analysis/
-/attachment/
-
 # Generated service volumes
 /mcp-in-action/mcp-rag/milvus-mcp-server/volumes/
 
 # Backups of nested repository metadata
 /.nested_git_backup/
+/.public_backup/
+
+# Keep Dynamic_analysis public workflow/config content
+!/Dynamic_analysis/.kilocode/
+!/Dynamic_analysis/.kilocode/**
+!/Dynamic_analysis/**/cookies.txt
+!/Dynamic_analysis/**/*.pem
+!/Dynamic_analysis/**/*.key
+!/Dynamic_analysis/**/*.crt
+!/Dynamic_analysis/**/*.cer
+!/Dynamic_analysis/**/*.p12
+!/Dynamic_analysis/**/*.pfx
+
+# Keep selected firmware samples in test_data
+!/test_data/*.trx
+!/test_data/*.zip

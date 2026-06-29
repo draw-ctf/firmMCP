@@ -1,0 +1,18 @@
+Variable: PTR_arp_st_delall_005d7228
+Address:  0x5d7228
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7228 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: arp_st_asp (0x43f658)
+    Xref:     0x43fa54
+    Disasm: lw t9,-0x7bf8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7228 DATA XREF: arp_st_asp+0x3fc

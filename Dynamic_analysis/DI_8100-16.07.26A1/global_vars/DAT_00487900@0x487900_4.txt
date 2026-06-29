@@ -1,0 +1,18 @@
+Variable: DAT_00487900
+Address:  0x487900
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x487900 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_usb_file (0x410780)
+    Xref:     0x410984
+    Disasm: _lw a0,0x0(v0)
+
+[*] All References (Address only):
+    .rodata:0x487900 DATA XREF: httpd_send_usb_file+0x204

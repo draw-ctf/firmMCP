@@ -1,0 +1,18 @@
+Variable: PTR_httpd_exec_check_child_005d7c6c
+Address:  0x5d7c6c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7c6c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: exec_wait_child_timeout (0x42e930)
+    Xref:     0x42e968
+    Disasm: lw t9,-0x71b4(gp)
+
+[*] All References (Address only):
+    .got:0x5d7c6c DATA XREF: exec_wait_child_timeout+0x38

@@ -1,0 +1,38 @@
+Variable: s_Could_not_open_mtd_device_00582204
+Address:  0x582204
+Segment:  .rodata
+Size:     28 bytes
+--------------------
+
+Definition:
+.rodata:0x582204 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: flash_Uboot_read (0x42d15c)
+    Xref:     0x42d318
+    Disasm: addiu a0,a0,0x2204
+
+    Function: flash_Kernel_write (0x42cd44)
+    Xref:     0x42d140
+    Disasm: addiu a0,a0,0x2204
+
+    Function: flash_Uboot_write (0x42d35c)
+    Xref:     0x42d9d0
+    Disasm: addiu a0,s0,0x2204
+
+    Function: flash_Uboot_write (0x42d35c)
+    Xref:     0x42d9e0
+    Disasm: lw v1,0x2204(s0)
+
+    Function: flash_Kernel_read (0x42cb44)
+    Xref:     0x42cd00
+    Disasm: addiu a0,a0,0x2204
+
+[*] All References (Address only):
+    .rodata:0x582204 DATA XREF: flash_Uboot_read+0x1bc
+    .rodata:0x582204 DATA XREF: flash_Kernel_write+0x3fc
+    .rodata:0x582204 DATA XREF: flash_Uboot_write+0x674
+    .rodata:0x582204 DATA XREF: flash_Uboot_write+0x684
+    .rodata:0x582204 DATA XREF: flash_Kernel_read+0x1bc

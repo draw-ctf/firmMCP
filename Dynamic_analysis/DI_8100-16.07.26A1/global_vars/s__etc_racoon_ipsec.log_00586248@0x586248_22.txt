@@ -1,0 +1,33 @@
+Variable: s_/etc/racoon/ipsec.log_00586248
+Address:  0x586248
+Segment:  .rodata
+Size:     22 bytes
+--------------------
+
+Definition:
+.rodata:0x586248 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: export_ipsec_file (0x45904c)
+    Xref:     0x45908c
+    Disasm: addiu a0,a0,0x6248
+
+    Function: read_error_by_ipsec_file (0x453c68)
+    Xref:     0x453cb4
+    Disasm: addiu a0,a0,0x6248
+
+    Function: sys_log_asp (0x45356c)
+    Xref:     0x45370c
+    Disasm: _addiu a0,a0,0x6248
+
+    Function: read_ipsec_file (0x453a54)
+    Xref:     0x453a94
+    Disasm: addiu a0,a0,0x6248
+
+[*] All References (Address only):
+    .rodata:0x586248 DATA XREF: export_ipsec_file+0x40
+    .rodata:0x586248 DATA XREF: read_error_by_ipsec_file+0x4c
+    .rodata:0x586248 DATA XREF: sys_log_asp+0x1a0
+    .rodata:0x586248 DATA XREF: read_ipsec_file+0x40

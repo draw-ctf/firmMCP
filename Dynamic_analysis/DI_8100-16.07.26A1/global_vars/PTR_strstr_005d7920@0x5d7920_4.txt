@@ -1,0 +1,253 @@
+Variable: PTR_strstr_005d7920
+Address:  0x5d7920
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7920 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_user_auth_cookie (0x416810)
+    Xref:     0x416850
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: httpd_user_auth_cookie (0x416810)
+    Xref:     0x41686c
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: httpd_do_wwwparm (0x40d83c)
+    Xref:     0x40d978
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: httpd_do_wwwparm (0x40d83c)
+    Xref:     0x40db24
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: httpd_do_wwwparm (0x40d83c)
+    Xref:     0x40dab8
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: httpd_do_recv (0x4110e4)
+    Xref:     0x4111f0
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d4ec
+    Disasm: _lw t9,-0x7500(gp)
+
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d520
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d53c
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d558
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d574
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d590
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d5ac
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d5c8
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d5e4
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d600
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d61c
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d638
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d654
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d670
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d68c
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d6a8
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d6c4
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d6e0
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d6fc
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d718
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d734
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d750
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d76c
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d788
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: FUN_0041615c (0x41615c)
+    Xref:     0x4161a0
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: get_rcv_file_name (0x45c9f8)
+    Xref:     0x45ca24
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: FUN_0042c9bc (0x42c9bc)
+    Xref:     0x42ca58
+    Disasm: _lw t9,-0x7500(gp)
+
+    Function: get_usb_mount_dir (0x4691b8)
+    Xref:     0x469338
+    Disasm: _lw t9,-0x7500(gp)
+
+    Function: httpd_conn_check_user (0x41660c)
+    Xref:     0x416660
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: httpd_conn_check_user (0x41660c)
+    Xref:     0x41672c
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: httpd_conn_check_user (0x41660c)
+    Xref:     0x416748
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: FUN_0041a23c (0x41a23c)
+    Xref:     0x41a340
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: usb_all_data (0x454f4c)
+    Xref:     0x4550bc
+    Disasm: _lw t9,-0x7500(gp)
+
+    Function: find_file_head (0x42c770)
+    Xref:     0x42c794
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: read_vpnmessage_file (0x453774)
+    Xref:     0x453814
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: read_vpnmessage_file (0x453774)
+    Xref:     0x453994
+    Disasm: _lw t9,-0x7500(gp)
+
+    Function: httpd_check_user (0x40dfd4)
+    Xref:     0x40e098
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: httpd_check_user (0x40dfd4)
+    Xref:     0x40e11c
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: httpd_check_user (0x40dfd4)
+    Xref:     0x40e138
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: httpd_check_user (0x40dfd4)
+    Xref:     0x40e154
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: httpd_check_user (0x40dfd4)
+    Xref:     0x40e170
+    Disasm: lw t9,-0x7500(gp)
+
+    Function: usb_umount_asp (0x4553f8)
+    Xref:     0x4555b8
+    Disasm: _lw t9,-0x7500(gp)
+
+[*] All References (Address only):
+    .got:0x5d7920 DATA XREF: httpd_user_auth_cookie+0x40
+    .got:0x5d7920 DATA XREF: httpd_user_auth_cookie+0x5c
+    .got:0x5d7920 DATA XREF: httpd_do_wwwparm+0x13c
+    .got:0x5d7920 DATA XREF: httpd_do_wwwparm+0x2e8
+    .got:0x5d7920 DATA XREF: httpd_do_wwwparm+0x27c
+    .got:0x5d7920 DATA XREF: httpd_do_recv+0x10c
+    .got:0x5d7920 DATA XREF: check_client_is_or_not_mobile+0x44
+    .got:0x5d7920 DATA XREF: check_client_is_or_not_mobile+0x78
+    .got:0x5d7920 DATA XREF: check_client_is_or_not_mobile+0x94
+    .got:0x5d7920 DATA XREF: check_client_is_or_not_mobile+0xb0
+    .got:0x5d7920 DATA XREF: check_client_is_or_not_mobile+0xcc
+    .got:0x5d7920 DATA XREF: check_client_is_or_not_mobile+0xe8
+    .got:0x5d7920 DATA XREF: check_client_is_or_not_mobile+0x104
+    .got:0x5d7920 DATA XREF: check_client_is_or_not_mobile+0x120
+    .got:0x5d7920 DATA XREF: check_client_is_or_not_mobile+0x13c
+    .got:0x5d7920 DATA XREF: check_client_is_or_not_mobile+0x158
+    .got:0x5d7920 DATA XREF: check_client_is_or_not_mobile+0x174
+    .got:0x5d7920 DATA XREF: check_client_is_or_not_mobile+0x190
+    .got:0x5d7920 DATA XREF: check_client_is_or_not_mobile+0x1ac
+    .got:0x5d7920 DATA XREF: check_client_is_or_not_mobile+0x1c8
+    .got:0x5d7920 DATA XREF: check_client_is_or_not_mobile+0x1e4
+    .got:0x5d7920 DATA XREF: check_client_is_or_not_mobile+0x200
+    .got:0x5d7920 DATA XREF: check_client_is_or_not_mobile+0x21c
+    .got:0x5d7920 DATA XREF: check_client_is_or_not_mobile+0x238
+    .got:0x5d7920 DATA XREF: check_client_is_or_not_mobile+0x254
+    .got:0x5d7920 DATA XREF: check_client_is_or_not_mobile+0x270
+    .got:0x5d7920 DATA XREF: check_client_is_or_not_mobile+0x28c
+    .got:0x5d7920 DATA XREF: check_client_is_or_not_mobile+0x2a8
+    .got:0x5d7920 DATA XREF: check_client_is_or_not_mobile+0x2c4
+    .got:0x5d7920 DATA XREF: check_client_is_or_not_mobile+0x2e0
+    .got:0x5d7920 DATA XREF: FUN_0041615c+0x44
+    .got:0x5d7920 DATA XREF: get_rcv_file_name+0x2c
+    .got:0x5d7920 DATA XREF: FUN_0042c9bc+0x9c
+    .got:0x5d7920 DATA XREF: get_usb_mount_dir+0x180
+    .got:0x5d7920 DATA XREF: httpd_conn_check_user+0x54
+    .got:0x5d7920 DATA XREF: httpd_conn_check_user+0x120
+    .got:0x5d7920 DATA XREF: httpd_conn_check_user+0x13c
+    .got:0x5d7920 DATA XREF: FUN_0041a23c+0x104
+    .got:0x5d7920 DATA XREF: usb_all_data+0x170
+    .got:0x5d7920 DATA XREF: find_file_head+0x24
+    .got:0x5d7920 DATA XREF: read_vpnmessage_file+0xa0
+    .got:0x5d7920 DATA XREF: read_vpnmessage_file+0x220
+    .got:0x5d7920 DATA XREF: httpd_check_user+0xc4
+    .got:0x5d7920 DATA XREF: httpd_check_user+0x148
+    .got:0x5d7920 DATA XREF: httpd_check_user+0x164
+    .got:0x5d7920 DATA XREF: httpd_check_user+0x180
+    .got:0x5d7920 DATA XREF: httpd_check_user+0x19c
+    .got:0x5d7920 DATA XREF: usb_umount_asp+0x1c0

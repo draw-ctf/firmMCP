@@ -1,0 +1,18 @@
+Variable: s_rm_-rf_/tmp/dns_special.log_00583d70
+Address:  0x583d70
+Segment:  .rodata
+Size:     28 bytes
+--------------------
+
+Definition:
+.rodata:0x583d70 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043d58c (0x43d58c)
+    Xref:     0x43d718
+    Disasm: _addiu a0,a0,0x3d70
+
+[*] All References (Address only):
+    .rodata:0x583d70 DATA XREF: FUN_0043d58c+0x18c

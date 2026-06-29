@@ -1,0 +1,23 @@
+Variable: PTR_httpd_conn_epoll_del_005d7048
+Address:  0x5d7048
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7048 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: __httpd_conn_all_close_socket (0x412208)
+    Xref:     0x412254
+    Disasm: lw t9,-0x7dd8(gp)
+
+    Function: httpd_conn_close (0x413624)
+    Xref:     0x413678
+    Disasm: _lw t9,-0x7dd8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7048 DATA XREF: __httpd_conn_all_close_socket+0x4c
+    .got:0x5d7048 DATA XREF: httpd_conn_close+0x54

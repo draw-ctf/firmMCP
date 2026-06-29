@@ -1,0 +1,18 @@
+Variable: s_Teleca_004870b4
+Address:  0x4870b4
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x4870b4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d740
+    Disasm: _addiu a1,a1,0x70b4
+
+[*] All References (Address only):
+    .rodata:0x4870b4 DATA XREF: check_client_is_or_not_mobile+0x298

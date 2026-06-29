@@ -1,0 +1,18 @@
+Variable: DAT_00586dc4
+Address:  0x586dc4
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x586dc4 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: upgrade_filter_timeout (0x459ddc)
+    Xref:     0x459ed8
+    Disasm: lw a0,0x4(v0)
+
+[*] All References (Address only):
+    .rodata:0x586dc4 DATA XREF: upgrade_filter_timeout+0xfc

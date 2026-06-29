@@ -1,0 +1,23 @@
+Variable: PTR_str_to_utf8_005d744c
+Address:  0x5d744c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d744c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: get_site_survey_data (0x47c1c4)
+    Xref:     0x47c344
+    Disasm: lw t9,-0x79d4(gp)
+
+    Function: get_site_survey_info (0x47cee8)
+    Xref:     0x47d064
+    Disasm: lw t9,-0x79d4(gp)
+
+[*] All References (Address only):
+    .got:0x5d744c DATA XREF: get_site_survey_data+0x180
+    .got:0x5d744c DATA XREF: get_site_survey_info+0x17c

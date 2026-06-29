@@ -1,0 +1,23 @@
+Variable: s_witown_web_select_00589988
+Address:  0x589988
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x589988 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047688c (0x47688c)
+    Xref:     0x4769bc
+    Disasm: _addiu a0,a0,-0x6678
+
+    Function: FUN_00476af4 (0x476af4)
+    Xref:     0x477058
+    Disasm: _addiu a0,a0,-0x6678
+
+[*] All References (Address only):
+    .rodata:0x589988 DATA XREF: FUN_0047688c+0x130
+    .rodata:0x589988 DATA XREF: FUN_00476af4+0x564

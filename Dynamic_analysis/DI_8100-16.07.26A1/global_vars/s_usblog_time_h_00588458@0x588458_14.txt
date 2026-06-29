@@ -1,0 +1,23 @@
+Variable: s_usblog_time_h_00588458
+Address:  0x588458
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x588458 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00469444 (0x469444)
+    Xref:     0x469544
+    Disasm: _addiu a0,a0,-0x7ba8
+
+    Function: FUN_004696f8 (0x4696f8)
+    Xref:     0x4699fc
+    Disasm: _addiu a0,a0,-0x7ba8
+
+[*] All References (Address only):
+    .rodata:0x588458 DATA XREF: FUN_00469444+0x100
+    .rodata:0x588458 DATA XREF: FUN_004696f8+0x304

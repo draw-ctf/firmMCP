@@ -1,0 +1,18 @@
+Variable: s_{all:'%s'_}_00584df8
+Address:  0x584df8
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x584df8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: group_data (0x446e24)
+    Xref:     0x446eac
+    Disasm: _addiu a1,a1,0x4df8
+
+[*] All References (Address only):
+    .rodata:0x584df8 DATA XREF: group_data+0x88

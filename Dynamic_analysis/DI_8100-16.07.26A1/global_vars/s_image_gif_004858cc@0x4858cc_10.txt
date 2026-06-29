@@ -1,0 +1,19 @@
+Variable: s_image/gif_004858cc
+Address:  0x4858cc
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x4858cc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_find_type (0x40c4c0)
+    Xref:     0x40c56c
+    Disasm: _lw v0,0xc(v0)
+
+[*] All References (Address only):
+    .rodata:0x4858cc DATA XREF: httpd_find_type+0xac
+    .rodata:0x4858cc DATA XREF: 0x5d10d0

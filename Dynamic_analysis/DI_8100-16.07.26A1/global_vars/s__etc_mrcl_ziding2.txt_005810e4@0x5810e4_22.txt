@@ -1,0 +1,18 @@
+Variable: s_/etc/mrcl/ziding2.txt_005810e4
+Address:  0x5810e4
+Segment:  .rodata
+Size:     22 bytes
+--------------------
+
+Definition:
+.rodata:0x5810e4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ziding2_txt (0x428638)
+    Xref:     0x428654
+    Disasm: _addiu a1,a1,0x10e4
+
+[*] All References (Address only):
+    .rodata:0x5810e4 DATA XREF: ziding2_txt+0x1c

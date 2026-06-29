@@ -1,0 +1,23 @@
+Variable: PTR_setitimer_005d8018
+Address:  0x5d8018
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8018 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: setTimer (0x47db74)
+    Xref:     0x47dbac
+    Disasm: lw t9,-0x6e08(gp)
+
+    Function: stopTimer (0x47dbdc)
+    Xref:     0x47dbf4
+    Disasm: lw t9,-0x6e08(gp)
+
+[*] All References (Address only):
+    .got:0x5d8018 DATA XREF: setTimer+0x38
+    .got:0x5d8018 DATA XREF: stopTimer+0x18

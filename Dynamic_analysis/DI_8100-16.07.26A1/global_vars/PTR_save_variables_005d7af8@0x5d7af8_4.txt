@@ -1,0 +1,113 @@
+Variable: PTR_save_variables_005d7af8
+Address:  0x5d7af8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7af8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: nat_base_asp (0x42145c)
+    Xref:     0x421478
+    Disasm: lw t9,-0x7328(gp)
+
+    Function: nat_base_asp (0x42145c)
+    Xref:     0x421494
+    Disasm: lw t9,-0x7328(gp)
+
+    Function: FUN_00420874 (0x420874)
+    Xref:     0x4208b4
+    Disasm: lw t9,-0x7328(gp)
+
+    Function: FUN_00420874 (0x420874)
+    Xref:     0x4208cc
+    Disasm: lw t9,-0x7328(gp)
+
+    Function: router_asp (0x421170)
+    Xref:     0x4211b8
+    Disasm: lw t9,-0x7328(gp)
+
+    Function: router_asp (0x421170)
+    Xref:     0x4211dc
+    Disasm: _lw t9,-0x7328(gp)
+
+    Function: webgl_asp (0x419514)
+    Xref:     0x41955c
+    Disasm: lw t9,-0x7328(gp)
+
+    Function: webgl_asp (0x419514)
+    Xref:     0x419654
+    Disasm: lw t9,-0x7328(gp)
+
+    Function: shut_set_asp (0x4835f8)
+    Xref:     0x48368c
+    Disasm: lw t9,-0x7328(gp)
+
+    Function: macset_asp (0x420604)
+    Xref:     0x420620
+    Disasm: lw t9,-0x7328(gp)
+
+    Function: macset_asp (0x420604)
+    Xref:     0x420648
+    Disasm: _lw t9,-0x7328(gp)
+
+    Function: ovpn_asp (0x425620)
+    Xref:     0x42563c
+    Disasm: lw t9,-0x7328(gp)
+
+    Function: ovpn_asp (0x425620)
+    Xref:     0x425664
+    Disasm: _lw t9,-0x7328(gp)
+
+    Function: base_exec_service_asp (0x41fe9c)
+    Xref:     0x41fec0
+    Disasm: lw t9,-0x7328(gp)
+
+    Function: base_exec_service_asp (0x41fe9c)
+    Xref:     0x41fed8
+    Disasm: lw t9,-0x7328(gp)
+
+    Function: base_network1_asp (0x41e374)
+    Xref:     0x41e39c
+    Disasm: lw t9,-0x7328(gp)
+
+    Function: FUN_0042032c (0x42032c)
+    Xref:     0x420348
+    Disasm: lw t9,-0x7328(gp)
+
+    Function: FUN_0042032c (0x42032c)
+    Xref:     0x420370
+    Disasm: _lw t9,-0x7328(gp)
+
+    Function: base_ident_asp (0x41e7e4)
+    Xref:     0x41e888
+    Disasm: lw t9,-0x7328(gp)
+
+    Function: base_ident_asp (0x41e7e4)
+    Xref:     0x41e8c8
+    Disasm: lw t9,-0x7328(gp)
+
+[*] All References (Address only):
+    .got:0x5d7af8 DATA XREF: nat_base_asp+0x1c
+    .got:0x5d7af8 DATA XREF: nat_base_asp+0x38
+    .got:0x5d7af8 DATA XREF: FUN_00420874+0x40
+    .got:0x5d7af8 DATA XREF: FUN_00420874+0x58
+    .got:0x5d7af8 DATA XREF: router_asp+0x48
+    .got:0x5d7af8 DATA XREF: router_asp+0x6c
+    .got:0x5d7af8 DATA XREF: webgl_asp+0x48
+    .got:0x5d7af8 DATA XREF: webgl_asp+0x140
+    .got:0x5d7af8 DATA XREF: shut_set_asp+0x94
+    .got:0x5d7af8 DATA XREF: macset_asp+0x1c
+    .got:0x5d7af8 DATA XREF: macset_asp+0x44
+    .got:0x5d7af8 DATA XREF: ovpn_asp+0x1c
+    .got:0x5d7af8 DATA XREF: ovpn_asp+0x44
+    .got:0x5d7af8 DATA XREF: base_exec_service_asp+0x24
+    .got:0x5d7af8 DATA XREF: base_exec_service_asp+0x3c
+    .got:0x5d7af8 DATA XREF: base_network1_asp+0x28
+    .got:0x5d7af8 DATA XREF: FUN_0042032c+0x1c
+    .got:0x5d7af8 DATA XREF: FUN_0042032c+0x44
+    .got:0x5d7af8 DATA XREF: base_ident_asp+0xa4
+    .got:0x5d7af8 DATA XREF: base_ident_asp+0xe4

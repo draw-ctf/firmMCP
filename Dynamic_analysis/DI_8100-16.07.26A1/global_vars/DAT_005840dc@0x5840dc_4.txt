@@ -1,0 +1,33 @@
+Variable: DAT_005840dc
+Address:  0x5840dc
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x5840dc .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: find_mac_asp (0x43fc08)
+    Xref:     0x43fc90
+    Disasm: lw v0,0x40dc(v0)
+
+    Function: find_mac_asp (0x43fc08)
+    Xref:     0x43fc70
+    Disasm: addiu a3,v0,0x40dc
+
+    Function: arp_st_asp (0x43f658)
+    Xref:     0x43f998
+    Disasm: lw a0,0x40dc(v1)
+
+    Function: arp_list_st_asp (0x4402f0)
+    Xref:     0x440678
+    Disasm: lw a0,0x40dc(v1)
+
+[*] All References (Address only):
+    .rodata:0x5840dc DATA XREF: find_mac_asp+0x88
+    .rodata:0x5840dc DATA XREF: find_mac_asp+0x68
+    .rodata:0x5840dc DATA XREF: arp_st_asp+0x340
+    .rodata:0x5840dc DATA XREF: arp_list_st_asp+0x388

@@ -1,0 +1,19 @@
+Variable: s_/usr/openvpn/server.crt_00580c24
+Address:  0x580c24
+Segment:  .rodata
+Size:     24 bytes
+--------------------
+
+Definition:
+.rodata:0x580c24 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ovpn_def_asp (0x4264b0)
+    Xref:     0x426594
+    Disasm: sw v1,0x250(sp)
+
+[*] All References (Address only):
+    .rodata:0x580c24 DATA XREF: ovpn_def_asp+0xe4
+    .rodata:0x580c24 DATA XREF: 0x5d45b0

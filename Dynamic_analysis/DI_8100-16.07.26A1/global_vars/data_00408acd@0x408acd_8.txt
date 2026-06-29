@@ -1,0 +1,13 @@
+Variable: data_00408acd
+Address:  0x408acd
+Segment:  .dynstr
+Size:     8 bytes
+--------------------
+
+Definition:
+.dynstr:0x408acd .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

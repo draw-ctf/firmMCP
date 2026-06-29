@@ -1,0 +1,18 @@
+Variable: s_Configured_0058a9ac
+Address:  0x58a9ac
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x58a9ac .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: getWscStatusStr (0x47e1fc)
+    Xref:     0x47e2f0
+    Disasm: _addiu v0,v0,-0x5654
+
+[*] All References (Address only):
+    .rodata:0x58a9ac DATA XREF: getWscStatusStr+0xf4

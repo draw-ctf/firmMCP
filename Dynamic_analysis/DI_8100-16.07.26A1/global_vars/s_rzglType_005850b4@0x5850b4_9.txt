@@ -1,0 +1,23 @@
+Variable: s_rzglType_005850b4
+Address:  0x5850b4
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x5850b4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b3f4
+    Disasm: _addiu a0,a0,0x50b4
+
+    Function: rzgl_data (0x44a60c)
+    Xref:     0x44a6b8
+    Disasm: addiu a0,a0,0x50b4
+
+[*] All References (Address only):
+    .rodata:0x5850b4 DATA XREF: rzgl_asp+0x3f4
+    .rodata:0x5850b4 DATA XREF: rzgl_data+0xac

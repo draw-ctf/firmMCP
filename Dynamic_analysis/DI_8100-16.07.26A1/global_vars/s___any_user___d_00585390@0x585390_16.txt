@@ -1,0 +1,18 @@
+Variable: s_,"any_user":%d_00585390
+Address:  0x585390
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x585390 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: rzgl_data (0x44a60c)
+    Xref:     0x44ab54
+    Disasm: _addiu a1,a1,0x5390
+
+[*] All References (Address only):
+    .rodata:0x585390 DATA XREF: rzgl_data+0x548

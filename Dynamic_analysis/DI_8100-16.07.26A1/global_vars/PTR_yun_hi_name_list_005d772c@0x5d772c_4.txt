@@ -1,0 +1,18 @@
+Variable: PTR_yun_hi_name_list_005d772c
+Address:  0x5d772c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d772c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: reinit_yun_hi_name_list (0x433374)
+    Xref:     0x4333bc
+    Disasm: lw s3,-0x76f4(gp)
+
+[*] All References (Address only):
+    .got:0x5d772c DATA XREF: reinit_yun_hi_name_list+0x48

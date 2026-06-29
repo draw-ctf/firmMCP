@@ -1,0 +1,33 @@
+Variable: PTR_httpd_check_user_005d81f4
+Address:  0x5d81f4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d81f4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_file (0x410c48)
+    Xref:     0x410d0c
+    Disasm: lw t9,-0x6c2c(gp)
+
+    Function: httpd_send_file (0x410c48)
+    Xref:     0x410e10
+    Disasm: lw t9,-0x6c2c(gp)
+
+    Function: httpd_do_recv (0x4110e4)
+    Xref:     0x411620
+    Disasm: lw t9,-0x6c2c(gp)
+
+    Function: httpd_dowith_post (0x40e1c8)
+    Xref:     0x40e268
+    Disasm: lw t9,-0x6c2c(gp)
+
+[*] All References (Address only):
+    .got:0x5d81f4 DATA XREF: httpd_send_file+0xc4
+    .got:0x5d81f4 DATA XREF: httpd_send_file+0x1c8
+    .got:0x5d81f4 DATA XREF: httpd_do_recv+0x53c
+    .got:0x5d81f4 DATA XREF: httpd_dowith_post+0xa0

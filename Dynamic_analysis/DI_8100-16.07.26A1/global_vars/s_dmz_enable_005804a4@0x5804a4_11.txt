@@ -1,0 +1,19 @@
+Variable: s_dmz_enable_005804a4
+Address:  0x5804a4
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x5804a4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: dmz_data (0x421938)
+    Xref:     0x421980
+    Disasm: sw a0,0x68(sp)
+
+[*] All References (Address only):
+    .rodata:0x5804a4 DATA XREF: dmz_data+0x48
+    .rodata:0x5804a4 DATA XREF: 0x5d4514

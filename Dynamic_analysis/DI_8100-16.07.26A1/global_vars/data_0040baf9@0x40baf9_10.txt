@@ -1,0 +1,13 @@
+Variable: data_0040baf9
+Address:  0x40baf9
+Segment:  .dynstr
+Size:     10 bytes
+--------------------
+
+Definition:
+.dynstr:0x40baf9 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

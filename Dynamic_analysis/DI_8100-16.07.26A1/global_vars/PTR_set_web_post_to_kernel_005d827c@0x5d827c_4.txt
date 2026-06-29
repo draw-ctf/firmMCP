@@ -1,0 +1,33 @@
+Variable: PTR_set_web_post_to_kernel_005d827c
+Address:  0x5d827c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d827c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: web_post_asp (0x473628)
+    Xref:     0x47383c
+    Disasm: lw t9,-0x6ba4(gp)
+
+    Function: web_post_asp (0x473628)
+    Xref:     0x473bc0
+    Disasm: lw t9,-0x6ba4(gp)
+
+    Function: web_post_asp (0x473628)
+    Xref:     0x473b14
+    Disasm: lw t9,-0x6ba4(gp)
+
+    Function: web_post_asp (0x473628)
+    Xref:     0x473a70
+    Disasm: lw t9,-0x6ba4(gp)
+
+[*] All References (Address only):
+    .got:0x5d827c DATA XREF: web_post_asp+0x214
+    .got:0x5d827c DATA XREF: web_post_asp+0x598
+    .got:0x5d827c DATA XREF: web_post_asp+0x4ec
+    .got:0x5d827c DATA XREF: web_post_asp+0x448

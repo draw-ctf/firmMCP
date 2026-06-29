@@ -1,0 +1,18 @@
+Variable: s_getIfMac:_open_socket_error_00589b04
+Address:  0x589b04
+Segment:  .rodata
+Size:     28 bytes
+--------------------
+
+Definition:
+.rodata:0x589b04 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: getIfMac (0x477460)
+    Xref:     0x477570
+    Disasm: _addiu a0,a0,-0x64fc
+
+[*] All References (Address only):
+    .rodata:0x589b04 DATA XREF: getIfMac+0x110

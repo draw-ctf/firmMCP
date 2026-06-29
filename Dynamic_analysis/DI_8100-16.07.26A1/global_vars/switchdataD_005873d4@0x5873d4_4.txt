@@ -1,0 +1,18 @@
+Variable: switchdataD_005873d4
+Address:  0x5873d4
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x5873d4 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: thd_memberfile_cgi (0x452a20)
+    Xref:     0x452ddc
+    Disasm: lw a0,0x0(v0)
+
+[*] All References (Address only):
+    .rodata:0x5873d4 DATA XREF: thd_memberfile_cgi+0x3bc

@@ -1,0 +1,23 @@
+Variable: s_ipsec_road_ip_compress_005889d0
+Address:  0x5889d0
+Segment:  .rodata
+Size:     23 bytes
+--------------------
+
+Definition:
+.rodata:0x5889d0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_road_data (0x46ad50)
+    Xref:     0x46af9c
+    Disasm: _addiu a0,a0,-0x7630
+
+    Function: ipsec_road_asp (0x46b17c)
+    Xref:     0x46b544
+    Disasm: _addiu a0,a0,-0x7630
+
+[*] All References (Address only):
+    .rodata:0x5889d0 DATA XREF: ipsec_road_data+0x24c
+    .rodata:0x5889d0 DATA XREF: ipsec_road_asp+0x3c8

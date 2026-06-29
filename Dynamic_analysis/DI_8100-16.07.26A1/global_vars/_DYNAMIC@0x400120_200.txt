@@ -1,0 +1,15 @@
+Variable: _DYNAMIC
+Address:  0x400120
+Segment:  .dynamic
+Size:     200 bytes
+--------------------
+
+Definition:
+.dynamic:0x400120 .byte 200
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    .dynamic:0x400120 DATA XREF: 0x4000dc
+    .dynamic:0x400120 DATA XREF: 0x84

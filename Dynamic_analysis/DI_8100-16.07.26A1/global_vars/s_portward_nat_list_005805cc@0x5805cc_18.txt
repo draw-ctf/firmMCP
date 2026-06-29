@@ -1,0 +1,34 @@
+Variable: s_portward_nat_list_005805cc
+Address:  0x5805cc
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x5805cc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00422ae0 (0x422ae0)
+    Xref:     0x4231a0
+    Disasm: _lw a0,0x0(v0)
+
+    Function: FUN_00422ae0 (0x422ae0)
+    Xref:     0x42330c
+    Disasm: lw a0,0x0(v0)
+
+    Function: FUN_00422ae0 (0x422ae0)
+    Xref:     0x422f48
+    Disasm: lw a0,0x0(v0)
+
+    Function: FUN_00422ae0 (0x422ae0)
+    Xref:     0x422fdc
+    Disasm: _lw a0,0x0(v0)
+
+[*] All References (Address only):
+    .rodata:0x5805cc DATA XREF: FUN_00422ae0+0x6c0
+    .rodata:0x5805cc DATA XREF: FUN_00422ae0+0x82c
+    .rodata:0x5805cc DATA XREF: FUN_00422ae0+0x468
+    .rodata:0x5805cc DATA XREF: FUN_00422ae0+0x4fc
+    .rodata:0x5805cc DATA XREF: 0x5cfac4

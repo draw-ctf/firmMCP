@@ -1,0 +1,18 @@
+Variable: s_,"user_max":"%s"_00589db4
+Address:  0x589db4
+Segment:  .rodata
+Size:     17 bytes
+--------------------
+
+Definition:
+.rodata:0x589db4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: rtwl_base_data_buf (0x477594)
+    Xref:     0x477754
+    Disasm: _addiu a1,a1,-0x624c
+
+[*] All References (Address only):
+    .rodata:0x589db4 DATA XREF: rtwl_base_data_buf+0x1c0

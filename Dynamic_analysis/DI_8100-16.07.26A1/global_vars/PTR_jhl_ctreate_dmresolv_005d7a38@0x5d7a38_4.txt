@@ -1,0 +1,18 @@
+Variable: PTR_jhl_ctreate_dmresolv_005d7a38
+Address:  0x5d7a38
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7a38 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_webset (0x41c430)
+    Xref:     0x41c8e0
+    Disasm: lw t9,-0x73e8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7a38 DATA XREF: wan_webset+0x4b0

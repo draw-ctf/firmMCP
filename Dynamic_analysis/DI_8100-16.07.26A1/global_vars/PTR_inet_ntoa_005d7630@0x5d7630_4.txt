@@ -1,0 +1,58 @@
+Variable: PTR_inet_ntoa_005d7630
+Address:  0x5d7630
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7630 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: asp_dns (0x41857c)
+    Xref:     0x418620
+    Disasm: lw t9,-0x77f0(gp)
+
+    Function: asp_activeroutes (0x417e70)
+    Xref:     0x417fe8
+    Disasm: lw t9,-0x77f0(gp)
+
+    Function: asp_activeroutes (0x417e70)
+    Xref:     0x4180d8
+    Disasm: lw t9,-0x77f0(gp)
+
+    Function: asp_activeroutes (0x417e70)
+    Xref:     0x418100
+    Disasm: lw t9,-0x77f0(gp)
+
+    Function: asp_jhl_dns (0x4186ac)
+    Xref:     0x418754
+    Disasm: lw t9,-0x77f0(gp)
+
+    Function: FUN_0045d390 (0x45d390)
+    Xref:     0x45d524
+    Disasm: _lw t9,-0x77f0(gp)
+
+    Function: FUN_0045d390 (0x45d390)
+    Xref:     0x45d98c
+    Disasm: lw t9,-0x77f0(gp)
+
+    Function: FUN_0045d390 (0x45d390)
+    Xref:     0x45da04
+    Disasm: lw t9,-0x77f0(gp)
+
+    Function: FUN_0045d390 (0x45d390)
+    Xref:     0x45da38
+    Disasm: _lw t9,-0x77f0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7630 DATA XREF: asp_dns+0xa4
+    .got:0x5d7630 DATA XREF: asp_activeroutes+0x178
+    .got:0x5d7630 DATA XREF: asp_activeroutes+0x268
+    .got:0x5d7630 DATA XREF: asp_activeroutes+0x290
+    .got:0x5d7630 DATA XREF: asp_jhl_dns+0xa8
+    .got:0x5d7630 DATA XREF: FUN_0045d390+0x194
+    .got:0x5d7630 DATA XREF: FUN_0045d390+0x5fc
+    .got:0x5d7630 DATA XREF: FUN_0045d390+0x674
+    .got:0x5d7630 DATA XREF: FUN_0045d390+0x6a8

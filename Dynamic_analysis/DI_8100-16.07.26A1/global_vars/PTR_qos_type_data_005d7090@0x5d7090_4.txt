@@ -1,0 +1,23 @@
+Variable: PTR_qos_type_data_005d7090
+Address:  0x5d7090
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7090 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: qos_type_asp (0x461efc)
+    Xref:     0x462564
+    Disasm: _lw t9,-0x7d90(gp)
+
+    Function: qos_type_asp (0x461efc)
+    Xref:     0x4625a0
+    Disasm: lw t9,-0x7d90(gp)
+
+[*] All References (Address only):
+    .got:0x5d7090 DATA XREF: qos_type_asp+0x668
+    .got:0x5d7090 DATA XREF: qos_type_asp+0x6a4

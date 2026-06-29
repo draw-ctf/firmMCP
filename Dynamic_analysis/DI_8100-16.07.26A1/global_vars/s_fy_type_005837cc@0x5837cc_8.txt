@@ -1,0 +1,18 @@
+Variable: s_fy_type_005837cc
+Address:  0x5837cc
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x5837cc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043ac34 (0x43ac34)
+    Xref:     0x43ac98
+    Disasm: addiu a1,a1,0x37cc
+
+[*] All References (Address only):
+    .rodata:0x5837cc DATA XREF: FUN_0043ac34+0x64

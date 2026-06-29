@@ -1,0 +1,13 @@
+Variable: data_0040a97c
+Address:  0x40a97c
+Segment:  .dynstr
+Size:     11 bytes
+--------------------
+
+Definition:
+.dynstr:0x40a97c .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

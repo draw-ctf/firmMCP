@@ -1,0 +1,19 @@
+Variable: s_qos_time_00582de4
+Address:  0x582de4
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x582de4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: qos_time_data (0x4324f0)
+    Xref:     0x432534
+    Disasm: sw a0,0x3c(sp)
+
+[*] All References (Address only):
+    .rodata:0x582de4 DATA XREF: qos_time_data+0x44
+    .rodata:0x582de4 DATA XREF: 0x5d4834

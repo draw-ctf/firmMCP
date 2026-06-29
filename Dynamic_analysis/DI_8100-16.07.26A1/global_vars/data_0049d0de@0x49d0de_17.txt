@@ -1,0 +1,13 @@
+Variable: data_0049d0de
+Address:  0x49d0de
+Segment:  .rodata
+Size:     17 bytes
+--------------------
+
+Definition:
+.rodata:0x49d0de .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

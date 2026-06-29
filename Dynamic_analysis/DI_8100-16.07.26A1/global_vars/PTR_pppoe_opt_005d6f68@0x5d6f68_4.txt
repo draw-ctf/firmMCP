@@ -1,0 +1,18 @@
+Variable: PTR_pppoe_opt_005d6f68
+Address:  0x5d6f68
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6f68 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: pppoe_list_opt_asp (0x446c48)
+    Xref:     0x446d30
+    Disasm: lw t9,-0x7eb8(gp)
+
+[*] All References (Address only):
+    .got:0x5d6f68 DATA XREF: pppoe_list_opt_asp+0xe8

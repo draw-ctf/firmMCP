@@ -1,0 +1,73 @@
+Variable: PTR_httpd_ctclose_005d7118
+Address:  0x5d7118
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7118 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_realm (0x415d38)
+    Xref:     0x415dc8
+    Disasm: lw v0,-0x7d08(gp)
+
+    Function: httpd_send_big_file (0x40e9d0)
+    Xref:     0x40ed3c
+    Disasm: lw v0,-0x7d08(gp)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40ff90
+    Disasm: lw v0,-0x7d08(gp)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x4100f0
+    Disasm: lw v0,-0x7d08(gp)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x410230
+    Disasm: lw v0,-0x7d08(gp)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40ffb0
+    Disasm: lw v0,-0x7d08(gp)
+
+    Function: httpd_send_info (0x40dd80)
+    Xref:     0x40df84
+    Disasm: lw v0,-0x7d08(gp)
+
+    Function: httpd_send_html_file (0x411afc)
+    Xref:     0x411d40
+    Disasm: lw v0,-0x7d08(gp)
+
+    Function: httpd_send_realm_admin (0x415eb0)
+    Xref:     0x416074
+    Disasm: lw v0,-0x7d08(gp)
+
+    Function: httpd_start (0x40ef18)
+    Xref:     0x40f1a8
+    Disasm: lw v0,-0x7d08(gp)
+
+    Function: httpd_send_mime_file (0x4117d8)
+    Xref:     0x411a00
+    Disasm: lw v0,-0x7d08(gp)
+
+    Function: FUN_0040f398 (0x40f398)
+    Xref:     0x40f5bc
+    Disasm: lw v0,-0x7d08(gp)
+
+[*] All References (Address only):
+    .got:0x5d7118 DATA XREF: httpd_send_realm+0x90
+    .got:0x5d7118 DATA XREF: httpd_send_big_file+0x36c
+    .got:0x5d7118 DATA XREF: httpd_cgi_ret+0x99c
+    .got:0x5d7118 DATA XREF: httpd_cgi_ret+0xafc
+    .got:0x5d7118 DATA XREF: httpd_cgi_ret+0xc3c
+    .got:0x5d7118 DATA XREF: httpd_cgi_ret+0x9bc
+    .got:0x5d7118 DATA XREF: httpd_send_info+0x204
+    .got:0x5d7118 DATA XREF: httpd_send_html_file+0x244
+    .got:0x5d7118 DATA XREF: httpd_send_realm_admin+0x1c4
+    .got:0x5d7118 DATA XREF: httpd_start+0x290
+    .got:0x5d7118 DATA XREF: httpd_send_mime_file+0x228
+    .got:0x5d7118 DATA XREF: FUN_0040f398+0x224

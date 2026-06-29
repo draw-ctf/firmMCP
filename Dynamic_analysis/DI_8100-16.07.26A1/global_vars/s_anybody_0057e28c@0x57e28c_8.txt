@@ -1,0 +1,19 @@
+Variable: s_anybody_0057e28c
+Address:  0x57e28c
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x57e28c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_find_xx (0x417640)
+    Xref:     0x417674
+    Disasm: lw a0,0x0(s1)
+
+[*] All References (Address only):
+    .rodata:0x57e28c DATA XREF: httpd_find_xx+0x34
+    .rodata:0x57e28c DATA XREF: 0x5d4414

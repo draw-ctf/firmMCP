@@ -1,0 +1,18 @@
+Variable: s_{"err":"passwd_err!"}_00586550
+Address:  0x586550
+Segment:  .rodata
+Size:     24 bytes
+--------------------
+
+Definition:
+.rodata:0x586550 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: usb_paswd_asp (0x455754)
+    Xref:     0x4559b4
+    Disasm: lw a0,0x6550(v1)
+
+[*] All References (Address only):
+    .rodata:0x586550 DATA XREF: usb_paswd_asp+0x260

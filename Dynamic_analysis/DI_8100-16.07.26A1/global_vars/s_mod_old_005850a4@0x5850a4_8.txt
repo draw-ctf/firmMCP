@@ -1,0 +1,18 @@
+Variable: s_mod_old_005850a4
+Address:  0x5850a4
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x5850a4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00449ea0 (0x449ea0)
+    Xref:     0x449f5c
+    Disasm: _addiu a1,a1,0x50a4
+
+[*] All References (Address only):
+    .rodata:0x5850a4 DATA XREF: FUN_00449ea0+0xbc

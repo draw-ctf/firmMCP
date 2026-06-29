@@ -1,0 +1,28 @@
+Variable: s_wan_time_0057f820
+Address:  0x57f820
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x57f820 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_webset (0x41c430)
+    Xref:     0x41c744
+    Disasm: _addiu a0,s0,-0x7e0
+
+    Function: wan_webset (0x41c430)
+    Xref:     0x41c784
+    Disasm: addiu a0,s0,-0x7e0
+
+    Function: wan_webset (0x41c430)
+    Xref:     0x41cc54
+    Disasm: _addiu a1,v0,-0x7e0
+
+[*] All References (Address only):
+    .rodata:0x57f820 DATA XREF: wan_webset+0x314
+    .rodata:0x57f820 DATA XREF: wan_webset+0x354
+    .rodata:0x57f820 DATA XREF: wan_webset+0x824

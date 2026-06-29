@@ -1,0 +1,23 @@
+Variable: s_{"all":"%s","wans":_0058742c
+Address:  0x58742c
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x58742c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: dns_tebie_data (0x45cd80)
+    Xref:     0x45cdf8
+    Disasm: _addiu a1,a1,0x742c
+
+    Function: mrprot_data (0x462f80)
+    Xref:     0x463040
+    Disasm: addiu a1,a1,0x742c
+
+[*] All References (Address only):
+    .rodata:0x58742c DATA XREF: dns_tebie_data+0x78
+    .rodata:0x58742c DATA XREF: mrprot_data+0xc0

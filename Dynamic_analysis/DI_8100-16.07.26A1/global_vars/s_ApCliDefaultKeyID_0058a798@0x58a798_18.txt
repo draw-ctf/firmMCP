@@ -1,0 +1,24 @@
+Variable: s_ApCliDefaultKeyID_0058a798
+Address:  0x58a798
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x58a798 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047d4fc (0x47d4fc)
+    Xref:     0x47d558
+    Disasm: sw a0,0x8(a3)
+
+    Function: FUN_0047d688 (0x47d688)
+    Xref:     0x47d958
+    Disasm: _addiu a0,a0,-0x5868
+
+[*] All References (Address only):
+    .rodata:0x58a798 DATA XREF: FUN_0047d4fc+0x5c
+    .rodata:0x58a798 DATA XREF: FUN_0047d688+0x2d0
+    .rodata:0x58a798 DATA XREF: 0x5d4d0c

@@ -1,0 +1,18 @@
+Variable: s_notify_tm_00583ec8
+Address:  0x583ec8
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x583ec8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: arp_sys_asp (0x43e550)
+    Xref:     0x43e5b8
+    Disasm: _addiu a1,a1,0x3ec8
+
+[*] All References (Address only):
+    .rodata:0x583ec8 DATA XREF: arp_sys_asp+0x68

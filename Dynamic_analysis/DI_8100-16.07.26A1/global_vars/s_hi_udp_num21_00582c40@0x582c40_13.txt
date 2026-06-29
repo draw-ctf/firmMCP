@@ -1,0 +1,18 @@
+Variable: s_hi_udp_num21_00582c40
+Address:  0x582c40
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x582c40 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043085c (0x43085c)
+    Xref:     0x430b28
+    Disasm: _addiu a1,a1,0x2c40
+
+[*] All References (Address only):
+    .rodata:0x582c40 DATA XREF: FUN_0043085c+0x2cc

@@ -1,0 +1,18 @@
+Variable: DAT_00583d1c
+Address:  0x583d1c
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x583d1c .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: dbsrv_data (0x43ce80)
+    Xref:     0x43cf94
+    Disasm: lbu a2,0x8(v1)
+
+[*] All References (Address only):
+    .rodata:0x583d1c DATA XREF: dbsrv_data+0x114

@@ -1,0 +1,18 @@
+Variable: PTR_httpd_jhlerr_005d766c
+Address:  0x5d766c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d766c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0040f398 (0x40f398)
+    Xref:     0x40f410
+    Disasm: lw v0,-0x77b4(gp)
+
+[*] All References (Address only):
+    .got:0x5d766c DATA XREF: FUN_0040f398+0x78

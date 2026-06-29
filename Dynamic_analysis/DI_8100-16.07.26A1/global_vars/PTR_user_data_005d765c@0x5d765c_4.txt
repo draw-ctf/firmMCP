@@ -1,0 +1,23 @@
+Variable: PTR_user_data_005d765c
+Address:  0x5d765c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d765c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: user_asp (0x44923c)
+    Xref:     0x44970c
+    Disasm: lw t9,-0x77c4(gp)
+
+    Function: usernamedown_asp (0x44f308)
+    Xref:     0x44f374
+    Disasm: lw t9,-0x77c4(gp)
+
+[*] All References (Address only):
+    .got:0x5d765c DATA XREF: user_asp+0x4d0
+    .got:0x5d765c DATA XREF: usernamedown_asp+0x6c

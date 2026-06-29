@@ -1,0 +1,18 @@
+Variable: PTR_get_cpuinfo_005d7844
+Address:  0x5d7844
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7844 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: state_view_data (0x4187e0)
+    Xref:     0x41884c
+    Disasm: lw t9,-0x75dc(gp)
+
+[*] All References (Address only):
+    .got:0x5d7844 DATA XREF: state_view_data+0x6c

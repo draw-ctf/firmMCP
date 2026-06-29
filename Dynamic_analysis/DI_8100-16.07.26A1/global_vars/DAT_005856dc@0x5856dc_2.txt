@@ -1,0 +1,18 @@
+Variable: DAT_005856dc
+Address:  0x5856dc
+Segment:  .rodata
+Size:     2 bytes
+--------------------
+
+Definition:
+.rodata:0x5856dc .byte 2
+
+
+[*] Usage Context:
+--------------------
+    Function: msp_info_htm (0x44d74c)
+    Xref:     0x44d8c8
+    Disasm: lhu t3,0x1c(v0)
+
+[*] All References (Address only):
+    .rodata:0x5856dc DATA XREF: msp_info_htm+0x17c

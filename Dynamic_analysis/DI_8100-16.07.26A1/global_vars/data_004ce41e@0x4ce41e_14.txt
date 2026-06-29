@@ -1,0 +1,13 @@
+Variable: data_004ce41e
+Address:  0x4ce41e
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x4ce41e .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

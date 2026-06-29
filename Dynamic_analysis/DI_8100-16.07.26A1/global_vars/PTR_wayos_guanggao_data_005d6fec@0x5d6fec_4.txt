@@ -1,0 +1,18 @@
+Variable: PTR_wayos_guanggao_data_005d6fec
+Address:  0x5d6fec
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6fec .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: wayos_guanggao_asp (0x46a438)
+    Xref:     0x46a540
+    Disasm: lw t9,-0x7e34(gp)
+
+[*] All References (Address only):
+    .got:0x5d6fec DATA XREF: wayos_guanggao_asp+0x108

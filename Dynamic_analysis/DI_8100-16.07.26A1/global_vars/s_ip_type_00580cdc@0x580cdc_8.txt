@@ -1,0 +1,18 @@
+Variable: s_ip_type_00580cdc
+Address:  0x580cdc
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x580cdc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: tggl_asp (0x426ee4)
+    Xref:     0x426f6c
+    Disasm: _addiu a1,a1,0xcdc
+
+[*] All References (Address only):
+    .rodata:0x580cdc DATA XREF: tggl_asp+0x88

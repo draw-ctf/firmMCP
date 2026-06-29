@@ -1,0 +1,23 @@
+Variable: PTR_url_update_data_005d7dbc
+Address:  0x5d7dbc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7dbc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: url_update_asp (0x482bbc)
+    Xref:     0x482cec
+    Disasm: lw t9,-0x7064(gp)
+
+    Function: url_update_asp (0x482bbc)
+    Xref:     0x482d30
+    Disasm: lw t9,-0x7064(gp)
+
+[*] All References (Address only):
+    .got:0x5d7dbc DATA XREF: url_update_asp+0x130
+    .got:0x5d7dbc DATA XREF: url_update_asp+0x174

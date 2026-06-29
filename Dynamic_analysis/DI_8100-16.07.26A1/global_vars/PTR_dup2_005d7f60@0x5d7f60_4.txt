@@ -1,0 +1,23 @@
+Variable: PTR_dup2_005d7f60
+Address:  0x5d7f60
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7f60 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00417440 (0x417440)
+    Xref:     0x4174b8
+    Disasm: lw t9,-0x6ec0(gp)
+
+    Function: FUN_00417080 (0x417080)
+    Xref:     0x417100
+    Disasm: lw t9,-0x6ec0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7f60 DATA XREF: FUN_00417440+0x78
+    .got:0x5d7f60 DATA XREF: FUN_00417080+0x80

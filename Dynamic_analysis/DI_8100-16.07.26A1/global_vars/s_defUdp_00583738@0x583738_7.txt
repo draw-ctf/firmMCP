@@ -1,0 +1,18 @@
+Variable: s_defUdp_00583738
+Address:  0x583738
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x583738 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ctxz_asp (0x439fa8)
+    Xref:     0x43a5a8
+    Disasm: addiu a1,a1,0x3738
+
+[*] All References (Address only):
+    .rodata:0x583738 DATA XREF: ctxz_asp+0x600

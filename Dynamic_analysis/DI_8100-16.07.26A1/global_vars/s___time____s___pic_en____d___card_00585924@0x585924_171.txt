@@ -1,0 +1,18 @@
+Variable: s_{"time":"%s","pic_en":"%d","card_00585924
+Address:  0x585924
+Segment:  .rodata
+Size:     171 bytes
+--------------------
+
+Definition:
+.rodata:0x585924 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: auth_data (0x44e148)
+    Xref:     0x44e3c8
+    Disasm: _addiu a1,a1,0x5924
+
+[*] All References (Address only):
+    .rodata:0x585924 DATA XREF: auth_data+0x280

@@ -1,0 +1,23 @@
+Variable: s_notifyfile_005855e4
+Address:  0x5855e4
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x5855e4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: notify_htm (0x44cc2c)
+    Xref:     0x44cd04
+    Disasm: _addiu a2,a2,0x55e4
+
+    Function: tongguang_cgi (0x44ecf8)
+    Xref:     0x44ee38
+    Disasm: _addiu a2,a2,0x55e4
+
+[*] All References (Address only):
+    .rodata:0x5855e4 DATA XREF: notify_htm+0xd8
+    .rodata:0x5855e4 DATA XREF: tongguang_cgi+0x140

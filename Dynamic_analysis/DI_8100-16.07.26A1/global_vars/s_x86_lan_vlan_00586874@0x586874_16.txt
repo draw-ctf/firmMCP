@@ -1,0 +1,18 @@
+Variable: s_x86_lan_vlan_00586874
+Address:  0x586874
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x586874 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00456878 (0x456878)
+    Xref:     0x456b78
+    Disasm: sw v1,0x41c(sp)
+
+[*] All References (Address only):
+    .rodata:0x586874 DATA XREF: FUN_00456878+0x300

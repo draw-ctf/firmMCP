@@ -1,0 +1,13 @@
+Variable: data_00515d1f
+Address:  0x515d1f
+Segment:  .rodata
+Size:     1897 bytes
+--------------------
+
+Definition:
+.rodata:0x515d1f .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

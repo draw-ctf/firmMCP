@@ -1,0 +1,18 @@
+Variable: s_Key2Str1_0058ac40
+Address:  0x58ac40
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x58ac40 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ee68
+    Disasm: _addiu a1,a1,-0x53c0
+
+[*] All References (Address only):
+    .rodata:0x58ac40 DATA XREF: FUN_0047e48c+0x9dc

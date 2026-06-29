@@ -1,0 +1,48 @@
+Variable: PTR_base64_decode_005d7380
+Address:  0x5d7380
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7380 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b3a0
+    Disasm: lw t9,-0x7aa0(gp)
+
+    Function: wan_webset (0x41c430)
+    Xref:     0x41cdb4
+    Disasm: lw t9,-0x7aa0(gp)
+
+    Function: save_variables (0x42b95c)
+    Xref:     0x42be7c
+    Disasm: lw t9,-0x7aa0(gp)
+
+    Function: FUN_0041615c (0x41615c)
+    Xref:     0x4161e0
+    Disasm: lw t9,-0x7aa0(gp)
+
+    Function: urlrd_asp (0x465db8)
+    Xref:     0x46692c
+    Disasm: lw t9,-0x7aa0(gp)
+
+    Function: urlrd_asp (0x465db8)
+    Xref:     0x466890
+    Disasm: lw t9,-0x7aa0(gp)
+
+    Function: httpd_conn_check_user (0x41660c)
+    Xref:     0x416694
+    Disasm: lw t9,-0x7aa0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7380 DATA XREF: rzgl_asp+0x3a0
+    .got:0x5d7380 DATA XREF: wan_webset+0x984
+    .got:0x5d7380 DATA XREF: save_variables+0x520
+    .got:0x5d7380 DATA XREF: FUN_0041615c+0x84
+    .got:0x5d7380 DATA XREF: urlrd_asp+0xb74
+    .got:0x5d7380 DATA XREF: urlrd_asp+0xad8
+    .got:0x5d7380 DATA XREF: httpd_conn_check_user+0x88

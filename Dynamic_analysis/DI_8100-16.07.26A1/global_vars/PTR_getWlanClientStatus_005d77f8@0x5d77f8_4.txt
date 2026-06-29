@@ -1,0 +1,18 @@
+Variable: PTR_getWlanClientStatus_005d77f8
+Address:  0x5d77f8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d77f8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047d4fc (0x47d4fc)
+    Xref:     0x47d590
+    Disasm: lw t9,-0x7628(gp)
+
+[*] All References (Address only):
+    .got:0x5d77f8 DATA XREF: FUN_0047d4fc+0x94

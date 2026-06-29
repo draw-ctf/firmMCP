@@ -1,0 +1,28 @@
+Variable: s_putian_doornum_00581ac0
+Address:  0x581ac0
+Segment:  .rodata
+Size:     15 bytes
+--------------------
+
+Definition:
+.rodata:0x581ac0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042aa88 (0x42aa88)
+    Xref:     0x42ab48
+    Disasm: _addiu a0,a0,0x1ac0
+
+    Function: FUN_0042abdc (0x42abdc)
+    Xref:     0x42acc4
+    Disasm: _addiu a0,s0,0x1ac0
+
+    Function: FUN_0042abdc (0x42abdc)
+    Xref:     0x42ade4
+    Disasm: addiu a0,s0,0x1ac0
+
+[*] All References (Address only):
+    .rodata:0x581ac0 DATA XREF: FUN_0042aa88+0xc0
+    .rodata:0x581ac0 DATA XREF: FUN_0042abdc+0xe8
+    .rodata:0x581ac0 DATA XREF: FUN_0042abdc+0x208

@@ -1,0 +1,18 @@
+Variable: s_%s|%s>_0058149c
+Address:  0x58149c
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x58149c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: port_mode_asp (0x429a98)
+    Xref:     0x429bf8
+    Disasm: _addiu a1,s8,0x149c
+
+[*] All References (Address only):
+    .rodata:0x58149c DATA XREF: port_mode_asp+0x160

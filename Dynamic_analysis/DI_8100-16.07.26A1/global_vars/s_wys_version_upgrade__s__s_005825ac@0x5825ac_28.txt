@@ -1,0 +1,18 @@
+Variable: s_wys_version_upgrade_%s_%s_005825ac
+Address:  0x5825ac
+Segment:  .rodata
+Size:     28 bytes
+--------------------
+
+Definition:
+.rodata:0x5825ac .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042e3f8 (0x42e3f8)
+    Xref:     0x42e480
+    Disasm: addiu a1,a1,0x25ac
+
+[*] All References (Address only):
+    .rodata:0x5825ac DATA XREF: FUN_0042e3f8+0x88

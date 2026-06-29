@@ -1,0 +1,18 @@
+Variable: s_hictxz_add.sh_00583720
+Address:  0x583720
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x583720 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ctxz_asp (0x439fa8)
+    Xref:     0x43a2e4
+    Disasm: sw v0,0x26c8(s0)
+
+[*] All References (Address only):
+    .rodata:0x583720 DATA XREF: ctxz_asp+0x33c

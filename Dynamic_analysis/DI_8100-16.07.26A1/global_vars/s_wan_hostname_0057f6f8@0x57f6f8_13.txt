@@ -1,0 +1,24 @@
+Variable: s_wan_hostname_0057f6f8
+Address:  0x57f6f8
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x57f6f8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: save_variables (0x42b95c)
+    Xref:     0x42bb20
+    Disasm: lw a1,0x0(s2)
+
+    Function: save_variables (0x42b95c)
+    Xref:     0x42ba64
+    Disasm: lw a1,0x0(s2)
+
+[*] All References (Address only):
+    .rodata:0x57f6f8 DATA XREF: save_variables+0x1c4
+    .rodata:0x57f6f8 DATA XREF: save_variables+0x108
+    .rodata:0x57f6f8 DATA XREF: 0x5cf234

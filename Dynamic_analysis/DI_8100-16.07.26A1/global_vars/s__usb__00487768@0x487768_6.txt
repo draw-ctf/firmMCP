@@ -1,0 +1,23 @@
+Variable: s_/usb/_00487768
+Address:  0x487768
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x487768 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_file (0x410c48)
+    Xref:     0x410d80
+    Disasm: addiu a1,a1,0x7768
+
+    Function: httpd_dowith_get (0x410e48)
+    Xref:     0x410f04
+    Disasm: addiu a1,a1,0x7768
+
+[*] All References (Address only):
+    .rodata:0x487768 DATA XREF: httpd_send_file+0x138
+    .rodata:0x487768 DATA XREF: httpd_dowith_get+0xbc

@@ -1,0 +1,18 @@
+Variable: DAT_00587fa0
+Address:  0x587fa0
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x587fa0 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: nthdlist_data (0x466fb4)
+    Xref:     0x46747c
+    Disasm: lw a1,0x7fa0(v1)
+
+[*] All References (Address only):
+    .rodata:0x587fa0 DATA XREF: nthdlist_data+0x4c8

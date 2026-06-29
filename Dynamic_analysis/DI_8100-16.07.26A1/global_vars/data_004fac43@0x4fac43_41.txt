@@ -1,0 +1,13 @@
+Variable: data_004fac43
+Address:  0x4fac43
+Segment:  .rodata
+Size:     41 bytes
+--------------------
+
+Definition:
+.rodata:0x4fac43 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

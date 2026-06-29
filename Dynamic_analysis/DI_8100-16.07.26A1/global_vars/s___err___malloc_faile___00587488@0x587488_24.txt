@@ -1,0 +1,18 @@
+Variable: s_{"err":"malloc_faile"}_00587488
+Address:  0x587488
+Segment:  .rodata
+Size:     24 bytes
+--------------------
+
+Definition:
+.rodata:0x587488 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0045d390 (0x45d390)
+    Xref:     0x45d8ac
+    Disasm: lw a0,0x7488(v1)
+
+[*] All References (Address only):
+    .rodata:0x587488 DATA XREF: FUN_0045d390+0x51c

@@ -1,0 +1,18 @@
+Variable: s_chkmax_00584cf8
+Address:  0x584cf8
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x584cf8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: pppoe_base_asp (0x446024)
+    Xref:     0x446120
+    Disasm: _addiu a1,a1,0x4cf8
+
+[*] All References (Address only):
+    .rodata:0x584cf8 DATA XREF: pppoe_base_asp+0xfc

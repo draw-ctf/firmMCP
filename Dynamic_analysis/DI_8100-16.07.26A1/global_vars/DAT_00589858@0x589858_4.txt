@@ -1,0 +1,18 @@
+Variable: DAT_00589858
+Address:  0x589858
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x589858 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: xwgl_get_node_data (0x4752f4)
+    Xref:     0x4753b0
+    Disasm: lw a1,0x4(v0)
+
+[*] All References (Address only):
+    .rodata:0x589858 DATA XREF: xwgl_get_node_data+0xbc

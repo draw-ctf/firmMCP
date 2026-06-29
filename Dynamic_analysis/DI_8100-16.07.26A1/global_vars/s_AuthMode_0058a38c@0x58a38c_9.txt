@@ -1,0 +1,53 @@
+Variable: s_AuthMode_0058a38c
+Address:  0x58a38c
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x58a38c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e760
+    Disasm: addiu a1,a1,-0x5c74
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ec40
+    Disasm: _addiu a1,a1,-0x5c74
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ed70
+    Disasm: _addiu a1,a1,-0x5c74
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ecdc
+    Disasm: _addiu a1,a1,-0x5c74
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ed28
+    Disasm: _addiu a1,a1,-0x5c74
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ebf4
+    Disasm: _addiu a1,a1,-0x5c74
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ea2c
+    Disasm: _addiu a1,a1,-0x5c74
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e94c
+    Disasm: _addiu a1,a1,-0x5c74
+
+[*] All References (Address only):
+    .rodata:0x58a38c DATA XREF: FUN_0047e48c+0x2d4
+    .rodata:0x58a38c DATA XREF: FUN_0047e48c+0x7b4
+    .rodata:0x58a38c DATA XREF: FUN_0047e48c+0x8e4
+    .rodata:0x58a38c DATA XREF: FUN_0047e48c+0x850
+    .rodata:0x58a38c DATA XREF: FUN_0047e48c+0x89c
+    .rodata:0x58a38c DATA XREF: FUN_0047e48c+0x768
+    .rodata:0x58a38c DATA XREF: FUN_0047e48c+0x5a0
+    .rodata:0x58a38c DATA XREF: FUN_0047e48c+0x4c0

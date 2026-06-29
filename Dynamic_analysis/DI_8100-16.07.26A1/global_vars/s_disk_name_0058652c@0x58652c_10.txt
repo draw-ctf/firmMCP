@@ -1,0 +1,18 @@
+Variable: s_disk_name_0058652c
+Address:  0x58652c
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x58652c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: usb_umount_asp (0x4553f8)
+    Xref:     0x45547c
+    Disasm: _addiu a1,a1,0x652c
+
+[*] All References (Address only):
+    .rodata:0x58652c DATA XREF: usb_umount_asp+0x84

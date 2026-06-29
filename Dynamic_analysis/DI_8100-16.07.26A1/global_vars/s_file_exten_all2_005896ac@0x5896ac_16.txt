@@ -1,0 +1,43 @@
+Variable: s_file_exten_all2_005896ac
+Address:  0x5896ac
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x5896ac .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: file_exten_data (0x4734fc)
+    Xref:     0x473584
+    Disasm: _addiu a0,a0,-0x6954
+
+    Function: file_exten_asp (0x473d78)
+    Xref:     0x4740c8
+    Disasm: _addiu a0,a0,-0x6954
+
+    Function: file_exten_asp (0x473d78)
+    Xref:     0x4743fc
+    Disasm: addiu a0,a0,-0x6954
+
+    Function: file_exten_asp (0x473d78)
+    Xref:     0x474468
+    Disasm: addiu a0,a0,-0x6954
+
+    Function: file_exten_asp (0x473d78)
+    Xref:     0x4742dc
+    Disasm: addiu a0,v0,-0x6954
+
+    Function: file_exten_asp (0x473d78)
+    Xref:     0x47434c
+    Disasm: addiu a0,v1,-0x6954
+
+[*] All References (Address only):
+    .rodata:0x5896ac DATA XREF: file_exten_data+0x88
+    .rodata:0x5896ac DATA XREF: file_exten_asp+0x350
+    .rodata:0x5896ac DATA XREF: file_exten_asp+0x684
+    .rodata:0x5896ac DATA XREF: file_exten_asp+0x6f0
+    .rodata:0x5896ac DATA XREF: file_exten_asp+0x564
+    .rodata:0x5896ac DATA XREF: file_exten_asp+0x5d4

@@ -1,0 +1,24 @@
+Variable: s_yyxz_add.sh_00583638
+Address:  0x583638
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x583638 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00438cd8 (0x438cd8)
+    Xref:     0x438f54
+    Disasm: _sw v0,0x2760(sp)
+
+    Function: restart_yyxz (0x438f70)
+    Xref:     0x43915c
+    Disasm: sw s8,0x17e0(sp)
+
+[*] All References (Address only):
+    .rodata:0x583638 DATA XREF: FUN_00438cd8+0x27c
+    .rodata:0x583638 DATA XREF: restart_yyxz+0x1ec
+    .rodata:0x583638 DATA XREF: 0x5cfacc

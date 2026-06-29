@@ -1,0 +1,18 @@
+Variable: s_{"email_en":"%s","email_to":"%s"_00587518
+Address:  0x587518
+Segment:  .rodata
+Size:     53 bytes
+--------------------
+
+Definition:
+.rodata:0x587518 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mail_filter_data (0x45e0d8)
+    Xref:     0x45e178
+    Disasm: addiu a1,a1,0x7518
+
+[*] All References (Address only):
+    .rodata:0x587518 DATA XREF: mail_filter_data+0xa0

@@ -1,0 +1,18 @@
+Variable: PTR_vpn_parms_005d7d24
+Address:  0x5d7d24
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7d24 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: vpn_client_data (0x46e188)
+    Xref:     0x46e1e4
+    Disasm: lw a0,-0x70fc(gp)
+
+[*] All References (Address only):
+    .got:0x5d7d24 DATA XREF: vpn_client_data+0x5c

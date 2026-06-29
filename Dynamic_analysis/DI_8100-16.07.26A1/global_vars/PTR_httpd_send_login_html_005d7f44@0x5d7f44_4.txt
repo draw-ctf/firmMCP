@@ -1,0 +1,23 @@
+Variable: PTR_httpd_send_login_html_005d7f44
+Address:  0x5d7f44
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7f44 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_user_auth_cookie (0x416810)
+    Xref:     0x4168e4
+    Disasm: _lw t9,-0x6edc(gp)
+
+    Function: httpd_user_auth_cookie (0x416810)
+    Xref:     0x416918
+    Disasm: lw t9,-0x6edc(gp)
+
+[*] All References (Address only):
+    .got:0x5d7f44 DATA XREF: httpd_user_auth_cookie+0xd4
+    .got:0x5d7f44 DATA XREF: httpd_user_auth_cookie+0x108

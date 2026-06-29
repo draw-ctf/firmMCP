@@ -1,0 +1,78 @@
+Variable: s_Error_reading_file_00580460
+Address:  0x580460
+Segment:  .rodata
+Size:     19 bytes
+--------------------
+
+Definition:
+.rodata:0x580460 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: restore_cgi (0x442408)
+    Xref:     0x442540
+    Disasm: move a2,s3
+
+    Function: put_file_cgi (0x425cd4)
+    Xref:     0x425da4
+    Disasm: move a2,s5
+
+    Function: upgrade_filter_cgi (0x45f4d4)
+    Xref:     0x45f5b0
+    Disasm: move a1,s4
+
+    Function: FUN_004705c4 (0x4705c4)
+    Xref:     0x4706dc
+    Disasm: addiu a2,a2,0x460
+
+    Function: sq_cgi (0x4501f0)
+    Xref:     0x4502b0
+    Disasm: move a2,s3
+
+    Function: FUN_004655e8 (0x4655e8)
+    Xref:     0x46578c
+    Disasm: move a2,s4
+
+    Function: FUN_00421594 (0x421594)
+    Xref:     0x4217a4
+    Disasm: _addiu a2,a2,0x460
+
+    Function: url_memberfile_cgi (0x481248)
+    Xref:     0x4813c4
+    Disasm: addiu a2,a2,0x460
+
+    Function: spqos_cgi (0x437620)
+    Xref:     0x437adc
+    Disasm: _addiu a2,a2,0x460
+
+    Function: FUN_0045cac8 (0x45cac8)
+    Xref:     0x45cc84
+    Disasm: addiu a2,a2,0x460
+
+    Function: mrprot_cgi (0x462b10)
+    Xref:     0x462f08
+    Disasm: _addiu a2,a2,0x460
+
+    Function: mrclfile_cgi (0x427bbc)
+    Xref:     0x427e74
+    Disasm: move a2,s3
+
+    Function: arpstsfile_cgi (0x43efb0)
+    Xref:     0x43f364
+    Disasm: addiu a2,a2,0x460
+
+[*] All References (Address only):
+    .rodata:0x580460 DATA XREF: restore_cgi+0x138
+    .rodata:0x580460 DATA XREF: put_file_cgi+0xd0
+    .rodata:0x580460 DATA XREF: upgrade_filter_cgi+0xdc
+    .rodata:0x580460 DATA XREF: FUN_004705c4+0x118
+    .rodata:0x580460 DATA XREF: sq_cgi+0xc0
+    .rodata:0x580460 DATA XREF: FUN_004655e8+0x1a4
+    .rodata:0x580460 DATA XREF: FUN_00421594+0x210
+    .rodata:0x580460 DATA XREF: url_memberfile_cgi+0x17c
+    .rodata:0x580460 DATA XREF: spqos_cgi+0x4bc
+    .rodata:0x580460 DATA XREF: FUN_0045cac8+0x1bc
+    .rodata:0x580460 DATA XREF: mrprot_cgi+0x3f8
+    .rodata:0x580460 DATA XREF: mrclfile_cgi+0x2b8
+    .rodata:0x580460 DATA XREF: arpstsfile_cgi+0x3b4

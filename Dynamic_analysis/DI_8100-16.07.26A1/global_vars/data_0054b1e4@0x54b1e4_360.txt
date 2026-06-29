@@ -1,0 +1,13 @@
+Variable: data_0054b1e4
+Address:  0x54b1e4
+Segment:  .rodata
+Size:     360 bytes
+--------------------
+
+Definition:
+.rodata:0x54b1e4 .byte 360
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

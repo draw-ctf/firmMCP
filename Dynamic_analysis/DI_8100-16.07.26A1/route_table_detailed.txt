@@ -1,0 +1,417 @@
+# D-Link DI-8100 Firmware v16.07.26A1 - Detailed Route Table
+# Generated from router.txt + jhttpd binary
+# Format: Entry Index | URL Path | Handler Address | Function Name
+====================================================================================================
+
+  0: js/public3.js                            -> 0x0046ea04 | public3_js
+  1: wansvpns.data                            -> 0x00432a10 | wansvpns_data
+  2: thd_group.data                           -> 0x00450df4 | thd_group_data
+  3: thd_group.asp                            -> 0x00451254 | thd_group_asp
+  4: thd_update.data                          -> 0x00450f50 | thd_update_data
+  5: thd_update.asp                           -> 0x004510b8 | thd_update_asp
+  6: mail_filter.data                         -> 0x0045e0d8 | mail_filter_data
+  7: mail_filter.asp                          -> 0x0045e1cc | mail_filter_asp
+  8: upgrade_filter.asp                       -> 0x0045f20c | upgrade_filter_asp
+  9: upgrade_filter.data                      -> 0x0045ef0c | upgrade_filter_data
+ 10: upgrade_filter.cgi                       -> 0x0045f4d4 | upgrade_filter_cgi
+ 11: ipsec_net.asp                            -> 0x0046c054 | ipsec_net_asp
+ 12: ipsec_net.data                           -> 0x0046bd2c | ipsec_net_data
+ 13: ipsec_state.data                         -> 0x0046cf88 | ipsec_state_data
+ 14: ipsec_state.asp                          -> 0x0046d188 | ipsec_state_asp
+ 15: ipsec_road.asp                           -> 0x0046b17c | ipsec_road_asp
+ 16: ipsec_road.data                          -> 0x0046ad50 | ipsec_road_data
+ 17: ipsec_l2tp.asp                           -> 0x0046b954 | ipsec_l2tp_asp
+ 18: ipsec_l2tp.data                          -> 0x0046b6c8 | ipsec_l2tp_data
+ 19: thd_member.data                          -> 0x0045160c | thd_member_data
+ 20: thd_member.asp                           -> 0x00451be0 | thd_member_asp
+ 21: thd_member.asp2                          -> 0x00452120 | thd_member_asp2
+ 22: thdgidlist.data                          -> 0x00451a08 | thdgid_list_data
+ 23: thd_member.cfg                           -> 0x00452918 | thd_member_txt
+ 24: thd_memberfile.cgi                       -> 0x00452a20 | thd_memberfile_cgi
+ 25: thdname_list.data                        -> 0x00467988 | thdname_list_data
+ 26: thdbase.data                             -> 0x00453028 | thdbase_data
+ 27: thdbase.asp                              -> 0x0045318c | thdbase_asp
+ 28: thdctlist.data                           -> 0x00468c54 | thdctlist_data
+ 29: nthdlist.data                            -> 0x00466fb4 | nthdlist_data
+ 30: shibie_enable.asp                        -> 0x0047485c | shibie_enable_asp
+ 31: shibie_enable.data                       -> 0x004746f4 | shibie_enable_data
+ 32: user_group.asp                           -> 0x0046ecec | user_group_asp
+ 33: user_group.data                          -> 0x0046ecd0 | user_group_data
+ 34: dns_group.asp                            -> 0x0046f484 | dns_group_asp
+ 35: dns_group.data                           -> 0x0046f320 | dns_group_data
+ 36: dns_member.asp                           -> 0x0046fcb4 | dns_member_asp
+ 37: dns_member.cfg                           -> 0x004704bc | dns_member_txt
+ 38: web_keyword.asp                          -> 0x00472664 | web_keyword_asp
+ 39: web_keyword.data                         -> 0x0047250c | web_keyword_data
+ 40: web_post.asp                             -> 0x00473628 | web_post_asp
+ 41: web_post.data                            -> 0x0047340c | web_post_data
+ 42: file_exten.asp                           -> 0x00473d78 | file_exten_asp
+ 43: file_exten.data                          -> 0x004734fc | file_exten_data
+ 44: ips_group.asp                            -> 0x00470744 | ips_group_asp
+ 45: ips_group.data                           -> 0x00470728 | ips_group_data
+ 46: shibie_group.data                        -> 0x00470f5c | shibie_group_data
+ 47: time_group.asp                           -> 0x00471298 | time_group_asp
+ 48: time_group.data                          -> 0x00471190 | time_group_data
+ 49: qos_type.asp                             -> 0x00461efc | qos_type_asp
+ 50: qos_type.data                            -> 0x00461d40 | qos_type_data
+ 51: mr_addr_update.data                      -> 0x0042932c | mr_addr_update_data
+ 52: mr_addr_update.asp                       -> 0x00429590 | mr_addr_update_asp
+ 53: mrprot.cfg                               -> 0x004629dc | mrprot_txt
+ 54: login.cgi                                -> 0x0041a6f4 | login_cgi
+ 55: login.data                               -> 0x004831d0 | login_data
+ 56: index.data                               -> 0x0048305c | dlink_index_data
+ 57: manage_1.data                            -> 0x00000000 | 
+ 58: manage_2.data                            -> 0x00419354 | webgl_data
+ 59: webgl.asp                                -> 0x00419514 | webgl_asp
+ 60: manage_3.data                            -> 0x0042c5c8 | upgrade_data
+ 61: reboot.asp                               -> 0x0044299c | reboot_asp
+ 62: reboot_bar.asp                           -> 0x00442a3c | reboot_bar_asp
+ 63: defaults.asp                             -> 0x00442850 | defaults_asp
+ 64: manage_4.data                            -> 0x00000000 | 
+ 65: menu_0_1.data                            -> 0x00439974 | ip_group_data
+ 66: ip_group.data                            -> 0x00439974 | ip_group_data
+ 67: ip_group.asp                             -> 0x00439a18 | ip_group_asp
+ 68: menu_0_2_1.data                          -> 0x00480070 | url_group_data
+ 69: url_group.data                           -> 0x00480070 | url_group_data
+ 70: url_group.asp                            -> 0x004801d0 | url_group_asp
+ 71: url_update.asp                           -> 0x00482bbc | url_update_asp
+ 72: url_update.data                          -> 0x00482a54 | url_update_data
+ 73: menu_0_2_2.data                          -> 0x004807f0 | url_member_data
+ 74: url_member.data                          -> 0x004807f0 | url_member_data
+ 75: url_member.asp                           -> 0x00480a04 | url_member_asp
+ 76: url_member.cfg                           -> 0x00481140 | url_member_txt
+ 77: url_memberfile.cgi                       -> 0x00481248 | url_memberfile_cgi
+ 78: urlgidlist.data                          -> 0x0048289c | urlgidlist_data
+ 79: menu_0_2_3.data                          -> 0x00481410 | url_rule_data
+ 80: url_rule.data                            -> 0x00481410 | url_rule_data
+ 81: url_rule.asp                             -> 0x00481784 | url_rule_asp
+ 82: menu_0_3_1.data                          -> 0x00426d20 | tgfiles_data
+ 83: tgfiles.data                             -> 0x00426d20 | tgfiles_data
+ 84: tg_org.cfg                               -> 0x00425fa0 | tg_org_html
+ 85: tgfile.asp                               -> 0x00426ae4 | tgfile_asp
+ 86: tgfile0.cgi                              -> 0x0042779c | tgfile0_cgi
+ 87: tgfile1.cgi                              -> 0x004277b8 | tgfile1_cgi
+ 88: tgfile2.cgi                              -> 0x004277d4 | tgfile2_cgi
+ 89: tgfile3.cgi                              -> 0x004277f0 | tgfile3_cgi
+ 90: tgfile4.cgi                              -> 0x0042780c | tgfile4_cgi
+ 91: tgfile5.cgi                              -> 0x00427828 | tgfile5_cgi
+ 92: tgfile6.cgi                              -> 0x00427844 | tgfile6_cgi
+ 93: tgfile7.cgi                              -> 0x00427860 | tgfile7_cgi
+ 94: tgfile.htm                               -> 0x00426964 | tgfile_htm
+ 95: menu_0_3_2.data                          -> 0x00426d7c | tggl_data
+ 96: tggl.data                                -> 0x00426d7c | tggl_data
+ 97: tggl.asp                                 -> 0x00426ee4 | tggl_asp
+ 98: menu_0_3_3.data                          -> 0x00453ef8 | sys_log_data
+ 99: sys_log.data                             -> 0x00453ef8 | sys_log_data
+100: menu_0_4_1.data                          -> 0x00438b64 | yyxz_data
+101: yyxz.data                                -> 0x00438b64 | yyxz_data
+102: chk_qq.asp                               -> 0x004680c0 | chk_qq_asp
+103: menu_0_4_2.data                          -> 0x00467e1c | chk_qq_data
+104: chk_qq.data                              -> 0x00467e1c | chk_qq_data
+105: yyxz.asp                                 -> 0x004391b4 | yyxz_dlink_asp
+106: menu_0_5.data                            -> 0x00438b64 | yyxz_data
+107: menu_0_6.data                            -> 0x00438b64 | yyxz_data
+108: menu_0_7.data                            -> 0x00438b64 | yyxz_data
+109: menu_1_1.data                            -> 0x00482de0 | menu_1_1_data
+110: menu_1_2_1.data                          -> 0x004187e0 | state_view_data
+111: state_view.data                          -> 0x004187e0 | state_view_data
+112: menu_1_2_2.data                          -> 0x004330cc | wanll_tu_data
+113: wanll_tu.data                            -> 0x004330cc | wanll_tu_data
+114: wan_connect.asp                          -> 0x00419e70 | wan_connect_asp
+115: dlink_sys_log.data                       -> 0x0045337c | dlink_sys_log_data
+116: dlink_sys_log.asp                        -> 0x004534d8 | dlink_sys_log_asp
+117: menu_1_3.data                            -> 0x00453ef8 | sys_log_data
+118: sys_log.asp                              -> 0x0045356c | sys_log_asp
+119: menu_1_3_3.data                          -> 0x0043ce80 | dbsrv_data
+120: dbsrv.asp                                -> 0x0043d0c4 | dbsrv_asp
+121: menu_1_4.data                            -> 0x0043fe80 | arp_list_data
+122: arp_list.data                            -> 0x0043fe80 | arp_list_data
+123: wakeup.asp                               -> 0x0042f61c | wakeup_asp
+124: ping.asp                                 -> 0x0042ed4c | ping_asp
+125: ping.data                                -> 0x0042eb1c | ping_data
+126: trace.asp                                -> 0x0042f2ac | trace_asp
+127: trace.data                               -> 0x0042f08c | trace_data
+128: menu_1_5_1.data                          -> 0x00433e80 | hilist_data
+129: hilist.data                              -> 0x00433e80 | hilist_data
+130: menu_1_5_1_1.data                        -> 0x004342fc | hictlist_data
+131: hictlist.data                            -> 0x004342fc | hictlist_data
+132: hictlistxx.data                          -> 0x00434d78 | hictlistxx_data
+133: hictlistxx2.data                         -> 0x00434814 | hictlistxx2_data
+134: shibie_id.data                           -> 0x004352e8 | shibie_id_data
+135: filter_new.asp                           -> 0x0047598c | xwgl_ref_asp
+136: filter_new.data                          -> 0x00475600 | xwgl_ref_data
+137: shibie_app.data                          -> 0x004752f4 | xwgl_get_node_data
+138: chk_qq_new.asp                           -> 0x00474aac | xwgl_bwr_asp
+139: chk_qq_new.data                          -> 0x004748b0 | xwgl_bwr_data
+140: menu_1_5_1_2.data                        -> 0x00435d3c | hixx_data
+141: hixx.data                                -> 0x00435d3c | hixx_data
+142: menu_1_5_1_3.data                        -> 0x004674c8 | thdinfo_list_data
+143: thdinfo_list.data                        -> 0x004674c8 | thdinfo_list_data
+144: menu_1_5_2.data                          -> 0x004467b4 | pppoe_list_data
+145: pppoe_list.data                          -> 0x004467b4 | pppoe_list_data
+146: menu_1_5_3.data                          -> 0x0044f73c | dhcp_list_data
+147: dhcp_list.data                           -> 0x0044f73c | dhcp_list_data
+148: menu_1_5_4.data                          -> 0x004360cc | qqlist_data
+149: qqlist.data                              -> 0x004360cc | qqlist_data
+150: menu_1_5_5.data                          -> 0x0044084c | webcon_data
+151: webcon.data                              -> 0x0044084c | webcon_data
+152: menu_1_5_6.data                          -> 0x00415860 | weblogin_data
+153: weblogin.data                            -> 0x00415860 | weblogin_data
+154: weblogin.asp                             -> 0x0041573c | weblogin_asp
+155: sendmsg.asp                              -> 0x004436b0 | hi_set_msg_asp
+156: pppoe_list_opt.asp                       -> 0x00446c48 | pppoe_list_opt_asp
+157: ip_position.asp                          -> 0x0043c508 | ip_position_asp
+158: hi_block.asp                             -> 0x004358b8 | hi_block_asp
+159: web_list_opt.asp                         -> 0x00448a1c | web_list_opt_asp
+160: web_user.data                            -> 0x00448230 | web_user_data
+161: menu_1_6.data                            -> 0x00000000 | 
+162: menu_2_1_1.data                          -> 0x0041e6ec | base_ident_data
+163: base_ident.data                          -> 0x0041e6ec | base_ident_data
+164: base_ident.asp                           -> 0x0041e7e4 | base_ident_asp
+165: menu_2_1_2.data                          -> 0x0041eb00 | base_time_data
+166: base_time.data                           -> 0x0041eb00 | base_time_data
+167: exec_service.asp                         -> 0x0041fe9c | base_exec_service_asp
+168: menu_2_1_3.data                          -> 0x00445708 | portset_data
+169: portset.data                             -> 0x00445708 | portset_data
+170: portset.asp                              -> 0x00445a4c | portset_asp
+171: menu_2_2.data                            -> 0x00000000 | 
+172: menu_2_3.data                            -> 0x0041b0f4 | base_network_data
+173: base_network.data                        -> 0x0041b0f4 | base_network_data
+174: menu_2_3_2.data                          -> 0x0045f834 | dnsc_list_data
+175: dnsc_list.data                           -> 0x0045f834 | dnsc_list_data
+176: menu_2_4.data                            -> 0x0041b0f4 | base_network_data
+177: menu_2_5.data                            -> 0x0041b0f4 | base_network_data
+178: base_network.asp                         -> 0x0041e374 | base_network1_asp
+179: menu_2_6_1.data                          -> 0x0042987c | port_mode_data
+180: port_mode.data                           -> 0x0042987c | port_mode_data
+181: port_mode.asp                            -> 0x00429a98 | port_mode_asp
+182: menu_2_6_2.data                          -> 0x00420410 | macset_data
+183: macset.data                              -> 0x00420410 | macset_data
+184: macset.asp                               -> 0x00420604 | macset_asp
+185: menu_3_1_1.data                          -> 0x0042127c | nat_base_data
+186: nat_base.data                            -> 0x0042127c | nat_base_data
+187: nat_base.asp                             -> 0x0042145c | nat_base_asp
+188: menu_3_1_2.data                          -> 0x00421938 | dmz_data
+189: dmz.data                                 -> 0x00421938 | dmz_data
+190: menu_3_1_3.data                          -> 0x00421a98 | nat_trig_data
+191: nat_trig.data                            -> 0x00421a98 | nat_trig_data
+192: menu_3_2.data                            -> 0x00420e0c | router_data
+193: router.data                              -> 0x00420e0c | router_data
+194: router.asp                               -> 0x00421170 | router_asp
+195: menu_3_3_1.data                          -> 0x00463d58 | mr_data
+196: mr.data                                  -> 0x00463d58 | mr_data
+197: menu_3_3_2.data                          -> 0x00428658 | mr_clips_data
+198: mr_clips.data                            -> 0x00428658 | mr_clips_data
+199: menu_3_3_3.data                          -> 0x00462f80 | mrprot_data
+200: mrprot.data                              -> 0x00462f80 | mrprot_data
+201: menu_3_3_4.data                          -> 0x004654b0 | mr_list_data
+202: mr_list.data                             -> 0x004654b0 | mr_list_data
+203: menu_3_3_5.data                          -> 0x00453ef8 | sys_log_data
+204: mr.asp                                   -> 0x00464530 | mr_asp
+205: mrclen.asp                               -> 0x004287ac | mrclen_asp
+206: mrclfile_del.asp                         -> 0x00427f48 | mrclfile_del_asp
+207: mrprot.asp                               -> 0x004632d4 | mrprot_asp
+208: menu_3_4.data                            -> 0x0045d244 | dns_url_data
+209: dns_url.data                             -> 0x0045d244 | dns_url_data
+210: dns_url.asp                              -> 0x0045da7c | dns_url_asp
+211: menu_3_5.data                            -> 0x00000000 | 
+212: menu_3_6.data                            -> 0x00429d34 | lan_vlan_data
+213: lan_vlan.data                            -> 0x00429d34 | lan_vlan_data
+214: lan_vlan.asp                             -> 0x00429ea8 | lan_vlan_asp
+215: menu_3_7.data                            -> 0x00424e4c | upnp_data
+216: upnp.data                                -> 0x00424e4c | upnp_data
+217: upnp_ctrl.asp                            -> 0x00425000 | upnp_ctrl_asp
+218: menu_3_8.data                            -> 0x0041ec8c | base_ddns_data
+219: base_ddns.data                           -> 0x0041ec8c | base_ddns_data
+220: ddns.asp                                 -> 0x0041f82c | ddns_asp
+221: menu_3_9.data                            -> 0x00465c40 | urlrd_data
+222: urlrd.data                               -> 0x00465c40 | urlrd_data
+223: urlrd.asp                                -> 0x00465db8 | urlrd_asp
+224: auth_org.cfg                             -> 0x00425fbc | auth_org_html
+225: ddate_notify_org.cfg                     -> 0x0042602c | ddate_notify_org_html
+226: ddate_org.cfg                            -> 0x00426048 | ddate_org_html
+227: notify_org.cfg                           -> 0x00426064 | notify_org_html
+228: menu_4_1.data                            -> 0x0044a60c | rzgl_data
+229: rzgl.data                                -> 0x0044a60c | rzgl_data
+230: rzgl.asp                                 -> 0x0044b000 | rzgl_asp
+231: filegl.asp                               -> 0x0044ca64 | filegl_asp
+232: menu_4_2.data                            -> 0x00454598 | radius_data
+233: radius.data                              -> 0x00454598 | radius_data
+234: radius.asp                               -> 0x00454788 | radius_asp
+235: menu_4_3.data                            -> 0x00445cb0 | pppoe_base_data
+236: pppoe_base.data                          -> 0x00445cb0 | pppoe_base_data
+237: pppoe_base.asp                           -> 0x00446024 | pppoe_base_asp
+238: menu_4_4.data                            -> 0x00449070 | user_data
+239: user.data                                -> 0x00449070 | user_data
+240: user.asp                                 -> 0x0044923c | user_asp
+241: usernamedown.asp                         -> 0x0044f308 | usernamedown_asp
+242: menu_4_5.data                            -> 0x00444fd0 | qj_data
+243: qj.data                                  -> 0x00444fd0 | qj_data
+244: qj.asp                                   -> 0x00445148 | qj_asp
+245: menu_5_1_1.data                          -> 0x004201f4 | tcgl_data
+246: tcgl.data                                -> 0x004201f4 | tcgl_data
+247: menu_5_1_2.data                          -> 0x0043b274 | ddos_data
+248: ddos.data                                -> 0x0043b274 | ddos_data
+249: wan_ping.asp                             -> 0x0045df10 | wan_ping_asp
+250: wan_ping.data                            -> 0x0045e05c | wan_ping_data
+251: ddos.asp                                 -> 0x0043b484 | ddos_asp
+252: menu_5_2.data                            -> 0x00439e04 | ctxz_data
+253: ctxz.data                                -> 0x00439e04 | ctxz_data
+254: ctxz.asp                                 -> 0x00439fa8 | ctxz_asp
+255: menu_5_3_1.data                          -> 0x0043f49c | arp_st_data
+256: arp_st.data                              -> 0x0043f49c | arp_st_data
+257: menu_5_3_2.data                          -> 0x0043fe80 | arp_list_data
+258: arp_list.data                            -> 0x0043fe80 | arp_list_data
+259: arp_static.asp                           -> 0x0043f658 | arp_st_asp
+260: find_mac.asp                             -> 0x0043fc08 | find_mac_asp
+261: arp_list_st.asp                          -> 0x004402f0 | arp_list_st_asp
+262: menu_5_4_1.data                          -> 0x0043e370 | arp_sys_data
+263: arp_sys.data                             -> 0x0043e370 | arp_sys_data
+264: menu_5_4_2.data                          -> 0x00453ef8 | sys_log_data
+265: arp_sys.asp                              -> 0x0043e550 | arp_sys_asp
+266: menu_5_5_1.data                          -> 0x00453ef8 | sys_log_data
+267: menu_5_5_2.data                          -> 0x00453ef8 | sys_log_data
+268: menu_5_6.data                            -> 0x00461308 | macfilter_data
+269: macfilter.data                           -> 0x00461308 | macfilter_data
+270: mac_filter.asp                           -> 0x00461538 | 
+271: menu_5_7.data                            -> 0x00460184 | acc_data
+272: acc.data                                 -> 0x00460184 | acc_data
+273: acc.asp                                  -> 0x00460324 | acc_asp
+274: menu_6_1.data                            -> 0x0042f880 | qos_data
+275: qos.data                                 -> 0x0042f880 | qos_data
+276: qos.asp                                  -> 0x0042fc90 | qos_asp
+277: qos_restart.asp                          -> 0x004314e4 | qos_restart_asp
+278: menu_6_2.data                            -> 0x00437b54 | qos_xianz_data
+279: menu_6_2_new.data                        -> 0x00437b54 | qos_xianz_data
+280: menu_6_3_new.data                        -> 0x0043835c | qos_baoz_data
+281: qos_xianz.data                           -> 0x00437b54 | qos_xianz_data
+282: qos_xianz.asp                            -> 0x00437b74 | qos_xianz_asp
+283: menu_6_3.data                            -> 0x0043835c | qos_baoz_data
+284: qos_baoz.data                            -> 0x0043835c | qos_baoz_data
+285: qos_baoz.asp                             -> 0x0043837c | qos_baoz_asp
+286: menu_7_1.data                            -> 0x00425714 | ovpn_data
+287: ovpn.data                                -> 0x00425714 | ovpn_data
+288: ovpn.asp                                 -> 0x00425620 | ovpn_asp
+289: menu_7_2.data                            -> 0x00425868 | ovpn_state_data
+290: ovpn_data.data                           -> 0x00425868 | ovpn_state_data
+291: menu_7_3.data                            -> 0x00000000 | 
+292: ovpn_def.asp                             -> 0x004264b0 | ovpn_def_asp
+293: menu_7_4.data                            -> 0x00453ef8 | sys_log_data
+294: jingx.asp                                -> 0x004454f4 | jingx_asp
+295: jingx.data                               -> 0x00445320 | jingx_data
+296: vpn_connect.asp                          -> 0x0046e7b0 | vpn_connect_asp
+297: vpn_state.data                           -> 0x0046e698 | vpn_state_data
+298: vpn_client.data                          -> 0x0046e188 | vpn_client_data
+299: vpn_client.asp                           -> 0x0046e300 | vpn_client_asp
+300: vpn_user.data                            -> 0x0046d4c4 | vpn_user_data
+301: vpn_user.asp                             -> 0x0046d6f0 | vpn_user_asp
+302: vpn.asp                                  -> 0x0046ab7c | vpn_asp
+303: vpn.data                                 -> 0x0046aa40 | vpn_data
+304: menu_8_6.data                            -> 0x0046a020 | wx_mode_data
+305: menu_8_6.asp                             -> 0x0046a0e0 | wx_mode_asp
+306: menu_9_1.data                            -> 0x00000000 | 
+307: ca.crt                                   -> 0x00426230 | ca_crt
+308: server.crt                               -> 0x00426370 | server_crt
+309: server.key                               -> 0x00426410 | server_key
+310: dh1024.pem                               -> 0x004262d0 | dh1024_pem
+311: ca_crt.cgi                               -> 0x00426250 | ca_crt_cgi
+312: dh1024_pem.cgi                           -> 0x004262f0 | dh1024_pem_cgi
+313: server_crt.cgi                           -> 0x00426390 | server_crt_cgi
+314: server_key.cgi                           -> 0x00426430 | server_key_cgi
+315: dianxin.cfg                              -> 0x00428578 | dianxin_txt
+316: wangtong.cfg                             -> 0x00428598 | wangtong_txt
+317: yidong.cfg                               -> 0x004285b8 | yidong_txt
+318: jiaoyu.cfg                               -> 0x004285d8 | jiaoyu_txt
+319: other.cfg                                -> 0x004285f8 | other_txt
+320: ziding1.cfg                              -> 0x00428618 | ziding1_txt
+321: ziding2.cfg                              -> 0x00428638 | ziding2_txt
+322: users.cfg                                -> 0x00447514 | users_txt
+323: arpss.cfg                                -> 0x0043eea8 | arpsts_txt
+324: dlinkparm.cfg                            -> 0x004421c4 | wayosparm_cfg
+325: url_member.cfg                           -> 0x00481140 | url_member_txt
+326: clgz.cfg                                 -> 0x004629dc | mrprot_txt
+327: mrcl_dianxin.cgi                         -> 0x004281e4 | mrcl_dianxin_cgi
+328: mrcl_wangtong.cgi                        -> 0x00428208 | mrcl_wangtong_cgi
+329: mrcl_yidong.cgi                          -> 0x0042822c | mrcl_yidong_cgi
+330: mrcl_jiaoyu.cgi                          -> 0x00428250 | mrcl_jiaoyu_cgi
+331: mrcl_other.cgi                           -> 0x00428274 | mrcl_other_cgi
+332: mrcl_ziding1.cgi                         -> 0x00428298 | mrcl_ziding1_cgi
+333: mrcl_ziding2.cgi                         -> 0x00428554 | mrcl_ziding2_cgi
+334: mrprot.cgi                               -> 0x00462b10 | mrprot_cgi
+335: tongguang.cgi                            -> 0x0044ecf8 | tongguang_cgi
+336: webauthfile.cgi                          -> 0x0044ba68 | webauthfile_cgi
+337: ddatefile.cgi                            -> 0x0044c570 | ddatefile_cgi
+338: ddate_notifyfile.cgi                     -> 0x0044c8a0 | ddate_notifyfile_cgi
+339: usersfile.cgi                            -> 0x004477d0 | usersfile_cgi
+340: arpstsfile.cgi                           -> 0x0043efb0 | arpstsfile_cgi
+341: upfile.cgi                               -> 0x0042da50 | upfile_cgi
+342: restore.cgi                              -> 0x00442408 | restore_cgi
+343: ct_destroy.asp                           -> 0x00435a54 | ct_destroy_asp
+344: arpsts.cfg                               -> 0x0043eea8 | arpsts_txt
+345: set1.data                                -> 0x0048323c | shut_set_data
+346: shutset.asp                              -> 0x004835f8 | shut_set_asp
+347: ddate.data                               -> 0x0044ad2c | ddate_data
+348: notify.htm                               -> 0x0044cc2c | notify_htm
+349: ddate.htm                                -> 0x0044bdf0 | ddate_htm
+350: user_ddate.data                          -> 0x0044c4c8 | user_ddate_data
+351: ddate_notify.htm                         -> 0x0044c734 | ddate_notify_htm
+352: auth.htm                                 -> 0x0044b8fc | auth_htm
+353: flow_warn.htm                            -> 0x0044c198 | flow_warn_htm
+354: flow_warn_file.cgi                       -> 0x0044c304 | flow_warn_file_cgi
+355: flow_warn.data                           -> 0x0044bf5c | flow_warn_data
+356: msg.data                                 -> 0x00443a48 | msg_data
+357: msg.asp                                  -> 0x00443920 | msg_asp
+358: sendmsg.asp                              -> 0x004436b0 | hi_set_msg_asp
+359: pppoe_help.data                          -> 0x00450c94 | pppoe_help_data
+360: userinfo.data                            -> 0x0044f3d4 | userinfo_data
+361: userinfo.asp                             -> 0x0044eebc | userinfo_asp
+362: notify.asp                               -> 0x0044dbfc | notify_asp
+363: auth.asp                                 -> 0x0044e740 | auth_asp
+364: auth.data                                -> 0x0044e148 | auth_data
+365: user_sms.data                            -> 0x0045c04c | user_sms_data
+366: user_sms.asp                             -> 0x0045c2ac | user_sms_asp
+367: rd.data                                  -> 0x004267a8 | rd_data
+368: js/menu.js                               -> 0x00483988 | dlink_menu_js
+369: usb_all.data                             -> 0x00454f4c | usb_all_data
+370: usb_umount.asp                           -> 0x004553f8 | usb_umount_asp
+371: usb_paswd.asp                            -> 0x00455754 | usb_paswd_asp
+372: bug_info.data                            -> 0x00450d8c | bug_info_data
+373: errinfo.asp                              -> 0x0044d5d0 | errinfo_asp
+374: errinfo.htm                              -> 0x0044d234 | errinfo_htm
+375: msp_info.htm                             -> 0x0044d74c | msp_info_htm
+376: sq.data                                  -> 0x00450718 | sq_data
+377: sq.cgi                                   -> 0x004501f0 | sq_cgi
+378: sqeriyoc0re.asp                          -> 0x00450a9c | sq_asp
+379: sqnum.asp                                -> 0x004509e8 | sqnum_asp
+380: saveparm_usb.asp                         -> 0x00440a60 | saveparm_usb_asp
+381: restore_usb.cgi                          -> 0x00440f58 | restore_usb_cgi
+382: menu_nat_more.data                       -> 0x00423664 | menu_nat_more_data
+383: menu_nat_more.asp                        -> 0x004241a4 | menu_nat_more_asp
+384: menu_nat.data                            -> 0x00421b44 | menu_nat_data
+385: menu_nat.asp                             -> 0x004221bc | menu_nat_asp
+386: usb_3g.data                              -> 0x004559e8 | wan_3g_data
+387: usb_3g.asp                               -> 0x00455c78 | wan_3g_set
+388: usb_3g_status.data                       -> 0x0045621c | usb_3g_status_data
+389: usb_3g_connect.asp                       -> 0x004564c8 | usb_3g_connect_asp
+390: auto_reboot.data                         -> 0x0042a098 | auto_reboot_data
+391: auto_reboot.asp                          -> 0x0042a180 | auto_reboot_asp
+392: jianbin_exception.asp                    -> 0x0042a3b4 | jianbin_exception_asp
+393: jianbin_exception.data                   -> 0x0042a2c0 | jianbin_exception_data
+394: wayos_guanggao.data                      -> 0x0046a26c | wayos_guanggao_data
+395: wayos_guanggao.asp                       -> 0x0046a438 | wayos_guanggao_asp
+396: dns_tebie.asp                            -> 0x0045de08 | dns_tebie_asp
+397: dns_tebie.data                           -> 0x0045cd80 | dns_tebie_data
+398: wan_line_detection.asp                   -> 0x004253f0 | wan_line_detection_asp
+399: huser.data                               -> 0x00419820 | huser_data
+400: huser.asp                                -> 0x004198ac | huser_asp
+401: install.htm                              -> 0x0044cd98 | install_htm
+402: installfile.cgi                          -> 0x0044bc2c | installfile_cgi
+403: upgrade_filter_auto.data                 -> 0x00459ad4 | upgrade_filter_auto_data
+404: upgrade_filter_auto.asp                  -> 0x00459c78 | upgrade_filter_auto_asp
+405: upgrade_filter_now.asp                   -> 0x00459ff0 | upgrade_filter_now_asp
+406: user_list_down.asp                       -> 0x0045ba98 | user_list_down_asp
+407: switch_port_speed.data                   -> 0x0045be1c | switch_port_speed_data
+408: switch_port_speed.asp                    -> 0x0045bec8 | switch_port_speed_asp
+
+Total routes: 409
+Functions mapped: 730

@@ -1,0 +1,18 @@
+Variable: PTR_getWscProfile_005d7ad4
+Address:  0x5d7ad4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7ad4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e6b8
+    Disasm: lw t9,-0x734c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7ad4 DATA XREF: FUN_0047e48c+0x22c

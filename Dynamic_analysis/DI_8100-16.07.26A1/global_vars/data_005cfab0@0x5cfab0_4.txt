@@ -1,0 +1,13 @@
+Variable: data_005cfab0
+Address:  0x5cfab0
+Segment:  .data.rel.ro
+Size:     4 bytes
+--------------------
+
+Definition:
+.data.rel.ro:0x5cfab0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

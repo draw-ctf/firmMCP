@@ -1,0 +1,23 @@
+Variable: PTR_get_client_info_005d78f0
+Address:  0x5d78f0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d78f0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: macset_data (0x420410)
+    Xref:     0x420520
+    Disasm: lw t9,-0x7530(gp)
+
+    Function: base_network_data (0x41b0f4)
+    Xref:     0x41b314
+    Disasm: lw t9,-0x7530(gp)
+
+[*] All References (Address only):
+    .got:0x5d78f0 DATA XREF: macset_data+0x110
+    .got:0x5d78f0 DATA XREF: base_network_data+0x220

@@ -1,0 +1,48 @@
+Variable: PTR_httpd_formdata_parse_005d768c
+Address:  0x5d768c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d768c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_do_recv (0x4110e4)
+    Xref:     0x411500
+    Disasm: _lw t9,-0x7794(gp)
+
+    Function: httpd_do_recv (0x4110e4)
+    Xref:     0x411340
+    Disasm: _lw t9,-0x7794(gp)
+
+    Function: httpd_do_recv (0x4110e4)
+    Xref:     0x41134c
+    Disasm: lw t9,-0x7794(gp)
+
+    Function: httpd_do_recv (0x4110e4)
+    Xref:     0x411748
+    Disasm: lw t9,-0x7794(gp)
+
+    Function: httpd_dowith_post (0x40e1c8)
+    Xref:     0x40e29c
+    Disasm: lw t9,-0x7794(gp)
+
+    Function: httpd_dowith_get (0x410e48)
+    Xref:     0x41104c
+    Disasm: _lw t9,-0x7794(gp)
+
+    Function: httpd_dowith_get (0x410e48)
+    Xref:     0x411058
+    Disasm: lw t9,-0x7794(gp)
+
+[*] All References (Address only):
+    .got:0x5d768c DATA XREF: httpd_do_recv+0x41c
+    .got:0x5d768c DATA XREF: httpd_do_recv+0x25c
+    .got:0x5d768c DATA XREF: httpd_do_recv+0x268
+    .got:0x5d768c DATA XREF: httpd_do_recv+0x664
+    .got:0x5d768c DATA XREF: httpd_dowith_post+0xd4
+    .got:0x5d768c DATA XREF: httpd_dowith_get+0x204
+    .got:0x5d768c DATA XREF: httpd_dowith_get+0x210

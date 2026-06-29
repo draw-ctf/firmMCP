@@ -1,0 +1,19 @@
+Variable: s_dhcp_dns1_0057f914
+Address:  0x57f914
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x57f914 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41bbd0
+    Disasm: sw a1,0xc(a3)
+
+[*] All References (Address only):
+    .rodata:0x57f914 DATA XREF: lan_webset+0x70
+    .rodata:0x57f914 DATA XREF: 0x5d44ac

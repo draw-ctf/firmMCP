@@ -1,0 +1,18 @@
+Variable: PTR_sys_runinfo_get_005d7874
+Address:  0x5d7874
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7874 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: menu_1_1_data (0x482de0)
+    Xref:     0x482e9c
+    Disasm: lw t9,-0x75ac(gp)
+
+[*] All References (Address only):
+    .got:0x5d7874 DATA XREF: menu_1_1_data+0xbc

@@ -1,0 +1,18 @@
+Variable: PTR_bug_meminfo_005d742c
+Address:  0x5d742c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d742c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: bug_info_data (0x450d8c)
+    Xref:     0x450da8
+    Disasm: lw t9,-0x79f4(gp)
+
+[*] All References (Address only):
+    .got:0x5d742c DATA XREF: bug_info_data+0x1c

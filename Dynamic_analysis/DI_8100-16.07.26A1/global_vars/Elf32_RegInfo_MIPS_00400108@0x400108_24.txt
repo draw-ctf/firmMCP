@@ -1,0 +1,15 @@
+Variable: Elf32_RegInfo_MIPS_00400108
+Address:  0x400108
+Segment:  .reginfo
+Size:     24 bytes
+--------------------
+
+Definition:
+.reginfo:0x400108 .byte 24
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    .reginfo:0x400108 DATA XREF: 0x40007c
+    .reginfo:0x400108 DATA XREF: 0x5c

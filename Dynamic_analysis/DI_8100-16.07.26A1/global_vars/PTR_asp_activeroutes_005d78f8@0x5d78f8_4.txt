@@ -1,0 +1,18 @@
+Variable: PTR_asp_activeroutes_005d78f8
+Address:  0x5d78f8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d78f8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: router_data (0x420e0c)
+    Xref:     0x420ec8
+    Disasm: lw t9,-0x7528(gp)
+
+[*] All References (Address only):
+    .got:0x5d78f8 DATA XREF: router_data+0xbc

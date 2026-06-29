@@ -1,0 +1,14 @@
+Variable: s_log/urlrd_log/urlrd.log_0058841c
+Address:  0x58841c
+Segment:  .rodata
+Size:     24 bytes
+--------------------
+
+Definition:
+.rodata:0x58841c .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    .rodata:0x58841c DATA XREF: 0x5d4b20

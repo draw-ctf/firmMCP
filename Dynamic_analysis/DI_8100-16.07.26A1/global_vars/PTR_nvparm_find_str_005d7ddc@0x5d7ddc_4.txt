@@ -1,0 +1,63 @@
+Variable: PTR_nvparm_find_str_005d7ddc
+Address:  0x5d7ddc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7ddc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: file_exten_asp (0x473d78)
+    Xref:     0x474484
+    Disasm: lw t9,-0x7044(gp)
+
+    Function: xwgl_ref_asp (0x47598c)
+    Xref:     0x475efc
+    Disasm: lw t9,-0x7044(gp)
+
+    Function: menu_nat_asp (0x4221bc)
+    Xref:     0x4227a0
+    Disasm: lw t9,-0x7044(gp)
+
+    Function: menu_nat_more_asp (0x4241a4)
+    Xref:     0x424908
+    Disasm: lw t9,-0x7044(gp)
+
+    Function: web_post_asp (0x473628)
+    Xref:     0x473ca4
+    Disasm: lw t9,-0x7044(gp)
+
+    Function: spqos_cgi (0x437620)
+    Xref:     0x4378f4
+    Disasm: lw t9,-0x7044(gp)
+
+    Function: spqos_asp (0x436680)
+    Xref:     0x43730c
+    Disasm: lw t9,-0x7044(gp)
+
+    Function: xwgl_bwr_asp (0x474aac)
+    Xref:     0x475208
+    Disasm: lw t9,-0x7044(gp)
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x44141c
+    Disasm: lw t9,-0x7044(gp)
+
+    Function: mrprot_cgi (0x462b10)
+    Xref:     0x462d24
+    Disasm: lw t9,-0x7044(gp)
+
+[*] All References (Address only):
+    .got:0x5d7ddc DATA XREF: file_exten_asp+0x70c
+    .got:0x5d7ddc DATA XREF: xwgl_ref_asp+0x570
+    .got:0x5d7ddc DATA XREF: menu_nat_asp+0x5e4
+    .got:0x5d7ddc DATA XREF: menu_nat_more_asp+0x764
+    .got:0x5d7ddc DATA XREF: web_post_asp+0x67c
+    .got:0x5d7ddc DATA XREF: spqos_cgi+0x2d4
+    .got:0x5d7ddc DATA XREF: spqos_asp+0xc8c
+    .got:0x5d7ddc DATA XREF: xwgl_bwr_asp+0x75c
+    .got:0x5d7ddc DATA XREF: restore_usb_cgi+0x4c4
+    .got:0x5d7ddc DATA XREF: mrprot_cgi+0x214

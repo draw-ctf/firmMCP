@@ -1,0 +1,13 @@
+Variable: data_00518e5a
+Address:  0x518e5a
+Segment:  .rodata
+Size:     1374 bytes
+--------------------
+
+Definition:
+.rodata:0x518e5a .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

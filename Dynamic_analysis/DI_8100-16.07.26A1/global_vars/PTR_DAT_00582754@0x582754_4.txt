@@ -1,0 +1,23 @@
+Variable: PTR_DAT_00582754
+Address:  0x582754
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x582754 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: ping_asp (0x42ed4c)
+    Xref:     0x42ee40
+    Disasm: addiu a1,a1,0x2754
+
+    Function: trace_asp (0x42f2ac)
+    Xref:     0x42f39c
+    Disasm: addiu a1,a1,0x2754
+
+[*] All References (Address only):
+    .rodata:0x582754 DATA XREF: ping_asp+0xf4
+    .rodata:0x582754 DATA XREF: trace_asp+0xf0

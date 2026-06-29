@@ -1,0 +1,18 @@
+Variable: s_l2tp_vpn_users_00589030
+Address:  0x589030
+Segment:  .rodata
+Size:     15 bytes
+--------------------
+
+Definition:
+.rodata:0x589030 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: vpn_user_data (0x46d4c4)
+    Xref:     0x46d5fc
+    Disasm: addiu a0,v0,-0x6fd0
+
+[*] All References (Address only):
+    .rodata:0x589030 DATA XREF: vpn_user_data+0x138

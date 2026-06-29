@@ -1,0 +1,43 @@
+Variable: s_/var/log/messages_0058621c
+Address:  0x58621c
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x58621c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: dlink_sys_log_asp (0x4534d8)
+    Xref:     0x45350c
+    Disasm: _addiu a0,a0,0x621c
+
+    Function: sys_log_asp (0x45356c)
+    Xref:     0x45371c
+    Disasm: _addiu a0,a0,0x621c
+
+    Function: sys_log_data (0x453ef8)
+    Xref:     0x454444
+    Disasm: addiu a0,a0,0x621c
+
+    Function: sys_log_data (0x453ef8)
+    Xref:     0x454560
+    Disasm: _addiu a0,a0,0x621c
+
+    Function: export_read_sysmessage_file (0x459350)
+    Xref:     0x4593a0
+    Disasm: addiu a0,a0,0x621c
+
+    Function: read_vpnmessage_file (0x453774)
+    Xref:     0x4537bc
+    Disasm: addiu a0,a0,0x621c
+
+[*] All References (Address only):
+    .rodata:0x58621c DATA XREF: dlink_sys_log_asp+0x34
+    .rodata:0x58621c DATA XREF: sys_log_asp+0x1b0
+    .rodata:0x58621c DATA XREF: sys_log_data+0x54c
+    .rodata:0x58621c DATA XREF: sys_log_data+0x668
+    .rodata:0x58621c DATA XREF: export_read_sysmessage_file+0x50
+    .rodata:0x58621c DATA XREF: read_vpnmessage_file+0x48

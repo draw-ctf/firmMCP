@@ -1,0 +1,33 @@
+Variable: s_"%s":"%s",_0057f934
+Address:  0x57f934
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x57f934 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: get_wan_nvarms (0x41a8a4)
+    Xref:     0x41aa98
+    Disasm: addiu a1,a1,-0x6cc
+
+    Function: get_nvarms (0x41a100)
+    Xref:     0x41a190
+    Disasm: _addiu a1,s7,-0x6cc
+
+    Function: FUN_0041a23c (0x41a23c)
+    Xref:     0x41a2d0
+    Disasm: _addiu a1,v0,-0x6cc
+
+    Function: get_vpn_nvarms (0x46dad0)
+    Xref:     0x46dbbc
+    Disasm: _addiu a1,s7,-0x6cc
+
+[*] All References (Address only):
+    .rodata:0x57f934 DATA XREF: get_wan_nvarms+0x1f4
+    .rodata:0x57f934 DATA XREF: get_nvarms+0x90
+    .rodata:0x57f934 DATA XREF: FUN_0041a23c+0x94
+    .rodata:0x57f934 DATA XREF: get_vpn_nvarms+0xec

@@ -1,0 +1,23 @@
+Variable: PTR_httpd_get_cgi_005d7518
+Address:  0x5d7518
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7518 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_dowith_post (0x40e1c8)
+    Xref:     0x40e250
+    Disasm: lw t9,-0x7908(gp)
+
+    Function: httpd_set_xx (0x4176d4)
+    Xref:     0x41772c
+    Disasm: _lw t9,-0x7908(gp)
+
+[*] All References (Address only):
+    .got:0x5d7518 DATA XREF: httpd_dowith_post+0x88
+    .got:0x5d7518 DATA XREF: httpd_set_xx+0x58

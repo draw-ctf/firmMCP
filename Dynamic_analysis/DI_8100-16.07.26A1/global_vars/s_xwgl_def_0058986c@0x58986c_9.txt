@@ -1,0 +1,23 @@
+Variable: s_xwgl_def_0058986c
+Address:  0x58986c
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x58986c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: xwgl_ref_asp (0x47598c)
+    Xref:     0x476048
+    Disasm: _addiu a0,a0,-0x6794
+
+    Function: xwgl_ref_data (0x475600)
+    Xref:     0x47565c
+    Disasm: addiu a0,a0,-0x6794
+
+[*] All References (Address only):
+    .rodata:0x58986c DATA XREF: xwgl_ref_asp+0x6bc
+    .rodata:0x58986c DATA XREF: xwgl_ref_data+0x5c

@@ -1,0 +1,28 @@
+Variable: PTR_syslog_005d75d0
+Address:  0x5d75d0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d75d0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_004132b4 (0x4132b4)
+    Xref:     0x4132d4
+    Disasm: lw t9,-0x7850(gp)
+
+    Function: FUN_004132b4 (0x4132b4)
+    Xref:     0x4132f8
+    Disasm: lw t9,-0x7850(gp)
+
+    Function: FUN_004132b4 (0x4132b4)
+    Xref:     0x41331c
+    Disasm: lw t9,-0x7850(gp)
+
+[*] All References (Address only):
+    .got:0x5d75d0 DATA XREF: FUN_004132b4+0x20
+    .got:0x5d75d0 DATA XREF: FUN_004132b4+0x44
+    .got:0x5d75d0 DATA XREF: FUN_004132b4+0x68

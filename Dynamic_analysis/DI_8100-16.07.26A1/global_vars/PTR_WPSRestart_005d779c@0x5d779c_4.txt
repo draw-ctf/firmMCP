@@ -1,0 +1,23 @@
+Variable: PTR_WPSRestart_005d779c
+Address:  0x5d779c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d779c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e91c
+    Disasm: lw t9,-0x7684(gp)
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x479210
+    Disasm: lw t9,-0x7684(gp)
+
+[*] All References (Address only):
+    .got:0x5d779c DATA XREF: FUN_0047e48c+0x490
+    .got:0x5d779c DATA XREF: FUN_00478774+0xa9c

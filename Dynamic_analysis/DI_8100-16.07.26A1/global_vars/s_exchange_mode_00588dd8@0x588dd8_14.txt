@@ -1,0 +1,18 @@
+Variable: s_exchange_mode_00588dd8
+Address:  0x588dd8
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x588dd8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_net_asp (0x46c054)
+    Xref:     0x46c340
+    Disasm: _addiu a1,a1,-0x7228
+
+[*] All References (Address only):
+    .rodata:0x588dd8 DATA XREF: ipsec_net_asp+0x2ec

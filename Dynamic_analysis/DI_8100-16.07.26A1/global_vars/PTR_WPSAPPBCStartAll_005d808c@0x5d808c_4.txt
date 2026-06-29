@@ -1,0 +1,18 @@
+Variable: PTR_WPSAPPBCStartAll_005d808c
+Address:  0x5d808c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d808c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: goaSigHandler (0x47f050)
+    Xref:     0x47f05c
+    Disasm: lw t9,-0x6d94(gp)
+
+[*] All References (Address only):
+    .got:0x5d808c DATA XREF: goaSigHandler+0xc

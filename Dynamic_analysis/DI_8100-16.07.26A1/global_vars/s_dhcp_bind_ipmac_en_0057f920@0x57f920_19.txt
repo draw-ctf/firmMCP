@@ -1,0 +1,19 @@
+Variable: s_dhcp_bind_ipmac_en_0057f920
+Address:  0x57f920
+Segment:  .rodata
+Size:     19 bytes
+--------------------
+
+Definition:
+.rodata:0x57f920 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41bbf8
+    Disasm: sw v1,0x0(a3)
+
+[*] All References (Address only):
+    .rodata:0x57f920 DATA XREF: lan_webset+0x98
+    .rodata:0x57f920 DATA XREF: 0x5d44b0

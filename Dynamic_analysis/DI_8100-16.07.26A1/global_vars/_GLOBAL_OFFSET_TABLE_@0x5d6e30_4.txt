@@ -1,0 +1,1781 @@
+Variable: _GLOBAL_OFFSET_TABLE_
+Address:  0x5d6e30
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6e30 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: sleep (0x484050)
+    Xref:     0x484050
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: __uClibc_main (0x484850)
+    Xref:     0x484850
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: sysinfo (0x484060)
+    Xref:     0x484060
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: restart_url (0x484860)
+    Xref:     0x484860
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: inet_aton (0x484870)
+    Xref:     0x484870
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: url_gid_member_get (0x484880)
+    Xref:     0x484880
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: init_timer (0x484070)
+    Xref:     0x484070
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: fopen (0x484890)
+    Xref:     0x484890
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: restart_wlan (0x484080)
+    Xref:     0x484080
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_nv_get_def (0x484090)
+    Xref:     0x484090
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: nvparm_mod_str (0x4848a0)
+    Xref:     0x4848a0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: vpn_user_add (0x4840a0)
+    Xref:     0x4840a0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: nvram_get (0x4848b0)
+    Xref:     0x4848b0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: strtoul (0x4840b0)
+    Xref:     0x4840b0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: localtime (0x4848c0)
+    Xref:     0x4848c0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: add_cgi_dns_to_kernel (0x4840c0)
+    Xref:     0x4840c0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: memset (0x4848d0)
+    Xref:     0x4848d0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_parm_get (0x4840d0)
+    Xref:     0x4840d0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: set_link_status_by_id (0x4848e0)
+    Xref:     0x4848e0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: read_log_data (0x4840e0)
+    Xref:     0x4840e0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: nvram_unset (0x4848f0)
+    Xref:     0x4848f0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: read_ovpn_file (0x4840f0)
+    Xref:     0x4840f0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: create_dir2 (0x484900)
+    Xref:     0x484900
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: socket (0x484100)
+    Xref:     0x484100
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: url_memberfile_buf (0x484110)
+    Xref:     0x484110
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: user_get_ddate (0x484910)
+    Xref:     0x484910
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: readdir (0x484120)
+    Xref:     0x484120
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: link_up_check (0x484920)
+    Xref:     0x484920
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: nvparm_find_str (0x484130)
+    Xref:     0x484130
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: restart_third_rzgl (0x484930)
+    Xref:     0x484930
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: MacToStr (0x484140)
+    Xref:     0x484140
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: fflush (0x484150)
+    Xref:     0x484150
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: init_timers_cpu (0x484940)
+    Xref:     0x484940
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: arp_st_add (0x484160)
+    Xref:     0x484160
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: strdb_del (0x484950)
+    Xref:     0x484950
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_vpnclient_start_self (0x484170)
+    Xref:     0x484170
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: fclose (0x484960)
+    Xref:     0x484960
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: inet_ntoa (0x484970)
+    Xref:     0x484970
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: url_member_delall (0x484180)
+    Xref:     0x484180
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: start_version_upgrade_auto (0x484980)
+    Xref:     0x484980
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: get_json_data (0x484190)
+    Xref:     0x484190
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: time (0x484990)
+    Xref:     0x484990
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: restart8021XDaemon (0x4841a0)
+    Xref:     0x4841a0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: opendir (0x4849a0)
+    Xref:     0x4849a0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: STFs (0x4841b0)
+    Xref:     0x4841b0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: start_rzgl (0x4849b0)
+    Xref:     0x4849b0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: sq_file_get_id (0x4841c0)
+    Xref:     0x4841c0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: flash_sq_file_set (0x4849c0)
+    Xref:     0x4849c0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: lseek (0x4841d0)
+    Xref:     0x4841d0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: nvram_commit (0x4849d0)
+    Xref:     0x4849d0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: nvram_set_zipfile (0x4841e0)
+    Xref:     0x4841e0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: poll (0x4849e0)
+    Xref:     0x4849e0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_start_pptpd_srv (0x4841f0)
+    Xref:     0x4841f0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: killall (0x4849f0)
+    Xref:     0x4849f0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: send (0x484200)
+    Xref:     0x484200
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_get_wan_proto (0x484a00)
+    Xref:     0x484a00
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: __fgetc_unlocked (0x484210)
+    Xref:     0x484210
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: check_lanip_in_wans (0x484220)
+    Xref:     0x484220
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: syslog (0x484a10)
+    Xref:     0x484a10
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: MD5Final (0x484230)
+    Xref:     0x484230
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: mr_set_by_jh_en (0x484a20)
+    Xref:     0x484a20
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: J_atoi (0x484240)
+    Xref:     0x484240
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: thd_member_add (0x484a30)
+    Xref:     0x484a30
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: sq_file_get_jb (0x484250)
+    Xref:     0x484250
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: J_ato10 (0x484a40)
+    Xref:     0x484a40
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: killall_tk (0x484260)
+    Xref:     0x484260
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: check_ip_mask_valid (0x484a50)
+    Xref:     0x484a50
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: init_def_thd_param (0x484270)
+    Xref:     0x484270
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: is_domain (0x484280)
+    Xref:     0x484280
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: strcmp (0x484a60)
+    Xref:     0x484a60
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: thd_member_get_name (0x484290)
+    Xref:     0x484290
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jiffies_get (0x484a70)
+    Xref:     0x484a70
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: strtol (0x4842a0)
+    Xref:     0x4842a0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: dns_memberfile_buf (0x484a80)
+    Xref:     0x484a80
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_parm_set (0x484a90)
+    Xref:     0x484a90
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: pipe (0x4842b0)
+    Xref:     0x4842b0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: ether_etoa (0x484aa0)
+    Xref:     0x484aa0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: set_systime (0x4842c0)
+    Xref:     0x4842c0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: thd_group_del (0x484ab0)
+    Xref:     0x484ab0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: stop_wlan (0x4842d0)
+    Xref:     0x4842d0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: gethostbyname (0x484ac0)
+    Xref:     0x484ac0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: miitool_data_buf (0x4842e0)
+    Xref:     0x4842e0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: _eval_nowait (0x484ad0)
+    Xref:     0x484ad0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: get_netmask_wei (0x4842f0)
+    Xref:     0x4842f0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: if_read_stats (0x484ae0)
+    Xref:     0x484ae0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: f_write_string (0x484300)
+    Xref:     0x484300
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: set_action (0x484af0)
+    Xref:     0x484af0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: accept (0x484310)
+    Xref:     0x484310
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: fgetc (0x484b00)
+    Xref:     0x484b00
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: strrchr (0x484320)
+    Xref:     0x484320
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: sprintf (0x484b10)
+    Xref:     0x484b10
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: MD5Init (0x484b20)
+    Xref:     0x484b20
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: revise_mbss_value (0x484330)
+    Xref:     0x484330
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: dns_tebie_str_add (0x484b30)
+    Xref:     0x484b30
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_parm_commit_real (0x484340)
+    Xref:     0x484340
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: mrcl_rule_add (0x484b40)
+    Xref:     0x484b40
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: url_member_add (0x484350)
+    Xref:     0x484350
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: user_get_file (0x484b50)
+    Xref:     0x484b50
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: str_to_utf8 (0x484b60)
+    Xref:     0x484b60
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: getLanIfName (0x484360)
+    Xref:     0x484360
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: nvram_set_txtfile (0x484b70)
+    Xref:     0x484b70
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: thd_group_get (0x484370)
+    Xref:     0x484370
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_set_wan_name (0x484b80)
+    Xref:     0x484b80
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: set_web_keyword_to_kernel (0x484380)
+    Xref:     0x484380
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: nvparm_find_str_too_loog (0x484b90)
+    Xref:     0x484b90
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: start_wlan (0x484390)
+    Xref:     0x484390
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: mkstemp (0x484ba0)
+    Xref:     0x484ba0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: srandom (0x484bb0)
+    Xref:     0x484bb0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: get_output_name_nvparm_del_str (0x4843a0)
+    Xref:     0x4843a0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: sq_file_get_ssid_en (0x484bc0)
+    Xref:     0x484bc0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: write (0x4843b0)
+    Xref:     0x4843b0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_parm_get_def (0x484bd0)
+    Xref:     0x484bd0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: dns_url_del (0x4843c0)
+    Xref:     0x4843c0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: f_exists (0x484be0)
+    Xref:     0x484be0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: fprintf (0x4843d0)
+    Xref:     0x4843d0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: get_ip_group (0x4843e0)
+    Xref:     0x4843e0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_nvget (0x484bf0)
+    Xref:     0x484bf0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: MD5Update (0x484c00)
+    Xref:     0x484c00
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: kill (0x4843f0)
+    Xref:     0x4843f0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: get_ip_from_str (0x484c10)
+    Xref:     0x484c10
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: strcat (0x484400)
+    Xref:     0x484400
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: thd_group_add (0x484c20)
+    Xref:     0x484c20
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_get_3g_iface (0x484410)
+    Xref:     0x484410
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: url_member_get (0x484c30)
+    Xref:     0x484c30
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: bind (0x484420)
+    Xref:     0x484420
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: base64_decode (0x484c40)
+    Xref:     0x484c40
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_stop_redial (0x484c50)
+    Xref:     0x484c50
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: url_group_del (0x484430)
+    Xref:     0x484430
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: thd_member_del (0x484c60)
+    Xref:     0x484c60
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: restart_wan_auto_conn (0x484440)
+    Xref:     0x484440
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: arp_st_disonline (0x484c70)
+    Xref:     0x484c70
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: inet_addr (0x484450)
+    Xref:     0x484450
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: get_ifname_by_id (0x484c80)
+    Xref:     0x484c80
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: duolan_do (0x484460)
+    Xref:     0x484460
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_vpnclient_route_id (0x484c90)
+    Xref:     0x484c90
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_check_wanup (0x484470)
+    Xref:     0x484470
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: reboot (0x484480)
+    Xref:     0x484480
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_hardversion_get (0x484ca0)
+    Xref:     0x484ca0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: start_auto_reboot (0x484490)
+    Xref:     0x484490
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: dns_acc_add (0x484cb0)
+    Xref:     0x484cb0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: thd_member_add2 (0x484cc0)
+    Xref:     0x484cc0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: chdir (0x4844a0)
+    Xref:     0x4844a0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: strftime (0x484cd0)
+    Xref:     0x484cd0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_stop_l2tpd_srv (0x4844b0)
+    Xref:     0x4844b0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: stat (0x484ce0)
+    Xref:     0x484ce0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: fwrite (0x484cf0)
+    Xref:     0x484cf0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: user_delall (0x4844c0)
+    Xref:     0x4844c0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: dns_srv_start (0x484d00)
+    Xref:     0x484d00
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: start_auto_filter_upgrade (0x4844d0)
+    Xref:     0x4844d0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_ctreate_dmresolv (0x4844e0)
+    Xref:     0x4844e0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: getIfIp (0x484d10)
+    Xref:     0x484d10
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: get_iplist_str (0x4844f0)
+    Xref:     0x4844f0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: f_write (0x484d20)
+    Xref:     0x484d20
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: get_dns (0x484d30)
+    Xref:     0x484d30
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: setsockopt (0x484500)
+    Xref:     0x484500
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: fseek (0x484510)
+    Xref:     0x484510
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: mod_dns_group_act (0x484d40)
+    Xref:     0x484d40
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_vpnget (0x484d50)
+    Xref:     0x484d50
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: set_port_mode (0x484520)
+    Xref:     0x484520
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: set_qos_to_kernel (0x484d60)
+    Xref:     0x484d60
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: start_arp_sys (0x484530)
+    Xref:     0x484530
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: sq_file_get_mac (0x484540)
+    Xref:     0x484540
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: radius_server_start (0x484d70)
+    Xref:     0x484d70
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: set_host_domain_name (0x484550)
+    Xref:     0x484550
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: mrcl_rule_get (0x484d80)
+    Xref:     0x484d80
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: add_timer (0x484560)
+    Xref:     0x484560
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: __errno_location (0x484d90)
+    Xref:     0x484d90
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: ip_get_duolan (0x484570)
+    Xref:     0x484570
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: exit (0x484da0)
+    Xref:     0x484da0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_mr_set_dns (0x484580)
+    Xref:     0x484580
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: user_mod (0x484db0)
+    Xref:     0x484db0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: mod_timer (0x484590)
+    Xref:     0x484590
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: nvram_set (0x4845a0)
+    Xref:     0x4845a0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: nvram_match_def (0x484dc0)
+    Xref:     0x484dc0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: _eval (0x4845b0)
+    Xref:     0x4845b0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: url_group_member_def (0x484dd0)
+    Xref:     0x484dd0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: mktime (0x4845c0)
+    Xref:     0x4845c0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: restart_xwgl (0x484de0)
+    Xref:     0x484de0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: lstat (0x4845d0)
+    Xref:     0x4845d0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: qq_val_edt (0x484df0)
+    Xref:     0x484df0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: get_json_data_safe (0x4845e0)
+    Xref:     0x4845e0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: mr_set (0x484e00)
+    Xref:     0x484e00
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: strstr (0x4845f0)
+    Xref:     0x4845f0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: start_jianbin_exception (0x484e10)
+    Xref:     0x484e10
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: get_devname (0x484e20)
+    Xref:     0x484e20
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: del_log_data (0x484600)
+    Xref:     0x484600
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: inet_ntop (0x484e30)
+    Xref:     0x484e30
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: start_dhcp_server (0x484610)
+    Xref:     0x484610
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: thd_member_delall (0x484e40)
+    Xref:     0x484e40
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_start_3g (0x484620)
+    Xref:     0x484620
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: StrToIp (0x484e50)
+    Xref:     0x484e50
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: signal (0x484630)
+    Xref:     0x484630
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: atoi (0x484e60)
+    Xref:     0x484e60
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: read (0x484640)
+    Xref:     0x484640
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: get_upfile_version_flag (0x484e70)
+    Xref:     0x484e70
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: log_del_file_all (0x484650)
+    Xref:     0x484650
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_wan_start (0x484e80)
+    Xref:     0x484e80
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: f_read (0x484660)
+    Xref:     0x484660
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_stop_pptpd_srv (0x484e90)
+    Xref:     0x484e90
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: lanip_change (0x484670)
+    Xref:     0x484670
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: get_wans_num (0x484ea0)
+    Xref:     0x484ea0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: StrToMac (0x484680)
+    Xref:     0x484680
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: IpToStr (0x484eb0)
+    Xref:     0x484eb0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: strncmp (0x484690)
+    Xref:     0x484690
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_get_wangw (0x484ec0)
+    Xref:     0x484ec0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_wan_route_id (0x4846a0)
+    Xref:     0x4846a0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: gmtime (0x484ed0)
+    Xref:     0x484ed0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: wayos_file_upgrade (0x4846b0)
+    Xref:     0x4846b0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_setwanxx (0x484ee0)
+    Xref:     0x484ee0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: flash_get_sec_status (0x4846c0)
+    Xref:     0x4846c0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: user_del (0x484ef0)
+    Xref:     0x484ef0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: chk_qq_run (0x4846d0)
+    Xref:     0x4846d0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: strlen (0x484f00)
+    Xref:     0x484f00
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: start_fbr (0x4846e0)
+    Xref:     0x4846e0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: del_timer (0x484f10)
+    Xref:     0x484f10
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: read_tg_html_from_usb (0x4846f0)
+    Xref:     0x4846f0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: open (0x484f20)
+    Xref:     0x484f20
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: strncpy (0x484700)
+    Xref:     0x484700
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: read_sysmessage_file (0x484f30)
+    Xref:     0x484f30
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: unlink (0x484710)
+    Xref:     0x484710
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: user_add (0x484f40)
+    Xref:     0x484f40
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: sync (0x484720)
+    Xref:     0x484720
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: nvram_init (0x484f50)
+    Xref:     0x484f50
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: check_usb_state (0x484f60)
+    Xref:     0x484f60
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_system (0x484730)
+    Xref:     0x484730
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: get_cpuinfo (0x484740)
+    Xref:     0x484740
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_start_redial (0x484f70)
+    Xref:     0x484f70
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: strchr (0x484f80)
+    Xref:     0x484f80
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: write_tg_html_to_usb (0x484750)
+    Xref:     0x484750
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: get_link_status_by_id (0x484f90)
+    Xref:     0x484f90
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: set_xwgl_ref_to_kernel (0x484760)
+    Xref:     0x484760
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: fputs (0x484fa0)
+    Xref:     0x484fa0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: pidof (0x484770)
+    Xref:     0x484770
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: set_file_exten_to_kernel (0x484780)
+    Xref:     0x484780
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: ledWps (0x484fb0)
+    Xref:     0x484fb0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: memcmp (0x484790)
+    Xref:     0x484790
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: execvp (0x484fc0)
+    Xref:     0x484fc0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: listen (0x4847a0)
+    Xref:     0x4847a0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: closedir (0x484fd0)
+    Xref:     0x484fd0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: get_pg2_gb2312 (0x484fe0)
+    Xref:     0x484fe0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: get_duolan_ip (0x4847b0)
+    Xref:     0x4847b0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: J_atohx16 (0x484ff0)
+    Xref:     0x484ff0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: wireless_config (0x4847c0)
+    Xref:     0x4847c0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: split_string (0x485000)
+    Xref:     0x485000
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_get_wan_name (0x4847d0)
+    Xref:     0x4847d0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: start_module_upgrade_auto (0x485010)
+    Xref:     0x485010
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: updateFlash8021x (0x4847e0)
+    Xref:     0x4847e0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: get_memory (0x485020)
+    Xref:     0x485020
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: fork (0x4847f0)
+    Xref:     0x4847f0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: vpn_user_del (0x485030)
+    Xref:     0x485030
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: sscanf (0x484800)
+    Xref:     0x484800
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: fcntl (0x485040)
+    Xref:     0x485040
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: set_rule_to_kernel (0x484810)
+    Xref:     0x484810
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: mkdir (0x485050)
+    Xref:     0x485050
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: sigaction (0x484820)
+    Xref:     0x484820
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: thd_group_str_add (0x485060)
+    Xref:     0x485060
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: fread (0x484830)
+    Xref:     0x484830
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: get_filter_mem (0x485070)
+    Xref:     0x485070
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_get_wanstatus (0x484840)
+    Xref:     0x484840
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: close (0x485080)
+    Xref:     0x485080
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: mac_add (0x485090)
+    Xref:     0x485090
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: strpbrk (0x4850a0)
+    Xref:     0x4850a0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_iface_link_up_check (0x4850b0)
+    Xref:     0x4850b0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: flash_erase_mtd (0x4850c0)
+    Xref:     0x4850c0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_get_dns (0x4850d0)
+    Xref:     0x4850d0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_wj_start (0x4850e0)
+    Xref:     0x4850e0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: free (0x4850f0)
+    Xref:     0x4850f0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jingx_do (0x485100)
+    Xref:     0x485100
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: set_group_to_kernel (0x485110)
+    Xref:     0x485110
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: sq_file_get_dq (0x484040)
+    Xref:     0x484040
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: dns_group_cgi_delall (0x484010)
+    Xref:     0x484010
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: malloc (0x484020)
+    Xref:     0x484020
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: remove (0x484030)
+    Xref:     0x484030
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_vpnclient_stop (0x484000)
+    Xref:     0x484000
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_parm_commit (0x483b50)
+    Xref:     0x483b50
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: waitpid (0x483b60)
+    Xref:     0x483b60
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: _xstart (0x483b70)
+    Xref:     0x483b70
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: ioctl (0x483b80)
+    Xref:     0x483b80
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: dns_url_get (0x483b90)
+    Xref:     0x483b90
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: start_qos_time_iface (0x483ba0)
+    Xref:     0x483ba0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: get_uptime_sys (0x483bb0)
+    Xref:     0x483bb0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jiffies_init (0x483b40)
+    Xref:     0x483b40
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: _eval_nowait_file (0x483bc0)
+    Xref:     0x483bc0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: popen (0x483bd0)
+    Xref:     0x483bd0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: printf (0x483be0)
+    Xref:     0x483be0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: random (0x483bf0)
+    Xref:     0x483bf0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: f_read_string (0x483c00)
+    Xref:     0x483c00
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: usblogd_check_restart (0x483c10)
+    Xref:     0x483c10
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: recv (0x483c20)
+    Xref:     0x483c20
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_start_l2tpd_srv (0x483c30)
+    Xref:     0x483c30
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: create_dir (0x483c40)
+    Xref:     0x483c40
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: re_boot (0x483c50)
+    Xref:     0x483c50
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: nvparm_del_str (0x483c60)
+    Xref:     0x483c60
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: set_web_post_to_kernel (0x483c70)
+    Xref:     0x483c70
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_sq_limit_user_num_set (0x483c80)
+    Xref:     0x483c80
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: sq_file_get_max_wan (0x483c90)
+    Xref:     0x483c90
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: strerror (0x483ca0)
+    Xref:     0x483ca0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_vpndtime (0x483cb0)
+    Xref:     0x483cb0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: run_timers (0x483cc0)
+    Xref:     0x483cc0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: nvram_set_int (0x483cd0)
+    Xref:     0x483cd0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: memmove (0x483ce0)
+    Xref:     0x483ce0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: str2mac (0x483cf0)
+    Xref:     0x483cf0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: pclose (0x483d00)
+    Xref:     0x483d00
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: snprintf (0x483d10)
+    Xref:     0x483d10
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: url_group_add (0x483d20)
+    Xref:     0x483d20
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_start_firewall (0x483d30)
+    Xref:     0x483d30
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_log_getname (0x483d40)
+    Xref:     0x483d40
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: mrcl_rule_del (0x483d50)
+    Xref:     0x483d50
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: atol (0x483d60)
+    Xref:     0x483d60
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: pppoe_srv_start (0x483d70)
+    Xref:     0x483d70
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: sys_find_ip (0x483d80)
+    Xref:     0x483d80
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: url_member_del (0x483d90)
+    Xref:     0x483d90
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: dns_acc_del (0x483da0)
+    Xref:     0x483da0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: MacToStr2 (0x483db0)
+    Xref:     0x483db0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jianhl_order_opt_fun (0x483dc0)
+    Xref:     0x483dc0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_ddns_add (0x483dd0)
+    Xref:     0x483dd0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: cgi_signal_to_kernel (0x483de0)
+    Xref:     0x483de0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: duolan_undo (0x483df0)
+    Xref:     0x483df0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_stop_wan (0x483e00)
+    Xref:     0x483e00
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: racat (0x483e10)
+    Xref:     0x483e10
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: get_lans_num (0x483e20)
+    Xref:     0x483e20
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: get_uptime2 (0x483e30)
+    Xref:     0x483e30
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: user_sms_card_reset (0x483e40)
+    Xref:     0x483e40
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_ddns_del (0x483e50)
+    Xref:     0x483e50
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: nvram_get_int (0x483e60)
+    Xref:     0x483e60
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: fgets (0x483e70)
+    Xref:     0x483e70
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: strdb_add (0x483e80)
+    Xref:     0x483e80
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: start_qos_iface (0x483e90)
+    Xref:     0x483e90
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: memcpy (0x483ea0)
+    Xref:     0x483ea0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: jhl_stop_3g (0x483eb0)
+    Xref:     0x483eb0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: setitimer (0x483ec0)
+    Xref:     0x483ec0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: shibie_set_enable_baikl (0x483ed0)
+    Xref:     0x483ed0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: setNthValue (0x483ee0)
+    Xref:     0x483ee0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: dns_url_add (0x483ef0)
+    Xref:     0x483ef0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: dns_tebie_del (0x483f00)
+    Xref:     0x483f00
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: f_size (0x483f10)
+    Xref:     0x483f10
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: perror (0x483f20)
+    Xref:     0x483f20
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: getNthValueSafe (0x483f30)
+    Xref:     0x483f30
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: nvparm_del_str_too_loog (0x483f40)
+    Xref:     0x483f40
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: puts (0x483f50)
+    Xref:     0x483f50
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: url_group_get (0x483f60)
+    Xref:     0x483f60
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: dup2 (0x483f70)
+    Xref:     0x483f70
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: judge_ipaddr_file_valid (0x483f80)
+    Xref:     0x483f80
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: set_filter_to_kernel (0x483f90)
+    Xref:     0x483f90
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: sq_file_get_state (0x483fa0)
+    Xref:     0x483fa0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: sq2_file_send_sq_num (0x483fb0)
+    Xref:     0x483fb0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: anyip_do (0x483fc0)
+    Xref:     0x483fc0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: get_qos_ext_def_parm (0x483fd0)
+    Xref:     0x483fd0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: system (0x483fe0)
+    Xref:     0x483fe0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: feof (0x483ff0)
+    Xref:     0x483ff0
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: thd_member_get (0x483b10)
+    Xref:     0x483b10
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: nvparm_get_str (0x483b20)
+    Xref:     0x483b20
+    Disasm: lw t9,-0x7ff0(gp)
+
+    Function: strcpy (0x483b30)
+    Xref:     0x483b30
+    Disasm: lw t9,-0x7ff0(gp)
+
+[*] All References (Address only):
+    .got:0x5d6e30 DATA XREF: 0x304
+    .got:0x5d6e30 DATA XREF: 0x40018c
+    .got:0x5d6e30 DATA XREF: 0x0
+    .got:0x5d6e30 DATA XREF: sleep+0x0
+    .got:0x5d6e30 DATA XREF: __uClibc_main+0x0
+    .got:0x5d6e30 DATA XREF: sysinfo+0x0
+    .got:0x5d6e30 DATA XREF: restart_url+0x0
+    .got:0x5d6e30 DATA XREF: inet_aton+0x0
+    .got:0x5d6e30 DATA XREF: url_gid_member_get+0x0
+    .got:0x5d6e30 DATA XREF: init_timer+0x0
+    .got:0x5d6e30 DATA XREF: fopen+0x0
+    .got:0x5d6e30 DATA XREF: restart_wlan+0x0
+    .got:0x5d6e30 DATA XREF: jhl_nv_get_def+0x0
+    .got:0x5d6e30 DATA XREF: nvparm_mod_str+0x0
+    .got:0x5d6e30 DATA XREF: vpn_user_add+0x0
+    .got:0x5d6e30 DATA XREF: nvram_get+0x0
+    .got:0x5d6e30 DATA XREF: strtoul+0x0
+    .got:0x5d6e30 DATA XREF: localtime+0x0
+    .got:0x5d6e30 DATA XREF: add_cgi_dns_to_kernel+0x0
+    .got:0x5d6e30 DATA XREF: memset+0x0
+    .got:0x5d6e30 DATA XREF: jhl_parm_get+0x0
+    .got:0x5d6e30 DATA XREF: set_link_status_by_id+0x0
+    .got:0x5d6e30 DATA XREF: read_log_data+0x0
+    .got:0x5d6e30 DATA XREF: nvram_unset+0x0
+    .got:0x5d6e30 DATA XREF: read_ovpn_file+0x0
+    .got:0x5d6e30 DATA XREF: create_dir2+0x0
+    .got:0x5d6e30 DATA XREF: socket+0x0
+    .got:0x5d6e30 DATA XREF: url_memberfile_buf+0x0
+    .got:0x5d6e30 DATA XREF: user_get_ddate+0x0
+    .got:0x5d6e30 DATA XREF: readdir+0x0
+    .got:0x5d6e30 DATA XREF: link_up_check+0x0
+    .got:0x5d6e30 DATA XREF: nvparm_find_str+0x0
+    .got:0x5d6e30 DATA XREF: restart_third_rzgl+0x0
+    .got:0x5d6e30 DATA XREF: MacToStr+0x0
+    .got:0x5d6e30 DATA XREF: fflush+0x0
+    .got:0x5d6e30 DATA XREF: init_timers_cpu+0x0
+    .got:0x5d6e30 DATA XREF: arp_st_add+0x0
+    .got:0x5d6e30 DATA XREF: strdb_del+0x0
+    .got:0x5d6e30 DATA XREF: jhl_vpnclient_start_self+0x0
+    .got:0x5d6e30 DATA XREF: fclose+0x0
+    .got:0x5d6e30 DATA XREF: inet_ntoa+0x0
+    .got:0x5d6e30 DATA XREF: url_member_delall+0x0
+    .got:0x5d6e30 DATA XREF: start_version_upgrade_auto+0x0
+    .got:0x5d6e30 DATA XREF: get_json_data+0x0
+    .got:0x5d6e30 DATA XREF: time+0x0
+    .got:0x5d6e30 DATA XREF: restart8021XDaemon+0x0
+    .got:0x5d6e30 DATA XREF: opendir+0x0
+    .got:0x5d6e30 DATA XREF: STFs+0x0
+    .got:0x5d6e30 DATA XREF: start_rzgl+0x0
+    .got:0x5d6e30 DATA XREF: sq_file_get_id+0x0
+    .got:0x5d6e30 DATA XREF: flash_sq_file_set+0x0
+    .got:0x5d6e30 DATA XREF: lseek+0x0
+    .got:0x5d6e30 DATA XREF: nvram_commit+0x0
+    .got:0x5d6e30 DATA XREF: nvram_set_zipfile+0x0
+    .got:0x5d6e30 DATA XREF: poll+0x0
+    .got:0x5d6e30 DATA XREF: jhl_start_pptpd_srv+0x0
+    .got:0x5d6e30 DATA XREF: killall+0x0
+    .got:0x5d6e30 DATA XREF: send+0x0
+    .got:0x5d6e30 DATA XREF: jhl_get_wan_proto+0x0
+    .got:0x5d6e30 DATA XREF: __fgetc_unlocked+0x0
+    .got:0x5d6e30 DATA XREF: check_lanip_in_wans+0x0
+    .got:0x5d6e30 DATA XREF: syslog+0x0
+    .got:0x5d6e30 DATA XREF: MD5Final+0x0
+    .got:0x5d6e30 DATA XREF: mr_set_by_jh_en+0x0
+    .got:0x5d6e30 DATA XREF: J_atoi+0x0
+    .got:0x5d6e30 DATA XREF: thd_member_add+0x0
+    .got:0x5d6e30 DATA XREF: sq_file_get_jb+0x0
+    .got:0x5d6e30 DATA XREF: J_ato10+0x0
+    .got:0x5d6e30 DATA XREF: killall_tk+0x0
+    .got:0x5d6e30 DATA XREF: check_ip_mask_valid+0x0
+    .got:0x5d6e30 DATA XREF: init_def_thd_param+0x0
+    .got:0x5d6e30 DATA XREF: is_domain+0x0
+    .got:0x5d6e30 DATA XREF: strcmp+0x0
+    .got:0x5d6e30 DATA XREF: thd_member_get_name+0x0
+    .got:0x5d6e30 DATA XREF: jiffies_get+0x0
+    .got:0x5d6e30 DATA XREF: strtol+0x0
+    .got:0x5d6e30 DATA XREF: dns_memberfile_buf+0x0
+    .got:0x5d6e30 DATA XREF: jhl_parm_set+0x0
+    .got:0x5d6e30 DATA XREF: pipe+0x0
+    .got:0x5d6e30 DATA XREF: ether_etoa+0x0
+    .got:0x5d6e30 DATA XREF: set_systime+0x0
+    .got:0x5d6e30 DATA XREF: thd_group_del+0x0
+    .got:0x5d6e30 DATA XREF: stop_wlan+0x0
+    .got:0x5d6e30 DATA XREF: gethostbyname+0x0
+    .got:0x5d6e30 DATA XREF: miitool_data_buf+0x0
+    .got:0x5d6e30 DATA XREF: _eval_nowait+0x0
+    .got:0x5d6e30 DATA XREF: get_netmask_wei+0x0
+    .got:0x5d6e30 DATA XREF: if_read_stats+0x0
+    .got:0x5d6e30 DATA XREF: f_write_string+0x0
+    .got:0x5d6e30 DATA XREF: set_action+0x0
+    .got:0x5d6e30 DATA XREF: accept+0x0
+    .got:0x5d6e30 DATA XREF: fgetc+0x0
+    .got:0x5d6e30 DATA XREF: strrchr+0x0
+    .got:0x5d6e30 DATA XREF: sprintf+0x0
+    .got:0x5d6e30 DATA XREF: MD5Init+0x0
+    .got:0x5d6e30 DATA XREF: revise_mbss_value+0x0
+    .got:0x5d6e30 DATA XREF: dns_tebie_str_add+0x0
+    .got:0x5d6e30 DATA XREF: jhl_parm_commit_real+0x0
+    .got:0x5d6e30 DATA XREF: mrcl_rule_add+0x0
+    .got:0x5d6e30 DATA XREF: url_member_add+0x0
+    .got:0x5d6e30 DATA XREF: user_get_file+0x0
+    .got:0x5d6e30 DATA XREF: str_to_utf8+0x0
+    .got:0x5d6e30 DATA XREF: getLanIfName+0x0
+    .got:0x5d6e30 DATA XREF: nvram_set_txtfile+0x0
+    .got:0x5d6e30 DATA XREF: thd_group_get+0x0
+    .got:0x5d6e30 DATA XREF: jhl_set_wan_name+0x0
+    .got:0x5d6e30 DATA XREF: set_web_keyword_to_kernel+0x0
+    .got:0x5d6e30 DATA XREF: nvparm_find_str_too_loog+0x0
+    .got:0x5d6e30 DATA XREF: start_wlan+0x0
+    .got:0x5d6e30 DATA XREF: mkstemp+0x0
+    .got:0x5d6e30 DATA XREF: srandom+0x0
+    .got:0x5d6e30 DATA XREF: get_output_name_nvparm_del_str+0x0
+    .got:0x5d6e30 DATA XREF: sq_file_get_ssid_en+0x0
+    .got:0x5d6e30 DATA XREF: write+0x0
+    .got:0x5d6e30 DATA XREF: jhl_parm_get_def+0x0
+    .got:0x5d6e30 DATA XREF: dns_url_del+0x0
+    .got:0x5d6e30 DATA XREF: f_exists+0x0
+    .got:0x5d6e30 DATA XREF: fprintf+0x0
+    .got:0x5d6e30 DATA XREF: get_ip_group+0x0
+    .got:0x5d6e30 DATA XREF: jhl_nvget+0x0
+    .got:0x5d6e30 DATA XREF: MD5Update+0x0
+    .got:0x5d6e30 DATA XREF: kill+0x0
+    .got:0x5d6e30 DATA XREF: get_ip_from_str+0x0
+    .got:0x5d6e30 DATA XREF: strcat+0x0
+    .got:0x5d6e30 DATA XREF: thd_group_add+0x0
+    .got:0x5d6e30 DATA XREF: jhl_get_3g_iface+0x0
+    .got:0x5d6e30 DATA XREF: url_member_get+0x0
+    .got:0x5d6e30 DATA XREF: bind+0x0
+    .got:0x5d6e30 DATA XREF: base64_decode+0x0
+    .got:0x5d6e30 DATA XREF: jhl_stop_redial+0x0
+    .got:0x5d6e30 DATA XREF: url_group_del+0x0
+    .got:0x5d6e30 DATA XREF: thd_member_del+0x0
+    .got:0x5d6e30 DATA XREF: restart_wan_auto_conn+0x0
+    .got:0x5d6e30 DATA XREF: arp_st_disonline+0x0
+    .got:0x5d6e30 DATA XREF: inet_addr+0x0
+    .got:0x5d6e30 DATA XREF: get_ifname_by_id+0x0
+    .got:0x5d6e30 DATA XREF: duolan_do+0x0
+    .got:0x5d6e30 DATA XREF: jhl_vpnclient_route_id+0x0
+    .got:0x5d6e30 DATA XREF: jhl_check_wanup+0x0
+    .got:0x5d6e30 DATA XREF: reboot+0x0
+    .got:0x5d6e30 DATA XREF: jhl_hardversion_get+0x0
+    .got:0x5d6e30 DATA XREF: start_auto_reboot+0x0
+    .got:0x5d6e30 DATA XREF: dns_acc_add+0x0
+    .got:0x5d6e30 DATA XREF: thd_member_add2+0x0
+    .got:0x5d6e30 DATA XREF: chdir+0x0
+    .got:0x5d6e30 DATA XREF: strftime+0x0
+    .got:0x5d6e30 DATA XREF: jhl_stop_l2tpd_srv+0x0
+    .got:0x5d6e30 DATA XREF: stat+0x0
+    .got:0x5d6e30 DATA XREF: fwrite+0x0
+    .got:0x5d6e30 DATA XREF: user_delall+0x0
+    .got:0x5d6e30 DATA XREF: dns_srv_start+0x0
+    .got:0x5d6e30 DATA XREF: start_auto_filter_upgrade+0x0
+    .got:0x5d6e30 DATA XREF: jhl_ctreate_dmresolv+0x0
+    .got:0x5d6e30 DATA XREF: getIfIp+0x0
+    .got:0x5d6e30 DATA XREF: get_iplist_str+0x0
+    .got:0x5d6e30 DATA XREF: f_write+0x0
+    .got:0x5d6e30 DATA XREF: get_dns+0x0
+    .got:0x5d6e30 DATA XREF: setsockopt+0x0
+    .got:0x5d6e30 DATA XREF: fseek+0x0
+    .got:0x5d6e30 DATA XREF: mod_dns_group_act+0x0
+    .got:0x5d6e30 DATA XREF: jhl_vpnget+0x0
+    .got:0x5d6e30 DATA XREF: set_port_mode+0x0
+    .got:0x5d6e30 DATA XREF: set_qos_to_kernel+0x0
+    .got:0x5d6e30 DATA XREF: start_arp_sys+0x0
+    .got:0x5d6e30 DATA XREF: sq_file_get_mac+0x0
+    .got:0x5d6e30 DATA XREF: radius_server_start+0x0
+    .got:0x5d6e30 DATA XREF: set_host_domain_name+0x0
+    .got:0x5d6e30 DATA XREF: mrcl_rule_get+0x0
+    .got:0x5d6e30 DATA XREF: add_timer+0x0
+    .got:0x5d6e30 DATA XREF: __errno_location+0x0
+    .got:0x5d6e30 DATA XREF: ip_get_duolan+0x0
+    .got:0x5d6e30 DATA XREF: exit+0x0
+    .got:0x5d6e30 DATA XREF: jhl_mr_set_dns+0x0
+    .got:0x5d6e30 DATA XREF: user_mod+0x0
+    .got:0x5d6e30 DATA XREF: mod_timer+0x0
+    .got:0x5d6e30 DATA XREF: nvram_set+0x0
+    .got:0x5d6e30 DATA XREF: nvram_match_def+0x0
+    .got:0x5d6e30 DATA XREF: _eval+0x0
+    .got:0x5d6e30 DATA XREF: url_group_member_def+0x0
+    .got:0x5d6e30 DATA XREF: mktime+0x0
+    .got:0x5d6e30 DATA XREF: restart_xwgl+0x0
+    .got:0x5d6e30 DATA XREF: lstat+0x0
+    .got:0x5d6e30 DATA XREF: qq_val_edt+0x0
+    .got:0x5d6e30 DATA XREF: get_json_data_safe+0x0
+    .got:0x5d6e30 DATA XREF: mr_set+0x0
+    .got:0x5d6e30 DATA XREF: strstr+0x0
+    .got:0x5d6e30 DATA XREF: start_jianbin_exception+0x0
+    .got:0x5d6e30 DATA XREF: get_devname+0x0
+    .got:0x5d6e30 DATA XREF: del_log_data+0x0
+    .got:0x5d6e30 DATA XREF: inet_ntop+0x0
+    .got:0x5d6e30 DATA XREF: start_dhcp_server+0x0
+    .got:0x5d6e30 DATA XREF: thd_member_delall+0x0
+    .got:0x5d6e30 DATA XREF: jhl_start_3g+0x0
+    .got:0x5d6e30 DATA XREF: StrToIp+0x0
+    .got:0x5d6e30 DATA XREF: signal+0x0
+    .got:0x5d6e30 DATA XREF: atoi+0x0
+    .got:0x5d6e30 DATA XREF: read+0x0
+    .got:0x5d6e30 DATA XREF: get_upfile_version_flag+0x0
+    .got:0x5d6e30 DATA XREF: log_del_file_all+0x0
+    .got:0x5d6e30 DATA XREF: jhl_wan_start+0x0
+    .got:0x5d6e30 DATA XREF: f_read+0x0
+    .got:0x5d6e30 DATA XREF: jhl_stop_pptpd_srv+0x0
+    .got:0x5d6e30 DATA XREF: lanip_change+0x0
+    .got:0x5d6e30 DATA XREF: get_wans_num+0x0
+    .got:0x5d6e30 DATA XREF: StrToMac+0x0
+    .got:0x5d6e30 DATA XREF: IpToStr+0x0
+    .got:0x5d6e30 DATA XREF: strncmp+0x0
+    .got:0x5d6e30 DATA XREF: jhl_get_wangw+0x0
+    .got:0x5d6e30 DATA XREF: jhl_wan_route_id+0x0
+    .got:0x5d6e30 DATA XREF: gmtime+0x0
+    .got:0x5d6e30 DATA XREF: wayos_file_upgrade+0x0
+    .got:0x5d6e30 DATA XREF: jhl_setwanxx+0x0
+    .got:0x5d6e30 DATA XREF: flash_get_sec_status+0x0
+    .got:0x5d6e30 DATA XREF: user_del+0x0
+    .got:0x5d6e30 DATA XREF: chk_qq_run+0x0
+    .got:0x5d6e30 DATA XREF: strlen+0x0
+    .got:0x5d6e30 DATA XREF: start_fbr+0x0
+    .got:0x5d6e30 DATA XREF: del_timer+0x0
+    .got:0x5d6e30 DATA XREF: read_tg_html_from_usb+0x0
+    .got:0x5d6e30 DATA XREF: open+0x0
+    .got:0x5d6e30 DATA XREF: strncpy+0x0
+    .got:0x5d6e30 DATA XREF: read_sysmessage_file+0x0
+    .got:0x5d6e30 DATA XREF: unlink+0x0
+    .got:0x5d6e30 DATA XREF: user_add+0x0
+    .got:0x5d6e30 DATA XREF: sync+0x0
+    .got:0x5d6e30 DATA XREF: nvram_init+0x0
+    .got:0x5d6e30 DATA XREF: check_usb_state+0x0
+    .got:0x5d6e30 DATA XREF: jhl_system+0x0
+    .got:0x5d6e30 DATA XREF: get_cpuinfo+0x0
+    .got:0x5d6e30 DATA XREF: jhl_start_redial+0x0
+    .got:0x5d6e30 DATA XREF: strchr+0x0
+    .got:0x5d6e30 DATA XREF: write_tg_html_to_usb+0x0
+    .got:0x5d6e30 DATA XREF: get_link_status_by_id+0x0
+    .got:0x5d6e30 DATA XREF: set_xwgl_ref_to_kernel+0x0
+    .got:0x5d6e30 DATA XREF: fputs+0x0
+    .got:0x5d6e30 DATA XREF: pidof+0x0
+    .got:0x5d6e30 DATA XREF: set_file_exten_to_kernel+0x0
+    .got:0x5d6e30 DATA XREF: ledWps+0x0
+    .got:0x5d6e30 DATA XREF: memcmp+0x0
+    .got:0x5d6e30 DATA XREF: execvp+0x0
+    .got:0x5d6e30 DATA XREF: listen+0x0
+    .got:0x5d6e30 DATA XREF: closedir+0x0
+    .got:0x5d6e30 DATA XREF: get_pg2_gb2312+0x0
+    .got:0x5d6e30 DATA XREF: get_duolan_ip+0x0
+    .got:0x5d6e30 DATA XREF: J_atohx16+0x0
+    .got:0x5d6e30 DATA XREF: wireless_config+0x0
+    .got:0x5d6e30 DATA XREF: split_string+0x0
+    .got:0x5d6e30 DATA XREF: jhl_get_wan_name+0x0
+    .got:0x5d6e30 DATA XREF: start_module_upgrade_auto+0x0
+    .got:0x5d6e30 DATA XREF: updateFlash8021x+0x0
+    .got:0x5d6e30 DATA XREF: get_memory+0x0
+    .got:0x5d6e30 DATA XREF: fork+0x0
+    .got:0x5d6e30 DATA XREF: vpn_user_del+0x0
+    .got:0x5d6e30 DATA XREF: sscanf+0x0
+    .got:0x5d6e30 DATA XREF: fcntl+0x0
+    .got:0x5d6e30 DATA XREF: set_rule_to_kernel+0x0
+    .got:0x5d6e30 DATA XREF: mkdir+0x0
+    .got:0x5d6e30 DATA XREF: sigaction+0x0
+    .got:0x5d6e30 DATA XREF: thd_group_str_add+0x0
+    .got:0x5d6e30 DATA XREF: fread+0x0
+    .got:0x5d6e30 DATA XREF: get_filter_mem+0x0
+    .got:0x5d6e30 DATA XREF: jhl_get_wanstatus+0x0
+    .got:0x5d6e30 DATA XREF: close+0x0
+    .got:0x5d6e30 DATA XREF: mac_add+0x0
+    .got:0x5d6e30 DATA XREF: strpbrk+0x0
+    .got:0x5d6e30 DATA XREF: jhl_iface_link_up_check+0x0
+    .got:0x5d6e30 DATA XREF: flash_erase_mtd+0x0
+    .got:0x5d6e30 DATA XREF: jhl_get_dns+0x0
+    .got:0x5d6e30 DATA XREF: jhl_wj_start+0x0
+    .got:0x5d6e30 DATA XREF: free+0x0
+    .got:0x5d6e30 DATA XREF: jingx_do+0x0
+    .got:0x5d6e30 DATA XREF: set_group_to_kernel+0x0
+    .got:0x5d6e30 DATA XREF: sq_file_get_dq+0x0
+    .got:0x5d6e30 DATA XREF: dns_group_cgi_delall+0x0
+    .got:0x5d6e30 DATA XREF: malloc+0x0
+    .got:0x5d6e30 DATA XREF: remove+0x0
+    .got:0x5d6e30 DATA XREF: jhl_vpnclient_stop+0x0
+    .got:0x5d6e30 DATA XREF: jhl_parm_commit+0x0
+    .got:0x5d6e30 DATA XREF: waitpid+0x0
+    .got:0x5d6e30 DATA XREF: _xstart+0x0
+    .got:0x5d6e30 DATA XREF: ioctl+0x0
+    .got:0x5d6e30 DATA XREF: dns_url_get+0x0
+    .got:0x5d6e30 DATA XREF: start_qos_time_iface+0x0
+    .got:0x5d6e30 DATA XREF: get_uptime_sys+0x0
+    .got:0x5d6e30 DATA XREF: jiffies_init+0x0
+    .got:0x5d6e30 DATA XREF: _eval_nowait_file+0x0
+    .got:0x5d6e30 DATA XREF: popen+0x0
+    .got:0x5d6e30 DATA XREF: printf+0x0
+    .got:0x5d6e30 DATA XREF: random+0x0
+    .got:0x5d6e30 DATA XREF: f_read_string+0x0
+    .got:0x5d6e30 DATA XREF: usblogd_check_restart+0x0
+    .got:0x5d6e30 DATA XREF: recv+0x0
+    .got:0x5d6e30 DATA XREF: jhl_start_l2tpd_srv+0x0
+    .got:0x5d6e30 DATA XREF: create_dir+0x0
+    .got:0x5d6e30 DATA XREF: re_boot+0x0
+    .got:0x5d6e30 DATA XREF: nvparm_del_str+0x0
+    .got:0x5d6e30 DATA XREF: set_web_post_to_kernel+0x0
+    .got:0x5d6e30 DATA XREF: jhl_sq_limit_user_num_set+0x0
+    .got:0x5d6e30 DATA XREF: sq_file_get_max_wan+0x0
+    .got:0x5d6e30 DATA XREF: strerror+0x0
+    .got:0x5d6e30 DATA XREF: jhl_vpndtime+0x0
+    .got:0x5d6e30 DATA XREF: run_timers+0x0
+    .got:0x5d6e30 DATA XREF: nvram_set_int+0x0
+    .got:0x5d6e30 DATA XREF: memmove+0x0
+    .got:0x5d6e30 DATA XREF: str2mac+0x0
+    .got:0x5d6e30 DATA XREF: pclose+0x0
+    .got:0x5d6e30 DATA XREF: snprintf+0x0
+    .got:0x5d6e30 DATA XREF: url_group_add+0x0
+    .got:0x5d6e30 DATA XREF: jhl_start_firewall+0x0
+    .got:0x5d6e30 DATA XREF: jhl_log_getname+0x0
+    .got:0x5d6e30 DATA XREF: mrcl_rule_del+0x0
+    .got:0x5d6e30 DATA XREF: atol+0x0
+    .got:0x5d6e30 DATA XREF: pppoe_srv_start+0x0
+    .got:0x5d6e30 DATA XREF: sys_find_ip+0x0
+    .got:0x5d6e30 DATA XREF: url_member_del+0x0
+    .got:0x5d6e30 DATA XREF: dns_acc_del+0x0
+    .got:0x5d6e30 DATA XREF: MacToStr2+0x0
+    .got:0x5d6e30 DATA XREF: jianhl_order_opt_fun+0x0
+    .got:0x5d6e30 DATA XREF: jhl_ddns_add+0x0
+    .got:0x5d6e30 DATA XREF: cgi_signal_to_kernel+0x0
+    .got:0x5d6e30 DATA XREF: duolan_undo+0x0
+    .got:0x5d6e30 DATA XREF: jhl_stop_wan+0x0
+    .got:0x5d6e30 DATA XREF: racat+0x0
+    .got:0x5d6e30 DATA XREF: get_lans_num+0x0
+    .got:0x5d6e30 DATA XREF: get_uptime2+0x0
+    .got:0x5d6e30 DATA XREF: user_sms_card_reset+0x0
+    .got:0x5d6e30 DATA XREF: jhl_ddns_del+0x0
+    .got:0x5d6e30 DATA XREF: nvram_get_int+0x0
+    .got:0x5d6e30 DATA XREF: fgets+0x0
+    .got:0x5d6e30 DATA XREF: strdb_add+0x0
+    .got:0x5d6e30 DATA XREF: start_qos_iface+0x0
+    .got:0x5d6e30 DATA XREF: memcpy+0x0
+    .got:0x5d6e30 DATA XREF: jhl_stop_3g+0x0
+    .got:0x5d6e30 DATA XREF: setitimer+0x0
+    .got:0x5d6e30 DATA XREF: shibie_set_enable_baikl+0x0
+    .got:0x5d6e30 DATA XREF: setNthValue+0x0
+    .got:0x5d6e30 DATA XREF: dns_url_add+0x0
+    .got:0x5d6e30 DATA XREF: dns_tebie_del+0x0
+    .got:0x5d6e30 DATA XREF: f_size+0x0
+    .got:0x5d6e30 DATA XREF: perror+0x0
+    .got:0x5d6e30 DATA XREF: getNthValueSafe+0x0
+    .got:0x5d6e30 DATA XREF: nvparm_del_str_too_loog+0x0
+    .got:0x5d6e30 DATA XREF: puts+0x0
+    .got:0x5d6e30 DATA XREF: url_group_get+0x0
+    .got:0x5d6e30 DATA XREF: dup2+0x0
+    .got:0x5d6e30 DATA XREF: judge_ipaddr_file_valid+0x0
+    .got:0x5d6e30 DATA XREF: set_filter_to_kernel+0x0
+    .got:0x5d6e30 DATA XREF: sq_file_get_state+0x0
+    .got:0x5d6e30 DATA XREF: sq2_file_send_sq_num+0x0
+    .got:0x5d6e30 DATA XREF: anyip_do+0x0
+    .got:0x5d6e30 DATA XREF: get_qos_ext_def_parm+0x0
+    .got:0x5d6e30 DATA XREF: system+0x0
+    .got:0x5d6e30 DATA XREF: feof+0x0
+    .got:0x5d6e30 DATA XREF: thd_member_get+0x0
+    .got:0x5d6e30 DATA XREF: nvparm_get_str+0x0
+    .got:0x5d6e30 DATA XREF: strcpy+0x0

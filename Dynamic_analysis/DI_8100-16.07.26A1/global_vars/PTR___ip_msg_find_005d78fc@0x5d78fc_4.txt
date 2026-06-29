@@ -1,0 +1,23 @@
+Variable: PTR___ip_msg_find_005d78fc
+Address:  0x5d78fc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d78fc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00443d78 (0x443d78)
+    Xref:     0x443da4
+    Disasm: lw t9,-0x7524(gp)
+
+    Function: FUN_00443f3c (0x443f3c)
+    Xref:     0x443ff4
+    Disasm: lw t9,-0x7524(gp)
+
+[*] All References (Address only):
+    .got:0x5d78fc DATA XREF: FUN_00443d78+0x2c
+    .got:0x5d78fc DATA XREF: FUN_00443f3c+0xb8

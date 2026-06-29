@@ -1,0 +1,1 @@
+{"mcpServers":{"static-analysis":{"command":"python3","args":["/mnt/c/draw/project/Static_analysis/mcp_server.py"],"env":{"AIPING_API_KEY":"QC-dfef697599bde8f8fc4956a8b77f407a-46077d8bc18f0bc862c032fc03fc450e"},"disabled":true,"alwaysAllow":["scan_project"],"timeout":3600},"ida-pro-mcp":{"transport":"sse","url":"http://172.17.176.1:13337/sse","disabled":true,"alwaysAllow":[]}}}

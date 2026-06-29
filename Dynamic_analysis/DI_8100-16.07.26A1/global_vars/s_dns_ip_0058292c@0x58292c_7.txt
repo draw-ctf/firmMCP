@@ -1,0 +1,18 @@
+Variable: s_dns_ip_0058292c
+Address:  0x58292c
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x58292c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: qos_asp (0x42fc90)
+    Xref:     0x42feac
+    Disasm: sw v0,0x118(sp)
+
+[*] All References (Address only):
+    .rodata:0x58292c DATA XREF: qos_asp+0x21c

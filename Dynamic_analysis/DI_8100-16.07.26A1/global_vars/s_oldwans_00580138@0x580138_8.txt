@@ -1,0 +1,18 @@
+Variable: s_oldwans_00580138
+Address:  0x580138
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x580138 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ddns_asp (0x41f82c)
+    Xref:     0x41f8ec
+    Disasm: _addiu a1,a1,0x138
+
+[*] All References (Address only):
+    .rodata:0x580138 DATA XREF: ddns_asp+0xc0

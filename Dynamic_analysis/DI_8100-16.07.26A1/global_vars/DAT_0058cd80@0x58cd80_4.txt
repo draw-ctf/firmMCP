@@ -1,0 +1,18 @@
+Variable: DAT_0058cd80
+Address:  0x58cd80
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x58cd80 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: shut_set_asp (0x4835f8)
+    Xref:     0x4838f8
+    Disasm: lw a0,0x8(a2)
+
+[*] All References (Address only):
+    .rodata:0x58cd80 DATA XREF: shut_set_asp+0x300

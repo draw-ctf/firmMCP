@@ -1,0 +1,18 @@
+Variable: s_lan_hwaddr_0057e640
+Address:  0x57e640
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x57e640 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418df0
+    Disasm: _addiu a0,a0,-0x19c0
+
+[*] All References (Address only):
+    .rodata:0x57e640 DATA XREF: state_view_data+0x610

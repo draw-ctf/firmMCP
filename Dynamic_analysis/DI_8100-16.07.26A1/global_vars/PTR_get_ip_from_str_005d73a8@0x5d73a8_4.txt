@@ -1,0 +1,43 @@
+Variable: PTR_get_ip_from_str_005d73a8
+Address:  0x5d73a8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d73a8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: find_mac_asp (0x43fc08)
+    Xref:     0x43fc48
+    Disasm: lw t9,-0x7a78(gp)
+
+    Function: FUN_004449d8 (0x4449d8)
+    Xref:     0x444b84
+    Disasm: _lw t9,-0x7a78(gp)
+
+    Function: arp_st_asp (0x43f658)
+    Xref:     0x43f7c0
+    Disasm: _lw t9,-0x7a78(gp)
+
+    Function: user_asp (0x44923c)
+    Xref:     0x449568
+    Disasm: _lw t9,-0x7a78(gp)
+
+    Function: user_asp (0x44923c)
+    Xref:     0x449588
+    Disasm: lw t9,-0x7a78(gp)
+
+    Function: arp_list_st_asp (0x4402f0)
+    Xref:     0x4403f4
+    Disasm: _lw t9,-0x7a78(gp)
+
+[*] All References (Address only):
+    .got:0x5d73a8 DATA XREF: find_mac_asp+0x40
+    .got:0x5d73a8 DATA XREF: FUN_004449d8+0x1ac
+    .got:0x5d73a8 DATA XREF: arp_st_asp+0x168
+    .got:0x5d73a8 DATA XREF: user_asp+0x32c
+    .got:0x5d73a8 DATA XREF: user_asp+0x34c
+    .got:0x5d73a8 DATA XREF: arp_list_st_asp+0x104

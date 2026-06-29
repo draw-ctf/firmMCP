@@ -1,0 +1,653 @@
+Variable: PTR_jhl_parm_set_005d7544
+Address:  0x5d7544
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7544 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043c814 (0x43c814)
+    Xref:     0x43c89c
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: FUN_0043c814 (0x43c814)
+    Xref:     0x43c8b4
+    Disasm: _lw t9,-0x78dc(gp)
+
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b338
+    Disasm: _lw t9,-0x78dc(gp)
+
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b3cc
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b3e8
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b424
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b440
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b45c
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b474
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b48c
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b4a4
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b4bc
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b4d4
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b4ec
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b530
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b580
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b5d0
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b620
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b7e0
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b820
+    Disasm: _lw t9,-0x78dc(gp)
+
+    Function: FUN_0045e83c (0x45e83c)
+    Xref:     0x45eaf8
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: FUN_0045e83c (0x45e83c)
+    Xref:     0x45ecb8
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: installfile_cgi (0x44bc2c)
+    Xref:     0x44bcc8
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: installfile_cgi (0x44bc2c)
+    Xref:     0x44bde0
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: pppoe_base_asp (0x446024)
+    Xref:     0x4464e4
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: pppoe_base_asp (0x446024)
+    Xref:     0x4465c0
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: wan_bh_att_apply_real (0x41dcc4)
+    Xref:     0x41ddb8
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: tongguang_cgi (0x44ecf8)
+    Xref:     0x44ed94
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: tongguang_cgi (0x44ecf8)
+    Xref:     0x44eeac
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: jingx_asp (0x4454f4)
+    Xref:     0x445618
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: user_group_asp (0x46ecec)
+    Xref:     0x46efc8
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: user_group_asp (0x46ecec)
+    Xref:     0x46f1a8
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: qos_asp (0x42fc90)
+    Xref:     0x42fd44
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: qos_asp (0x42fc90)
+    Xref:     0x42fd5c
+    Disasm: _lw t9,-0x78dc(gp)
+
+    Function: qos_asp (0x42fc90)
+    Xref:     0x42fd78
+    Disasm: _lw t9,-0x78dc(gp)
+
+    Function: qos_asp (0x42fc90)
+    Xref:     0x42fd94
+    Disasm: _lw t9,-0x78dc(gp)
+
+    Function: FUN_0042b08c (0x42b08c)
+    Xref:     0x42b470
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: ddos_asp (0x43b484)
+    Xref:     0x43b89c
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: dns_group_asp (0x46f484)
+    Xref:     0x46f690
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: FUN_00456cb0 (0x456cb0)
+    Xref:     0x456cf4
+    Disasm: _lw t9,-0x78dc(gp)
+
+    Function: dns_member_asp (0x46fcb4)
+    Xref:     0x46ff9c
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: ddate_notifyfile_cgi (0x44c8a0)
+    Xref:     0x44c93c
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: ddate_notifyfile_cgi (0x44c8a0)
+    Xref:     0x44ca54
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: qj_asp (0x445148)
+    Xref:     0x445244
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: file_exten_asp (0x473d78)
+    Xref:     0x4740b0
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: file_exten_asp (0x473d78)
+    Xref:     0x47428c
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: file_exten_asp (0x473d78)
+    Xref:     0x4742a4
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: ddatefile_cgi (0x44c570)
+    Xref:     0x44c60c
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: ddatefile_cgi (0x44c570)
+    Xref:     0x44c724
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: macfilter_asp (0x461538)
+    Xref:     0x461bb4
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: macfilter_asp (0x461538)
+    Xref:     0x461b28
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: thd_member_asp2 (0x452120)
+    Xref:     0x45234c
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: thd_member_asp2 (0x452120)
+    Xref:     0x4525e0
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: thd_member_asp2 (0x452120)
+    Xref:     0x452544
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: FUN_004449d8 (0x4449d8)
+    Xref:     0x444c2c
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: FUN_004449d8 (0x4449d8)
+    Xref:     0x444e04
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: url_group_asp (0x4801d0)
+    Xref:     0x4803b8
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: FUN_004449d8 (0x4449d8)
+    Xref:     0x444de0
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: url_group_asp (0x4801d0)
+    Xref:     0x480460
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: FUN_004655e8 (0x4655e8)
+    Xref:     0x4656f4
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: tgfile_cgi (0x42759c)
+    Xref:     0x42763c
+    Disasm: _lw t9,-0x78dc(gp)
+
+    Function: tgfile_cgi (0x42759c)
+    Xref:     0x42778c
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: FUN_00421594 (0x421594)
+    Xref:     0x4216d4
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: xwgl_ref_asp (0x47598c)
+    Xref:     0x475d80
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: xwgl_ref_asp (0x47598c)
+    Xref:     0x47603c
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: menu_nat_asp (0x4221bc)
+    Xref:     0x4225b0
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: urlrd_asp (0x465db8)
+    Xref:     0x4666dc
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: FUN_004471bc (0x4471bc)
+    Xref:     0x447394
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: FUN_004471bc (0x4471bc)
+    Xref:     0x44743c
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: menu_nat_more_asp (0x4241a4)
+    Xref:     0x424680
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: thd_group_asp (0x451254)
+    Xref:     0x45148c
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: thd_group_asp (0x451254)
+    Xref:     0x451534
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: url_memberfile_cgi (0x481248)
+    Xref:     0x481310
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: dns_url_asp (0x45da7c)
+    Xref:     0x45dbb0
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: dns_url_asp (0x45da7c)
+    Xref:     0x45dd20
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: webauthfile_cgi (0x44ba68)
+    Xref:     0x44bb04
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: webauthfile_cgi (0x44ba68)
+    Xref:     0x44bc1c
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: web_keyword_asp (0x472664)
+    Xref:     0x4729f8
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: web_keyword_asp (0x472664)
+    Xref:     0x472bf8
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: web_keyword_asp (0x472664)
+    Xref:     0x472c14
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: web_keyword_asp (0x472664)
+    Xref:     0x472c2c
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: ip_group_asp (0x439a18)
+    Xref:     0x439ce0
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: url_member_asp (0x480a04)
+    Xref:     0x480c04
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: url_member_asp (0x480a04)
+    Xref:     0x480e8c
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: url_member_asp (0x480a04)
+    Xref:     0x480e08
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: url_member_asp (0x480a04)
+    Xref:     0x480ed0
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: wan_isp_apply_real (0x41d63c)
+    Xref:     0x41d874
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: web_post_asp (0x473628)
+    Xref:     0x4738e4
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: web_post_asp (0x473628)
+    Xref:     0x473a90
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: thd_memberfile_cgi (0x452a20)
+    Xref:     0x452c10
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: thd_memberfile_cgi (0x452a20)
+    Xref:     0x452df4
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: spqos_cgi (0x437620)
+    Xref:     0x4379e8
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: mrprot_asp (0x4632d4)
+    Xref:     0x463984
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: FUN_0044aec4 (0x44aec4)
+    Xref:     0x44aefc
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: qos_type_asp (0x461efc)
+    Xref:     0x462570
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: qos_type_asp (0x461efc)
+    Xref:     0x46276c
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: FUN_00476af4 (0x476af4)
+    Xref:     0x476dd0
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: FUN_00476af4 (0x476af4)
+    Xref:     0x476fb8
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: FUN_00476af4 (0x476af4)
+    Xref:     0x4771a0
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: tggl_asp (0x426ee4)
+    Xref:     0x427268
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: time_group_asp (0x471298)
+    Xref:     0x4714a0
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: time_group_asp (0x471298)
+    Xref:     0x471648
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: FUN_00422ae0 (0x422ae0)
+    Xref:     0x423190
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: sq_asp (0x450a9c)
+    Xref:     0x450b68
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: spqos_asp (0x436680)
+    Xref:     0x436ac8
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: xwgl_bwr_asp (0x474aac)
+    Xref:     0x47501c
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: FUN_00449ea0 (0x449ea0)
+    Xref:     0x44a024
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x441814
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: ips_group_asp (0x470744)
+    Xref:     0x470bd8
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: delete_all_default_mr (0x41d318)
+    Xref:     0x41d620
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: mrprot_cgi (0x462b10)
+    Xref:     0x462e14
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: flow_warn_file_cgi (0x44c304)
+    Xref:     0x44c3a0
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: flow_warn_file_cgi (0x44c304)
+    Xref:     0x44c4b8
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: acc_asp (0x460324)
+    Xref:     0x4608fc
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: acc_asp (0x460324)
+    Xref:     0x460b64
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: thd_member_asp (0x451be0)
+    Xref:     0x451e3c
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: thd_member_asp (0x451be0)
+    Xref:     0x4520b8
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: thd_member_asp (0x451be0)
+    Xref:     0x452010
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: FUN_0045d390 (0x45d390)
+    Xref:     0x45d608
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: FUN_0045d390 (0x45d390)
+    Xref:     0x45d780
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: FUN_0045d390 (0x45d390)
+    Xref:     0x45d864
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: url_rule_asp (0x481784)
+    Xref:     0x481b54
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: url_rule_asp (0x481784)
+    Xref:     0x481d48
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: url_rule_asp (0x481784)
+    Xref:     0x481d68
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: url_rule_asp (0x481784)
+    Xref:     0x481d84
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: url_rule_asp (0x481784)
+    Xref:     0x481d9c
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: FUN_0045e3b4 (0x45e3b4)
+    Xref:     0x45e6cc
+    Disasm: lw t9,-0x78dc(gp)
+
+    Function: ctxz_asp (0x439fa8)
+    Xref:     0x43a388
+    Disasm: lw t9,-0x78dc(gp)
+
+[*] All References (Address only):
+    .got:0x5d7544 DATA XREF: FUN_0043c814+0x88
+    .got:0x5d7544 DATA XREF: FUN_0043c814+0xa0
+    .got:0x5d7544 DATA XREF: rzgl_asp+0x338
+    .got:0x5d7544 DATA XREF: rzgl_asp+0x3cc
+    .got:0x5d7544 DATA XREF: rzgl_asp+0x3e8
+    .got:0x5d7544 DATA XREF: rzgl_asp+0x424
+    .got:0x5d7544 DATA XREF: rzgl_asp+0x440
+    .got:0x5d7544 DATA XREF: rzgl_asp+0x45c
+    .got:0x5d7544 DATA XREF: rzgl_asp+0x474
+    .got:0x5d7544 DATA XREF: rzgl_asp+0x48c
+    .got:0x5d7544 DATA XREF: rzgl_asp+0x4a4
+    .got:0x5d7544 DATA XREF: rzgl_asp+0x4bc
+    .got:0x5d7544 DATA XREF: rzgl_asp+0x4d4
+    .got:0x5d7544 DATA XREF: rzgl_asp+0x4ec
+    .got:0x5d7544 DATA XREF: rzgl_asp+0x530
+    .got:0x5d7544 DATA XREF: rzgl_asp+0x580
+    .got:0x5d7544 DATA XREF: rzgl_asp+0x5d0
+    .got:0x5d7544 DATA XREF: rzgl_asp+0x620
+    .got:0x5d7544 DATA XREF: rzgl_asp+0x7e0
+    .got:0x5d7544 DATA XREF: rzgl_asp+0x820
+    .got:0x5d7544 DATA XREF: FUN_0045e83c+0x2bc
+    .got:0x5d7544 DATA XREF: FUN_0045e83c+0x47c
+    .got:0x5d7544 DATA XREF: installfile_cgi+0x9c
+    .got:0x5d7544 DATA XREF: installfile_cgi+0x1b4
+    .got:0x5d7544 DATA XREF: pppoe_base_asp+0x4c0
+    .got:0x5d7544 DATA XREF: pppoe_base_asp+0x59c
+    .got:0x5d7544 DATA XREF: wan_bh_att_apply_real+0xf4
+    .got:0x5d7544 DATA XREF: tongguang_cgi+0x9c
+    .got:0x5d7544 DATA XREF: tongguang_cgi+0x1b4
+    .got:0x5d7544 DATA XREF: jingx_asp+0x124
+    .got:0x5d7544 DATA XREF: user_group_asp+0x2dc
+    .got:0x5d7544 DATA XREF: user_group_asp+0x4bc
+    .got:0x5d7544 DATA XREF: qos_asp+0xb4
+    .got:0x5d7544 DATA XREF: qos_asp+0xcc
+    .got:0x5d7544 DATA XREF: qos_asp+0xe8
+    .got:0x5d7544 DATA XREF: qos_asp+0x104
+    .got:0x5d7544 DATA XREF: FUN_0042b08c+0x3e4
+    .got:0x5d7544 DATA XREF: ddos_asp+0x418
+    .got:0x5d7544 DATA XREF: dns_group_asp+0x20c
+    .got:0x5d7544 DATA XREF: FUN_00456cb0+0x44
+    .got:0x5d7544 DATA XREF: dns_member_asp+0x2e8
+    .got:0x5d7544 DATA XREF: ddate_notifyfile_cgi+0x9c
+    .got:0x5d7544 DATA XREF: ddate_notifyfile_cgi+0x1b4
+    .got:0x5d7544 DATA XREF: qj_asp+0xfc
+    .got:0x5d7544 DATA XREF: file_exten_asp+0x338
+    .got:0x5d7544 DATA XREF: file_exten_asp+0x514
+    .got:0x5d7544 DATA XREF: file_exten_asp+0x52c
+    .got:0x5d7544 DATA XREF: ddatefile_cgi+0x9c
+    .got:0x5d7544 DATA XREF: ddatefile_cgi+0x1b4
+    .got:0x5d7544 DATA XREF: macfilter_asp+0x67c
+    .got:0x5d7544 DATA XREF: macfilter_asp+0x5f0
+    .got:0x5d7544 DATA XREF: thd_member_asp2+0x22c
+    .got:0x5d7544 DATA XREF: thd_member_asp2+0x4c0
+    .got:0x5d7544 DATA XREF: thd_member_asp2+0x424
+    .got:0x5d7544 DATA XREF: FUN_004449d8+0x254
+    .got:0x5d7544 DATA XREF: FUN_004449d8+0x42c
+    .got:0x5d7544 DATA XREF: url_group_asp+0x1e8
+    .got:0x5d7544 DATA XREF: FUN_004449d8+0x408
+    .got:0x5d7544 DATA XREF: url_group_asp+0x290
+    .got:0x5d7544 DATA XREF: FUN_004655e8+0x10c
+    .got:0x5d7544 DATA XREF: tgfile_cgi+0xa0
+    .got:0x5d7544 DATA XREF: tgfile_cgi+0x1f0
+    .got:0x5d7544 DATA XREF: FUN_00421594+0x140
+    .got:0x5d7544 DATA XREF: xwgl_ref_asp+0x3f4
+    .got:0x5d7544 DATA XREF: xwgl_ref_asp+0x6b0
+    .got:0x5d7544 DATA XREF: menu_nat_asp+0x3f4
+    .got:0x5d7544 DATA XREF: urlrd_asp+0x924
+    .got:0x5d7544 DATA XREF: FUN_004471bc+0x1d8
+    .got:0x5d7544 DATA XREF: FUN_004471bc+0x280
+    .got:0x5d7544 DATA XREF: menu_nat_more_asp+0x4dc
+    .got:0x5d7544 DATA XREF: thd_group_asp+0x238
+    .got:0x5d7544 DATA XREF: thd_group_asp+0x2e0
+    .got:0x5d7544 DATA XREF: url_memberfile_cgi+0xc8
+    .got:0x5d7544 DATA XREF: dns_url_asp+0x134
+    .got:0x5d7544 DATA XREF: dns_url_asp+0x2a4
+    .got:0x5d7544 DATA XREF: webauthfile_cgi+0x9c
+    .got:0x5d7544 DATA XREF: webauthfile_cgi+0x1b4
+    .got:0x5d7544 DATA XREF: web_keyword_asp+0x394
+    .got:0x5d7544 DATA XREF: web_keyword_asp+0x594
+    .got:0x5d7544 DATA XREF: web_keyword_asp+0x5b0
+    .got:0x5d7544 DATA XREF: web_keyword_asp+0x5c8
+    .got:0x5d7544 DATA XREF: ip_group_asp+0x2c8
+    .got:0x5d7544 DATA XREF: url_member_asp+0x200
+    .got:0x5d7544 DATA XREF: url_member_asp+0x488
+    .got:0x5d7544 DATA XREF: url_member_asp+0x404
+    .got:0x5d7544 DATA XREF: url_member_asp+0x4cc
+    .got:0x5d7544 DATA XREF: wan_isp_apply_real+0x238
+    .got:0x5d7544 DATA XREF: web_post_asp+0x2bc
+    .got:0x5d7544 DATA XREF: web_post_asp+0x468
+    .got:0x5d7544 DATA XREF: thd_memberfile_cgi+0x1f0
+    .got:0x5d7544 DATA XREF: thd_memberfile_cgi+0x3d4
+    .got:0x5d7544 DATA XREF: spqos_cgi+0x3c8
+    .got:0x5d7544 DATA XREF: mrprot_asp+0x6b0
+    .got:0x5d7544 DATA XREF: FUN_0044aec4+0x38
+    .got:0x5d7544 DATA XREF: qos_type_asp+0x674
+    .got:0x5d7544 DATA XREF: qos_type_asp+0x870
+    .got:0x5d7544 DATA XREF: FUN_00476af4+0x2dc
+    .got:0x5d7544 DATA XREF: FUN_00476af4+0x4c4
+    .got:0x5d7544 DATA XREF: FUN_00476af4+0x6ac
+    .got:0x5d7544 DATA XREF: tggl_asp+0x384
+    .got:0x5d7544 DATA XREF: time_group_asp+0x208
+    .got:0x5d7544 DATA XREF: time_group_asp+0x3b0
+    .got:0x5d7544 DATA XREF: FUN_00422ae0+0x6b0
+    .got:0x5d7544 DATA XREF: sq_asp+0xcc
+    .got:0x5d7544 DATA XREF: spqos_asp+0x448
+    .got:0x5d7544 DATA XREF: xwgl_bwr_asp+0x570
+    .got:0x5d7544 DATA XREF: FUN_00449ea0+0x184
+    .got:0x5d7544 DATA XREF: restore_usb_cgi+0x8bc
+    .got:0x5d7544 DATA XREF: ips_group_asp+0x494
+    .got:0x5d7544 DATA XREF: delete_all_default_mr+0x308
+    .got:0x5d7544 DATA XREF: mrprot_cgi+0x304
+    .got:0x5d7544 DATA XREF: flow_warn_file_cgi+0x9c
+    .got:0x5d7544 DATA XREF: flow_warn_file_cgi+0x1b4
+    .got:0x5d7544 DATA XREF: acc_asp+0x5d8
+    .got:0x5d7544 DATA XREF: acc_asp+0x840
+    .got:0x5d7544 DATA XREF: thd_member_asp+0x25c
+    .got:0x5d7544 DATA XREF: thd_member_asp+0x4d8
+    .got:0x5d7544 DATA XREF: thd_member_asp+0x430
+    .got:0x5d7544 DATA XREF: FUN_0045d390+0x278
+    .got:0x5d7544 DATA XREF: FUN_0045d390+0x3f0
+    .got:0x5d7544 DATA XREF: FUN_0045d390+0x4d4
+    .got:0x5d7544 DATA XREF: url_rule_asp+0x3d0
+    .got:0x5d7544 DATA XREF: url_rule_asp+0x5c4
+    .got:0x5d7544 DATA XREF: url_rule_asp+0x5e4
+    .got:0x5d7544 DATA XREF: url_rule_asp+0x600
+    .got:0x5d7544 DATA XREF: url_rule_asp+0x618
+    .got:0x5d7544 DATA XREF: FUN_0045e3b4+0x318
+    .got:0x5d7544 DATA XREF: ctxz_asp+0x3e0

@@ -1,0 +1,18 @@
+Variable: s_,"usb_3g":"%d"_0058651c
+Address:  0x58651c
+Segment:  .rodata
+Size:     15 bytes
+--------------------
+
+Definition:
+.rodata:0x58651c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: usb_all_data (0x454f4c)
+    Xref:     0x455288
+    Disasm: addiu a2,a2,0x651c
+
+[*] All References (Address only):
+    .rodata:0x58651c DATA XREF: usb_all_data+0x33c

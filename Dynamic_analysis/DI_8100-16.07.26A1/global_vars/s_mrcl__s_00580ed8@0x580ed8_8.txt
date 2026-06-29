@@ -1,0 +1,23 @@
+Variable: s_mrcl_%s_00580ed8
+Address:  0x580ed8
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x580ed8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mrclfile_del_asp (0x427f48)
+    Xref:     0x4280b4
+    Disasm: _addiu a1,a1,0xed8
+
+    Function: mrclfile_cgi (0x427bbc)
+    Xref:     0x427d28
+    Disasm: _addiu a1,a1,0xed8
+
+[*] All References (Address only):
+    .rodata:0x580ed8 DATA XREF: mrclfile_del_asp+0x16c
+    .rodata:0x580ed8 DATA XREF: mrclfile_cgi+0x16c

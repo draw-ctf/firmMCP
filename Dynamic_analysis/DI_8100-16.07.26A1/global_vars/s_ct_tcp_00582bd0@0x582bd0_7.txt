@@ -1,0 +1,18 @@
+Variable: s_ct_tcp_00582bd0
+Address:  0x582bd0
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x582bd0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043085c (0x43085c)
+    Xref:     0x4309f4
+    Disasm: _addiu a1,a1,0x2bd0
+
+[*] All References (Address only):
+    .rodata:0x582bd0 DATA XREF: FUN_0043085c+0x198

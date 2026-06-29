@@ -1,0 +1,18 @@
+Variable: DAT_0057feec
+Address:  0x57feec
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x57feec .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: base_network1_asp (0x41e374)
+    Xref:     0x41e5e4
+    Disasm: lw v0,0x0(a2)
+
+[*] All References (Address only):
+    .rodata:0x57feec DATA XREF: base_network1_asp+0x270

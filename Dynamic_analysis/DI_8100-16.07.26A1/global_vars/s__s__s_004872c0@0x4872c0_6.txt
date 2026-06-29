@@ -1,0 +1,38 @@
+Variable: s_%s/%s_004872c0
+Address:  0x4872c0
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x4872c0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00469444 (0x469444)
+    Xref:     0x469608
+    Disasm: addiu a1,s8,0x72c0
+
+    Function: httpd_send_continue (0x40e2e4)
+    Xref:     0x40e340
+    Disasm: addiu a1,a1,0x72c0
+
+    Function: get_auth_mode (0x47bf30)
+    Xref:     0x47bfdc
+    Disasm: _addiu a1,a1,0x72c0
+
+    Function: httpd_send_usb_file (0x410780)
+    Xref:     0x410a60
+    Disasm: addiu a1,a1,0x72c0
+
+    Function: filter_data (0x4717b4)
+    Xref:     0x471938
+    Disasm: addiu a1,a1,0x72c0
+
+[*] All References (Address only):
+    .rodata:0x4872c0 DATA XREF: FUN_00469444+0x1c4
+    .rodata:0x4872c0 DATA XREF: httpd_send_continue+0x5c
+    .rodata:0x4872c0 DATA XREF: get_auth_mode+0xac
+    .rodata:0x4872c0 DATA XREF: httpd_send_usb_file+0x2e0
+    .rodata:0x4872c0 DATA XREF: filter_data+0x184

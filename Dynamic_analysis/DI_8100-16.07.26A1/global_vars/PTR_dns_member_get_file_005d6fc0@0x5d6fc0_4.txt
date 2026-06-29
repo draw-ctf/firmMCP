@@ -1,0 +1,18 @@
+Variable: PTR_dns_member_get_file_005d6fc0
+Address:  0x5d6fc0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6fc0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: dns_member_txt (0x4704bc)
+    Xref:     0x4704f8
+    Disasm: lw t9,-0x7e60(gp)
+
+[*] All References (Address only):
+    .got:0x5d6fc0 DATA XREF: dns_member_txt+0x3c

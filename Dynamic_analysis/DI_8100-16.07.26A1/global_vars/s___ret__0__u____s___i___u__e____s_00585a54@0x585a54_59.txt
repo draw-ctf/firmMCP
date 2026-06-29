@@ -1,0 +1,18 @@
+Variable: s_{"ret":0,"u":"%s","i":%u,"e":"%s_00585a54
+Address:  0x585a54
+Segment:  .rodata
+Size:     59 bytes
+--------------------
+
+Definition:
+.rodata:0x585a54 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: auth_asp (0x44e740)
+    Xref:     0x44ea9c
+    Disasm: addiu a1,a1,0x5a54
+
+[*] All References (Address only):
+    .rodata:0x585a54 DATA XREF: auth_asp+0x35c

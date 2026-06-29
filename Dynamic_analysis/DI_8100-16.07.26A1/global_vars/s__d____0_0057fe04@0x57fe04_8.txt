@@ -1,0 +1,18 @@
+Variable: s_%d>>>>0_0057fe04
+Address:  0x57fe04
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x57fe04 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_isp_apply_real (0x41d63c)
+    Xref:     0x41d71c
+    Disasm: addiu a1,a1,-0x1fc
+
+[*] All References (Address only):
+    .rodata:0x57fe04 DATA XREF: wan_isp_apply_real+0xe0

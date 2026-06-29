@@ -1,0 +1,23 @@
+Variable: s_Disable_0058a344
+Address:  0x58a344
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x58a344 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e798
+    Disasm: addiu a1,a1,-0x5cbc
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e840
+    Disasm: _addiu a1,a1,-0x5cbc
+
+[*] All References (Address only):
+    .rodata:0x58a344 DATA XREF: FUN_0047e48c+0x30c
+    .rodata:0x58a344 DATA XREF: FUN_0047e48c+0x3b4

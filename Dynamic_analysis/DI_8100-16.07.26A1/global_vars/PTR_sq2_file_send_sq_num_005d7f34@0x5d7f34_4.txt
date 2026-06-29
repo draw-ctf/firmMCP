@@ -1,0 +1,18 @@
+Variable: PTR_sq2_file_send_sq_num_005d7f34
+Address:  0x5d7f34
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7f34 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: sqnum_asp (0x4509e8)
+    Xref:     0x450a28
+    Disasm: _lw t9,-0x6eec(gp)
+
+[*] All References (Address only):
+    .got:0x5d7f34 DATA XREF: sqnum_asp+0x40

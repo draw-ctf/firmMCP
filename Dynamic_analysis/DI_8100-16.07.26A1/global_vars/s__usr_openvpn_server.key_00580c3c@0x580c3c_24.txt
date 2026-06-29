@@ -1,0 +1,19 @@
+Variable: s_/usr/openvpn/server.key_00580c3c
+Address:  0x580c3c
+Segment:  .rodata
+Size:     24 bytes
+--------------------
+
+Definition:
+.rodata:0x580c3c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ovpn_def_asp (0x4264b0)
+    Xref:     0x4265dc
+    Disasm: sw v1,0x268(sp)
+
+[*] All References (Address only):
+    .rodata:0x580c3c DATA XREF: ovpn_def_asp+0x12c
+    .rodata:0x580c3c DATA XREF: 0x5d45c4

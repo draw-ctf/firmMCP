@@ -1,0 +1,18 @@
+Variable: s_{t:host,v:%s}_00586f88
+Address:  0x586f88
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x586f88 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0045aadc (0x45aadc)
+    Xref:     0x45ad30
+    Disasm: _addiu a2,s7,0x6f88
+
+[*] All References (Address only):
+    .rodata:0x586f88 DATA XREF: FUN_0045aadc+0x254

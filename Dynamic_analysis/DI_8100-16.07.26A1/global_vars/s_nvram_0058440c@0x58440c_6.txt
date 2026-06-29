@@ -1,0 +1,44 @@
+Variable: s_nvram_0058440c
+Address:  0x58440c
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x58440c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: saveparm_usb_asp (0x440a60)
+    Xref:     0x440c78
+    Disasm: sw a2,0x120(sp)
+
+    Function: saveparm_usb_asp (0x440a60)
+    Xref:     0x440c58
+    Disasm: lw a2,0x48c0(a0)
+
+    Function: defaults_asp_timer_fun (0x4426c0)
+    Xref:     0x44275c
+    Disasm: sw a0,0x30(sp)
+
+    Function: defaults_asp_timer_fun (0x4426c0)
+    Xref:     0x4427f0
+    Disasm: _sw v0,0x18(sp)
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x441188
+    Disasm: sw v1,0x150(sp)
+
+[*] All References (Address only):
+    .rodata:0x58440c DATA XREF: saveparm_usb_asp+0x218
+    .rodata:0x58440c DATA XREF: saveparm_usb_asp+0x1f8
+    .rodata:0x58440c DATA XREF: defaults_asp_timer_fun+0x9c
+    .rodata:0x58440c DATA XREF: defaults_asp_timer_fun+0x130
+    .rodata:0x58440c DATA XREF: restore_usb_cgi+0x230
+    .rodata:0x58440c DATA XREF: 0x5d48c0
+    .rodata:0x58440c DATA XREF: 0x5d48d0
+    .rodata:0x58440c DATA XREF: 0x5d4918
+    .rodata:0x58440c DATA XREF: 0x5d4928
+    .rodata:0x58440c DATA XREF: 0x5d48f8
+    .rodata:0x58440c DATA XREF: 0x5d48e0

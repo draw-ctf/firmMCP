@@ -1,0 +1,16 @@
+Variable: file_28
+Address:  0x5d3e10
+Segment:  .data
+Size:     36 bytes
+--------------------
+
+Definition:
+.data:0x5d3e10 .byte 36
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    .data:0x5d3e10 DATA XREF: 0x0
+    .data:0x5d3e10 DATA XREF: 0x5d7850
+    .data:0x5d3e10 DATA XREF: 0x5d1180

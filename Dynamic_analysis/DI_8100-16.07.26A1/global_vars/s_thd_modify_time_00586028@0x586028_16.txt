@@ -1,0 +1,23 @@
+Variable: s_thd_modify_time_00586028
+Address:  0x586028
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x586028 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: thd_update_asp (0x4510b8)
+    Xref:     0x4511b4
+    Disasm: _addiu a0,a0,0x6028
+
+    Function: thd_update_data (0x450f50)
+    Xref:     0x450ff4
+    Disasm: _addiu a0,a0,0x6028
+
+[*] All References (Address only):
+    .rodata:0x586028 DATA XREF: thd_update_asp+0xfc
+    .rodata:0x586028 DATA XREF: thd_update_data+0xa4

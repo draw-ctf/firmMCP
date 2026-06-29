@@ -1,0 +1,23 @@
+Variable: PTR_get_dns_005d720c
+Address:  0x5d720c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d720c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: asp_dns (0x41857c)
+    Xref:     0x4185b4
+    Disasm: lw t9,-0x7c14(gp)
+
+    Function: FUN_0045d390 (0x45d390)
+    Xref:     0x45d4f8
+    Disasm: lw t9,-0x7c14(gp)
+
+[*] All References (Address only):
+    .got:0x5d720c DATA XREF: asp_dns+0x38
+    .got:0x5d720c DATA XREF: FUN_0045d390+0x168

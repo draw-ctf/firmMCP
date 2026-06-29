@@ -1,0 +1,18 @@
+Variable: s_rm_-rf_/tmp/mnt/sda1/auth_pic_005855b4
+Address:  0x5855b4
+Segment:  .rodata
+Size:     30 bytes
+--------------------
+
+Definition:
+.rodata:0x5855b4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: filegl_asp (0x44ca64)
+    Xref:     0x44cc20
+    Disasm: _addiu a0,a0,0x55b4
+
+[*] All References (Address only):
+    .rodata:0x5855b4 DATA XREF: filegl_asp+0x1bc

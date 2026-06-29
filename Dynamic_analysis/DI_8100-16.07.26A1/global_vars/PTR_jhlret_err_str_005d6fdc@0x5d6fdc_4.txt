@@ -1,0 +1,118 @@
+Variable: PTR_jhlret_err_str_005d6fdc
+Address:  0x5d6fdc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6fdc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: thdctlist_data (0x468c54)
+    Xref:     0x469188
+    Disasm: lw v1,-0x7e44(gp)
+
+    Function: pppoe_list_opt_asp (0x446c48)
+    Xref:     0x446d68
+    Disasm: lw v1,-0x7e44(gp)
+
+    Function: hictlistxx2_data (0x434814)
+    Xref:     0x434d30
+    Disasm: lw v1,-0x7e44(gp)
+
+    Function: hictlistxx_data (0x434d78)
+    Xref:     0x4352a0
+    Disasm: lw v1,-0x7e44(gp)
+
+    Function: hixx_data (0x435d3c)
+    Xref:     0x435fe0
+    Disasm: lw v1,-0x7e44(gp)
+
+    Function: thd_member_asp2 (0x452120)
+    Xref:     0x4524a0
+    Disasm: lw v1,-0x7e44(gp)
+
+    Function: url_group_asp (0x4801d0)
+    Xref:     0x480424
+    Disasm: lw v1,-0x7e44(gp)
+
+    Function: FUN_004471bc (0x4471bc)
+    Xref:     0x447400
+    Disasm: lw v1,-0x7e44(gp)
+
+    Function: thd_group_asp (0x451254)
+    Xref:     0x4514f8
+    Disasm: lw v1,-0x7e44(gp)
+
+    Function: dns_url_asp (0x45da7c)
+    Xref:     0x45dce4
+    Disasm: lw v1,-0x7e44(gp)
+
+    Function: web_list_opt_asp (0x448a1c)
+    Xref:     0x448b58
+    Disasm: lw v1,-0x7e44(gp)
+
+    Function: url_member_asp (0x480a04)
+    Xref:     0x480d38
+    Disasm: lw v1,-0x7e44(gp)
+
+    Function: user_asp (0x44923c)
+    Xref:     0x4497fc
+    Disasm: lw v1,-0x7e44(gp)
+
+    Function: errinfo_htm (0x44d234)
+    Xref:     0x44d510
+    Disasm: lw v1,-0x7e44(gp)
+
+    Function: errinfo_htm (0x44d234)
+    Xref:     0x44d4f4
+    Disasm: lw v1,-0x7e44(gp)
+
+    Function: hictlist_data (0x4342fc)
+    Xref:     0x4347c8
+    Disasm: lw v1,-0x7e44(gp)
+
+    Function: arp_list_st_asp (0x4402f0)
+    Xref:     0x440790
+    Disasm: lw v1,-0x7e44(gp)
+
+    Function: shibie_id_data (0x4352e8)
+    Xref:     0x4356b4
+    Disasm: lw v1,-0x7e44(gp)
+
+    Function: hi_set_msg_asp (0x4436b0)
+    Xref:     0x443800
+    Disasm: lw v1,-0x7e44(gp)
+
+    Function: thd_member_asp (0x451be0)
+    Xref:     0x451f68
+    Disasm: lw v1,-0x7e44(gp)
+
+    Function: FUN_0045d390 (0x45d390)
+    Xref:     0x45d828
+    Disasm: lw v1,-0x7e44(gp)
+
+[*] All References (Address only):
+    .got:0x5d6fdc DATA XREF: thdctlist_data+0x534
+    .got:0x5d6fdc DATA XREF: pppoe_list_opt_asp+0x120
+    .got:0x5d6fdc DATA XREF: hictlistxx2_data+0x51c
+    .got:0x5d6fdc DATA XREF: hictlistxx_data+0x528
+    .got:0x5d6fdc DATA XREF: hixx_data+0x2a4
+    .got:0x5d6fdc DATA XREF: thd_member_asp2+0x380
+    .got:0x5d6fdc DATA XREF: url_group_asp+0x254
+    .got:0x5d6fdc DATA XREF: FUN_004471bc+0x244
+    .got:0x5d6fdc DATA XREF: thd_group_asp+0x2a4
+    .got:0x5d6fdc DATA XREF: dns_url_asp+0x268
+    .got:0x5d6fdc DATA XREF: web_list_opt_asp+0x13c
+    .got:0x5d6fdc DATA XREF: url_member_asp+0x334
+    .got:0x5d6fdc DATA XREF: user_asp+0x5c0
+    .got:0x5d6fdc DATA XREF: errinfo_htm+0x2dc
+    .got:0x5d6fdc DATA XREF: errinfo_htm+0x2c0
+    .got:0x5d6fdc DATA XREF: hictlist_data+0x4cc
+    .got:0x5d6fdc DATA XREF: arp_list_st_asp+0x4a0
+    .got:0x5d6fdc DATA XREF: shibie_id_data+0x3cc
+    .got:0x5d6fdc DATA XREF: hi_set_msg_asp+0x150
+    .got:0x5d6fdc DATA XREF: thd_member_asp+0x388
+    .got:0x5d6fdc DATA XREF: FUN_0045d390+0x498

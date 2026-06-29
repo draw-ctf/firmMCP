@@ -1,0 +1,18 @@
+Variable: s_def_max_005839e8
+Address:  0x5839e8
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x5839e8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ddos_asp (0x43b484)
+    Xref:     0x43ba08
+    Disasm: _addiu a1,a1,0x39e8
+
+[*] All References (Address only):
+    .rodata:0x5839e8 DATA XREF: ddos_asp+0x584

@@ -1,0 +1,18 @@
+Variable: s_mr_zn_val_00587c04
+Address:  0x587c04
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x587c04 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mr_data (0x463d58)
+    Xref:     0x4642fc
+    Disasm: _addiu a0,a0,0x7c04
+
+[*] All References (Address only):
+    .rodata:0x587c04 DATA XREF: mr_data+0x5a4

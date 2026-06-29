@@ -1,0 +1,18 @@
+Variable: PTR_httpd_send_referer_005d6fb0
+Address:  0x5d6fb0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6fb0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0040d3b0 (0x40d3b0)
+    Xref:     0x40d490
+    Disasm: lw t9,-0x7e70(gp)
+
+[*] All References (Address only):
+    .got:0x5d6fb0 DATA XREF: FUN_0040d3b0+0xe0

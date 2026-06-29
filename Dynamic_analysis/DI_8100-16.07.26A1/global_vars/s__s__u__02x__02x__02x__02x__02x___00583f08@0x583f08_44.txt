@@ -1,0 +1,18 @@
+Variable: s_%s|%u|%02x:%02x:%02x:%02x:%02x:%_00583f08
+Address:  0x583f08
+Segment:  .rodata
+Size:     44 bytes
+--------------------
+
+Definition:
+.rodata:0x583f08 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: arp_st_get (0x43e9fc)
+    Xref:     0x43ead4
+    Disasm: addiu a1,v0,0x3f08
+
+[*] All References (Address only):
+    .rodata:0x583f08 DATA XREF: arp_st_get+0xd8

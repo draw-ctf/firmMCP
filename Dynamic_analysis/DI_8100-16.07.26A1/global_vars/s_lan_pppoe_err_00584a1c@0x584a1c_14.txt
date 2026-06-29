@@ -1,0 +1,18 @@
+Variable: s_lan_pppoe_err_00584a1c
+Address:  0x584a1c
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x584a1c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: sys_log_data (0x453ef8)
+    Xref:     0x4542d4
+    Disasm: _addiu a1,a1,0x4a1c
+
+[*] All References (Address only):
+    .rodata:0x584a1c DATA XREF: sys_log_data+0x3dc

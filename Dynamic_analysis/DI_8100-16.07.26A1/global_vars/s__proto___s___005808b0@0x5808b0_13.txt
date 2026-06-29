@@ -1,0 +1,18 @@
+Variable: s_{proto:'%s'}_005808b0
+Address:  0x5808b0
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x5808b0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_line_detection_timeout (0x425188)
+    Xref:     0x4252e8
+    Disasm: _addiu a1,a1,0x8b0
+
+[*] All References (Address only):
+    .rodata:0x5808b0 DATA XREF: wan_line_detection_timeout+0x160

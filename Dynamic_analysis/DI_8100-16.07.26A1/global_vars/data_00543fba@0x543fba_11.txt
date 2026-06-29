@@ -1,0 +1,13 @@
+Variable: data_00543fba
+Address:  0x543fba
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x543fba .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

@@ -1,0 +1,18 @@
+Variable: s_/ddate_org.htm_005854b4
+Address:  0x5854b4
+Segment:  .rodata
+Size:     15 bytes
+--------------------
+
+Definition:
+.rodata:0x5854b4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ddate_htm (0x44bdf0)
+    Xref:     0x44be80
+    Disasm: addiu a1,a1,0x54b4
+
+[*] All References (Address only):
+    .rodata:0x5854b4 DATA XREF: ddate_htm+0x90

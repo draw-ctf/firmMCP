@@ -1,0 +1,18 @@
+Variable: s_{"mac":"%s","ipaddr":"%s"}_00586f08
+Address:  0x586f08
+Segment:  .rodata
+Size:     27 bytes
+--------------------
+
+Definition:
+.rodata:0x586f08 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0045a864 (0x45a864)
+    Xref:     0x45a950
+    Disasm: addiu a2,a2,0x6f08
+
+[*] All References (Address only):
+    .rodata:0x586f08 DATA XREF: FUN_0045a864+0xec

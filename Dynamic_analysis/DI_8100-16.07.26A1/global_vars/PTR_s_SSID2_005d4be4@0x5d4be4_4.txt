@@ -1,0 +1,18 @@
+Variable: PTR_s_SSID2_005d4be4
+Address:  0x5d4be4
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d4be4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: rtwl_base_data_buf (0x477594)
+    Xref:     0x4775fc
+    Disasm: lw v1,0x4(a2)
+
+[*] All References (Address only):
+    .data:0x5d4be4 DATA XREF: rtwl_base_data_buf+0x68

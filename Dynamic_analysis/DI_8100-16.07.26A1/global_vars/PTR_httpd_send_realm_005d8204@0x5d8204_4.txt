@@ -1,0 +1,18 @@
+Variable: PTR_httpd_send_realm_005d8204
+Address:  0x5d8204
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8204 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0041615c (0x41615c)
+    Xref:     0x416270
+    Disasm: lw t9,-0x6c1c(gp)
+
+[*] All References (Address only):
+    .got:0x5d8204 DATA XREF: FUN_0041615c+0x114

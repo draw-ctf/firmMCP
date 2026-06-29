@@ -1,0 +1,48 @@
+Variable: DAT_0057fee8
+Address:  0x57fee8
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x57fee8 .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00469444 (0x469444)
+    Xref:     0x469698
+    Disasm: lbu a1,-0x118(a3)
+
+    Function: port_mode_data (0x42987c)
+    Xref:     0x429a2c
+    Disasm: lbu a1,-0x118(a3)
+
+    Function: FUN_0043ac34 (0x43ac34)
+    Xref:     0x43ada0
+    Disasm: _addiu a2,a2,-0x118
+
+    Function: thdgid_list_data (0x451a08)
+    Xref:     0x451ad8
+    Disasm: lbu a2,-0x118(v1)
+
+    Function: xwgl_get_node_data (0x4752f4)
+    Xref:     0x475494
+    Disasm: lbu a1,-0x118(a3)
+
+    Function: ping_data (0x42eb1c)
+    Xref:     0x42ec38
+    Disasm: _addiu a1,a1,-0x118
+
+    Function: ipsec_state_data (0x46cf88)
+    Xref:     0x46d09c
+    Disasm: lbu a1,-0x118(a3)
+
+[*] All References (Address only):
+    .rodata:0x57fee8 DATA XREF: FUN_00469444+0x254
+    .rodata:0x57fee8 DATA XREF: port_mode_data+0x1b0
+    .rodata:0x57fee8 DATA XREF: FUN_0043ac34+0x16c
+    .rodata:0x57fee8 DATA XREF: thdgid_list_data+0xd0
+    .rodata:0x57fee8 DATA XREF: xwgl_get_node_data+0x1a0
+    .rodata:0x57fee8 DATA XREF: ping_data+0x11c
+    .rodata:0x57fee8 DATA XREF: ipsec_state_data+0x114

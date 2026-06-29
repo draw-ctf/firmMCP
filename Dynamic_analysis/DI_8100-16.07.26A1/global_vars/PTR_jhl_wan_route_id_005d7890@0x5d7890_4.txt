@@ -1,0 +1,18 @@
+Variable: PTR_jhl_wan_route_id_005d7890
+Address:  0x5d7890
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7890 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: mr_asp (0x464530)
+    Xref:     0x464904
+    Disasm: lw t9,-0x7590(gp)
+
+[*] All References (Address only):
+    .got:0x5d7890 DATA XREF: mr_asp+0x3d4

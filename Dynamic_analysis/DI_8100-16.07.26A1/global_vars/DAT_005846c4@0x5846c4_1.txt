@@ -1,0 +1,18 @@
+Variable: DAT_005846c4
+Address:  0x5846c4
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x5846c4 .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00442e58 (0x442e58)
+    Xref:     0x443104
+    Disasm: lbu a1,0x46c4(v0)
+
+[*] All References (Address only):
+    .rodata:0x5846c4 DATA XREF: FUN_00442e58+0x2ac

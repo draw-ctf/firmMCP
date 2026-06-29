@@ -1,0 +1,18 @@
+Variable: PTR_jhl_set_wan_name_005d743c
+Address:  0x5d743c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d743c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_3g_set (0x455c78)
+    Xref:     0x455fa8
+    Disasm: lw t9,-0x79e4(gp)
+
+[*] All References (Address only):
+    .got:0x5d743c DATA XREF: wan_3g_set+0x330

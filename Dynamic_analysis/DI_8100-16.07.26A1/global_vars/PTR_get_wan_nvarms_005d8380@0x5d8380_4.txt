@@ -1,0 +1,38 @@
+Variable: PTR_get_wan_nvarms_005d8380
+Address:  0x5d8380
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8380 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: macset_data (0x420410)
+    Xref:     0x420504
+    Disasm: lw t9,-0x6aa0(gp)
+
+    Function: base_network_data (0x41b0f4)
+    Xref:     0x41b708
+    Disasm: lw t9,-0x6aa0(gp)
+
+    Function: qos_time_data (0x4324f0)
+    Xref:     0x432574
+    Disasm: lw t9,-0x6aa0(gp)
+
+    Function: shut_set_data (0x48323c)
+    Xref:     0x483340
+    Disasm: lw t9,-0x6aa0(gp)
+
+    Function: FUN_0042aa88 (0x42aa88)
+    Xref:     0x42ab00
+    Disasm: lw t9,-0x6aa0(gp)
+
+[*] All References (Address only):
+    .got:0x5d8380 DATA XREF: macset_data+0xf4
+    .got:0x5d8380 DATA XREF: base_network_data+0x614
+    .got:0x5d8380 DATA XREF: qos_time_data+0x84
+    .got:0x5d8380 DATA XREF: shut_set_data+0x104
+    .got:0x5d8380 DATA XREF: FUN_0042aa88+0x78

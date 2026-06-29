@@ -1,0 +1,18 @@
+Variable: s_"hotelname":"%s","doornum":"%s",_00581ae0
+Address:  0x581ae0
+Segment:  .rodata
+Size:     46 bytes
+--------------------
+
+Definition:
+.rodata:0x581ae0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042aa88 (0x42aa88)
+    Xref:     0x42ab88
+    Disasm: _addiu a2,a2,0x1ae0
+
+[*] All References (Address only):
+    .rodata:0x581ae0 DATA XREF: FUN_0042aa88+0x100

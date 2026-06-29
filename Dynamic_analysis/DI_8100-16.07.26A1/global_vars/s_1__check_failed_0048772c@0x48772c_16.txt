@@ -1,0 +1,18 @@
+Variable: s_1:_check_failed_0048772c
+Address:  0x48772c
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x48772c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_usb_file (0x410780)
+    Xref:     0x410bdc
+    Disasm: _addiu a0,a0,0x772c
+
+[*] All References (Address only):
+    .rodata:0x48772c DATA XREF: httpd_send_usb_file+0x45c

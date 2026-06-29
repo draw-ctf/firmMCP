@@ -1,0 +1,23 @@
+Variable: s_Error_writing_temporary_file_00580a20
+Address:  0x580a20
+Segment:  .rodata
+Size:     29 bytes
+--------------------
+
+Definition:
+.rodata:0x580a20 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: restore_cgi (0x442408)
+    Xref:     0x442540
+    Disasm: move a2,s3
+
+    Function: put_file_cgi (0x425cd4)
+    Xref:     0x425da4
+    Disasm: move a2,s5
+
+[*] All References (Address only):
+    .rodata:0x580a20 DATA XREF: restore_cgi+0x138
+    .rodata:0x580a20 DATA XREF: put_file_cgi+0xd0

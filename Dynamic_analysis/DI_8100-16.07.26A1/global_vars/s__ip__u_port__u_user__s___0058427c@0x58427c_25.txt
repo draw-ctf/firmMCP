@@ -1,0 +1,18 @@
+Variable: s_{ip:%u,port:%u,user:%s},_0058427c
+Address:  0x58427c
+Segment:  .rodata
+Size:     25 bytes
+--------------------
+
+Definition:
+.rodata:0x58427c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: webcon_data (0x44084c)
+    Xref:     0x44090c
+    Disasm: addiu a1,s5,0x427c
+
+[*] All References (Address only):
+    .rodata:0x58427c DATA XREF: webcon_data+0xc0

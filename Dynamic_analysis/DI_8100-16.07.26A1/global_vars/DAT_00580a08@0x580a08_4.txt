@@ -1,0 +1,28 @@
+Variable: DAT_00580a08
+Address:  0x580a08
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x580a08 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: read_file_asp (0x42609c)
+    Xref:     0x426154
+    Disasm: lw a2,0x4(v0)
+
+    Function: org_html (0x425e9c)
+    Xref:     0x425f70
+    Disasm: lw t0,0x4(t0)
+
+    Function: FUN_00425b40 (0x425b40)
+    Xref:     0x425c14
+    Disasm: lw a0,0x4(a3)
+
+[*] All References (Address only):
+    .rodata:0x580a08 DATA XREF: read_file_asp+0xb8
+    .rodata:0x580a08 DATA XREF: org_html+0xd4
+    .rodata:0x580a08 DATA XREF: FUN_00425b40+0xd4

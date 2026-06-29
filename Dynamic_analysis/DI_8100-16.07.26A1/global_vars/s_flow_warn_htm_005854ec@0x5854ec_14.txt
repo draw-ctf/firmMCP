@@ -1,0 +1,28 @@
+Variable: s_flow_warn_htm_005854ec
+Address:  0x5854ec
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x5854ec .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: flow_warn_htm (0x44c198)
+    Xref:     0x44c1cc
+    Disasm: addiu a0,a0,0x54ec
+
+    Function: flow_warn_file_cgi (0x44c304)
+    Xref:     0x44c3a8
+    Disasm: addiu a0,a0,0x54ec
+
+    Function: flow_warn_file_cgi (0x44c304)
+    Xref:     0x44c4bc
+    Disasm: addiu a0,a0,0x54ec
+
+[*] All References (Address only):
+    .rodata:0x5854ec DATA XREF: flow_warn_htm+0x34
+    .rodata:0x5854ec DATA XREF: flow_warn_file_cgi+0xa4
+    .rodata:0x5854ec DATA XREF: flow_warn_file_cgi+0x1b8

@@ -1,0 +1,28 @@
+Variable: s_Kernel_005821a0
+Address:  0x5821a0
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x5821a0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: flash_Kernel_write (0x42cd44)
+    Xref:     0x42cd94
+    Disasm: addiu a0,a0,0x21a0
+
+    Function: flash_Kernel_read (0x42cb44)
+    Xref:     0x42cb88
+    Disasm: addiu a0,s3,0x21a0
+
+    Function: flash_Kernel_read (0x42cb44)
+    Xref:     0x42cbe0
+    Disasm: addiu a0,s3,0x21a0
+
+[*] All References (Address only):
+    .rodata:0x5821a0 DATA XREF: flash_Kernel_write+0x50
+    .rodata:0x5821a0 DATA XREF: flash_Kernel_read+0x44
+    .rodata:0x5821a0 DATA XREF: flash_Kernel_read+0x9c

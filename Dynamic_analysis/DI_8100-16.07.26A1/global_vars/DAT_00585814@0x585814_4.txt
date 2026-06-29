@@ -1,0 +1,18 @@
+Variable: DAT_00585814
+Address:  0x585814
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x585814 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: webauth_data_send (0x44dcd4)
+    Xref:     0x44de00
+    Disasm: lw v0,0x0(a2)
+
+[*] All References (Address only):
+    .rodata:0x585814 DATA XREF: webauth_data_send+0x12c

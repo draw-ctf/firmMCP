@@ -1,0 +1,18 @@
+Variable: s_echo_3_>_/proc/sys/vm/drop_cache_00487904
+Address:  0x487904
+Segment:  .rodata
+Size:     34 bytes
+--------------------
+
+Definition:
+.rodata:0x487904 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_release_caches (0x41202c)
+    Xref:     0x412078
+    Disasm: _addiu a0,a0,0x7904
+
+[*] All References (Address only):
+    .rodata:0x487904 DATA XREF: httpd_release_caches+0x4c

@@ -1,0 +1,23 @@
+Variable: PTR___deregister_frame_info_005d7a6c
+Address:  0x5d7a6c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7a6c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0040c340 (0x40c340)
+    Xref:     0x40c3bc
+    Disasm: lw v0,-0x73b4(gp)
+
+    Function: FUN_0040c340 (0x40c340)
+    Xref:     0x40c3d8
+    Disasm: lw t9,-0x73b4(gp)
+
+[*] All References (Address only):
+    .got:0x5d7a6c DATA XREF: FUN_0040c340+0x7c
+    .got:0x5d7a6c DATA XREF: FUN_0040c340+0x98

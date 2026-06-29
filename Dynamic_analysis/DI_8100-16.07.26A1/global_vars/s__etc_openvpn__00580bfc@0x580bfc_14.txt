@@ -1,0 +1,37 @@
+Variable: s_/etc/openvpn/_00580bfc
+Address:  0x580bfc
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x580bfc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ovpn_def_asp (0x4264b0)
+    Xref:     0x4264fc
+    Disasm: sw a2,0x224(sp)
+
+    Function: ovpn_def_asp (0x4264b0)
+    Xref:     0x42654c
+    Disasm: sw a3,0x23c(sp)
+
+    Function: ovpn_def_asp (0x4264b0)
+    Xref:     0x426598
+    Disasm: sw a3,0x254(sp)
+
+    Function: ovpn_def_asp (0x4264b0)
+    Xref:     0x4265e8
+    Disasm: sw a3,0x26c(sp)
+
+[*] All References (Address only):
+    .rodata:0x580bfc DATA XREF: ovpn_def_asp+0x4c
+    .rodata:0x580bfc DATA XREF: ovpn_def_asp+0x9c
+    .rodata:0x580bfc DATA XREF: ovpn_def_asp+0xe8
+    .rodata:0x580bfc DATA XREF: ovpn_def_asp+0x138
+    .rodata:0x580bfc DATA XREF: 0x5d458c
+    .rodata:0x580bfc DATA XREF: 0x5d45a0
+    .rodata:0x580bfc DATA XREF: 0x5d45b4
+    .rodata:0x580bfc DATA XREF: 0x5d45c8

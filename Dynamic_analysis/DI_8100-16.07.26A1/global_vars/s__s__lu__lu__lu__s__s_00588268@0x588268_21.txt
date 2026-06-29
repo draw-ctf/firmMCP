@@ -1,0 +1,18 @@
+Variable: s_%s_%lu_%lu_%lu_%s_%s_00588268
+Address:  0x588268
+Segment:  .rodata
+Size:     21 bytes
+--------------------
+
+Definition:
+.rodata:0x588268 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: get_usb_mount_dir (0x4691b8)
+    Xref:     0x4693e0
+    Disasm: addiu a1,a1,-0x7d98
+
+[*] All References (Address only):
+    .rodata:0x588268 DATA XREF: get_usb_mount_dir+0x228

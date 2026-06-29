@@ -1,0 +1,23 @@
+Variable: s_pppoecd_005808ec
+Address:  0x5808ec
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x5808ec .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: defaults_asp_timer_fun (0x4426c0)
+    Xref:     0x4426fc
+    Disasm: _addiu a0,a0,0x8ec
+
+    Function: wan_line_detection_asp (0x4253f0)
+    Xref:     0x425558
+    Disasm: sw v0,0x230(sp)
+
+[*] All References (Address only):
+    .rodata:0x5808ec DATA XREF: defaults_asp_timer_fun+0x3c
+    .rodata:0x5808ec DATA XREF: wan_line_detection_asp+0x168

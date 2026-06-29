@@ -1,0 +1,18 @@
+Variable: s_ac_server_00584a08
+Address:  0x584a08
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x584a08 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: sys_log_data (0x453ef8)
+    Xref:     0x454294
+    Disasm: _addiu a1,a1,0x4a08
+
+[*] All References (Address only):
+    .rodata:0x584a08 DATA XREF: sys_log_data+0x39c

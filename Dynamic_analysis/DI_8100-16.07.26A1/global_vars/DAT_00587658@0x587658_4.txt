@@ -1,0 +1,18 @@
+Variable: DAT_00587658
+Address:  0x587658
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x587658 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: upgrade_filter_asp (0x45f20c)
+    Xref:     0x45f460
+    Disasm: lw v0,0x0(a2)
+
+[*] All References (Address only):
+    .rodata:0x587658 DATA XREF: upgrade_filter_asp+0x254

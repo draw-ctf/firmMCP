@@ -1,0 +1,18 @@
+Variable: s_{"ssid":"%s","bssid":"%s","chann_0058a5dc
+Address:  0x58a5dc
+Segment:  .rodata
+Size:     97 bytes
+--------------------
+
+Definition:
+.rodata:0x58a5dc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: get_site_survey_data (0x47c1c4)
+    Xref:     0x47c3a8
+    Disasm: addiu a1,a1,-0x5a24
+
+[*] All References (Address only):
+    .rodata:0x58a5dc DATA XREF: get_site_survey_data+0x1e4

@@ -1,0 +1,23 @@
+Variable: PTR_gl_httpd_tggl_port_005d7738
+Address:  0x5d7738
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7738 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: jhl_httpd_reset_user (0x413264)
+    Xref:     0x413280
+    Disasm: lw v1,-0x76e8(gp)
+
+    Function: main (0x413b14)
+    Xref:     0x413ca4
+    Disasm: lw v0,-0x76e8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7738 DATA XREF: jhl_httpd_reset_user+0x1c
+    .got:0x5d7738 DATA XREF: main+0x190

@@ -1,0 +1,28 @@
+Variable: PTR_ctxz_data_005d74e0
+Address:  0x5d74e0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d74e0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: ctxz_asp (0x439fa8)
+    Xref:     0x43a3c4
+    Disasm: lw t9,-0x7940(gp)
+
+    Function: ctxz_asp (0x439fa8)
+    Xref:     0x43a8cc
+    Disasm: lw t9,-0x7940(gp)
+
+    Function: ctxz_asp (0x439fa8)
+    Xref:     0x43aaa0
+    Disasm: lw t9,-0x7940(gp)
+
+[*] All References (Address only):
+    .got:0x5d74e0 DATA XREF: ctxz_asp+0x41c
+    .got:0x5d74e0 DATA XREF: ctxz_asp+0x924
+    .got:0x5d74e0 DATA XREF: ctxz_asp+0xaf8

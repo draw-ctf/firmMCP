@@ -1,0 +1,18 @@
+Variable: PTR___ip_msg_alloc_005d7720
+Address:  0x5d7720
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7720 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00443d78 (0x443d78)
+    Xref:     0x443dec
+    Disasm: lw t9,-0x7700(gp)
+
+[*] All References (Address only):
+    .got:0x5d7720 DATA XREF: FUN_00443d78+0x74

@@ -1,0 +1,18 @@
+Variable: s_/etc/mrcl/yidong.txt_00581088
+Address:  0x581088
+Segment:  .rodata
+Size:     21 bytes
+--------------------
+
+Definition:
+.rodata:0x581088 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: yidong_txt (0x4285b8)
+    Xref:     0x4285d4
+    Disasm: _addiu a1,a1,0x1088
+
+[*] All References (Address only):
+    .rodata:0x581088 DATA XREF: yidong_txt+0x1c

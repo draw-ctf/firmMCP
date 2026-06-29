@@ -1,0 +1,23 @@
+Variable: s_jb_en_0057f7b4
+Address:  0x57f7b4
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x57f7b4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_webset (0x41c430)
+    Xref:     0x41c96c
+    Disasm: addiu a0,a0,-0x84c
+
+    Function: wan_webset (0x41c430)
+    Xref:     0x41cf2c
+    Disasm: _addiu a1,a1,-0x84c
+
+[*] All References (Address only):
+    .rodata:0x57f7b4 DATA XREF: wan_webset+0x53c
+    .rodata:0x57f7b4 DATA XREF: wan_webset+0xafc

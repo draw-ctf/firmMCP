@@ -1,0 +1,28 @@
+Variable: s_/etc/openvpn/server.key_00580bbc
+Address:  0x580bbc
+Segment:  .rodata
+Size:     24 bytes
+--------------------
+
+Definition:
+.rodata:0x580bbc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: server_key (0x426410)
+    Xref:     0x42642c
+    Disasm: _addiu a1,a1,0xbbc
+
+    Function: server_key_cgi (0x426430)
+    Xref:     0x42645c
+    Disasm: _addiu a1,s0,0xbbc
+
+    Function: server_key_cgi (0x426430)
+    Xref:     0x426464
+    Disasm: addiu a1,s0,0xbbc
+
+[*] All References (Address only):
+    .rodata:0x580bbc DATA XREF: server_key+0x1c
+    .rodata:0x580bbc DATA XREF: server_key_cgi+0x2c
+    .rodata:0x580bbc DATA XREF: server_key_cgi+0x34

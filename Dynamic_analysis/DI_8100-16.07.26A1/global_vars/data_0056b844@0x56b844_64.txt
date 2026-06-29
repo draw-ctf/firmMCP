@@ -1,0 +1,13 @@
+Variable: data_0056b844
+Address:  0x56b844
+Segment:  .rodata
+Size:     64 bytes
+--------------------
+
+Definition:
+.rodata:0x56b844 .byte 64
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

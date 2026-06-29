@@ -1,0 +1,18 @@
+Variable: PTR_jhl_shibie_module_get_state_005d81c4
+Address:  0x5d81c4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d81c4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: public3_js (0x46ea04)
+    Xref:     0x46ea64
+    Disasm: lw t9,-0x6c5c(gp)
+
+[*] All References (Address only):
+    .got:0x5d81c4 DATA XREF: public3_js+0x60

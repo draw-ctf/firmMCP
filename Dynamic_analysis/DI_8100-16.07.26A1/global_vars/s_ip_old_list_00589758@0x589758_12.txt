@@ -1,0 +1,23 @@
+Variable: s_ip_old_list_00589758
+Address:  0x589758
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x589758 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ip_old_list_data (0x47457c)
+    Xref:     0x4745d0
+    Disasm: addiu a0,a0,-0x68a8
+
+    Function: FUN_00474680 (0x474680)
+    Xref:     0x4746c4
+    Disasm: _addiu a0,a0,-0x68a8
+
+[*] All References (Address only):
+    .rodata:0x589758 DATA XREF: ip_old_list_data+0x54
+    .rodata:0x589758 DATA XREF: FUN_00474680+0x44

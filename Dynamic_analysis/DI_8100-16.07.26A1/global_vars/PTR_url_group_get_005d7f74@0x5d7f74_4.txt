@@ -1,0 +1,23 @@
+Variable: PTR_url_group_get_005d7f74
+Address:  0x5d7f74
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7f74 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: url_group_asp (0x4801d0)
+    Xref:     0x48039c
+    Disasm: lw t9,-0x6eac(gp)
+
+    Function: url_member_asp (0x480a04)
+    Xref:     0x480de8
+    Disasm: lw t9,-0x6eac(gp)
+
+[*] All References (Address only):
+    .got:0x5d7f74 DATA XREF: url_group_asp+0x1cc
+    .got:0x5d7f74 DATA XREF: url_member_asp+0x3e4

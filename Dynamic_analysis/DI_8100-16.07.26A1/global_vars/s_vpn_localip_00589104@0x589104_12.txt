@@ -1,0 +1,18 @@
+Variable: s_vpn_localip_00589104
+Address:  0x589104
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x589104 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: get_vpn_state (0x46dcdc)
+    Xref:     0x46e018
+    Disasm: _addiu a0,a0,-0x6efc
+
+[*] All References (Address only):
+    .rodata:0x589104 DATA XREF: get_vpn_state+0x33c

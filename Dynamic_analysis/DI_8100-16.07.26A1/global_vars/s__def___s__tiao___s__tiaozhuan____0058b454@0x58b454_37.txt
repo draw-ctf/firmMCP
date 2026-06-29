@@ -1,0 +1,18 @@
+Variable: s_{def:'%s',tiao:'%s',tiaozhuan:'%_0058b454
+Address:  0x58b454
+Segment:  .rodata
+Size:     37 bytes
+--------------------
+
+Definition:
+.rodata:0x58b454 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0048161c (0x48161c)
+    Xref:     0x4816e4
+    Disasm: _addiu a1,a1,-0x4bac
+
+[*] All References (Address only):
+    .rodata:0x58b454 DATA XREF: FUN_0048161c+0xc8

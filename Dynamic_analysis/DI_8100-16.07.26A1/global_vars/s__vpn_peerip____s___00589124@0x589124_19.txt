@@ -1,0 +1,18 @@
+Variable: s_"vpn_peerip":"%s",_00589124
+Address:  0x589124
+Segment:  .rodata
+Size:     19 bytes
+--------------------
+
+Definition:
+.rodata:0x589124 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: get_vpn_state (0x46dcdc)
+    Xref:     0x46e094
+    Disasm: _addiu a1,a1,-0x6edc
+
+[*] All References (Address only):
+    .rodata:0x589124 DATA XREF: get_vpn_state+0x3b8

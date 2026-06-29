@@ -1,0 +1,14 @@
+Variable: s_telnetd_port_0057e8b8
+Address:  0x57e8b8
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x57e8b8 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    .rodata:0x57e8b8 DATA XREF: 0x5d4464

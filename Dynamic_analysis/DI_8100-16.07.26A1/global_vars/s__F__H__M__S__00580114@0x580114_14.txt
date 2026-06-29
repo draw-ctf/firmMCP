@@ -1,0 +1,18 @@
+Variable: s_%F_%H:%M:%S:_00580114
+Address:  0x580114
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x580114 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: base_ddns_data (0x41ec8c)
+    Xref:     0x41f65c
+    Disasm: addiu a2,a2,0x114
+
+[*] All References (Address only):
+    .rodata:0x580114 DATA XREF: base_ddns_data+0x9d0

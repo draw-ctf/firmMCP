@@ -1,0 +1,18 @@
+Variable: DAT_00583084
+Address:  0x583084
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x583084 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: jhl_data_giz (0x433d44)
+    Xref:     0x433e14
+    Disasm: lw v1,0x4(t0)
+
+[*] All References (Address only):
+    .rodata:0x583084 DATA XREF: jhl_data_giz+0xd0

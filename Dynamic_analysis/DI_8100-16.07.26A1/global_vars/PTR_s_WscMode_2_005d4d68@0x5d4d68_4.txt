@@ -1,0 +1,18 @@
+Variable: PTR_s_WscMode=2_005d4d68
+Address:  0x5d4d68
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d4d68 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: WPSAPPBCStartAll (0x47eed4)
+    Xref:     0x47ef54
+    Disasm: lw t1,0xc(t1)
+
+[*] All References (Address only):
+    .data:0x5d4d68 DATA XREF: WPSAPPBCStartAll+0x80

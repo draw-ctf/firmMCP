@@ -1,0 +1,18 @@
+Variable: PTR_httpd_mem_init_005d7268
+Address:  0x5d7268
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7268 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: mem_init_fun (0x412ce4)
+    Xref:     0x412d1c
+    Disasm: lw t9,-0x7bb8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7268 DATA XREF: mem_init_fun+0x38

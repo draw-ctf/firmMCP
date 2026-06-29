@@ -1,0 +1,28 @@
+Variable: PTR_ether_etoa_005d7540
+Address:  0x5d7540
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7540 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: getWlanWdsInfo (0x47bc20)
+    Xref:     0x47bd04
+    Disasm: lw t9,-0x78e0(gp)
+
+    Function: get_site_survey_data (0x47c1c4)
+    Xref:     0x47c32c
+    Disasm: lw t9,-0x78e0(gp)
+
+    Function: arp_getWlanStaInfo (0x47b2f4)
+    Xref:     0x47b3f8
+    Disasm: lw t9,-0x78e0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7540 DATA XREF: getWlanWdsInfo+0xe4
+    .got:0x5d7540 DATA XREF: get_site_survey_data+0x168
+    .got:0x5d7540 DATA XREF: arp_getWlanStaInfo+0x104

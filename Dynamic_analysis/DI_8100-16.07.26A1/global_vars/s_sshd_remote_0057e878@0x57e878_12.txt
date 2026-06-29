@@ -1,0 +1,14 @@
+Variable: s_sshd_remote_0057e878
+Address:  0x57e878
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x57e878 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    .rodata:0x57e878 DATA XREF: 0x5d4450

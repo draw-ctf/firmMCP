@@ -1,0 +1,33 @@
+Variable: PTR_webuser_list_005d7220
+Address:  0x5d7220
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7220 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0044447c (0x44447c)
+    Xref:     0x4444dc
+    Disasm: lw s4,-0x7c00(gp)
+
+    Function: FUN_004449d8 (0x4449d8)
+    Xref:     0x444f70
+    Disasm: lw v1,-0x7c00(gp)
+
+    Function: webuser_get (0x4446a0)
+    Xref:     0x4446dc
+    Disasm: lw s5,-0x7c00(gp)
+
+    Function: __webuser_find (0x4443f0)
+    Xref:     0x444414
+    Disasm: lw s1,-0x7c00(gp)
+
+[*] All References (Address only):
+    .got:0x5d7220 DATA XREF: FUN_0044447c+0x60
+    .got:0x5d7220 DATA XREF: FUN_004449d8+0x598
+    .got:0x5d7220 DATA XREF: webuser_get+0x3c
+    .got:0x5d7220 DATA XREF: __webuser_find+0x24

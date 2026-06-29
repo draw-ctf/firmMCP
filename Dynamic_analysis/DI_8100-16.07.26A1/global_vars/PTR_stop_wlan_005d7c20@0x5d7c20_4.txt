@@ -1,0 +1,23 @@
+Variable: PTR_stop_wlan_005d7c20
+Address:  0x5d7c20
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7c20 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x4791d0
+    Disasm: lw t9,-0x7200(gp)
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x479788
+    Disasm: lw t9,-0x7200(gp)
+
+[*] All References (Address only):
+    .got:0x5d7c20 DATA XREF: FUN_00478774+0xa5c
+    .got:0x5d7c20 DATA XREF: FUN_00478774+0x1014

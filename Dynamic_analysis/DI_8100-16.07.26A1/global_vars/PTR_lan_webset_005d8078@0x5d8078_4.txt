@@ -1,0 +1,23 @@
+Variable: PTR_lan_webset_005d8078
+Address:  0x5d8078
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8078 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: shut_set_asp (0x4835f8)
+    Xref:     0x48382c
+    Disasm: lw t9,-0x6da8(gp)
+
+    Function: base_network1_asp (0x41e374)
+    Xref:     0x41e564
+    Disasm: lw t9,-0x6da8(gp)
+
+[*] All References (Address only):
+    .got:0x5d8078 DATA XREF: shut_set_asp+0x234
+    .got:0x5d8078 DATA XREF: base_network1_asp+0x1f0

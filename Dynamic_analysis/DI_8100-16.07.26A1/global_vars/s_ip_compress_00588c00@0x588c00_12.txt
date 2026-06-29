@@ -1,0 +1,23 @@
+Variable: s_ip_compress_00588c00
+Address:  0x588c00
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x588c00 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_net_asp (0x46c054)
+    Xref:     0x46c2d0
+    Disasm: _addiu a1,a1,-0x7400
+
+    Function: ipsec_road_asp (0x46b17c)
+    Xref:     0x46b354
+    Disasm: _addiu a1,a1,-0x7400
+
+[*] All References (Address only):
+    .rodata:0x588c00 DATA XREF: ipsec_net_asp+0x27c
+    .rodata:0x588c00 DATA XREF: ipsec_road_asp+0x1d8

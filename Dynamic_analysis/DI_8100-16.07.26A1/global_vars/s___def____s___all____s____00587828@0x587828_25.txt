@@ -1,0 +1,23 @@
+Variable: s_{"def":"%s","all":"%s"_}_00587828
+Address:  0x587828
+Segment:  .rodata
+Size:     25 bytes
+--------------------
+
+Definition:
+.rodata:0x587828 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: acc_data (0x460184)
+    Xref:     0x460240
+    Disasm: _addiu a1,a1,0x7828
+
+    Function: acc_data (0x460184)
+    Xref:     0x4602b8
+    Disasm: _addiu a1,a1,0x7828
+
+[*] All References (Address only):
+    .rodata:0x587828 DATA XREF: acc_data+0xbc
+    .rodata:0x587828 DATA XREF: acc_data+0x134

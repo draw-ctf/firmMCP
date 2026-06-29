@@ -1,0 +1,18 @@
+Variable: s_{ApCliStatus:'%d',_0058a82c
+Address:  0x58a82c
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x58a82c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047d4fc (0x47d4fc)
+    Xref:     0x47d5b4
+    Disasm: _addiu a1,a1,-0x57d4
+
+[*] All References (Address only):
+    .rodata:0x58a82c DATA XREF: FUN_0047d4fc+0xb8

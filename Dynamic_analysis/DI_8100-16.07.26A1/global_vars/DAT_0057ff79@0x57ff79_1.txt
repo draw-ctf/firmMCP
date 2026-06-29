@@ -1,0 +1,18 @@
+Variable: DAT_0057ff79
+Address:  0x57ff79
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x57ff79 .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: base_time_data (0x41eb00)
+    Xref:     0x41eb80
+    Disasm: lbu a2,0x9(t0)
+
+[*] All References (Address only):
+    .rodata:0x57ff79 DATA XREF: base_time_data+0x80

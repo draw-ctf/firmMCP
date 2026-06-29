@@ -1,0 +1,18 @@
+Variable: s_shibie_fbr_modify_time_0058872c
+Address:  0x58872c
+Segment:  .rodata
+Size:     23 bytes
+--------------------
+
+Definition:
+.rodata:0x58872c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: shibie_fbr_check_data (0x46a568)
+    Xref:     0x46a60c
+    Disasm: _addiu a0,a0,-0x78d4
+
+[*] All References (Address only):
+    .rodata:0x58872c DATA XREF: shibie_fbr_check_data+0xa4

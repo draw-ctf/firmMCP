@@ -1,0 +1,18 @@
+Variable: s_{"ret":1,"msg":"not_opt"}_00580198
+Address:  0x580198
+Segment:  .rodata
+Size:     28 bytes
+--------------------
+
+Definition:
+.rodata:0x580198 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ddns_asp (0x41f82c)
+    Xref:     0x41fd34
+    Disasm: lw a0,0x198(v1)
+
+[*] All References (Address only):
+    .rodata:0x580198 DATA XREF: ddns_asp+0x508

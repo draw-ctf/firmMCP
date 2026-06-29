@@ -1,0 +1,13 @@
+Variable: data_005d4c8c
+Address:  0x5d4c8c
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d4c8c .ptr 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

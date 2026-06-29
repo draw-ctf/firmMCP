@@ -1,0 +1,23 @@
+Variable: s_/tmp/wan_detection_dhcp_%d_0058088c
+Address:  0x58088c
+Segment:  .rodata
+Size:     27 bytes
+--------------------
+
+Definition:
+.rodata:0x58088c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_line_detection_timeout (0x425188)
+    Xref:     0x425228
+    Disasm: _addiu a1,a1,0x88c
+
+    Function: wan_line_detection_asp (0x4253f0)
+    Xref:     0x42548c
+    Disasm: addiu a1,a1,0x88c
+
+[*] All References (Address only):
+    .rodata:0x58088c DATA XREF: wan_line_detection_timeout+0xa0
+    .rodata:0x58088c DATA XREF: wan_line_detection_asp+0x9c

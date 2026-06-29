@@ -1,0 +1,23 @@
+Variable: PTR_pidof_005d77b4
+Address:  0x5d77b4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d77b4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: webgl_data (0x419354)
+    Xref:     0x41941c
+    Disasm: lw t9,-0x766c(gp)
+
+    Function: webgl_data (0x419354)
+    Xref:     0x419434
+    Disasm: lw t9,-0x766c(gp)
+
+[*] All References (Address only):
+    .got:0x5d77b4 DATA XREF: webgl_data+0xc8
+    .got:0x5d77b4 DATA XREF: webgl_data+0xe0

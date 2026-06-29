@@ -1,0 +1,19 @@
+Variable: s_yyxz_video_0058365c
+Address:  0x58365c
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x58365c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: restart_yyxz (0x438f70)
+    Xref:     0x438fe0
+    Disasm: sw a0,0x17c8(sp)
+
+[*] All References (Address only):
+    .rodata:0x58365c DATA XREF: restart_yyxz+0x70
+    .rodata:0x58365c DATA XREF: 0x5d4850

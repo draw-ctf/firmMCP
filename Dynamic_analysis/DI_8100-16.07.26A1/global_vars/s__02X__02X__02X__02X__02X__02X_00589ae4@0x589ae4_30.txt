@@ -1,0 +1,18 @@
+Variable: s_%02X:%02X:%02X:%02X:%02X:%02X_00589ae4
+Address:  0x589ae4
+Segment:  .rodata
+Size:     30 bytes
+--------------------
+
+Definition:
+.rodata:0x589ae4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: getIfMac (0x477460)
+    Xref:     0x4774fc
+    Disasm: addiu a1,a1,-0x651c
+
+[*] All References (Address only):
+    .rodata:0x589ae4 DATA XREF: getIfMac+0x9c

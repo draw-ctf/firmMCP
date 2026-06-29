@@ -1,0 +1,15 @@
+Variable: __DT_SYMTAB
+Address:  0x4027a0
+Segment:  .dynsym
+Size:     21936 bytes
+--------------------
+
+Definition:
+.dynsym:0x4027a0 .byte 21936
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    .dynsym:0x4027a0 DATA XREF: 0xd4
+    .dynsym:0x4027a0 DATA XREF: 0x400164

@@ -1,0 +1,18 @@
+Variable: s_Received_M1_0058ab0c
+Address:  0x58ab0c
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x58ab0c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: getWscStatusStr (0x47e1fc)
+    Xref:     0x47e404
+    Disasm: _addiu v0,v0,-0x54f4
+
+[*] All References (Address only):
+    .rodata:0x58ab0c DATA XREF: getWscStatusStr+0x208

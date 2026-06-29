@@ -1,0 +1,23 @@
+Variable: PTR_jhl_wan_start_005d7120
+Address:  0x5d7120
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7120 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_connect_asp (0x419e70)
+    Xref:     0x41a0b8
+    Disasm: lw t9,-0x7d00(gp)
+
+    Function: start_wan_reconn_parm (0x41bf98)
+    Xref:     0x41c3e4
+    Disasm: lw t9,-0x7d00(gp)
+
+[*] All References (Address only):
+    .got:0x5d7120 DATA XREF: wan_connect_asp+0x248
+    .got:0x5d7120 DATA XREF: start_wan_reconn_parm+0x44c

@@ -1,0 +1,18 @@
+Variable: PTR_goaSigHandler_005d7370
+Address:  0x5d7370
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7370 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: main (0x413b14)
+    Xref:     0x413c30
+    Disasm: lw a1,-0x7ab0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7370 DATA XREF: main+0x11c

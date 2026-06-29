@@ -1,0 +1,18 @@
+Variable: PTR_set_jhttpd_info_005d7cf8
+Address:  0x5d7cf8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7cf8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: jhl_httpd_reset_user (0x413264)
+    Xref:     0x413284
+    Disasm: lw t9,-0x7128(gp)
+
+[*] All References (Address only):
+    .got:0x5d7cf8 DATA XREF: jhl_httpd_reset_user+0x20

@@ -1,0 +1,33 @@
+Variable: PTR_httpd_find_ext_file_005d7600
+Address:  0x5d7600
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7600 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_file (0x410c48)
+    Xref:     0x410df4
+    Disasm: lw t9,-0x7820(gp)
+
+    Function: httpd_find_ext_cgi (0x417008)
+    Xref:     0x417014
+    Disasm: lw t9,-0x7820(gp)
+
+    Function: httpd_set_xx (0x4176d4)
+    Xref:     0x417768
+    Disasm: _lw t9,-0x7820(gp)
+
+    Function: httpd_file_ext_add (0x416f74)
+    Xref:     0x416fb0
+    Disasm: lw t9,-0x7820(gp)
+
+[*] All References (Address only):
+    .got:0x5d7600 DATA XREF: httpd_send_file+0x1ac
+    .got:0x5d7600 DATA XREF: httpd_find_ext_cgi+0xc
+    .got:0x5d7600 DATA XREF: httpd_set_xx+0x94
+    .got:0x5d7600 DATA XREF: httpd_file_ext_add+0x3c

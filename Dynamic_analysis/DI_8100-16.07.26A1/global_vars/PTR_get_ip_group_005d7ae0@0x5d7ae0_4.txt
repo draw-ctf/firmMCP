@@ -1,0 +1,23 @@
+Variable: PTR_get_ip_group_005d7ae0
+Address:  0x5d7ae0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7ae0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: restart_yyxz (0x438f70)
+    Xref:     0x43912c
+    Disasm: _lw t9,-0x7340(gp)
+
+    Function: url_rule_asp (0x481784)
+    Xref:     0x481a80
+    Disasm: lw t9,-0x7340(gp)
+
+[*] All References (Address only):
+    .got:0x5d7ae0 DATA XREF: restart_yyxz+0x1bc
+    .got:0x5d7ae0 DATA XREF: url_rule_asp+0x2fc

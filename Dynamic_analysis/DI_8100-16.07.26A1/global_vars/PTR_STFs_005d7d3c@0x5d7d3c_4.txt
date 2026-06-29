@@ -1,0 +1,88 @@
+Variable: PTR_STFs_005d7d3c
+Address:  0x5d7d3c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7d3c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: confWPA (0x47817c)
+    Xref:     0x4781f0
+    Disasm: lw t9,-0x70e4(gp)
+
+    Function: confWPA (0x47817c)
+    Xref:     0x478218
+    Disasm: lw t9,-0x70e4(gp)
+
+    Function: confWPA (0x47817c)
+    Xref:     0x478234
+    Disasm: lw t9,-0x70e4(gp)
+
+    Function: confWPA (0x47817c)
+    Xref:     0x47824c
+    Disasm: lw t9,-0x70e4(gp)
+
+    Function: confWPA (0x47817c)
+    Xref:     0x478270
+    Disasm: lw t9,-0x70e4(gp)
+
+    Function: confWPA (0x47817c)
+    Xref:     0x4782b0
+    Disasm: lw t9,-0x70e4(gp)
+
+    Function: confWEP (0x477d64)
+    Xref:     0x477ec8
+    Disasm: lw t9,-0x70e4(gp)
+
+    Function: confWEP (0x477d64)
+    Xref:     0x477eec
+    Disasm: lw t9,-0x70e4(gp)
+
+    Function: confWEP (0x477d64)
+    Xref:     0x477f08
+    Disasm: lw t9,-0x70e4(gp)
+
+    Function: confWEP (0x477d64)
+    Xref:     0x477f24
+    Disasm: lw t9,-0x70e4(gp)
+
+    Function: confWEP (0x477d64)
+    Xref:     0x477f40
+    Disasm: lw t9,-0x70e4(gp)
+
+    Function: conf8021x (0x477b58)
+    Xref:     0x477c38
+    Disasm: lw t9,-0x70e4(gp)
+
+    Function: conf8021x (0x477b58)
+    Xref:     0x477c58
+    Disasm: lw t9,-0x70e4(gp)
+
+    Function: conf8021x (0x477b58)
+    Xref:     0x477c70
+    Disasm: lw t9,-0x70e4(gp)
+
+    Function: conf8021x (0x477b58)
+    Xref:     0x477c88
+    Disasm: lw t9,-0x70e4(gp)
+
+[*] All References (Address only):
+    .got:0x5d7d3c DATA XREF: confWPA+0x74
+    .got:0x5d7d3c DATA XREF: confWPA+0x9c
+    .got:0x5d7d3c DATA XREF: confWPA+0xb8
+    .got:0x5d7d3c DATA XREF: confWPA+0xd0
+    .got:0x5d7d3c DATA XREF: confWPA+0xf4
+    .got:0x5d7d3c DATA XREF: confWPA+0x134
+    .got:0x5d7d3c DATA XREF: confWEP+0x164
+    .got:0x5d7d3c DATA XREF: confWEP+0x188
+    .got:0x5d7d3c DATA XREF: confWEP+0x1a4
+    .got:0x5d7d3c DATA XREF: confWEP+0x1c0
+    .got:0x5d7d3c DATA XREF: confWEP+0x1dc
+    .got:0x5d7d3c DATA XREF: conf8021x+0xe0
+    .got:0x5d7d3c DATA XREF: conf8021x+0x100
+    .got:0x5d7d3c DATA XREF: conf8021x+0x118
+    .got:0x5d7d3c DATA XREF: conf8021x+0x130

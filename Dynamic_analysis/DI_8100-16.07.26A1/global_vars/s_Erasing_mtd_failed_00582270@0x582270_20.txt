@@ -1,0 +1,43 @@
+Variable: s_Erasing_mtd_failed_00582270
+Address:  0x582270
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x582270 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: flash_Kernel_write (0x42cd44)
+    Xref:     0x42d0ac
+    Disasm: addiu a0,a0,0x2270
+
+    Function: flash_Kernel_write (0x42cd44)
+    Xref:     0x42d120
+    Disasm: addiu a0,a0,0x2270
+
+    Function: flash_Uboot_write (0x42d35c)
+    Xref:     0x42d8d8
+    Disasm: addiu a0,s0,0x2270
+
+    Function: flash_Uboot_write (0x42d35c)
+    Xref:     0x42d8e8
+    Disasm: lw v1,0x2270(s0)
+
+    Function: flash_Uboot_write (0x42d35c)
+    Xref:     0x42d74c
+    Disasm: addiu a0,s0,0x2270
+
+    Function: flash_Uboot_write (0x42d35c)
+    Xref:     0x42d75c
+    Disasm: lw v1,0x2270(s0)
+
+[*] All References (Address only):
+    .rodata:0x582270 DATA XREF: flash_Kernel_write+0x368
+    .rodata:0x582270 DATA XREF: flash_Kernel_write+0x3dc
+    .rodata:0x582270 DATA XREF: flash_Uboot_write+0x57c
+    .rodata:0x582270 DATA XREF: flash_Uboot_write+0x58c
+    .rodata:0x582270 DATA XREF: flash_Uboot_write+0x3f0
+    .rodata:0x582270 DATA XREF: flash_Uboot_write+0x400

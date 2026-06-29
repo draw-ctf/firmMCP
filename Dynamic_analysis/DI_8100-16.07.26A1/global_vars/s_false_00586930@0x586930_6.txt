@@ -1,0 +1,18 @@
+Variable: s_false_00586930
+Address:  0x586930
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x586930 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x457540
+    Disasm: _addiu a3,v0,0x6930
+
+[*] All References (Address only):
+    .rodata:0x586930 DATA XREF: usb_upload_do_rcv+0x2e8

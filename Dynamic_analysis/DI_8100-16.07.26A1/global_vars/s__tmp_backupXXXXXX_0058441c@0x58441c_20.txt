@@ -1,0 +1,23 @@
+Variable: s_/tmp/backupXXXXXX_0058441c
+Address:  0x58441c
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x58441c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wayosparm_cfg (0x4421c4)
+    Xref:     0x442220
+    Disasm: lw a1,0x441c(v1)
+
+    Function: saveparm_usb_asp (0x440a60)
+    Xref:     0x440c44
+    Disasm: lw t0,0x441c(a1)
+
+[*] All References (Address only):
+    .rodata:0x58441c DATA XREF: wayosparm_cfg+0x5c
+    .rodata:0x58441c DATA XREF: saveparm_usb_asp+0x1e4

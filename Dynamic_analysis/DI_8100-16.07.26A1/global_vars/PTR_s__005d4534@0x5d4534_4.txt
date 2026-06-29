@@ -1,0 +1,18 @@
+Variable: PTR_s__005d4534
+Address:  0x5d4534
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d4534 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: upnp_data_send (0x424b04)
+    Xref:     0x424b50
+    Disasm: lw t0,0xc(v0)
+
+[*] All References (Address only):
+    .data:0x5d4534 DATA XREF: upnp_data_send+0x4c

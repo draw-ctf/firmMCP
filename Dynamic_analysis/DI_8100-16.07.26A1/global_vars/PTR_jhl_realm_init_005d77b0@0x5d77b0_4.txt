@@ -1,0 +1,23 @@
+Variable: PTR_jhl_realm_init_005d77b0
+Address:  0x5d77b0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d77b0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_cgi_user_check_admin (0x416d14)
+    Xref:     0x416d4c
+    Disasm: lw v1,-0x7670(gp)
+
+    Function: httpd_send_realm_admin (0x415eb0)
+    Xref:     0x415ef0
+    Disasm: lw v1,-0x7670(gp)
+
+[*] All References (Address only):
+    .got:0x5d77b0 DATA XREF: httpd_cgi_user_check_admin+0x38
+    .got:0x5d77b0 DATA XREF: httpd_send_realm_admin+0x40

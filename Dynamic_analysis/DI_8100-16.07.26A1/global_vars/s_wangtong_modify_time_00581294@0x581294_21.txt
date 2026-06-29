@@ -1,0 +1,18 @@
+Variable: s_wangtong_modify_time_00581294
+Address:  0x581294
+Segment:  .rodata
+Size:     21 bytes
+--------------------
+
+Definition:
+.rodata:0x581294 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mr_addr_update_data (0x42932c)
+    Xref:     0x4293f0
+    Disasm: _addiu a0,a0,0x1294
+
+[*] All References (Address only):
+    .rodata:0x581294 DATA XREF: mr_addr_update_data+0xc4

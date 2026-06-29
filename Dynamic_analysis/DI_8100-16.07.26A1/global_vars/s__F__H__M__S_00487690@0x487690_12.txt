@@ -1,0 +1,23 @@
+Variable: s_%F_%H:%M:%S_00487690
+Address:  0x487690
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x487690 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: asp_time (0x418128)
+    Xref:     0x4181a4
+    Disasm: _addiu a2,a2,0x7690
+
+    Function: httpd_send_usb_file (0x410780)
+    Xref:     0x410ab8
+    Disasm: _addiu a2,a2,0x7690
+
+[*] All References (Address only):
+    .rodata:0x487690 DATA XREF: asp_time+0x7c
+    .rodata:0x487690 DATA XREF: httpd_send_usb_file+0x338

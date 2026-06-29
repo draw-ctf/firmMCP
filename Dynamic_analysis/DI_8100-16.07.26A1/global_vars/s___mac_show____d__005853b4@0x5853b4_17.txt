@@ -1,0 +1,18 @@
+Variable: s_,"mac_show":"%d"_005853b4
+Address:  0x5853b4
+Segment:  .rodata
+Size:     17 bytes
+--------------------
+
+Definition:
+.rodata:0x5853b4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: rzgl_data (0x44a60c)
+    Xref:     0x44ab94
+    Disasm: _addiu a1,a1,0x53b4
+
+[*] All References (Address only):
+    .rodata:0x5853b4 DATA XREF: rzgl_data+0x588

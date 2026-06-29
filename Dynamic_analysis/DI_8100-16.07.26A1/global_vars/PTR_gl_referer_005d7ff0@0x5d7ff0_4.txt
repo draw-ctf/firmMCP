@@ -1,0 +1,23 @@
+Variable: PTR_gl_referer_005d7ff0
+Address:  0x5d7ff0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7ff0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_referer (0x40d2e4)
+    Xref:     0x40d304
+    Disasm: lw v0,-0x6e30(gp)
+
+    Function: FUN_0040d3b0 (0x40d3b0)
+    Xref:     0x40d434
+    Disasm: lw v0,-0x6e30(gp)
+
+[*] All References (Address only):
+    .got:0x5d7ff0 DATA XREF: httpd_send_referer+0x20
+    .got:0x5d7ff0 DATA XREF: FUN_0040d3b0+0x84

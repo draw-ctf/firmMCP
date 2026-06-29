@@ -1,0 +1,23 @@
+Variable: s_{attr:'%s',all:'%s'}_0058931c
+Address:  0x58931c
+Segment:  .rodata
+Size:     21 bytes
+--------------------
+
+Definition:
+.rodata:0x58931c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: group_template_data (0x46eb70)
+    Xref:     0x46ebec
+    Disasm: _addiu a2,a2,-0x6ce4
+
+    Function: group_template_data (0x46eb70)
+    Xref:     0x46ec6c
+    Disasm: _addiu a2,a2,-0x6ce4
+
+[*] All References (Address only):
+    .rodata:0x58931c DATA XREF: group_template_data+0x7c
+    .rodata:0x58931c DATA XREF: group_template_data+0xfc

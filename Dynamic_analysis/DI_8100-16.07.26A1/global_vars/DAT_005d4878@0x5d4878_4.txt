@@ -1,0 +1,23 @@
+Variable: DAT_005d4878
+Address:  0x5d4878
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d4878 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: dbsrv_asp (0x43d0c4)
+    Xref:     0x43d35c
+    Disasm: sw v1,0x0(v0)
+
+    Function: dbsrv_asp (0x43d0c4)
+    Xref:     0x43d474
+    Disasm: _sw zero,0x0(v0)
+
+[*] All References (Address only):
+    .data:0x5d4878 DATA XREF: dbsrv_asp+0x298
+    .data:0x5d4878 DATA XREF: dbsrv_asp+0x3b0

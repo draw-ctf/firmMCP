@@ -1,0 +1,23 @@
+Variable: PTR_setTimer_005d719c
+Address:  0x5d719c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d719c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: WPSAPPBCStartAll (0x47eed4)
+    Xref:     0x47efe0
+    Disasm: lw t9,-0x7c84(gp)
+
+    Function: WPSSingleTriggerHandler (0x47effc)
+    Xref:     0x47f03c
+    Disasm: lw t9,-0x7c84(gp)
+
+[*] All References (Address only):
+    .got:0x5d719c DATA XREF: WPSAPPBCStartAll+0x10c
+    .got:0x5d719c DATA XREF: WPSSingleTriggerHandler+0x40

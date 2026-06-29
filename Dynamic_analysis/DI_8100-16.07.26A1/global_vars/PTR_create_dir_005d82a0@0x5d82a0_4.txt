@@ -1,0 +1,18 @@
+Variable: PTR_create_dir_005d82a0
+Address:  0x5d82a0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d82a0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: saveparm_usb_asp (0x440a60)
+    Xref:     0x440b34
+    Disasm: lw t9,-0x6b80(gp)
+
+[*] All References (Address only):
+    .got:0x5d82a0 DATA XREF: saveparm_usb_asp+0xd4

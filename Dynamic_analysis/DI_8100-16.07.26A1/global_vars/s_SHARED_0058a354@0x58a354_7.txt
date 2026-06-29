@@ -1,0 +1,28 @@
+Variable: s_SHARED_0058a354
+Address:  0x58a354
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x58a354 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ebe4
+    Disasm: addiu a2,s0,-0x5cac
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47ec18
+    Disasm: addiu a1,s0,-0x5cac
+
+    Function: GetAuthMode (0x47be4c)
+    Xref:     0x47bee8
+    Disasm: _addiu v0,v0,-0x5cac
+
+[*] All References (Address only):
+    .rodata:0x58a354 DATA XREF: FUN_0047e48c+0x758
+    .rodata:0x58a354 DATA XREF: FUN_0047e48c+0x78c
+    .rodata:0x58a354 DATA XREF: GetAuthMode+0x9c

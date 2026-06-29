@@ -1,0 +1,18 @@
+Variable: s_wan_uptime_0057e400
+Address:  0x57e400
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x57e400 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: jhl_link_uptime (0x418360)
+    Xref:     0x418398
+    Disasm: _addiu a0,a0,-0x1c00
+
+[*] All References (Address only):
+    .rodata:0x57e400 DATA XREF: jhl_link_uptime+0x38

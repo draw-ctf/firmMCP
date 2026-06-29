@@ -1,0 +1,43 @@
+Variable: PTR_fprintf_005d7af4
+Address:  0x5d7af4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7af4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_004124bc (0x4124bc)
+    Xref:     0x41255c
+    Disasm: lw t9,-0x732c(gp)
+
+    Function: flash_Uboot_read (0x42d15c)
+    Xref:     0x42d290
+    Disasm: lw t9,-0x732c(gp)
+
+    Function: flash_Kernel_write (0x42cd44)
+    Xref:     0x42d0e0
+    Disasm: lw t9,-0x732c(gp)
+
+    Function: flash_Uboot_write (0x42d35c)
+    Xref:     0x42d880
+    Disasm: lw t9,-0x732c(gp)
+
+    Function: flash_Kernel_read (0x42cb44)
+    Xref:     0x42cc78
+    Disasm: lw t9,-0x732c(gp)
+
+    Function: httpd_conn_epoll_add (0x4123e8)
+    Xref:     0x412494
+    Disasm: lw t9,-0x732c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7af4 DATA XREF: FUN_004124bc+0xa0
+    .got:0x5d7af4 DATA XREF: flash_Uboot_read+0x134
+    .got:0x5d7af4 DATA XREF: flash_Kernel_write+0x39c
+    .got:0x5d7af4 DATA XREF: flash_Uboot_write+0x524
+    .got:0x5d7af4 DATA XREF: flash_Kernel_read+0x134
+    .got:0x5d7af4 DATA XREF: httpd_conn_epoll_add+0xac

@@ -1,0 +1,20 @@
+Variable: base_network_nvarms_lan
+Address:  0x5d4754
+Segment:  .data
+Size:     44 bytes
+--------------------
+
+Definition:
+.data:0x5d4754 .byte 44
+
+
+[*] Usage Context:
+--------------------
+    Function: base_network_data (0x41b0f4)
+    Xref:     0x41b4a0
+    Disasm: lw a0,-0x7c58(gp)
+
+[*] All References (Address only):
+    .data:0x5d4754 DATA XREF: 0x0
+    .data:0x5d4754 DATA XREF: 0x5d71c8
+    .data:0x5d4754 DATA XREF: base_network_data+0x3ac

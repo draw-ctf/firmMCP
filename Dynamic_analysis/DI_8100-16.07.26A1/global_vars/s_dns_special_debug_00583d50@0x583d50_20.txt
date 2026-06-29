@@ -1,0 +1,38 @@
+Variable: s_dns_special_debug_00583d50
+Address:  0x583d50
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x583d50 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: dns_special_debug_data (0x43d500)
+    Xref:     0x43d52c
+    Disasm: _addiu a0,a0,0x3d50
+
+    Function: FUN_0043d58c (0x43d58c)
+    Xref:     0x43d5f0
+    Disasm: addiu a0,a0,0x3d50
+
+    Function: FUN_0043d58c (0x43d58c)
+    Xref:     0x43d610
+    Disasm: _addiu a0,s0,0x3d50
+
+    Function: FUN_0043d58c (0x43d58c)
+    Xref:     0x43d654
+    Disasm: addiu a0,s0,0x3d50
+
+    Function: FUN_0043d58c (0x43d58c)
+    Xref:     0x43d700
+    Disasm: addiu a0,a0,0x3d50
+
+[*] All References (Address only):
+    .rodata:0x583d50 DATA XREF: dns_special_debug_data+0x2c
+    .rodata:0x583d50 DATA XREF: FUN_0043d58c+0x64
+    .rodata:0x583d50 DATA XREF: FUN_0043d58c+0x84
+    .rodata:0x583d50 DATA XREF: FUN_0043d58c+0xc8
+    .rodata:0x583d50 DATA XREF: FUN_0043d58c+0x174

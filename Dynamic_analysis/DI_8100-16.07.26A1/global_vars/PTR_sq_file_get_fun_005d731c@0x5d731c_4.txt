@@ -1,0 +1,18 @@
+Variable: PTR_sq_file_get_fun_005d731c
+Address:  0x5d731c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d731c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: sq_data (0x450718)
+    Xref:     0x450780
+    Disasm: lw t9,-0x7b04(gp)
+
+[*] All References (Address only):
+    .got:0x5d731c DATA XREF: sq_data+0x68

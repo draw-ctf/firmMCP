@@ -1,0 +1,18 @@
+Variable: s_"qos":"%d","enable_3g":"%d","sys_0057fbc4
+Address:  0x57fbc4
+Segment:  .rodata
+Size:     45 bytes
+--------------------
+
+Definition:
+.rodata:0x57fbc4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: base_network_data (0x41b0f4)
+    Xref:     0x41b2f4
+    Disasm: addiu a1,a1,-0x43c
+
+[*] All References (Address only):
+    .rodata:0x57fbc4 DATA XREF: base_network_data+0x200

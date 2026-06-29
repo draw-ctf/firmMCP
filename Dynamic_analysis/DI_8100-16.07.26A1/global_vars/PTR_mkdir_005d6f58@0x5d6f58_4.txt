@@ -1,0 +1,18 @@
+Variable: PTR_mkdir_005d6f58
+Address:  0x5d6f58
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6f58 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0045cac8 (0x45cac8)
+    Xref:     0x45cc08
+    Disasm: lw t9,-0x7ec8(gp)
+
+[*] All References (Address only):
+    .got:0x5d6f58 DATA XREF: FUN_0045cac8+0x140

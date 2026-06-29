@@ -1,0 +1,23 @@
+Variable: s_x86_lan_vlan_en_00586820
+Address:  0x586820
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x586820 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00456878 (0x456878)
+    Xref:     0x456954
+    Disasm: _move a0,s3
+
+    Function: FUN_00456878 (0x456878)
+    Xref:     0x456b48
+    Disasm: move a0,s3
+
+[*] All References (Address only):
+    .rodata:0x586820 DATA XREF: FUN_00456878+0xdc
+    .rodata:0x586820 DATA XREF: FUN_00456878+0x2d0

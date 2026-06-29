@@ -1,0 +1,28 @@
+Variable: DAT_0057e41e
+Address:  0x57e41e
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x57e41e .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: base_network_data (0x41b0f4)
+    Xref:     0x41b1fc
+    Disasm: lbu v1,0x2(v0)
+
+    Function: FUN_00475758 (0x475758)
+    Xref:     0x475864
+    Disasm: lbu v1,0x2(v0)
+
+    Function: state_view_data (0x4187e0)
+    Xref:     0x41885c
+    Disasm: lbu v1,0x2(v0)
+
+[*] All References (Address only):
+    .rodata:0x57e41e DATA XREF: base_network_data+0x108
+    .rodata:0x57e41e DATA XREF: FUN_00475758+0x10c
+    .rodata:0x57e41e DATA XREF: state_view_data+0x7c

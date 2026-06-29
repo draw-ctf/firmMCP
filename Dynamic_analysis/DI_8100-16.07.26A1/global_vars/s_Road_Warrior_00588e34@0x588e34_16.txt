@@ -1,0 +1,18 @@
+Variable: s_Road_Warrior_00588e34
+Address:  0x588e34
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x588e34 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: show_ipsec_status (0x46c934)
+    Xref:     0x46cb40
+    Disasm: lw s8,-0x71cc(v0)
+
+[*] All References (Address only):
+    .rodata:0x588e34 DATA XREF: show_ipsec_status+0x20c

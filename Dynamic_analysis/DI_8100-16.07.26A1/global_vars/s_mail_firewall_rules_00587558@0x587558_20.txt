@@ -1,0 +1,33 @@
+Variable: s_mail_firewall_rules_00587558
+Address:  0x587558
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x587558 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mail_firewall_data (0x45e328)
+    Xref:     0x45e354
+    Disasm: _addiu a0,a0,0x7558
+
+    Function: FUN_0045e3b4 (0x45e3b4)
+    Xref:     0x45e4b8
+    Disasm: addiu a0,a0,0x7558
+
+    Function: FUN_0045e3b4 (0x45e3b4)
+    Xref:     0x45e6e4
+    Disasm: _addiu a0,a0,0x7558
+
+    Function: FUN_0045e3b4 (0x45e3b4)
+    Xref:     0x45e718
+    Disasm: addiu a0,a0,0x7558
+
+[*] All References (Address only):
+    .rodata:0x587558 DATA XREF: mail_firewall_data+0x2c
+    .rodata:0x587558 DATA XREF: FUN_0045e3b4+0x104
+    .rodata:0x587558 DATA XREF: FUN_0045e3b4+0x330
+    .rodata:0x587558 DATA XREF: FUN_0045e3b4+0x364

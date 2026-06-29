@@ -1,0 +1,23 @@
+Variable: PTR_exit_clean_005d7e78
+Address:  0x5d7e78
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7e78 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: main (0x413b14)
+    Xref:     0x413d44
+    Disasm: lw t9,-0x6fa8(gp)
+
+    Function: main (0x413b14)
+    Xref:     0x413e28
+    Disasm: _lw t9,-0x6fa8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7e78 DATA XREF: main+0x230
+    .got:0x5d7e78 DATA XREF: main+0x314

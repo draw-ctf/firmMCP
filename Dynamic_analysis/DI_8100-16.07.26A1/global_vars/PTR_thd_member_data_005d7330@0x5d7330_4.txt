@@ -1,0 +1,23 @@
+Variable: PTR_thd_member_data_005d7330
+Address:  0x5d7330
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7330 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: thd_member_asp2 (0x452120)
+    Xref:     0x452384
+    Disasm: lw t9,-0x7af0(gp)
+
+    Function: thd_member_asp (0x451be0)
+    Xref:     0x451e74
+    Disasm: lw t9,-0x7af0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7330 DATA XREF: thd_member_asp2+0x264
+    .got:0x5d7330 DATA XREF: thd_member_asp+0x294

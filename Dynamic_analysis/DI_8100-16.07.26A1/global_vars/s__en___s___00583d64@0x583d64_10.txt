@@ -1,0 +1,23 @@
+Variable: s_{en:'%s'}_00583d64
+Address:  0x583d64
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x583d64 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: dns_special_debug_data (0x43d500)
+    Xref:     0x43d548
+    Disasm: _addiu a1,a1,0x3d64
+
+    Function: shibie_debug_data (0x43da50)
+    Xref:     0x43da98
+    Disasm: _addiu a1,a1,0x3d64
+
+[*] All References (Address only):
+    .rodata:0x583d64 DATA XREF: dns_special_debug_data+0x48
+    .rodata:0x583d64 DATA XREF: shibie_debug_data+0x48

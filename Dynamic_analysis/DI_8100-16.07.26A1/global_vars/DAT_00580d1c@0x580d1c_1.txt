@@ -1,0 +1,143 @@
+Variable: DAT_00580d1c
+Address:  0x580d1c
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x580d1c .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0044447c (0x44447c)
+    Xref:     0x444600
+    Disasm: addiu a1,s5,0xd1c
+
+    Function: FUN_0044447c (0x44447c)
+    Xref:     0x444624
+    Disasm: _addiu a1,s5,0xd1c
+
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b280
+    Disasm: lb v1,0x0(s6)
+
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b250
+    Disasm: lb v1,0x0(s3)
+
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b268
+    Disasm: lb v1,0x0(s5)
+
+    Function: qos_asp (0x42fc90)
+    Xref:     0x42feb8
+    Disasm: sw s1,0x124(sp)
+
+    Function: qos_asp (0x42fc90)
+    Xref:     0x42febc
+    Disasm: sw s0,0x128(sp)
+
+    Function: qos_data (0x42f880)
+    Xref:     0x42fbb0
+    Disasm: sw s1,0x10(sp)
+
+    Function: qos_data (0x42f880)
+    Xref:     0x42fbbc
+    Disasm: sw s0,0x14(sp)
+
+    Function: qos_data (0x42f880)
+    Xref:     0x42fbc0
+    Disasm: move a2,s4
+
+    Function: urlrd_asp (0x465db8)
+    Xref:     0x4662c0
+    Disasm: sw a0,0x0(v1)
+
+    Function: urlrd_asp (0x465db8)
+    Xref:     0x466534
+    Disasm: sw v0,0x2c30(v1)
+
+    Function: urlrd_asp (0x465db8)
+    Xref:     0x466590
+    Disasm: sw s5,0x2c38(v1)
+
+    Function: urlrd_asp (0x465db8)
+    Xref:     0x466614
+    Disasm: sw v1,0x20(sp)
+
+    Function: urlrd_asp (0x465db8)
+    Xref:     0x46661c
+    Disasm: sw s5,0x28(sp)
+
+    Function: urlrd_asp (0x465db8)
+    Xref:     0x46645c
+    Disasm: _sw v1,0x0(a1)
+
+    Function: rzgl_data (0x44a60c)
+    Xref:     0x44a8e4
+    Disasm: sw v0,0x9c8(sp)
+
+    Function: rzgl_data (0x44a60c)
+    Xref:     0x44aa78
+    Disasm: sw s8,0x38(sp)
+
+    Function: rzgl_data (0x44a60c)
+    Xref:     0x44aa7c
+    Disasm: sw s7,0x3c(sp)
+
+    Function: rzgl_data (0x44a60c)
+    Xref:     0x44aaa0
+    Disasm: sw v0,0x30(sp)
+
+    Function: webuser_get (0x4446a0)
+    Xref:     0x4447e0
+    Disasm: _addiu a3,s6,0xd1c
+
+    Function: webuser_get (0x4446a0)
+    Xref:     0x444764
+    Disasm: sw a3,0x18(sp)
+
+    Function: webuser_get (0x4446a0)
+    Xref:     0x444770
+    Disasm: sw s2,0x14(sp)
+
+    Function: webuser_get (0x4446a0)
+    Xref:     0x444734
+    Disasm: _addiu a3,s6,0xd1c
+
+    Function: webuser_get (0x4446a0)
+    Xref:     0x44482c
+    Disasm: sw s2,0x14(sp)
+
+    Function: ips_group_asp (0x470744)
+    Xref:     0x4709c8
+    Disasm: _sw s5,0x2010(v0)
+
+[*] All References (Address only):
+    .rodata:0x580d1c DATA XREF: FUN_0044447c+0x184
+    .rodata:0x580d1c DATA XREF: FUN_0044447c+0x1a8
+    .rodata:0x580d1c DATA XREF: rzgl_asp+0x280
+    .rodata:0x580d1c DATA XREF: rzgl_asp+0x250
+    .rodata:0x580d1c DATA XREF: rzgl_asp+0x268
+    .rodata:0x580d1c DATA XREF: qos_asp+0x228
+    .rodata:0x580d1c DATA XREF: qos_asp+0x22c
+    .rodata:0x580d1c DATA XREF: qos_data+0x330
+    .rodata:0x580d1c DATA XREF: qos_data+0x33c
+    .rodata:0x580d1c DATA XREF: qos_data+0x340
+    .rodata:0x580d1c DATA XREF: urlrd_asp+0x508
+    .rodata:0x580d1c DATA XREF: urlrd_asp+0x77c
+    .rodata:0x580d1c DATA XREF: urlrd_asp+0x7d8
+    .rodata:0x580d1c DATA XREF: urlrd_asp+0x85c
+    .rodata:0x580d1c DATA XREF: urlrd_asp+0x864
+    .rodata:0x580d1c DATA XREF: urlrd_asp+0x6a4
+    .rodata:0x580d1c DATA XREF: rzgl_data+0x2d8
+    .rodata:0x580d1c DATA XREF: rzgl_data+0x46c
+    .rodata:0x580d1c DATA XREF: rzgl_data+0x470
+    .rodata:0x580d1c DATA XREF: rzgl_data+0x494
+    .rodata:0x580d1c DATA XREF: webuser_get+0x140
+    .rodata:0x580d1c DATA XREF: webuser_get+0xc4
+    .rodata:0x580d1c DATA XREF: webuser_get+0xd0
+    .rodata:0x580d1c DATA XREF: webuser_get+0x94
+    .rodata:0x580d1c DATA XREF: webuser_get+0x18c
+    .rodata:0x580d1c DATA XREF: ips_group_asp+0x284

@@ -1,0 +1,18 @@
+Variable: PTR_gl_referer3_005d7fd4
+Address:  0x5d7fd4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7fd4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0040d3b0 (0x40d3b0)
+    Xref:     0x40d47c
+    Disasm: lw v0,-0x6e4c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7fd4 DATA XREF: FUN_0040d3b0+0xcc

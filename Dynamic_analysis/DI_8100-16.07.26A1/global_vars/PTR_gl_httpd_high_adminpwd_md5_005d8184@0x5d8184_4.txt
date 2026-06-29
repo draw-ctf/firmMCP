@@ -1,0 +1,33 @@
+Variable: PTR_gl_httpd_high_adminpwd_md5_005d8184
+Address:  0x5d8184
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8184 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_cgi_user_check (0x416954)
+    Xref:     0x4169f8
+    Disasm: lw a3,-0x6c9c(gp)
+
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x413130
+    Disasm: lw a0,-0x6c9c(gp)
+
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x41316c
+    Disasm: lw a0,-0x6c9c(gp)
+
+    Function: httpd_user_check_cookie (0x4162bc)
+    Xref:     0x41631c
+    Disasm: lw a1,-0x6c9c(gp)
+
+[*] All References (Address only):
+    .got:0x5d8184 DATA XREF: httpd_cgi_user_check+0xa4
+    .got:0x5d8184 DATA XREF: set_jhttpd_info+0x3c4
+    .got:0x5d8184 DATA XREF: set_jhttpd_info+0x400
+    .got:0x5d8184 DATA XREF: httpd_user_check_cookie+0x60

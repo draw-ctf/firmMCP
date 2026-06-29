@@ -1,0 +1,49 @@
+Variable: DAT_0057e060
+Address:  0x57e060
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x57e060 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: weblogin_data (0x415860)
+    Xref:     0x41590c
+    Disasm: lw a3,0xc(s0)
+
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b298
+    Disasm: lb v1,0x0(s4)
+
+    Function: jhl_user_login_save (0x415434)
+    Xref:     0x4154d0
+    Disasm: lw a3,0xc(s0)
+
+    Function: httpd_passwd_md5 (0x4150d0)
+    Xref:     0x415138
+    Disasm: addiu a3,a3,-0x1fa0
+
+    Function: pppoe_help_data (0x450c94)
+    Xref:     0x450d2c
+    Disasm: lw v1,-0x1fa0(t1)
+
+    Function: qos_asp (0x42fc90)
+    Xref:     0x42feb0
+    Disasm: sw s3,0x11c(sp)
+
+    Function: clearRadiusSetting (0x4782cc)
+    Xref:     0x4783ec
+    Disasm: _addiu a2,a2,-0x1fa0
+
+[*] All References (Address only):
+    .rodata:0x57e060 DATA XREF: weblogin_data+0xac
+    .rodata:0x57e060 DATA XREF: rzgl_asp+0x298
+    .rodata:0x57e060 DATA XREF: jhl_user_login_save+0x9c
+    .rodata:0x57e060 DATA XREF: httpd_passwd_md5+0x68
+    .rodata:0x57e060 DATA XREF: pppoe_help_data+0x98
+    .rodata:0x57e060 DATA XREF: qos_asp+0x220
+    .rodata:0x57e060 DATA XREF: clearRadiusSetting+0x120
+    .rodata:0x57e060 DATA XREF: 0x5d43ec

@@ -1,0 +1,18 @@
+Variable: DAT_00589d74
+Address:  0x589d74
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x589d74 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: rtwl_base_data_buf (0x477594)
+    Xref:     0x4776a4
+    Disasm: lw a1,0x8(v1)
+
+[*] All References (Address only):
+    .rodata:0x589d74 DATA XREF: rtwl_base_data_buf+0x110

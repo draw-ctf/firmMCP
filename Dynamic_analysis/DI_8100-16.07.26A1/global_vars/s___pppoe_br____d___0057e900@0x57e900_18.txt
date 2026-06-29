@@ -1,0 +1,18 @@
+Variable: s_{"pppoe_br":"%d",_0057e900
+Address:  0x57e900
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x57e900 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: webgl_data (0x419354)
+    Xref:     0x4193e4
+    Disasm: addiu a1,a1,-0x1700
+
+[*] All References (Address only):
+    .rodata:0x57e900 DATA XREF: webgl_data+0x90

@@ -1,0 +1,18 @@
+Variable: s_version_upgrade_msg_005825e0
+Address:  0x5825e0
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x5825e0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042e3f8 (0x42e3f8)
+    Xref:     0x42e4d8
+    Disasm: _addiu a0,a0,0x25e0
+
+[*] All References (Address only):
+    .rodata:0x5825e0 DATA XREF: FUN_0042e3f8+0xe0

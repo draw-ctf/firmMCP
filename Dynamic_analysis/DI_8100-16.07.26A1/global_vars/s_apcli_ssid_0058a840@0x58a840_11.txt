@@ -1,0 +1,18 @@
+Variable: s_apcli_ssid_0058a840
+Address:  0x58a840
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x58a840 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047d688 (0x47d688)
+    Xref:     0x47d70c
+    Disasm: _addiu a1,a1,-0x57c0
+
+[*] All References (Address only):
+    .rodata:0x58a840 DATA XREF: FUN_0047d688+0x84

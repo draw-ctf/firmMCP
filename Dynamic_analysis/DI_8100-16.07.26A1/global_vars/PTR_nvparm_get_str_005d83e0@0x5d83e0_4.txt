@@ -1,0 +1,53 @@
+Variable: PTR_nvparm_get_str_005d83e0
+Address:  0x5d83e0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d83e0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: file_exten_asp (0x473d78)
+    Xref:     0x4742f8
+    Disasm: lw t9,-0x6a40(gp)
+
+    Function: menu_nat_asp (0x4221bc)
+    Xref:     0x422394
+    Disasm: lw t9,-0x6a40(gp)
+
+    Function: menu_nat_more_asp (0x4241a4)
+    Xref:     0x424398
+    Disasm: lw t9,-0x6a40(gp)
+
+    Function: web_keyword_asp (0x472664)
+    Xref:     0x472c94
+    Disasm: lw t9,-0x6a40(gp)
+
+    Function: web_post_asp (0x473628)
+    Xref:     0x473ae4
+    Disasm: lw t9,-0x6a40(gp)
+
+    Function: FUN_00422ae0 (0x422ae0)
+    Xref:     0x422f60
+    Disasm: lw t9,-0x6a40(gp)
+
+    Function: xwgl_bwr_asp (0x474aac)
+    Xref:     0x475084
+    Disasm: lw t9,-0x6a40(gp)
+
+    Function: FUN_00475758 (0x475758)
+    Xref:     0x47588c
+    Disasm: lw t9,-0x6a40(gp)
+
+[*] All References (Address only):
+    .got:0x5d83e0 DATA XREF: file_exten_asp+0x580
+    .got:0x5d83e0 DATA XREF: menu_nat_asp+0x1d8
+    .got:0x5d83e0 DATA XREF: menu_nat_more_asp+0x1f4
+    .got:0x5d83e0 DATA XREF: web_keyword_asp+0x630
+    .got:0x5d83e0 DATA XREF: web_post_asp+0x4bc
+    .got:0x5d83e0 DATA XREF: FUN_00422ae0+0x480
+    .got:0x5d83e0 DATA XREF: xwgl_bwr_asp+0x5d8
+    .got:0x5d83e0 DATA XREF: FUN_00475758+0x134

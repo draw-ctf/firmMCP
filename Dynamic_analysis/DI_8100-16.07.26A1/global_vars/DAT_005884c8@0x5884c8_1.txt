@@ -1,0 +1,38 @@
+Variable: DAT_005884c8
+Address:  0x5884c8
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x5884c8 .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: spqos_cgi (0x437620)
+    Xref:     0x4379a0
+    Disasm: lbu a0,-0x7b38(a1)
+
+    Function: FUN_00449ea0 (0x449ea0)
+    Xref:     0x44a0d4
+    Disasm: _addiu a1,a1,-0x7b38
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x4414c0
+    Disasm: lbu a0,-0x7b38(v1)
+
+    Function: mrprot_cgi (0x462b10)
+    Xref:     0x462dc8
+    Disasm: lbu a0,-0x7b38(v1)
+
+    Function: thd_member_get_by_gid (0x4517f0)
+    Xref:     0x451998
+    Disasm: lbu v0,-0x7b38(v1)
+
+[*] All References (Address only):
+    .rodata:0x5884c8 DATA XREF: spqos_cgi+0x380
+    .rodata:0x5884c8 DATA XREF: FUN_00449ea0+0x234
+    .rodata:0x5884c8 DATA XREF: restore_usb_cgi+0x568
+    .rodata:0x5884c8 DATA XREF: mrprot_cgi+0x2b8
+    .rodata:0x5884c8 DATA XREF: thd_member_get_by_gid+0x1a8

@@ -1,0 +1,18 @@
+Variable: s_Sending_EAP-Req(WSC_START)_0058ab20
+Address:  0x58ab20
+Segment:  .rodata
+Size:     27 bytes
+--------------------
+
+Definition:
+.rodata:0x58ab20 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: getWscStatusStr (0x47e1fc)
+    Xref:     0x47e41c
+    Disasm: _addiu v0,v0,-0x54e0
+
+[*] All References (Address only):
+    .rodata:0x58ab20 DATA XREF: getWscStatusStr+0x220

@@ -1,0 +1,13 @@
+Variable: data_0054911c
+Address:  0x54911c
+Segment:  .rodata
+Size:     1140 bytes
+--------------------
+
+Definition:
+.rodata:0x54911c .byte 1140
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

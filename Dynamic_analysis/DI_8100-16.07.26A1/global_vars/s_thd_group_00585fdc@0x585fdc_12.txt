@@ -1,0 +1,63 @@
+Variable: s_thd_group_00585fdc
+Address:  0x585fdc
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x585fdc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: thdinfo_list_data (0x4674c8)
+    Xref:     0x467684
+    Disasm: _addiu a0,a0,0x5fdc
+
+    Function: thd_member_asp2 (0x452120)
+    Xref:     0x452548
+    Disasm: addiu a0,a0,0x5fdc
+
+    Function: thd_group_data (0x450df4)
+    Xref:     0x450e4c
+    Disasm: addiu a0,a0,0x5fdc
+
+    Function: thdname_list_data (0x467988)
+    Xref:     0x467a6c
+    Disasm: _addiu a0,a0,0x5fdc
+
+    Function: thd_group_asp (0x451254)
+    Xref:     0x451494
+    Disasm: addiu a0,a0,0x5fdc
+
+    Function: thd_group_asp (0x451254)
+    Xref:     0x451538
+    Disasm: addiu a0,a0,0x5fdc
+
+    Function: thd_member_get_file (0x452674)
+    Xref:     0x45275c
+    Disasm: _addiu a0,a0,0x5fdc
+
+    Function: thd_member_data (0x45160c)
+    Xref:     0x451658
+    Disasm: _addiu a0,a0,0x5fdc
+
+    Function: thd_member_asp (0x451be0)
+    Xref:     0x452014
+    Disasm: addiu a0,a0,0x5fdc
+
+    Function: nthdlist_data (0x466fb4)
+    Xref:     0x46709c
+    Disasm: _addiu a0,a0,0x5fdc
+
+[*] All References (Address only):
+    .rodata:0x585fdc DATA XREF: thdinfo_list_data+0x1bc
+    .rodata:0x585fdc DATA XREF: thd_member_asp2+0x428
+    .rodata:0x585fdc DATA XREF: thd_group_data+0x58
+    .rodata:0x585fdc DATA XREF: thdname_list_data+0xe4
+    .rodata:0x585fdc DATA XREF: thd_group_asp+0x240
+    .rodata:0x585fdc DATA XREF: thd_group_asp+0x2e4
+    .rodata:0x585fdc DATA XREF: thd_member_get_file+0xe8
+    .rodata:0x585fdc DATA XREF: thd_member_data+0x4c
+    .rodata:0x585fdc DATA XREF: thd_member_asp+0x434
+    .rodata:0x585fdc DATA XREF: nthdlist_data+0xe8

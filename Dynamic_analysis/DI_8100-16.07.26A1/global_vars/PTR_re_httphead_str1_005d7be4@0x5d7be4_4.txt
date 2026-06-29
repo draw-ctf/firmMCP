@@ -1,0 +1,18 @@
+Variable: PTR_re_httphead_str1_005d7be4
+Address:  0x5d7be4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7be4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_referer (0x40d2e4)
+    Xref:     0x40d308
+    Disasm: lw v1,-0x723c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7be4 DATA XREF: httpd_send_referer+0x24

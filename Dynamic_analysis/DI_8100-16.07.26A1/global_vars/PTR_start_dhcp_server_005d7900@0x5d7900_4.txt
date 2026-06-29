@@ -1,0 +1,23 @@
+Variable: PTR_start_dhcp_server_005d7900
+Address:  0x5d7900
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7900 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41bd78
+    Disasm: lw t9,-0x7520(gp)
+
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41be24
+    Disasm: lw t9,-0x7520(gp)
+
+[*] All References (Address only):
+    .got:0x5d7900 DATA XREF: lan_webset+0x218
+    .got:0x5d7900 DATA XREF: lan_webset+0x2c4

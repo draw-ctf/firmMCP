@@ -1,0 +1,18 @@
+Variable: s_{iface:%d}_00581690
+Address:  0x581690
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x581690 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: menu_1_1_data (0x482de0)
+    Xref:     0x482fb0
+    Disasm: addiu a1,s3,0x1690
+
+[*] All References (Address only):
+    .rodata:0x581690 DATA XREF: menu_1_1_data+0x1d0

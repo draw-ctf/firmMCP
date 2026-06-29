@@ -1,0 +1,18 @@
+Variable: s_pptp_l2tp_00589054
+Address:  0x589054
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x589054 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: vpn_user_data (0x46d4c4)
+    Xref:     0x46d618
+    Disasm: _addiu a1,a1,-0x6fac
+
+[*] All References (Address only):
+    .rodata:0x589054 DATA XREF: vpn_user_data+0x154

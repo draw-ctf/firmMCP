@@ -1,0 +1,18 @@
+Variable: DAT_0058958c
+Address:  0x58958c
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x58958c .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: filter_data (0x4717b4)
+    Xref:     0x471c10
+    Disasm: lbu a3,0x8(v1)
+
+[*] All References (Address only):
+    .rodata:0x58958c DATA XREF: filter_data+0x45c

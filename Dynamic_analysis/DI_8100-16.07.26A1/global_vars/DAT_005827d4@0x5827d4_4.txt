@@ -1,0 +1,18 @@
+Variable: DAT_005827d4
+Address:  0x5827d4
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x5827d4 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: trace_data (0x42f08c)
+    Xref:     0x42f220
+    Disasm: lw a2,0x4(v0)
+
+[*] All References (Address only):
+    .rodata:0x5827d4 DATA XREF: trace_data+0x194

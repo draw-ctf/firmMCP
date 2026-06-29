@@ -1,0 +1,28 @@
+Variable: PTR_readdir_005d7dec
+Address:  0x5d7dec
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7dec .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: chk_qq_data (0x467e1c)
+    Xref:     0x467f08
+    Disasm: lw t9,-0x7034(gp)
+
+    Function: chk_qq_data (0x467e1c)
+    Xref:     0x467f80
+    Disasm: lw t9,-0x7034(gp)
+
+    Function: httpd_send_usb_file (0x410780)
+    Xref:     0x4109e4
+    Disasm: lw t9,-0x7034(gp)
+
+[*] All References (Address only):
+    .got:0x5d7dec DATA XREF: chk_qq_data+0xec
+    .got:0x5d7dec DATA XREF: chk_qq_data+0x164
+    .got:0x5d7dec DATA XREF: httpd_send_usb_file+0x264

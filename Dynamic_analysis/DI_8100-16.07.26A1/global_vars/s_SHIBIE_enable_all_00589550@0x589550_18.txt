@@ -1,0 +1,28 @@
+Variable: s_SHIBIE_enable_all_00589550
+Address:  0x589550
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x589550 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: shibie_enable_data (0x4746f4)
+    Xref:     0x474788
+    Disasm: _addiu a0,s2,-0x6ab0
+
+    Function: shibie_enable_data (0x4746f4)
+    Xref:     0x474824
+    Disasm: sw v0,-0x6ff4(t0)
+
+    Function: filter_data (0x4717b4)
+    Xref:     0x471b0c
+    Disasm: _addiu a0,a0,-0x6ab0
+
+[*] All References (Address only):
+    .rodata:0x589550 DATA XREF: shibie_enable_data+0x94
+    .rodata:0x589550 DATA XREF: shibie_enable_data+0x130
+    .rodata:0x589550 DATA XREF: filter_data+0x358

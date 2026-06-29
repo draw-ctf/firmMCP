@@ -1,0 +1,18 @@
+Variable: s_"onlywan":"%s","zn_val":"%s"}_00587c10
+Address:  0x587c10
+Segment:  .rodata
+Size:     30 bytes
+--------------------
+
+Definition:
+.rodata:0x587c10 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mr_data (0x463d58)
+    Xref:     0x46431c
+    Disasm: _addiu a1,a1,0x7c10
+
+[*] All References (Address only):
+    .rodata:0x587c10 DATA XREF: mr_data+0x5c4

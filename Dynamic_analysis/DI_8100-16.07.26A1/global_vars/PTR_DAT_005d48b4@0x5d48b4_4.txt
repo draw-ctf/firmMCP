@@ -1,0 +1,18 @@
+Variable: PTR_DAT_005d48b4
+Address:  0x5d48b4
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d48b4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: arp_st_delall (0x43e990)
+    Xref:     0x43e9c0
+    Disasm: lw a1,0x4(v0)
+
+[*] All References (Address only):
+    .data:0x5d48b4 DATA XREF: arp_st_delall+0x30

@@ -1,0 +1,18 @@
+Variable: PTR_jiffies_init_005d83c0
+Address:  0x5d83c0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d83c0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: mem_init_fun (0x412ce4)
+    Xref:     0x412cfc
+    Disasm: lw t9,-0x6a60(gp)
+
+[*] All References (Address only):
+    .got:0x5d83c0 DATA XREF: mem_init_fun+0x18

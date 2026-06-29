@@ -1,0 +1,18 @@
+Variable: PTR_s_nvram_005d4918
+Address:  0x5d4918
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d4918 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: wayosparm_cfg (0x4421c4)
+    Xref:     0x44227c
+    Disasm: move a0,s0
+
+[*] All References (Address only):
+    .data:0x5d4918 DATA XREF: wayosparm_cfg+0xb8

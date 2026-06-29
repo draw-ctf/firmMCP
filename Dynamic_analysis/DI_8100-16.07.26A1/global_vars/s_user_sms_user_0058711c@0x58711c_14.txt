@@ -1,0 +1,28 @@
+Variable: s_user_sms_user_0058711c
+Address:  0x58711c
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x58711c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: user_sms_data (0x45c04c)
+    Xref:     0x45c0e0
+    Disasm: _addiu a0,a0,0x711c
+
+    Function: user_sms_asp (0x45c2ac)
+    Xref:     0x45c528
+    Disasm: _addiu a0,s1,0x711c
+
+    Function: user_sms_asp (0x45c2ac)
+    Xref:     0x45c8e8
+    Disasm: addiu a0,s1,0x711c
+
+[*] All References (Address only):
+    .rodata:0x58711c DATA XREF: user_sms_data+0x94
+    .rodata:0x58711c DATA XREF: user_sms_asp+0x27c
+    .rodata:0x58711c DATA XREF: user_sms_asp+0x63c

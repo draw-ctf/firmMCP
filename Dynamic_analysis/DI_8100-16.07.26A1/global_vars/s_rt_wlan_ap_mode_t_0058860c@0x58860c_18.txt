@@ -1,0 +1,23 @@
+Variable: s_rt_wlan_ap_mode_t_0058860c
+Address:  0x58860c
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x58860c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wx_mode_data (0x46a020)
+    Xref:     0x46a050
+    Disasm: _addiu a0,a0,-0x79f4
+
+    Function: wx_mode_asp (0x46a0e0)
+    Xref:     0x46a16c
+    Disasm: _addiu a0,a0,-0x79f4
+
+[*] All References (Address only):
+    .rodata:0x58860c DATA XREF: wx_mode_data+0x30
+    .rodata:0x58860c DATA XREF: wx_mode_asp+0x8c

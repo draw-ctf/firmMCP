@@ -1,0 +1,48 @@
+Variable: s_{"iface":%d},_0057e6bc
+Address:  0x57e6bc
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x57e6bc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: dns_tebie_data (0x45cd80)
+    Xref:     0x45ced0
+    Disasm: _addiu a1,s5,-0x1944
+
+    Function: menu_nat_more_data (0x423664)
+    Xref:     0x4237c0
+    Disasm: _addiu a1,s4,-0x1944
+
+    Function: wansvpns_data (0x432a10)
+    Xref:     0x432b4c
+    Disasm: _addiu a1,s5,-0x1944
+
+    Function: router_data (0x420e0c)
+    Xref:     0x420fc8
+    Disasm: _addiu a1,s5,-0x1944
+
+    Function: spqos_data (0x4363e0)
+    Xref:     0x436578
+    Disasm: _addiu a1,s4,-0x1944
+
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418f40
+    Disasm: _addiu a1,s5,-0x1944
+
+    Function: mrprot_data (0x462f80)
+    Xref:     0x463114
+    Disasm: _addiu a1,s5,-0x1944
+
+[*] All References (Address only):
+    .rodata:0x57e6bc DATA XREF: dns_tebie_data+0x150
+    .rodata:0x57e6bc DATA XREF: menu_nat_more_data+0x15c
+    .rodata:0x57e6bc DATA XREF: wansvpns_data+0x13c
+    .rodata:0x57e6bc DATA XREF: router_data+0x1bc
+    .rodata:0x57e6bc DATA XREF: spqos_data+0x198
+    .rodata:0x57e6bc DATA XREF: state_view_data+0x760
+    .rodata:0x57e6bc DATA XREF: mrprot_data+0x194

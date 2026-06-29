@@ -1,0 +1,18 @@
+Variable: PTR_mr_list_get_005d77f4
+Address:  0x5d77f4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d77f4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: mr_list_data (0x4654b0)
+    Xref:     0x465534
+    Disasm: lw v0,-0x762c(gp)
+
+[*] All References (Address only):
+    .got:0x5d77f4 DATA XREF: mr_list_data+0x84

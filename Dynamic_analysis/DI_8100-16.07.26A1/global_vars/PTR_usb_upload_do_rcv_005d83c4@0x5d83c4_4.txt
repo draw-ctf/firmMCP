@@ -1,0 +1,18 @@
+Variable: PTR_usb_upload_do_rcv_005d83c4
+Address:  0x5d83c4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d83c4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x4575f8
+    Disasm: lw v0,-0x6a5c(gp)
+
+[*] All References (Address only):
+    .got:0x5d83c4 DATA XREF: usb_upload_do_rcv+0x3a0

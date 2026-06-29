@@ -1,0 +1,18 @@
+Variable: s_guest_004879f0
+Address:  0x4879f0
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x4879f0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: user_sms_asp (0x45c2ac)
+    Xref:     0x45c9ac
+    Disasm: _addiu a1,a1,0x79f0
+
+[*] All References (Address only):
+    .rodata:0x4879f0 DATA XREF: user_sms_asp+0x700

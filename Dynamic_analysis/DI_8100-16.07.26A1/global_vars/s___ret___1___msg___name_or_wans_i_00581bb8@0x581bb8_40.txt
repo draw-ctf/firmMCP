@@ -1,0 +1,18 @@
+Variable: s_{"ret":"1","msg":"name_or_wans_i_00581bb8
+Address:  0x581bb8
+Segment:  .rodata
+Size:     40 bytes
+--------------------
+
+Definition:
+.rodata:0x581bb8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042b08c (0x42b08c)
+    Xref:     0x42b528
+    Disasm: lw v0,0x0(a2)
+
+[*] All References (Address only):
+    .rodata:0x581bb8 DATA XREF: FUN_0042b08c+0x49c

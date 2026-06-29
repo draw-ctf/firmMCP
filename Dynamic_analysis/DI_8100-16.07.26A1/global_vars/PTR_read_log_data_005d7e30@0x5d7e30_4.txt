@@ -1,0 +1,23 @@
+Variable: PTR_read_log_data_005d7e30
+Address:  0x5d7e30
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7e30 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: sys_log_data (0x453ef8)
+    Xref:     0x454014
+    Disasm: _lw t9,-0x6ff0(gp)
+
+    Function: dlink_sys_log_data (0x45337c)
+    Xref:     0x4533ec
+    Disasm: lw t9,-0x6ff0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7e30 DATA XREF: sys_log_data+0x11c
+    .got:0x5d7e30 DATA XREF: dlink_sys_log_data+0x70

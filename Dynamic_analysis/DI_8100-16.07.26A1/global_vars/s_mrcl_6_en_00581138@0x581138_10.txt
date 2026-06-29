@@ -1,0 +1,30 @@
+Variable: s_mrcl_6_en_00581138
+Address:  0x581138
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x581138 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: get_mrcl_type_data (0x428940)
+    Xref:     0x428bdc
+    Disasm: _addiu a0,a0,0x1138
+
+    Function: mr_clips_data (0x428658)
+    Xref:     0x4286ac
+    Disasm: sw v1,0x4(a3)
+
+    Function: mrprot_data (0x462f80)
+    Xref:     0x462fe8
+    Disasm: sw v1,0x4(a3)
+
+[*] All References (Address only):
+    .rodata:0x581138 DATA XREF: get_mrcl_type_data+0x29c
+    .rodata:0x581138 DATA XREF: mr_clips_data+0x54
+    .rodata:0x581138 DATA XREF: mrprot_data+0x68
+    .rodata:0x581138 DATA XREF: 0x5d45e4
+    .rodata:0x581138 DATA XREF: 0x5d4a9c

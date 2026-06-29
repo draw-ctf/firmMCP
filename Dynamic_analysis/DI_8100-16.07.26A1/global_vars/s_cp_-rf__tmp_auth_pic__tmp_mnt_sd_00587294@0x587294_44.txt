@@ -1,0 +1,18 @@
+Variable: s_cp_-rf_/tmp/auth_pic_/tmp/mnt/sd_00587294
+Address:  0x587294
+Segment:  .rodata
+Size:     44 bytes
+--------------------
+
+Definition:
+.rodata:0x587294 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0045cac8 (0x45cac8)
+    Xref:     0x45cd68
+    Disasm: _addiu a0,a0,0x7294
+
+[*] All References (Address only):
+    .rodata:0x587294 DATA XREF: FUN_0045cac8+0x2a0

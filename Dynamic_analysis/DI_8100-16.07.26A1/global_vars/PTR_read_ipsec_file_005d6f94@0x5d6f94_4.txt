@@ -1,0 +1,23 @@
+Variable: PTR_read_ipsec_file_005d6f94
+Address:  0x5d6f94
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6f94 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: sys_log_data (0x453ef8)
+    Xref:     0x4543fc
+    Disasm: lw t9,-0x7e8c(gp)
+
+    Function: sys_log_data (0x453ef8)
+    Xref:     0x454518
+    Disasm: lw t9,-0x7e8c(gp)
+
+[*] All References (Address only):
+    .got:0x5d6f94 DATA XREF: sys_log_data+0x504
+    .got:0x5d6f94 DATA XREF: sys_log_data+0x620

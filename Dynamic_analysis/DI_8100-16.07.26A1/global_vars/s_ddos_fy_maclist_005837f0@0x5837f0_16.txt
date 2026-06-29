@@ -1,0 +1,23 @@
+Variable: s_ddos_fy_maclist_005837f0
+Address:  0x5837f0
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x5837f0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043ac34 (0x43ac34)
+    Xref:     0x43ad30
+    Disasm: _addiu a0,a0,0x37f0
+
+    Function: FUN_0043ac34 (0x43ac34)
+    Xref:     0x43ae78
+    Disasm: _addiu a0,a0,0x37f0
+
+[*] All References (Address only):
+    .rodata:0x5837f0 DATA XREF: FUN_0043ac34+0xfc
+    .rodata:0x5837f0 DATA XREF: FUN_0043ac34+0x244

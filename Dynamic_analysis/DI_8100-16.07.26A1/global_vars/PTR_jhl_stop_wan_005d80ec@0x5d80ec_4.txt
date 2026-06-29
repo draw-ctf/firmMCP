@@ -1,0 +1,38 @@
+Variable: PTR_jhl_stop_wan_005d80ec
+Address:  0x5d80ec
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d80ec .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_3g_set (0x455c78)
+    Xref:     0x4560d4
+    Disasm: _lw t9,-0x6d34(gp)
+
+    Function: wan_connect_asp (0x419e70)
+    Xref:     0x41a0a4
+    Disasm: lw t9,-0x6d34(gp)
+
+    Function: wan_connect_asp (0x419e70)
+    Xref:     0x41a090
+    Disasm: lw t9,-0x6d34(gp)
+
+    Function: start_wan_reconn_parm (0x41bf98)
+    Xref:     0x41c348
+    Disasm: lw t9,-0x6d34(gp)
+
+    Function: start_wan_reconn_parm (0x41bf98)
+    Xref:     0x41c3d0
+    Disasm: lw t9,-0x6d34(gp)
+
+[*] All References (Address only):
+    .got:0x5d80ec DATA XREF: wan_3g_set+0x45c
+    .got:0x5d80ec DATA XREF: wan_connect_asp+0x234
+    .got:0x5d80ec DATA XREF: wan_connect_asp+0x220
+    .got:0x5d80ec DATA XREF: start_wan_reconn_parm+0x3b0
+    .got:0x5d80ec DATA XREF: start_wan_reconn_parm+0x438

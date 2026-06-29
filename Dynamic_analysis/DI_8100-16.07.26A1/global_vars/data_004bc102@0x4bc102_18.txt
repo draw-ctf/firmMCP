@@ -1,0 +1,13 @@
+Variable: data_004bc102
+Address:  0x4bc102
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x4bc102 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

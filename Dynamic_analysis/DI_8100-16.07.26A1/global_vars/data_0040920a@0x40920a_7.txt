@@ -1,0 +1,13 @@
+Variable: data_0040920a
+Address:  0x40920a
+Segment:  .dynstr
+Size:     7 bytes
+--------------------
+
+Definition:
+.dynstr:0x40920a .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

@@ -1,0 +1,18 @@
+Variable: s_shortgi_0058a0c4
+Address:  0x58a0c4
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x58a0c4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x478a60
+    Disasm: _addiu a1,a1,-0x5f3c
+
+[*] All References (Address only):
+    .rodata:0x58a0c4 DATA XREF: FUN_00478774+0x2ec

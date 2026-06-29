@@ -1,0 +1,29 @@
+Variable: s_WdsEncrypType_0058a6e8
+Address:  0x58a6e8
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x58a6e8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047ca14 (0x47ca14)
+    Xref:     0x47ca6c
+    Disasm: sw a0,0x8(a3)
+
+    Function: FUN_0047cbd0 (0x47cbd0)
+    Xref:     0x47cc54
+    Disasm: _addiu a1,v1,-0x5918
+
+    Function: FUN_0047cbd0 (0x47cbd0)
+    Xref:     0x47ce1c
+    Disasm: _addiu a0,v0,-0x5918
+
+[*] All References (Address only):
+    .rodata:0x58a6e8 DATA XREF: FUN_0047ca14+0x58
+    .rodata:0x58a6e8 DATA XREF: FUN_0047cbd0+0x84
+    .rodata:0x58a6e8 DATA XREF: FUN_0047cbd0+0x24c
+    .rodata:0x58a6e8 DATA XREF: 0x5d4cd4

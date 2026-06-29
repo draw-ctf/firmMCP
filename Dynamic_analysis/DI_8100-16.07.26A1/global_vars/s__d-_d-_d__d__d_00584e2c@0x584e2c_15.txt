@@ -1,0 +1,18 @@
+Variable: s_%d-%d-%d_%d:%d_00584e2c
+Address:  0x584e2c
+Segment:  .rodata
+Size:     15 bytes
+--------------------
+
+Definition:
+.rodata:0x584e2c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: timeconvert (0x4476f8)
+    Xref:     0x447738
+    Disasm: addiu a1,a1,0x4e2c
+
+[*] All References (Address only):
+    .rodata:0x584e2c DATA XREF: timeconvert+0x40

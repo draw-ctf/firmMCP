@@ -1,0 +1,23 @@
+Variable: s_socket_00487964
+Address:  0x487964
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x487964 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_tggl_init (0x4128d0)
+    Xref:     0x412a84
+    Disasm: _addiu a0,a0,0x7964
+
+    Function: httpd_sever_init (0x4126f0)
+    Xref:     0x4128a4
+    Disasm: _addiu a0,a0,0x7964
+
+[*] All References (Address only):
+    .rodata:0x487964 DATA XREF: httpd_tggl_init+0x1b4
+    .rodata:0x487964 DATA XREF: httpd_sever_init+0x1b4

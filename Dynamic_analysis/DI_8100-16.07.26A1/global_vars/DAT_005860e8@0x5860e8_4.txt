@@ -1,0 +1,23 @@
+Variable: DAT_005860e8
+Address:  0x5860e8
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x5860e8 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: thdgid_list_data (0x451a08)
+    Xref:     0x451a94
+    Disasm: lw a0,0x4(v0)
+
+    Function: ipsec_state_data (0x46cf88)
+    Xref:     0x46cff4
+    Disasm: lw a0,0x4(v0)
+
+[*] All References (Address only):
+    .rodata:0x5860e8 DATA XREF: thdgid_list_data+0x8c
+    .rodata:0x5860e8 DATA XREF: ipsec_state_data+0x6c

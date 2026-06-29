@@ -1,0 +1,14 @@
+Variable: s_log/url_log/url.log_005883f8
+Address:  0x5883f8
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x5883f8 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    .rodata:0x5883f8 DATA XREF: 0x5d4b18

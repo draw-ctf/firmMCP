@@ -1,0 +1,18 @@
+Variable: s_speed_mode_00585008
+Address:  0x585008
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x585008 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: user_asp (0x44923c)
+    Xref:     0x4493f8
+    Disasm: _addiu a1,a1,0x5008
+
+[*] All References (Address only):
+    .rodata:0x585008 DATA XREF: user_asp+0x1bc

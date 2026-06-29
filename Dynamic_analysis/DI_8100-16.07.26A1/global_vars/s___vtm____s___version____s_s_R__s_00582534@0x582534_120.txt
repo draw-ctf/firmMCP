@@ -1,0 +1,18 @@
+Variable: s_{"vtm":"%s","version":"%s%s_R(%s_00582534
+Address:  0x582534
+Segment:  .rodata
+Size:     120 bytes
+--------------------
+
+Definition:
+.rodata:0x582534 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042e280 (0x42e280)
+    Xref:     0x42e378
+    Disasm: addiu a2,a2,0x2534
+
+[*] All References (Address only):
+    .rodata:0x582534 DATA XREF: FUN_0042e280+0xf8

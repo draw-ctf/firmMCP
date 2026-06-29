@@ -1,0 +1,18 @@
+Variable: PTR_httpd_file_ext_add_005d7db8
+Address:  0x5d7db8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7db8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_file_ext_init (0x482d60)
+    Xref:     0x482da8
+    Disasm: lw t9,-0x7068(gp)
+
+[*] All References (Address only):
+    .got:0x5d7db8 DATA XREF: httpd_file_ext_init+0x48

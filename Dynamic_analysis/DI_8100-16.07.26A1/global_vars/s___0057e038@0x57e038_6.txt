@@ -1,0 +1,23 @@
+Variable: s_"_0057e038
+Address:  0x57e038
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x57e038 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_realm (0x415d38)
+    Xref:     0x415e18
+    Disasm: _addiu a1,a1,-0x1fc8
+
+    Function: httpd_send_realm_admin (0x415eb0)
+    Xref:     0x4160c4
+    Disasm: _addiu a1,a1,-0x1fc8
+
+[*] All References (Address only):
+    .rodata:0x57e038 DATA XREF: httpd_send_realm+0xe0
+    .rodata:0x57e038 DATA XREF: httpd_send_realm_admin+0x214

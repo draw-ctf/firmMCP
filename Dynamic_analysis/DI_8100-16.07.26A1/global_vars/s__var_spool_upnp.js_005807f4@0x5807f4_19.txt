@@ -1,0 +1,33 @@
+Variable: s_/var/spool/upnp.js_005807f4
+Address:  0x5807f4
+Segment:  .rodata
+Size:     19 bytes
+--------------------
+
+Definition:
+.rodata:0x5807f4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: upnp_data_timeout (0x424d50)
+    Xref:     0x424d90
+    Disasm: _addiu a0,a0,0x7f4
+
+    Function: upnp_data (0x424e4c)
+    Xref:     0x424e78
+    Disasm: _addiu a0,a0,0x7f4
+
+    Function: upnp_data_send (0x424b04)
+    Xref:     0x424c58
+    Disasm: _addiu a0,s1,0x7f4
+
+    Function: upnp_data_send (0x424b04)
+    Xref:     0x424c60
+    Disasm: addiu a0,s1,0x7f4
+
+[*] All References (Address only):
+    .rodata:0x5807f4 DATA XREF: upnp_data_timeout+0x40
+    .rodata:0x5807f4 DATA XREF: upnp_data+0x2c
+    .rodata:0x5807f4 DATA XREF: upnp_data_send+0x154
+    .rodata:0x5807f4 DATA XREF: upnp_data_send+0x15c

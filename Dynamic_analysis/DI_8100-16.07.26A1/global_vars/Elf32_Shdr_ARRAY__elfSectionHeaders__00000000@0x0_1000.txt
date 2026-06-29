@@ -1,0 +1,14 @@
+Variable: Elf32_Shdr_ARRAY__elfSectionHeaders__00000000
+Address:  0x0
+Segment:  _elfSectionHeaders
+Size:     1000 bytes
+--------------------
+
+Definition:
+_elfSectionHeaders:0x0 .byte 1000
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    _elfSectionHeaders:0x0 DATA XREF: 0x400020

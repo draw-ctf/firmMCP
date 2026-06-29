@@ -1,0 +1,23 @@
+Variable: s_gids:%s_00586178
+Address:  0x586178
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x586178 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: thd_member_get_file (0x452674)
+    Xref:     0x45277c
+    Disasm: _addiu a1,a1,0x6178
+
+    Function: url_member_get_file (0x480f48)
+    Xref:     0x481018
+    Disasm: _addiu a1,a1,0x6178
+
+[*] All References (Address only):
+    .rodata:0x586178 DATA XREF: thd_member_get_file+0x108
+    .rodata:0x586178 DATA XREF: url_member_get_file+0xd0

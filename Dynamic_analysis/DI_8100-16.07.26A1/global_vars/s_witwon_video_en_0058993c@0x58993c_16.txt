@@ -1,0 +1,23 @@
+Variable: s_witwon_video_en_0058993c
+Address:  0x58993c
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x58993c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047688c (0x47688c)
+    Xref:     0x47695c
+    Disasm: _addiu a0,a0,-0x66c4
+
+    Function: FUN_00476af4 (0x476af4)
+    Xref:     0x476e54
+    Disasm: _addiu a0,a0,-0x66c4
+
+[*] All References (Address only):
+    .rodata:0x58993c DATA XREF: FUN_0047688c+0xd0
+    .rodata:0x58993c DATA XREF: FUN_00476af4+0x360

@@ -1,0 +1,18 @@
+Variable: s_ext_set_00582d00
+Address:  0x582d00
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x582d00 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043085c (0x43085c)
+    Xref:     0x431014
+    Disasm: sw v0,0x930(sp)
+
+[*] All References (Address only):
+    .rodata:0x582d00 DATA XREF: FUN_0043085c+0x7b8

@@ -1,0 +1,18 @@
+Variable: DAT_00584164
+Address:  0x584164
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x584164 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: find_mac_asp (0x43fc08)
+    Xref:     0x43fd5c
+    Disasm: lw a1,0xc(a3)
+
+[*] All References (Address only):
+    .rodata:0x584164 DATA XREF: find_mac_asp+0x154

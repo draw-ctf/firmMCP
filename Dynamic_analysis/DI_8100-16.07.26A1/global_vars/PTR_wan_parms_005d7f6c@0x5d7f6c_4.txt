@@ -1,0 +1,28 @@
+Variable: PTR_wan_parms_005d7f6c
+Address:  0x5d7f6c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7f6c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: base_network_data (0x41b0f4)
+    Xref:     0x41b70c
+    Disasm: lw a0,-0x6eb4(gp)
+
+    Function: shut_set_data (0x48323c)
+    Xref:     0x483344
+    Disasm: lw a0,-0x6eb4(gp)
+
+    Function: FUN_0042aa88 (0x42aa88)
+    Xref:     0x42ab04
+    Disasm: lw a0,-0x6eb4(gp)
+
+[*] All References (Address only):
+    .got:0x5d7f6c DATA XREF: base_network_data+0x618
+    .got:0x5d7f6c DATA XREF: shut_set_data+0x108
+    .got:0x5d7f6c DATA XREF: FUN_0042aa88+0x7c

@@ -1,0 +1,18 @@
+Variable: DAT_0057fb9c
+Address:  0x57fb9c
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x57fb9c .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: base_network_data (0x41b0f4)
+    Xref:     0x41b3f4
+    Disasm: lw a1,0x4(v1)
+
+[*] All References (Address only):
+    .rodata:0x57fb9c DATA XREF: base_network_data+0x300

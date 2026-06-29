@@ -1,0 +1,28 @@
+Variable: s_%02X%02X%02X%02X%02X%02X%02X%02X_0057e080
+Address:  0x57e080
+Segment:  .rodata
+Size:     68 bytes
+--------------------
+
+Definition:
+.rodata:0x57e080 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_passwd_md5 (0x4150d0)
+    Xref:     0x415218
+    Disasm: _addiu a1,a1,-0x1f80
+
+    Function: httpd_cgi_user_check_admin (0x416d14)
+    Xref:     0x416e24
+    Disasm: addiu a1,a1,-0x1f80
+
+    Function: httpd_send_realm_admin (0x415eb0)
+    Xref:     0x415fd0
+    Disasm: addiu a1,a1,-0x1f80
+
+[*] All References (Address only):
+    .rodata:0x57e080 DATA XREF: httpd_passwd_md5+0x148
+    .rodata:0x57e080 DATA XREF: httpd_cgi_user_check_admin+0x110
+    .rodata:0x57e080 DATA XREF: httpd_send_realm_admin+0x120

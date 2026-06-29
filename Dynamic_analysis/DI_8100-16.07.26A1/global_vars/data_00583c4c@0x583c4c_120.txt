@@ -1,0 +1,13 @@
+Variable: data_00583c4c
+Address:  0x583c4c
+Segment:  .rodata
+Size:     120 bytes
+--------------------
+
+Definition:
+.rodata:0x583c4c .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

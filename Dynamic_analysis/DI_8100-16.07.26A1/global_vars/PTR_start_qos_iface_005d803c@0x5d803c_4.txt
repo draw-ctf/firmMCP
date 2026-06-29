@@ -1,0 +1,23 @@
+Variable: PTR_start_qos_iface_005d803c
+Address:  0x5d803c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d803c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: qos_restart_asp (0x4314e4)
+    Xref:     0x431680
+    Disasm: lw t9,-0x6de4(gp)
+
+    Function: qos_restart_asp (0x4314e4)
+    Xref:     0x4317ec
+    Disasm: lw t9,-0x6de4(gp)
+
+[*] All References (Address only):
+    .got:0x5d803c DATA XREF: qos_restart_asp+0x19c
+    .got:0x5d803c DATA XREF: qos_restart_asp+0x308

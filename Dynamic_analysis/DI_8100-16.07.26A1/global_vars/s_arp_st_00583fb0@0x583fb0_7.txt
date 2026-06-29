@@ -1,0 +1,58 @@
+Variable: s_arp_st_00583fb0
+Address:  0x583fb0
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x583fb0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: arp_st_data (0x43f49c)
+    Xref:     0x43f4f4
+    Disasm: addiu a0,a0,0x3fb0
+
+    Function: arp_st_asp (0x43f658)
+    Xref:     0x43faa0
+    Disasm: addiu a0,a0,0x3fb0
+
+    Function: arp_st_asp (0x43f658)
+    Xref:     0x43fad0
+    Disasm: addiu a0,a0,0x3fb0
+
+    Function: arp_list_st_asp (0x4402f0)
+    Xref:     0x4405c4
+    Disasm: addiu a0,a0,0x3fb0
+
+    Function: arp_list_st_asp (0x4402f0)
+    Xref:     0x440644
+    Disasm: _addiu a0,a0,0x3fb0
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x44130c
+    Disasm: _addiu a0,a0,0x3fb0
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x441978
+    Disasm: addiu a0,a0,0x3fb0
+
+    Function: arpstsfile_cgi (0x43efb0)
+    Xref:     0x43f130
+    Disasm: addiu a0,a0,0x3fb0
+
+    Function: arpstsfile_cgi (0x43efb0)
+    Xref:     0x43f34c
+    Disasm: addiu a0,a0,0x3fb0
+
+[*] All References (Address only):
+    .rodata:0x583fb0 DATA XREF: arp_st_data+0x58
+    .rodata:0x583fb0 DATA XREF: arp_st_asp+0x448
+    .rodata:0x583fb0 DATA XREF: arp_st_asp+0x478
+    .rodata:0x583fb0 DATA XREF: arp_list_st_asp+0x2d4
+    .rodata:0x583fb0 DATA XREF: arp_list_st_asp+0x354
+    .rodata:0x583fb0 DATA XREF: restore_usb_cgi+0x3b4
+    .rodata:0x583fb0 DATA XREF: restore_usb_cgi+0xa20
+    .rodata:0x583fb0 DATA XREF: arpstsfile_cgi+0x180
+    .rodata:0x583fb0 DATA XREF: arpstsfile_cgi+0x39c

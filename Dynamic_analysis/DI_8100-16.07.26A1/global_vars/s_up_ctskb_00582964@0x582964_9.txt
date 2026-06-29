@@ -1,0 +1,18 @@
+Variable: s_up_ctskb_00582964
+Address:  0x582964
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x582964 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: qos_asp (0x42fc90)
+    Xref:     0x430588
+    Disasm: _addiu a1,v0,0x2964
+
+[*] All References (Address only):
+    .rodata:0x582964 DATA XREF: qos_asp+0x8f8

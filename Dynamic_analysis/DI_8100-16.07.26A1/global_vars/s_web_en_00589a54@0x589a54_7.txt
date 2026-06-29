@@ -1,0 +1,18 @@
+Variable: s_web_en_00589a54
+Address:  0x589a54
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x589a54 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00476af4 (0x476af4)
+    Xref:     0x476b9c
+    Disasm: _addiu a1,a1,-0x65ac
+
+[*] All References (Address only):
+    .rodata:0x589a54 DATA XREF: FUN_00476af4+0xa8

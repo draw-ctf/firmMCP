@@ -1,0 +1,33 @@
+Variable: s_{ret:1,msg:'%s'}_0057ff5c
+Address:  0x57ff5c
+Segment:  .rodata
+Size:     17 bytes
+--------------------
+
+Definition:
+.rodata:0x57ff5c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00420874 (0x420874)
+    Xref:     0x4209a8
+    Disasm: _addiu a1,a1,-0xa4
+
+    Function: shut_set_asp (0x4835f8)
+    Xref:     0x4837b0
+    Disasm: _addiu a1,a1,-0xa4
+
+    Function: macset_asp (0x420604)
+    Xref:     0x420704
+    Disasm: _addiu a1,a1,-0xa4
+
+    Function: base_ident_asp (0x41e7e4)
+    Xref:     0x41ea18
+    Disasm: _addiu a1,a1,-0xa4
+
+[*] All References (Address only):
+    .rodata:0x57ff5c DATA XREF: FUN_00420874+0x134
+    .rodata:0x57ff5c DATA XREF: shut_set_asp+0x1b8
+    .rodata:0x57ff5c DATA XREF: macset_asp+0x100
+    .rodata:0x57ff5c DATA XREF: base_ident_asp+0x234

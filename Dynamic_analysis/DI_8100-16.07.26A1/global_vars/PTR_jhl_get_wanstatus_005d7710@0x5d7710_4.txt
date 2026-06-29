@@ -1,0 +1,18 @@
+Variable: PTR_jhl_get_wanstatus_005d7710
+Address:  0x5d7710
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7710 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418c60
+    Disasm: lw t9,-0x7710(gp)
+
+[*] All References (Address only):
+    .got:0x5d7710 DATA XREF: state_view_data+0x480

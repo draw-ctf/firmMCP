@@ -1,0 +1,18 @@
+Variable: s_oldid_00580140
+Address:  0x580140
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x580140 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ddns_asp (0x41f82c)
+    Xref:     0x41f908
+    Disasm: _addiu a1,a1,0x140
+
+[*] All References (Address only):
+    .rodata:0x580140 DATA XREF: ddns_asp+0xdc

@@ -1,0 +1,18 @@
+Variable: PTR_mem_init_fun_005d7514
+Address:  0x5d7514
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7514 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: main (0x413b14)
+    Xref:     0x413c68
+    Disasm: lw t9,-0x790c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7514 DATA XREF: main+0x154

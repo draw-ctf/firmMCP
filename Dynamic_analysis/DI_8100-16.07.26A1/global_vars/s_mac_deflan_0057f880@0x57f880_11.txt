@@ -1,0 +1,39 @@
+Variable: s_mac_deflan_0057f880
+Address:  0x57f880
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x57f880 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: macset_data (0x420410)
+    Xref:     0x420470
+    Disasm: sw a3,0x60(sp)
+
+    Function: macset_data (0x420410)
+    Xref:     0x420458
+    Disasm: lw a3,0x44d0(a1)
+
+    Function: FUN_00450508 (0x450508)
+    Xref:     0x45060c
+    Disasm: _addiu a0,a0,-0x780
+
+    Function: sq_cgi (0x4501f0)
+    Xref:     0x4503f4
+    Disasm: _addiu a0,a0,-0x780
+
+    Function: sq_data (0x450718)
+    Xref:     0x4508a0
+    Disasm: _addiu a0,a0,-0x780
+
+[*] All References (Address only):
+    .rodata:0x57f880 DATA XREF: macset_data+0x60
+    .rodata:0x57f880 DATA XREF: macset_data+0x48
+    .rodata:0x57f880 DATA XREF: FUN_00450508+0x104
+    .rodata:0x57f880 DATA XREF: sq_cgi+0x204
+    .rodata:0x57f880 DATA XREF: sq_data+0x188
+    .rodata:0x57f880 DATA XREF: 0x5d44d0

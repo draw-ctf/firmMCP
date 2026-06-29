@@ -1,0 +1,29 @@
+Variable: s_Accept-Ranges:_bytes_00486cd8
+Address:  0x486cd8
+Segment:  .rodata
+Size:     23 bytes
+--------------------
+
+Definition:
+.rodata:0x486cd8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_big_file (0x40e9d0)
+    Xref:     0x40ea80
+    Disasm: _lw a1,0x0(v0)
+
+    Function: httpd_send_html_file (0x411afc)
+    Xref:     0x411ba0
+    Disasm: _lw a1,0x0(v0)
+
+    Function: httpd_send_mime_file (0x4117d8)
+    Xref:     0x41187c
+    Disasm: _lw a1,0x0(v0)
+
+[*] All References (Address only):
+    .rodata:0x486cd8 DATA XREF: httpd_send_big_file+0xb0
+    .rodata:0x486cd8 DATA XREF: httpd_send_html_file+0xa4
+    .rodata:0x486cd8 DATA XREF: httpd_send_mime_file+0xa4
+    .rodata:0x486cd8 DATA XREF: 0x5d10a0

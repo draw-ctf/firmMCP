@@ -1,0 +1,23 @@
+Variable: PTR_flash_Kernel_write_005d7528
+Address:  0x5d7528
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7528 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: upfile_cgi (0x42da50)
+    Xref:     0x42df20
+    Disasm: lw t9,-0x78f8(gp)
+
+    Function: upfile_cgi (0x42da50)
+    Xref:     0x42dfd8
+    Disasm: _lw t9,-0x78f8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7528 DATA XREF: upfile_cgi+0x4d0
+    .got:0x5d7528 DATA XREF: upfile_cgi+0x588

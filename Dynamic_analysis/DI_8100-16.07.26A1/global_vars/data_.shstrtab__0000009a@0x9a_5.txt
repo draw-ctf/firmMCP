@@ -1,0 +1,13 @@
+Variable: data_.shstrtab::0000009a
+Address:  0x9a
+Segment:  .shstrtab
+Size:     5 bytes
+--------------------
+
+Definition:
+.shstrtab:0x9a .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

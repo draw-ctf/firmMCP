@@ -1,0 +1,24 @@
+Variable: s_HT_TxStream_00589d18
+Address:  0x589d18
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x589d18 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x479470
+    Disasm: _addiu a1,v1,-0x62e8
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x479730
+    Disasm: _addiu a0,v0,-0x62e8
+
+[*] All References (Address only):
+    .rodata:0x589d18 DATA XREF: FUN_00478774+0xcfc
+    .rodata:0x589d18 DATA XREF: FUN_00478774+0xfbc
+    .rodata:0x589d18 DATA XREF: 0x5d4c84

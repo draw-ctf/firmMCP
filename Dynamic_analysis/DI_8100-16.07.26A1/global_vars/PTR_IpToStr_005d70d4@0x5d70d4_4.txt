@@ -1,0 +1,83 @@
+Variable: PTR_IpToStr_005d70d4
+Address:  0x5d70d4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d70d4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0045a864 (0x45a864)
+    Xref:     0x45a928
+    Disasm: lw t9,-0x7d4c(gp)
+
+    Function: dnsc_list_data (0x45f834)
+    Xref:     0x45f9d8
+    Disasm: lw t9,-0x7d4c(gp)
+
+    Function: user_get_state (0x448c34)
+    Xref:     0x448f78
+    Disasm: _lw t9,-0x7d4c(gp)
+
+    Function: user_get_state (0x448c34)
+    Xref:     0x448dd0
+    Disasm: lw t9,-0x7d4c(gp)
+
+    Function: user_get_state (0x448c34)
+    Xref:     0x448db8
+    Disasm: lw t9,-0x7d4c(gp)
+
+    Function: httpd_dowith_get (0x410e48)
+    Xref:     0x410f44
+    Disasm: lw t9,-0x7d4c(gp)
+
+    Function: FUN_00427a64 (0x427a64)
+    Xref:     0x427b08
+    Disasm: lw t9,-0x7d4c(gp)
+
+    Function: FUN_00427a64 (0x427a64)
+    Xref:     0x427b24
+    Disasm: lw t9,-0x7d4c(gp)
+
+    Function: jhl_nat_more_del_wanip (0x423e60)
+    Xref:     0x4240e4
+    Disasm: lw t9,-0x7d4c(gp)
+
+    Function: jhl_nat_more_add_wanip (0x423af0)
+    Xref:     0x423d7c
+    Disasm: lw t9,-0x7d4c(gp)
+
+    Function: FUN_00448694 (0x448694)
+    Xref:     0x4487a8
+    Disasm: lw t9,-0x7d4c(gp)
+
+    Function: dhcp_detect_list_data_send (0x44fab4)
+    Xref:     0x44fb9c
+    Disasm: lw t9,-0x7d4c(gp)
+
+    Function: webuser_get (0x4446a0)
+    Xref:     0x4447a8
+    Disasm: lw t9,-0x7d4c(gp)
+
+    Function: arp_st_getfile (0x43ebd0)
+    Xref:     0x43eda0
+    Disasm: lw t9,-0x7d4c(gp)
+
+[*] All References (Address only):
+    .got:0x5d70d4 DATA XREF: FUN_0045a864+0xc4
+    .got:0x5d70d4 DATA XREF: dnsc_list_data+0x1a4
+    .got:0x5d70d4 DATA XREF: user_get_state+0x344
+    .got:0x5d70d4 DATA XREF: user_get_state+0x19c
+    .got:0x5d70d4 DATA XREF: user_get_state+0x184
+    .got:0x5d70d4 DATA XREF: httpd_dowith_get+0xfc
+    .got:0x5d70d4 DATA XREF: FUN_00427a64+0xa4
+    .got:0x5d70d4 DATA XREF: FUN_00427a64+0xc0
+    .got:0x5d70d4 DATA XREF: jhl_nat_more_del_wanip+0x284
+    .got:0x5d70d4 DATA XREF: jhl_nat_more_add_wanip+0x28c
+    .got:0x5d70d4 DATA XREF: FUN_00448694+0x114
+    .got:0x5d70d4 DATA XREF: dhcp_detect_list_data_send+0xe8
+    .got:0x5d70d4 DATA XREF: webuser_get+0x108
+    .got:0x5d70d4 DATA XREF: arp_st_getfile+0x1d0

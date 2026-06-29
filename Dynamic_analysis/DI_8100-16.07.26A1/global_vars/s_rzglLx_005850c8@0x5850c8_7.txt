@@ -1,0 +1,43 @@
+Variable: s_rzglLx_005850c8
+Address:  0x5850c8
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x5850c8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b494
+    Disasm: _addiu a0,a0,0x50c8
+
+    Function: pppoe_help_data (0x450c94)
+    Xref:     0x450cc8
+    Disasm: addiu a0,a0,0x50c8
+
+    Function: ddate_data (0x44ad2c)
+    Xref:     0x44adc4
+    Disasm: _addiu a0,a0,0x50c8
+
+    Function: rzgl_data (0x44a60c)
+    Xref:     0x44a714
+    Disasm: _addiu a0,a0,0x50c8
+
+    Function: FUN_0044aec4 (0x44aec4)
+    Xref:     0x44af04
+    Disasm: _addiu a0,a0,0x50c8
+
+    Function: userinfo_data (0x44f3d4)
+    Xref:     0x44f588
+    Disasm: addiu a0,a0,0x50c8
+
+[*] All References (Address only):
+    .rodata:0x5850c8 DATA XREF: rzgl_asp+0x494
+    .rodata:0x5850c8 DATA XREF: pppoe_help_data+0x34
+    .rodata:0x5850c8 DATA XREF: ddate_data+0x98
+    .rodata:0x5850c8 DATA XREF: rzgl_data+0x108
+    .rodata:0x5850c8 DATA XREF: FUN_0044aec4+0x40
+    .rodata:0x5850c8 DATA XREF: userinfo_data+0x1b4

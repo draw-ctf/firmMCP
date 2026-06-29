@@ -1,0 +1,18 @@
+Variable: s_{"i":%u,"m":"%02x:%02x:%02x:%02x_00584d5c
+Address:  0x584d5c
+Segment:  .rodata
+Size:     106 bytes
+--------------------
+
+Definition:
+.rodata:0x584d5c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: pppoe_list_data (0x4467b4)
+    Xref:     0x446990
+    Disasm: addiu a1,a1,0x4d5c
+
+[*] All References (Address only):
+    .rodata:0x584d5c DATA XREF: pppoe_list_data+0x1dc

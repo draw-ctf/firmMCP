@@ -1,0 +1,23 @@
+Variable: s_myexec:_fork_error_0057e20c
+Address:  0x57e20c
+Segment:  .rodata
+Size:     19 bytes
+--------------------
+
+Definition:
+.rodata:0x57e20c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00417440 (0x417440)
+    Xref:     0x417574
+    Disasm: _addiu a0,a0,-0x1df4
+
+    Function: FUN_00417080 (0x417080)
+    Xref:     0x417200
+    Disasm: _addiu a0,a0,-0x1df4
+
+[*] All References (Address only):
+    .rodata:0x57e20c DATA XREF: FUN_00417440+0x134
+    .rodata:0x57e20c DATA XREF: FUN_00417080+0x180

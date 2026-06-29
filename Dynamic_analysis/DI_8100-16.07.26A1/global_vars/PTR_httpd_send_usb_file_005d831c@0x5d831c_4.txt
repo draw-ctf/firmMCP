@@ -1,0 +1,18 @@
+Variable: PTR_httpd_send_usb_file_005d831c
+Address:  0x5d831c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d831c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_file (0x410c48)
+    Xref:     0x410d94
+    Disasm: _lw t9,-0x6b04(gp)
+
+[*] All References (Address only):
+    .got:0x5d831c DATA XREF: httpd_send_file+0x14c

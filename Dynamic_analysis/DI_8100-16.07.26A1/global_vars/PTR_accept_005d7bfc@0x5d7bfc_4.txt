@@ -1,0 +1,33 @@
+Variable: PTR_accept_005d7bfc
+Address:  0x5d7bfc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7bfc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_poll (0x413864)
+    Xref:     0x4138fc
+    Disasm: lw t9,-0x7224(gp)
+
+    Function: httpd_poll (0x413864)
+    Xref:     0x413950
+    Disasm: lw t9,-0x7224(gp)
+
+    Function: httpd_poll (0x413864)
+    Xref:     0x413a60
+    Disasm: lw t9,-0x7224(gp)
+
+    Function: httpd_poll (0x413864)
+    Xref:     0x413ab0
+    Disasm: lw t9,-0x7224(gp)
+
+[*] All References (Address only):
+    .got:0x5d7bfc DATA XREF: httpd_poll+0x98
+    .got:0x5d7bfc DATA XREF: httpd_poll+0xec
+    .got:0x5d7bfc DATA XREF: httpd_poll+0x1fc
+    .got:0x5d7bfc DATA XREF: httpd_poll+0x24c

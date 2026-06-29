@@ -1,0 +1,24 @@
+Variable: s_dmz_ipaddr_005804b0
+Address:  0x5804b0
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x5804b0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: dmz_data (0x421938)
+    Xref:     0x421984
+    Disasm: sw a1,0x6c(sp)
+
+    Function: dmz_data (0x421938)
+    Xref:     0x421974
+    Disasm: lw a1,0x4(v0)
+
+[*] All References (Address only):
+    .rodata:0x5804b0 DATA XREF: dmz_data+0x4c
+    .rodata:0x5804b0 DATA XREF: dmz_data+0x3c
+    .rodata:0x5804b0 DATA XREF: 0x5d4518

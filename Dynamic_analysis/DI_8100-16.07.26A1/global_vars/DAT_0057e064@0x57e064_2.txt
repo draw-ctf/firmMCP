@@ -1,0 +1,18 @@
+Variable: DAT_0057e064
+Address:  0x57e064
+Segment:  .rodata
+Size:     2 bytes
+--------------------
+
+Definition:
+.rodata:0x57e064 .byte 2
+
+
+[*] Usage Context:
+--------------------
+    Function: pppoe_help_data (0x450c94)
+    Xref:     0x450d28
+    Disasm: lhu v0,0x4(v1)
+
+[*] All References (Address only):
+    .rodata:0x57e064 DATA XREF: pppoe_help_data+0x94

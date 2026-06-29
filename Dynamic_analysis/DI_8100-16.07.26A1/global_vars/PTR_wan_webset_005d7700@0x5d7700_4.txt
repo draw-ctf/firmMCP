@@ -1,0 +1,28 @@
+Variable: PTR_wan_webset_005d7700
+Address:  0x5d7700
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7700 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: shut_set_asp (0x4835f8)
+    Xref:     0x483840
+    Disasm: lw t9,-0x7720(gp)
+
+    Function: base_network1_asp (0x41e374)
+    Xref:     0x41e418
+    Disasm: lw t9,-0x7720(gp)
+
+    Function: FUN_0042abdc (0x42abdc)
+    Xref:     0x42ac7c
+    Disasm: lw t9,-0x7720(gp)
+
+[*] All References (Address only):
+    .got:0x5d7700 DATA XREF: shut_set_asp+0x248
+    .got:0x5d7700 DATA XREF: base_network1_asp+0xa4
+    .got:0x5d7700 DATA XREF: FUN_0042abdc+0xa0

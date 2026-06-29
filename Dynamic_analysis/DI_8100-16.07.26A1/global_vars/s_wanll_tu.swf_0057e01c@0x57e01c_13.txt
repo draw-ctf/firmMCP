@@ -1,0 +1,18 @@
+Variable: s_wanll_tu.swf_0057e01c
+Address:  0x57e01c
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x57e01c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_file_init (0x40dc98)
+    Xref:     0x40dd2c
+    Disasm: lw a0,0x8(s1)
+
+[*] All References (Address only):
+    .rodata:0x57e01c DATA XREF: httpd_file_init+0x94

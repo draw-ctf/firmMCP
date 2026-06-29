@@ -1,0 +1,18 @@
+Variable: DAT_005877dc
+Address:  0x5877dc
+Segment:  .rodata
+Size:     2 bytes
+--------------------
+
+Definition:
+.rodata:0x5877dc .byte 2
+
+
+[*] Usage Context:
+--------------------
+    Function: upgrade_filter_cgi (0x45f4d4)
+    Xref:     0x45f78c
+    Disasm: lhu a0,0x8(v0)
+
+[*] All References (Address only):
+    .rodata:0x5877dc DATA XREF: upgrade_filter_cgi+0x2b8

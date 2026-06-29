@@ -1,0 +1,18 @@
+Variable: s_%c{"ssid":"%d","i":"%u","m":"%s"_0058a3d4
+Address:  0x58a3d4
+Segment:  .rodata
+Size:     43 bytes
+--------------------
+
+Definition:
+.rodata:0x58a3d4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: arp_getWlanStaInfo (0x47b2f4)
+    Xref:     0x47b464
+    Disasm: _addiu a1,v0,-0x5c2c
+
+[*] All References (Address only):
+    .rodata:0x58a3d4 DATA XREF: arp_getWlanStaInfo+0x170

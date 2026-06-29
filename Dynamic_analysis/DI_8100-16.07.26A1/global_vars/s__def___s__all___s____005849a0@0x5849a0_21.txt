@@ -1,0 +1,28 @@
+Variable: s_{def:'%s',all:'%s'_}_005849a0
+Address:  0x5849a0
+Segment:  .rodata
+Size:     21 bytes
+--------------------
+
+Definition:
+.rodata:0x5849a0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: webuser_data (0x444888)
+    Xref:     0x444938
+    Disasm: _addiu a1,a1,0x49a0
+
+    Function: qos_type_data (0x461d40)
+    Xref:     0x461e18
+    Disasm: _addiu a1,a1,0x49a0
+
+    Function: qos_type_data (0x461d40)
+    Xref:     0x461e90
+    Disasm: _addiu a1,a1,0x49a0
+
+[*] All References (Address only):
+    .rodata:0x5849a0 DATA XREF: webuser_data+0xb0
+    .rodata:0x5849a0 DATA XREF: qos_type_data+0xd8
+    .rodata:0x5849a0 DATA XREF: qos_type_data+0x150

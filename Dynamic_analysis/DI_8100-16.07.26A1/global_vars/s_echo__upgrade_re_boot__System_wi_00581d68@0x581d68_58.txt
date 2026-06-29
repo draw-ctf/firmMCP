@@ -1,0 +1,18 @@
+Variable: s_echo_"upgrade_re_boot,_System_wi_00581d68
+Address:  0x581d68
+Segment:  .rodata
+Size:     58 bytes
+--------------------
+
+Definition:
+.rodata:0x581d68 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: __reboot_timer_fun (0x42b668)
+    Xref:     0x42b68c
+    Disasm: _addiu a0,a0,0x1d68
+
+[*] All References (Address only):
+    .rodata:0x581d68 DATA XREF: __reboot_timer_fun+0x24

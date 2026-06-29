@@ -1,0 +1,18 @@
+Variable: s_lan_gateway_0057e658
+Address:  0x57e658
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x57e658 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418e5c
+    Disasm: _addiu a0,a0,-0x19a8
+
+[*] All References (Address only):
+    .rodata:0x57e658 DATA XREF: state_view_data+0x67c

@@ -1,0 +1,38 @@
+Variable: DAT_0058517c
+Address:  0x58517c
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x58517c .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b3b4
+    Disasm: addiu a1,s0,0x517c
+
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b7f4
+    Disasm: lw a0,0x517c(s0)
+
+    Function: upgrade_filter_asp (0x45f20c)
+    Xref:     0x45f2d4
+    Disasm: _addiu a1,a1,0x517c
+
+    Function: rzgl_data (0x44a60c)
+    Xref:     0x44aa9c
+    Disasm: sw s5,0x44(sp)
+
+    Function: rzgl_data (0x44a60c)
+    Xref:     0x44aaac
+    Disasm: sw s4,0x4c(sp)
+
+[*] All References (Address only):
+    .rodata:0x58517c DATA XREF: rzgl_asp+0x3b4
+    .rodata:0x58517c DATA XREF: rzgl_asp+0x7f4
+    .rodata:0x58517c DATA XREF: upgrade_filter_asp+0xc8
+    .rodata:0x58517c DATA XREF: rzgl_data+0x490
+    .rodata:0x58517c DATA XREF: rzgl_data+0x4a0

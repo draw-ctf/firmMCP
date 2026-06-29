@@ -1,0 +1,18 @@
+Variable: s_Last-modified:_%s_00487460
+Address:  0x487460
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x487460 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_start (0x40ef18)
+    Xref:     0x40efec
+    Disasm: addiu a1,a1,0x7460
+
+[*] All References (Address only):
+    .rodata:0x487460 DATA XREF: httpd_start+0xd4

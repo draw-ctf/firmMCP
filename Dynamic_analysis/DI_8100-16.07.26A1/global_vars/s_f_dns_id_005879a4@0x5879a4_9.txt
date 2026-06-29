@@ -1,0 +1,18 @@
+Variable: s_f_dns_id_005879a4
+Address:  0x5879a4
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x5879a4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: qos_type_asp (0x461efc)
+    Xref:     0x461fd0
+    Disasm: _addiu a1,a1,0x79a4
+
+[*] All References (Address only):
+    .rodata:0x5879a4 DATA XREF: qos_type_asp+0xd4

@@ -1,0 +1,18 @@
+Variable: s_video_select_00589a84
+Address:  0x589a84
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x589a84 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00476af4 (0x476af4)
+    Xref:     0x476df4
+    Disasm: addiu a1,a1,-0x657c
+
+[*] All References (Address only):
+    .rodata:0x589a84 DATA XREF: FUN_00476af4+0x300

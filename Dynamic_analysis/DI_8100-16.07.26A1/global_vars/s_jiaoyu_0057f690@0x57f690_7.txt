@@ -1,0 +1,19 @@
+Variable: s_jiaoyu_0057f690
+Address:  0x57f690
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x57f690 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mrcl_jiaoyu_cgi (0x428250)
+    Xref:     0x428270
+    Disasm: _addiu a2,a2,-0x970
+
+[*] All References (Address only):
+    .rodata:0x57f690 DATA XREF: mrcl_jiaoyu_cgi+0x20
+    .rodata:0x57f690 DATA XREF: 0x5d461c

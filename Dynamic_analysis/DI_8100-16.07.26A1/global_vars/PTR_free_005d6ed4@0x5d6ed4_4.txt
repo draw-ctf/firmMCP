@@ -1,0 +1,23 @@
+Variable: PTR_free_005d6ed4
+Address:  0x5d6ed4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6ed4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: mem_free (0x4135d0)
+    Xref:     0x4135e4
+    Disasm: _lw t9,-0x7f4c(gp)
+
+    Function: ddos_fy_black_list (0x43aaac)
+    Xref:     0x43abf0
+    Disasm: lw t9,-0x7f4c(gp)
+
+[*] All References (Address only):
+    .got:0x5d6ed4 DATA XREF: mem_free+0x14
+    .got:0x5d6ed4 DATA XREF: ddos_fy_black_list+0x144

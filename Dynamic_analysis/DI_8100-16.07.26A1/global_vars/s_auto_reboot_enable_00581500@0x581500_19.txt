@@ -1,0 +1,28 @@
+Variable: s_auto_reboot_enable_00581500
+Address:  0x581500
+Segment:  .rodata
+Size:     19 bytes
+--------------------
+
+Definition:
+.rodata:0x581500 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: auto_reboot_data (0x42a098)
+    Xref:     0x42a0e8
+    Disasm: _addiu a0,a0,0x1500
+
+    Function: auto_reboot_asp (0x42a180)
+    Xref:     0x42a1f8
+    Disasm: addiu a0,s2,0x1500
+
+    Function: auto_reboot_asp (0x42a180)
+    Xref:     0x42a210
+    Disasm: addiu a0,s2,0x1500
+
+[*] All References (Address only):
+    .rodata:0x581500 DATA XREF: auto_reboot_data+0x50
+    .rodata:0x581500 DATA XREF: auto_reboot_asp+0x78
+    .rodata:0x581500 DATA XREF: auto_reboot_asp+0x90

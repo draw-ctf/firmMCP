@@ -1,0 +1,13 @@
+Variable: data_004f0d3a
+Address:  0x4f0d3a
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x4f0d3a .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

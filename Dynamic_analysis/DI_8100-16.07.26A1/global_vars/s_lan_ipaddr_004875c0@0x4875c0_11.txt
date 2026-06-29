@@ -1,0 +1,99 @@
+Variable: s_lan_ipaddr_004875c0
+Address:  0x4875c0
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x4875c0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: asp_lipp (0x4184d4)
+    Xref:     0x418500
+    Disasm: _addiu a0,a0,0x75c0
+
+    Function: base_network_data (0x41b0f4)
+    Xref:     0x41b5bc
+    Disasm: _addiu a0,a0,0x75c0
+
+    Function: qj_asp (0x445148)
+    Xref:     0x445268
+    Disasm: _addiu a0,a0,0x75c0
+
+    Function: webgl_asp (0x419514)
+    Xref:     0x41967c
+    Disasm: _addiu a0,a0,0x75c0
+
+    Function: shut_set_asp (0x4835f8)
+    Xref:     0x4836b4
+    Disasm: _addiu a1,s3,0x75c0
+
+    Function: shut_set_asp (0x4835f8)
+    Xref:     0x483810
+    Disasm: _addiu a0,s3,0x75c0
+
+    Function: shut_set_asp (0x4835f8)
+    Xref:     0x483894
+    Disasm: _addiu a0,s3,0x75c0
+
+    Function: reboot_bar_asp (0x442a3c)
+    Xref:     0x442ac4
+    Disasm: _addiu a0,a0,0x75c0
+
+    Function: reboot_bar_asp (0x442a3c)
+    Xref:     0x442b50
+    Disasm: _addiu a0,a0,0x75c0
+
+    Function: usb_all_data (0x454f4c)
+    Xref:     0x4551ec
+    Disasm: _addiu a0,a0,0x75c0
+
+    Function: base_network1_asp (0x41e374)
+    Xref:     0x41e3c4
+    Disasm: _addiu a1,s3,0x75c0
+
+    Function: base_network1_asp (0x41e374)
+    Xref:     0x41e540
+    Disasm: _addiu a0,s3,0x75c0
+
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41bcfc
+    Disasm: addiu a1,a1,0x75c0
+
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418e14
+    Disasm: _addiu a0,a0,0x75c0
+
+    Function: httpd_send_usb_file (0x410780)
+    Xref:     0x4107cc
+    Disasm: _addiu a0,a0,0x75c0
+
+    Function: FUN_00442bbc (0x442bbc)
+    Xref:     0x442c6c
+    Disasm: _addiu a0,a0,0x75c0
+
+    Function: FUN_00442bbc (0x442bbc)
+    Xref:     0x442d04
+    Disasm: _addiu a0,a0,0x75c0
+
+[*] All References (Address only):
+    .rodata:0x4875c0 DATA XREF: asp_lipp+0x2c
+    .rodata:0x4875c0 DATA XREF: base_network_data+0x4c8
+    .rodata:0x4875c0 DATA XREF: qj_asp+0x120
+    .rodata:0x4875c0 DATA XREF: webgl_asp+0x168
+    .rodata:0x4875c0 DATA XREF: shut_set_asp+0xbc
+    .rodata:0x4875c0 DATA XREF: shut_set_asp+0x218
+    .rodata:0x4875c0 DATA XREF: shut_set_asp+0x29c
+    .rodata:0x4875c0 DATA XREF: reboot_bar_asp+0x88
+    .rodata:0x4875c0 DATA XREF: reboot_bar_asp+0x114
+    .rodata:0x4875c0 DATA XREF: usb_all_data+0x2a0
+    .rodata:0x4875c0 DATA XREF: base_network1_asp+0x50
+    .rodata:0x4875c0 DATA XREF: base_network1_asp+0x1cc
+    .rodata:0x4875c0 DATA XREF: lan_webset+0x19c
+    .rodata:0x4875c0 DATA XREF: state_view_data+0x634
+    .rodata:0x4875c0 DATA XREF: httpd_send_usb_file+0x4c
+    .rodata:0x4875c0 DATA XREF: FUN_00442bbc+0xb0
+    .rodata:0x4875c0 DATA XREF: FUN_00442bbc+0x148
+    .rodata:0x4875c0 DATA XREF: 0x5d4568

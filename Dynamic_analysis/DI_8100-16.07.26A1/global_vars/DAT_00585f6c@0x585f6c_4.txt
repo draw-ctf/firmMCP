@@ -1,0 +1,18 @@
+Variable: DAT_00585f6c
+Address:  0x585f6c
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x585f6c .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: sq_data (0x450718)
+    Xref:     0x45087c
+    Disasm: lw a0,0x5f6c(v1)
+
+[*] All References (Address only):
+    .rodata:0x585f6c DATA XREF: sq_data+0x164

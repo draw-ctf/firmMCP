@@ -1,0 +1,33 @@
+Variable: DAT_0057ea84
+Address:  0x57ea84
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x57ea84 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_connect_asp (0x419e70)
+    Xref:     0x419f4c
+    Disasm: lw a2,0x4(v0)
+
+    Function: wan_connect_asp (0x419e70)
+    Xref:     0x41a02c
+    Disasm: lw a2,0x4(v0)
+
+    Function: user_list_down_asp (0x45ba98)
+    Xref:     0x45bb6c
+    Disasm: lw a1,0x4(v0)
+
+    Function: base_ident_asp (0x41e7e4)
+    Xref:     0x41e968
+    Disasm: lw a1,0x4(v0)
+
+[*] All References (Address only):
+    .rodata:0x57ea84 DATA XREF: wan_connect_asp+0xdc
+    .rodata:0x57ea84 DATA XREF: wan_connect_asp+0x1bc
+    .rodata:0x57ea84 DATA XREF: user_list_down_asp+0xd4
+    .rodata:0x57ea84 DATA XREF: base_ident_asp+0x184

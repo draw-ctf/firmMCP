@@ -1,0 +1,18 @@
+Variable: s_bytes=_004873b4
+Address:  0x4873b4
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x4873b4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_big_file (0x40e9d0)
+    Xref:     0x40ec64
+    Disasm: addiu a1,a1,0x73b4
+
+[*] All References (Address only):
+    .rodata:0x4873b4 DATA XREF: httpd_send_big_file+0x294

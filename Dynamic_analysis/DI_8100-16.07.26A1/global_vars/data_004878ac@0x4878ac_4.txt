@@ -1,0 +1,13 @@
+Variable: data_004878ac
+Address:  0x4878ac
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x4878ac .byte 4
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

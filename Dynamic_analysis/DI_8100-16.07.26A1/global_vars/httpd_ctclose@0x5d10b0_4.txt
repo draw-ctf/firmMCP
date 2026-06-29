@@ -1,0 +1,75 @@
+Variable: httpd_ctclose
+Address:  0x5d10b0
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d10b0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_realm (0x415d38)
+    Xref:     0x415dd4
+    Disasm: _lw a1,0x0(v0)
+
+    Function: httpd_send_big_file (0x40e9d0)
+    Xref:     0x40eae4
+    Disasm: _lw a1,0x0(v0)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40fe7c
+    Disasm: _lw a1,0x0(v0)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40fc40
+    Disasm: lw a1,0x0(v0)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40fa44
+    Disasm: lw a1,0x0(v0)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40f828
+    Disasm: _lw a1,0x0(v0)
+
+    Function: httpd_send_info (0x40dd80)
+    Xref:     0x40de10
+    Disasm: _lw a1,0x0(v0)
+
+    Function: httpd_send_html_file (0x411afc)
+    Xref:     0x411be8
+    Disasm: _lw a1,0x0(v0)
+
+    Function: httpd_send_realm_admin (0x415eb0)
+    Xref:     0x416080
+    Disasm: _lw a1,0x0(v0)
+
+    Function: httpd_start (0x40ef18)
+    Xref:     0x40f01c
+    Disasm: _lw a1,0x0(v0)
+
+    Function: httpd_send_mime_file (0x4117d8)
+    Xref:     0x4118c4
+    Disasm: _lw a1,0x0(v0)
+
+    Function: FUN_0040f398 (0x40f398)
+    Xref:     0x40f44c
+    Disasm: _lw a1,0x0(v0)
+
+[*] All References (Address only):
+    .data:0x5d10b0 DATA XREF: 0x0
+    .data:0x5d10b0 DATA XREF: 0x5d7118
+    .data:0x5d10b0 DATA XREF: httpd_send_realm+0x9c
+    .data:0x5d10b0 DATA XREF: httpd_send_big_file+0x114
+    .data:0x5d10b0 DATA XREF: httpd_cgi_ret+0x888
+    .data:0x5d10b0 DATA XREF: httpd_cgi_ret+0x64c
+    .data:0x5d10b0 DATA XREF: httpd_cgi_ret+0x450
+    .data:0x5d10b0 DATA XREF: httpd_cgi_ret+0x234
+    .data:0x5d10b0 DATA XREF: httpd_send_info+0x90
+    .data:0x5d10b0 DATA XREF: httpd_send_html_file+0xec
+    .data:0x5d10b0 DATA XREF: httpd_send_realm_admin+0x1d0
+    .data:0x5d10b0 DATA XREF: httpd_start+0x104
+    .data:0x5d10b0 DATA XREF: httpd_send_mime_file+0xec
+    .data:0x5d10b0 DATA XREF: FUN_0040f398+0xb4

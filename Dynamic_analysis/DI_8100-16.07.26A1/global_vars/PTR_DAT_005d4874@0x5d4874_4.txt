@@ -1,0 +1,18 @@
+Variable: PTR_DAT_005d4874
+Address:  0x5d4874
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d4874 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: dbsrv_data (0x43ce80)
+    Xref:     0x43d008
+    Disasm: lw a3,0x8(s2)
+
+[*] All References (Address only):
+    .data:0x5d4874 DATA XREF: dbsrv_data+0x188

@@ -1,0 +1,23 @@
+Variable: PTR_exec_service_timeout_005d7b04
+Address:  0x5d7b04
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7b04 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: exec_service_asp (0x417ce8)
+    Xref:     0x417d00
+    Disasm: lw t9,-0x731c(gp)
+
+    Function: exec_service_timeout (0x4179dc)
+    Xref:     0x417be0
+    Disasm: lw v1,-0x731c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7b04 DATA XREF: exec_service_asp+0x18
+    .got:0x5d7b04 DATA XREF: exec_service_timeout+0x204

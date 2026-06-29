@@ -1,0 +1,28 @@
+Variable: s_shibie_fbr_check_path5_00588714
+Address:  0x588714
+Segment:  .rodata
+Size:     23 bytes
+--------------------
+
+Definition:
+.rodata:0x588714 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: shibie_fbr_check_data (0x46a568)
+    Xref:     0x46a5f4
+    Disasm: _addiu a0,a0,-0x78ec
+
+    Function: FUN_0046a6d0 (0x46a6d0)
+    Xref:     0x46a788
+    Disasm: _move a0,s0
+
+    Function: FUN_0046a6d0 (0x46a6d0)
+    Xref:     0x46a7b0
+    Disasm: move a0,s0
+
+[*] All References (Address only):
+    .rodata:0x588714 DATA XREF: shibie_fbr_check_data+0x8c
+    .rodata:0x588714 DATA XREF: FUN_0046a6d0+0xb8
+    .rodata:0x588714 DATA XREF: FUN_0046a6d0+0xe0

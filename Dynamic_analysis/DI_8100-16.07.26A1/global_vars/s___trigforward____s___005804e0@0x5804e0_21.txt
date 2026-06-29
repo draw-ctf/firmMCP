@@ -1,0 +1,18 @@
+Variable: s_{"trigforward":"%s"}_005804e0
+Address:  0x5804e0
+Segment:  .rodata
+Size:     21 bytes
+--------------------
+
+Definition:
+.rodata:0x5804e0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: nat_trig_data (0x421a98)
+    Xref:     0x421afc
+    Disasm: _addiu a1,a1,0x4e0
+
+[*] All References (Address only):
+    .rodata:0x5804e0 DATA XREF: nat_trig_data+0x64

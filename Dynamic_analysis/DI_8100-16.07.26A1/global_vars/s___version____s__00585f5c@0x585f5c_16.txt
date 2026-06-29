@@ -1,0 +1,18 @@
+Variable: s_,"version":"%s"_00585f5c
+Address:  0x585f5c
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x585f5c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: sq_data (0x450718)
+    Xref:     0x450858
+    Disasm: addiu a1,a1,0x5f5c
+
+[*] All References (Address only):
+    .rodata:0x585f5c DATA XREF: sq_data+0x140

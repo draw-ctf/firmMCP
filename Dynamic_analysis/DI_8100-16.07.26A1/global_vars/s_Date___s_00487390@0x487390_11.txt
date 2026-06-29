@@ -1,0 +1,23 @@
+Variable: s_Date:_%s_00487390
+Address:  0x487390
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x487390 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_big_file (0x40e9d0)
+    Xref:     0x40eb98
+    Disasm: _addiu a1,a1,0x7390
+
+    Function: httpd_start (0x40ef18)
+    Xref:     0x40f07c
+    Disasm: _addiu a1,a1,0x7390
+
+[*] All References (Address only):
+    .rodata:0x487390 DATA XREF: httpd_send_big_file+0x1c8
+    .rodata:0x487390 DATA XREF: httpd_start+0x164

@@ -1,0 +1,23 @@
+Variable: s_webuserDEF_00584994
+Address:  0x584994
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x584994 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: webuser_data (0x444888)
+    Xref:     0x444918
+    Disasm: _addiu a0,a0,0x4994
+
+    Function: FUN_004449d8 (0x4449d8)
+    Xref:     0x444de8
+    Disasm: _addiu a0,a0,0x4994
+
+[*] All References (Address only):
+    .rodata:0x584994 DATA XREF: webuser_data+0x90
+    .rodata:0x584994 DATA XREF: FUN_004449d8+0x410

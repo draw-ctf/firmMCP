@@ -1,0 +1,28 @@
+Variable: s_%s|%s|%s<_0057fde0
+Address:  0x57fde0
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x57fde0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: dns_member_asp (0x46fcb4)
+    Xref:     0x47016c
+    Disasm: addiu a1,a1,-0x220
+
+    Function: xwgl_bwr_asp (0x474aac)
+    Xref:     0x474fc4
+    Disasm: addiu a1,a1,-0x220
+
+    Function: ipsec_state_data (0x46cf88)
+    Xref:     0x46d080
+    Disasm: addiu a1,s5,-0x220
+
+[*] All References (Address only):
+    .rodata:0x57fde0 DATA XREF: dns_member_asp+0x4b8
+    .rodata:0x57fde0 DATA XREF: xwgl_bwr_asp+0x518
+    .rodata:0x57fde0 DATA XREF: ipsec_state_data+0xf8

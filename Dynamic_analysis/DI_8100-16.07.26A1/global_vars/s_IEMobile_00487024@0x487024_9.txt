@@ -1,0 +1,18 @@
+Variable: s_IEMobile_00487024
+Address:  0x487024
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x487024 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: check_client_is_or_not_mobile (0x40d4a8)
+    Xref:     0x40d580
+    Disasm: _addiu a1,a1,0x7024
+
+[*] All References (Address only):
+    .rodata:0x487024 DATA XREF: check_client_is_or_not_mobile+0xd8

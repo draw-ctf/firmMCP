@@ -1,0 +1,33 @@
+Variable: PTR_gl_httpd_high_admin_en_005d74b8
+Address:  0x5d74b8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d74b8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_cgi_user_check (0x416954)
+    Xref:     0x4169ac
+    Disasm: lw v1,-0x7968(gp)
+
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x4130c4
+    Disasm: lw v1,-0x7968(gp)
+
+    Function: httpd_user_check (0x415a08)
+    Xref:     0x415a34
+    Disasm: lw v0,-0x7968(gp)
+
+    Function: httpd_user_check_cookie (0x4162bc)
+    Xref:     0x4162e8
+    Disasm: lw v0,-0x7968(gp)
+
+[*] All References (Address only):
+    .got:0x5d74b8 DATA XREF: httpd_cgi_user_check+0x58
+    .got:0x5d74b8 DATA XREF: set_jhttpd_info+0x358
+    .got:0x5d74b8 DATA XREF: httpd_user_check+0x2c
+    .got:0x5d74b8 DATA XREF: httpd_user_check_cookie+0x2c

@@ -1,0 +1,53 @@
+Variable: PTR_jhl_setwanxx_005d70b8
+Address:  0x5d70b8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d70b8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_l2tp_asp (0x46b954)
+    Xref:     0x46bc80
+    Disasm: lw t9,-0x7d68(gp)
+
+    Function: webgl_asp (0x419514)
+    Xref:     0x41979c
+    Disasm: lw t9,-0x7d68(gp)
+
+    Function: ovpn_asp (0x425620)
+    Xref:     0x42567c
+    Disasm: lw t9,-0x7d68(gp)
+
+    Function: vpn_asp (0x46ab7c)
+    Xref:     0x46abe8
+    Disasm: lw t9,-0x7d68(gp)
+
+    Function: vpn_asp (0x46ab7c)
+    Xref:     0x46ac8c
+    Disasm: lw t9,-0x7d68(gp)
+
+    Function: wan_ping_asp (0x45df10)
+    Xref:     0x45df78
+    Disasm: lw t9,-0x7d68(gp)
+
+    Function: wan_ping_asp (0x45df10)
+    Xref:     0x45dffc
+    Disasm: lw t9,-0x7d68(gp)
+
+    Function: radius_asp (0x454788)
+    Xref:     0x454d44
+    Disasm: lw t9,-0x7d68(gp)
+
+[*] All References (Address only):
+    .got:0x5d70b8 DATA XREF: ipsec_l2tp_asp+0x32c
+    .got:0x5d70b8 DATA XREF: webgl_asp+0x288
+    .got:0x5d70b8 DATA XREF: ovpn_asp+0x5c
+    .got:0x5d70b8 DATA XREF: vpn_asp+0x6c
+    .got:0x5d70b8 DATA XREF: vpn_asp+0x110
+    .got:0x5d70b8 DATA XREF: wan_ping_asp+0x68
+    .got:0x5d70b8 DATA XREF: wan_ping_asp+0xec
+    .got:0x5d70b8 DATA XREF: radius_asp+0x5bc

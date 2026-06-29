@@ -1,0 +1,43 @@
+Variable: s_accAll_00587818
+Address:  0x587818
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x587818 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0045fc0c (0x45fc0c)
+    Xref:     0x45fc60
+    Disasm: addiu a0,a0,0x7818
+
+    Function: acc_data (0x460184)
+    Xref:     0x4601dc
+    Disasm: addiu a0,a0,0x7818
+
+    Function: acc_asp (0x460324)
+    Xref:     0x46090c
+    Disasm: addiu a0,a0,0x7818
+
+    Function: acc_asp (0x460324)
+    Xref:     0x460b8c
+    Disasm: addiu a0,a0,0x7818
+
+    Function: acc_asp (0x460324)
+    Xref:     0x460cd8
+    Disasm: addiu a0,a0,0x7818
+
+    Function: acc_asp (0x460324)
+    Xref:     0x460c14
+    Disasm: addiu a0,a0,0x7818
+
+[*] All References (Address only):
+    .rodata:0x587818 DATA XREF: FUN_0045fc0c+0x54
+    .rodata:0x587818 DATA XREF: acc_data+0x58
+    .rodata:0x587818 DATA XREF: acc_asp+0x5e8
+    .rodata:0x587818 DATA XREF: acc_asp+0x868
+    .rodata:0x587818 DATA XREF: acc_asp+0x9b4
+    .rodata:0x587818 DATA XREF: acc_asp+0x8f0

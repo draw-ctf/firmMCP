@@ -1,0 +1,38 @@
+Variable: s_rd_get_user_00586318
+Address:  0x586318
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x586318 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: radius_data (0x454598)
+    Xref:     0x4546d4
+    Disasm: _addiu a0,a0,0x6318
+
+    Function: radius_asp (0x454788)
+    Xref:     0x454b3c
+    Disasm: _move a0,s1
+
+    Function: radius_asp (0x454788)
+    Xref:     0x454b64
+    Disasm: move a0,s1
+
+    Function: radius_asp (0x454788)
+    Xref:     0x454e48
+    Disasm: addiu a0,a0,0x6318
+
+    Function: radius_asp (0x454788)
+    Xref:     0x454ee8
+    Disasm: addiu a0,a0,0x6318
+
+[*] All References (Address only):
+    .rodata:0x586318 DATA XREF: radius_data+0x13c
+    .rodata:0x586318 DATA XREF: radius_asp+0x3b4
+    .rodata:0x586318 DATA XREF: radius_asp+0x3dc
+    .rodata:0x586318 DATA XREF: radius_asp+0x6c0
+    .rodata:0x586318 DATA XREF: radius_asp+0x760

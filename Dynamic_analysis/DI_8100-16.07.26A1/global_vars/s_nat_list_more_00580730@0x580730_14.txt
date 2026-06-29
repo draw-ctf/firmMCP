@@ -1,0 +1,43 @@
+Variable: s_nat_list_more_00580730
+Address:  0x580730
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x580730 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: menu_nat_more_asp (0x4241a4)
+    Xref:     0x424380
+    Disasm: addiu a0,s5,0x730
+
+    Function: menu_nat_more_asp (0x4241a4)
+    Xref:     0x424400
+    Disasm: addiu a0,s5,0x730
+
+    Function: menu_nat_more_asp (0x4241a4)
+    Xref:     0x42468c
+    Disasm: _addiu a0,a0,0x730
+
+    Function: menu_nat_more_asp (0x4241a4)
+    Xref:     0x42489c
+    Disasm: addiu a0,a0,0x730
+
+    Function: menu_nat_more_asp (0x4241a4)
+    Xref:     0x4248f0
+    Disasm: addiu a0,a0,0x730
+
+    Function: menu_nat_more_data (0x423664)
+    Xref:     0x4236d0
+    Disasm: _addiu a0,a0,0x730
+
+[*] All References (Address only):
+    .rodata:0x580730 DATA XREF: menu_nat_more_asp+0x1dc
+    .rodata:0x580730 DATA XREF: menu_nat_more_asp+0x25c
+    .rodata:0x580730 DATA XREF: menu_nat_more_asp+0x4e8
+    .rodata:0x580730 DATA XREF: menu_nat_more_asp+0x6f8
+    .rodata:0x580730 DATA XREF: menu_nat_more_asp+0x74c
+    .rodata:0x580730 DATA XREF: menu_nat_more_data+0x6c

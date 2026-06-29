@@ -1,0 +1,13 @@
+Variable: data_005873bc
+Address:  0x5873bc
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x5873bc .byte 4
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

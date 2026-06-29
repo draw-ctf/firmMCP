@@ -1,0 +1,24 @@
+Variable: s_HT_AMSDU_00589ce0
+Address:  0x589ce0
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x589ce0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x479400
+    Disasm: _addiu a1,v1,-0x6320
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x4796b0
+    Disasm: _addiu a0,v1,-0x6320
+
+[*] All References (Address only):
+    .rodata:0x589ce0 DATA XREF: FUN_00478774+0xc8c
+    .rodata:0x589ce0 DATA XREF: FUN_00478774+0xf3c
+    .rodata:0x589ce0 DATA XREF: 0x5d4c74

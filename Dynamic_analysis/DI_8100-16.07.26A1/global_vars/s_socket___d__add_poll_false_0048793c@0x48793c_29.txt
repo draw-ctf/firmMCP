@@ -1,0 +1,23 @@
+Variable: s_socket_'%d'_add_poll_false_0048793c
+Address:  0x48793c
+Segment:  .rodata
+Size:     29 bytes
+--------------------
+
+Definition:
+.rodata:0x48793c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_004124bc (0x4124bc)
+    Xref:     0x412568
+    Disasm: _addiu a1,a1,0x793c
+
+    Function: httpd_conn_epoll_add (0x4123e8)
+    Xref:     0x4124a4
+    Disasm: _addiu a1,a1,0x793c
+
+[*] All References (Address only):
+    .rodata:0x48793c DATA XREF: FUN_004124bc+0xac
+    .rodata:0x48793c DATA XREF: httpd_conn_epoll_add+0xbc

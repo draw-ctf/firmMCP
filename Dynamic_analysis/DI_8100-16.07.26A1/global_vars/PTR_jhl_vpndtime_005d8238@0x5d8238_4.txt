@@ -1,0 +1,18 @@
+Variable: PTR_jhl_vpndtime_005d8238
+Address:  0x5d8238
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8238 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: jhl_vpn_link_uptime (0x41841c)
+    Xref:     0x418460
+    Disasm: lw t9,-0x6be8(gp)
+
+[*] All References (Address only):
+    .got:0x5d8238 DATA XREF: jhl_vpn_link_uptime+0x44

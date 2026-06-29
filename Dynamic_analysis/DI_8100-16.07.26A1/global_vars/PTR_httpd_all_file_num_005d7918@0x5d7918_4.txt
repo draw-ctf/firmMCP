@@ -1,0 +1,18 @@
+Variable: PTR_httpd_all_file_num_005d7918
+Address:  0x5d7918
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7918 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_file_init (0x40dc98)
+    Xref:     0x40dd0c
+    Disasm: lw v0,-0x7508(gp)
+
+[*] All References (Address only):
+    .got:0x5d7918 DATA XREF: httpd_file_init+0x74

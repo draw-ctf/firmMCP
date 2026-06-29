@@ -1,0 +1,23 @@
+Variable: PTR_mrprot_data_005d824c
+Address:  0x5d824c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d824c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: mrprot_asp (0x4632d4)
+    Xref:     0x46397c
+    Disasm: _lw t9,-0x6bd4(gp)
+
+    Function: mrprot_asp (0x4632d4)
+    Xref:     0x4639b4
+    Disasm: lw t9,-0x6bd4(gp)
+
+[*] All References (Address only):
+    .got:0x5d824c DATA XREF: mrprot_asp+0x6a8
+    .got:0x5d824c DATA XREF: mrprot_asp+0x6e0

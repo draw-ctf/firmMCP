@@ -1,0 +1,18 @@
+Variable: s_","fip":"%s","dns":"%s","prot":"_005828ac
+Address:  0x5828ac
+Segment:  .rodata
+Size:     67 bytes
+--------------------
+
+Definition:
+.rodata:0x5828ac .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: qos_data (0x42f880)
+    Xref:     0x42fbd0
+    Disasm: _addiu a1,a1,0x28ac
+
+[*] All References (Address only):
+    .rodata:0x5828ac DATA XREF: qos_data+0x350

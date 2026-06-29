@@ -1,0 +1,23 @@
+Variable: s_qjBase_00584a58
+Address:  0x584a58
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x584a58 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: qj_asp (0x445148)
+    Xref:     0x44524c
+    Disasm: _addiu a0,a0,0x4a58
+
+    Function: qj_data (0x444fd0)
+    Xref:     0x445024
+    Disasm: addiu a0,a0,0x4a58
+
+[*] All References (Address only):
+    .rodata:0x584a58 DATA XREF: qj_asp+0x104
+    .rodata:0x584a58 DATA XREF: qj_data+0x54

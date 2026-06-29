@@ -1,0 +1,18 @@
+Variable: s_/var/3gstatus_00586768
+Address:  0x586768
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x586768 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: usb_3g_status_data (0x45621c)
+    Xref:     0x4562b0
+    Disasm: _addiu a0,a0,0x6768
+
+[*] All References (Address only):
+    .rodata:0x586768 DATA XREF: usb_3g_status_data+0x94

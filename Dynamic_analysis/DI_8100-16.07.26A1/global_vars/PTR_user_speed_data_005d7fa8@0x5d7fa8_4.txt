@@ -1,0 +1,18 @@
+Variable: PTR_user_speed_data_005d7fa8
+Address:  0x5d7fa8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7fa8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00449ea0 (0x449ea0)
+    Xref:     0x44a048
+    Disasm: lw t9,-0x6e78(gp)
+
+[*] All References (Address only):
+    .got:0x5d7fa8 DATA XREF: FUN_00449ea0+0x1a8

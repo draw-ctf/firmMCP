@@ -1,0 +1,18 @@
+Variable: s_Disconnect_0058679c
+Address:  0x58679c
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x58679c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: usb_3g_status_data (0x45621c)
+    Xref:     0x4563d4
+    Disasm: lw a0,0x679c(v1)
+
+[*] All References (Address only):
+    .rodata:0x58679c DATA XREF: usb_3g_status_data+0x1b8

@@ -1,0 +1,18 @@
+Variable: s_"vpn_run_mtu":"%s",_00589158
+Address:  0x589158
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x589158 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: get_vpn_state (0x46dcdc)
+    Xref:     0x46e12c
+    Disasm: _addiu a1,a1,-0x6ea8
+
+[*] All References (Address only):
+    .rodata:0x589158 DATA XREF: get_vpn_state+0x450

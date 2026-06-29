@@ -1,0 +1,28 @@
+Variable: s_%s/%d_00588c30
+Address:  0x588c30
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x588c30 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_net_asp (0x46c054)
+    Xref:     0x46c56c
+    Disasm: addiu a1,s1,-0x73d0
+
+    Function: ipsec_net_asp (0x46c054)
+    Xref:     0x46c5d8
+    Disasm: addiu a1,s1,-0x73d0
+
+    Function: ipsec_road_asp (0x46b17c)
+    Xref:     0x46b3dc
+    Disasm: _addiu a1,a1,-0x73d0
+
+[*] All References (Address only):
+    .rodata:0x588c30 DATA XREF: ipsec_net_asp+0x518
+    .rodata:0x588c30 DATA XREF: ipsec_net_asp+0x584
+    .rodata:0x588c30 DATA XREF: ipsec_road_asp+0x260

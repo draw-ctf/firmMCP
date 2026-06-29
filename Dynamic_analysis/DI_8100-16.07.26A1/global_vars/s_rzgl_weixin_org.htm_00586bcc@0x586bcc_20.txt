@@ -1,0 +1,18 @@
+Variable: s_rzgl_weixin_org.htm_00586bcc
+Address:  0x586bcc
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x586bcc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_004589c0 (0x4589c0)
+    Xref:     0x4589d8
+    Disasm: _addiu a1,a1,0x6bcc
+
+[*] All References (Address only):
+    .rodata:0x586bcc DATA XREF: FUN_004589c0+0x18

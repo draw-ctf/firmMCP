@@ -1,0 +1,18 @@
+Variable: s_{"totup":%llu,"totqup":%llu,"tot_00582ed4
+Address:  0x582ed4
+Segment:  .rodata
+Size:     152 bytes
+--------------------
+
+Definition:
+.rodata:0x582ed4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wanll_tu_data (0x4330cc)
+    Xref:     0x4332b0
+    Disasm: addiu a1,a1,0x2ed4
+
+[*] All References (Address only):
+    .rodata:0x582ed4 DATA XREF: wanll_tu_data+0x1e4

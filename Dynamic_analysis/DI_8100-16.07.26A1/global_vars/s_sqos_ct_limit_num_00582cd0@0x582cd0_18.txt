@@ -1,0 +1,18 @@
+Variable: s_sqos_ct_limit_num_00582cd0
+Address:  0x582cd0
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x582cd0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043085c (0x43085c)
+    Xref:     0x430c40
+    Disasm: _addiu a1,a1,0x2cd0
+
+[*] All References (Address only):
+    .rodata:0x582cd0 DATA XREF: FUN_0043085c+0x3e4

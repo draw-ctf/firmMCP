@@ -1,0 +1,18 @@
+Variable: s_/tmp/mnt/sda1/parm/_005843f8
+Address:  0x5843f8
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x5843f8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: saveparm_usb_asp (0x440a60)
+    Xref:     0x440b3c
+    Disasm: _addiu a0,a0,0x43f8
+
+[*] All References (Address only):
+    .rodata:0x5843f8 DATA XREF: saveparm_usb_asp+0xdc

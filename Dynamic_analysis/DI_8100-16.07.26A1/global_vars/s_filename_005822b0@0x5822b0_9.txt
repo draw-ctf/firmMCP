@@ -1,0 +1,23 @@
+Variable: s_filename_005822b0
+Address:  0x5822b0
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x5822b0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x45730c
+    Disasm: _addiu a1,a1,0x22b0
+
+    Function: upfile_cgi (0x42da50)
+    Xref:     0x42da98
+    Disasm: addiu a1,a1,0x22b0
+
+[*] All References (Address only):
+    .rodata:0x5822b0 DATA XREF: usb_upload_do_rcv+0xb4
+    .rodata:0x5822b0 DATA XREF: upfile_cgi+0x48

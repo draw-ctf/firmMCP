@@ -1,0 +1,18 @@
+Variable: s_message_00584a48
+Address:  0x584a48
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x584a48 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: sys_log_data (0x453ef8)
+    Xref:     0x454334
+    Disasm: _addiu a1,a1,0x4a48
+
+[*] All References (Address only):
+    .rodata:0x584a48 DATA XREF: sys_log_data+0x43c

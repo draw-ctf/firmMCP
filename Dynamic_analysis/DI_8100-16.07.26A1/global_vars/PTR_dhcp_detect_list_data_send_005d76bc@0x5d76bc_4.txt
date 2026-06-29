@@ -1,0 +1,18 @@
+Variable: PTR_dhcp_detect_list_data_send_005d76bc
+Address:  0x5d76bc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d76bc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: dhcp_detect_list_data_timeout (0x44fda4)
+    Xref:     0x44fe60
+    Disasm: lw t9,-0x7764(gp)
+
+[*] All References (Address only):
+    .got:0x5d76bc DATA XREF: dhcp_detect_list_data_timeout+0xbc

@@ -1,0 +1,23 @@
+Variable: PTR_start_arp_sys_005d79b0
+Address:  0x5d79b0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d79b0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: arp_sys_asp (0x43e550)
+    Xref:     0x43e7a8
+    Disasm: lw t9,-0x7470(gp)
+
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41bd98
+    Disasm: lw t9,-0x7470(gp)
+
+[*] All References (Address only):
+    .got:0x5d79b0 DATA XREF: arp_sys_asp+0x258
+    .got:0x5d79b0 DATA XREF: lan_webset+0x238

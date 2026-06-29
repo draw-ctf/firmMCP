@@ -1,0 +1,18 @@
+Variable: PTR_ipsec_net_data_005d7b1c
+Address:  0x5d7b1c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7b1c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_net_asp (0x46c054)
+    Xref:     0x46c684
+    Disasm: lw t9,-0x7304(gp)
+
+[*] All References (Address only):
+    .got:0x5d7b1c DATA XREF: ipsec_net_asp+0x630

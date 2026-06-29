@@ -1,0 +1,43 @@
+Variable: PTR_lseek_005d7d20
+Address:  0x5d7d20
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7d20 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: flash_Uboot_read (0x42d15c)
+    Xref:     0x42d214
+    Disasm: lw t9,-0x7100(gp)
+
+    Function: flash_Kernel_write (0x42cd44)
+    Xref:     0x42ce14
+    Disasm: lw t9,-0x7100(gp)
+
+    Function: flash_Kernel_write (0x42cd44)
+    Xref:     0x42ceac
+    Disasm: lw t9,-0x7100(gp)
+
+    Function: flash_Uboot_write (0x42d35c)
+    Xref:     0x42d444
+    Disasm: lw t9,-0x7100(gp)
+
+    Function: flash_Uboot_write (0x42d35c)
+    Xref:     0x42d4e0
+    Disasm: lw t9,-0x7100(gp)
+
+    Function: flash_Kernel_read (0x42cb44)
+    Xref:     0x42cbfc
+    Disasm: lw t9,-0x7100(gp)
+
+[*] All References (Address only):
+    .got:0x5d7d20 DATA XREF: flash_Uboot_read+0xb8
+    .got:0x5d7d20 DATA XREF: flash_Kernel_write+0xd0
+    .got:0x5d7d20 DATA XREF: flash_Kernel_write+0x168
+    .got:0x5d7d20 DATA XREF: flash_Uboot_write+0xe8
+    .got:0x5d7d20 DATA XREF: flash_Uboot_write+0x184
+    .got:0x5d7d20 DATA XREF: flash_Kernel_read+0xb8

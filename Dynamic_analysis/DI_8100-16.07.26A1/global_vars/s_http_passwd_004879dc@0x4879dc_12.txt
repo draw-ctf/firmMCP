@@ -1,0 +1,23 @@
+Variable: s_http_passwd_004879dc
+Address:  0x4879dc
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x4879dc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: huser_asp (0x4198ac)
+    Xref:     0x419918
+    Disasm: _addiu a1,a1,0x79dc
+
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x412e6c
+    Disasm: _addiu a0,a0,0x79dc
+
+[*] All References (Address only):
+    .rodata:0x4879dc DATA XREF: huser_asp+0x6c
+    .rodata:0x4879dc DATA XREF: set_jhttpd_info+0x100

@@ -1,0 +1,18 @@
+Variable: s_{mode:'%s'}_0058db7c
+Address:  0x58db7c
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x58db7c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: login_data (0x4831d0)
+    Xref:     0x4831fc
+    Disasm: addiu a1,a1,-0x2484
+
+[*] All References (Address only):
+    .rodata:0x58db7c DATA XREF: login_data+0x2c

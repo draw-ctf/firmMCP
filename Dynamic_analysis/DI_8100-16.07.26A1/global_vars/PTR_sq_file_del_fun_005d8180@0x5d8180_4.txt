@@ -1,0 +1,18 @@
+Variable: PTR_sq_file_del_fun_005d8180
+Address:  0x5d8180
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8180 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: sq_asp (0x450a9c)
+    Xref:     0x450af4
+    Disasm: _lw t9,-0x6ca0(gp)
+
+[*] All References (Address only):
+    .got:0x5d8180 DATA XREF: sq_asp+0x58

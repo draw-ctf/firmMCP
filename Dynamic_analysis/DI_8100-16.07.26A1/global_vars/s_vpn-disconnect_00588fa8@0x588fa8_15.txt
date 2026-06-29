@@ -1,0 +1,23 @@
+Variable: s_vpn-disconnect_00588fa8
+Address:  0x588fa8
+Segment:  .rodata
+Size:     15 bytes
+--------------------
+
+Definition:
+.rodata:0x588fa8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ipsec_state_asp (0x46d188)
+    Xref:     0x46d434
+    Disasm: sw v0,0x454(sp)
+
+    Function: ipsec_state_asp (0x46d188)
+    Xref:     0x46d3a4
+    Disasm: sw v1,0x424(sp)
+
+[*] All References (Address only):
+    .rodata:0x588fa8 DATA XREF: ipsec_state_asp+0x2ac
+    .rodata:0x588fa8 DATA XREF: ipsec_state_asp+0x21c

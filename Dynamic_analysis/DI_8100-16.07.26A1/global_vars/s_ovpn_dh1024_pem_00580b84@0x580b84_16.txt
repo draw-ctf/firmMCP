@@ -1,0 +1,23 @@
+Variable: s_ovpn_dh1024_pem_00580b84
+Address:  0x580b84
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x580b84 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ovpn_def_asp (0x4264b0)
+    Xref:     0x426620
+    Disasm: _addiu a0,a0,0xb84
+
+    Function: dh1024_pem_cgi (0x4262f0)
+    Xref:     0x426338
+    Disasm: _addiu a0,a0,0xb84
+
+[*] All References (Address only):
+    .rodata:0x580b84 DATA XREF: ovpn_def_asp+0x170
+    .rodata:0x580b84 DATA XREF: dh1024_pem_cgi+0x48

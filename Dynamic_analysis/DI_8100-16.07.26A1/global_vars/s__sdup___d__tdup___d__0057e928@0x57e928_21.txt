@@ -1,0 +1,18 @@
+Variable: s_"sdup":%d,"tdup":%d}_0057e928
+Address:  0x57e928
+Segment:  .rodata
+Size:     21 bytes
+--------------------
+
+Definition:
+.rodata:0x57e928 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: webgl_data (0x419354)
+    Xref:     0x419464
+    Disasm: addiu a1,a1,-0x16d8
+
+[*] All References (Address only):
+    .rodata:0x57e928 DATA XREF: webgl_data+0x110

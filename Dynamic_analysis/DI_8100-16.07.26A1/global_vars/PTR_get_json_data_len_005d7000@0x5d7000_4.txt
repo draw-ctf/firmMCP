@@ -1,0 +1,18 @@
+Variable: PTR_get_json_data_len_005d7000
+Address:  0x5d7000
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7000 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043e264 (0x43e264)
+    Xref:     0x43e310
+    Disasm: lw t9,-0x7e20(gp)
+
+[*] All References (Address only):
+    .got:0x5d7000 DATA XREF: FUN_0043e264+0xac

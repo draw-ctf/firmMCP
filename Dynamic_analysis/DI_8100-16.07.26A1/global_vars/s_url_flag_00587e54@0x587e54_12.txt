@@ -1,0 +1,18 @@
+Variable: s_url_flag_00587e54
+Address:  0x587e54
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x587e54 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: urlrd_asp (0x465db8)
+    Xref:     0x465f24
+    Disasm: addiu a1,a1,0x7e54
+
+[*] All References (Address only):
+    .rodata:0x587e54 DATA XREF: urlrd_asp+0x16c

@@ -1,0 +1,18 @@
+Variable: DAT_0057e6ad
+Address:  0x57e6ad
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x57e6ad .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418ec0
+    Disasm: lbu a2,0x9(v1)
+
+[*] All References (Address only):
+    .rodata:0x57e6ad DATA XREF: state_view_data+0x6e0

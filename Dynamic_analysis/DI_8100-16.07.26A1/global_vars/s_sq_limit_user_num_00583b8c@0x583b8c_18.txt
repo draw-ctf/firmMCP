@@ -1,0 +1,28 @@
+Variable: s_sq_limit_user_num_00583b8c
+Address:  0x583b8c
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x583b8c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: sq_limit_user_num_data (0x43c584)
+    Xref:     0x43c5b0
+    Disasm: _addiu a0,a0,0x3b8c
+
+    Function: FUN_0043c600 (0x43c600)
+    Xref:     0x43c634
+    Disasm: _addiu a1,s0,0x3b8c
+
+    Function: FUN_0043c600 (0x43c600)
+    Xref:     0x43c640
+    Disasm: addiu a0,s0,0x3b8c
+
+[*] All References (Address only):
+    .rodata:0x583b8c DATA XREF: sq_limit_user_num_data+0x2c
+    .rodata:0x583b8c DATA XREF: FUN_0043c600+0x34
+    .rodata:0x583b8c DATA XREF: FUN_0043c600+0x40

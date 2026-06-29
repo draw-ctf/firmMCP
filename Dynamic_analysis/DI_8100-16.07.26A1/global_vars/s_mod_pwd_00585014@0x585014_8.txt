@@ -1,0 +1,18 @@
+Variable: s_mod_pwd_00585014
+Address:  0x585014
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x585014 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: user_asp (0x44923c)
+    Xref:     0x449414
+    Disasm: _addiu a1,a1,0x5014
+
+[*] All References (Address only):
+    .rodata:0x585014 DATA XREF: user_asp+0x1d8

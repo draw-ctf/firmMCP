@@ -1,0 +1,18 @@
+Variable: s_%s<%s<%s<%s<%s<%s<%s<%s<%s<%s<%s_00587c48
+Address:  0x587c48
+Segment:  .rodata
+Size:     40 bytes
+--------------------
+
+Definition:
+.rodata:0x587c48 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mr_asp (0x464530)
+    Xref:     0x464ae4
+    Disasm: addiu a1,a1,0x7c48
+
+[*] All References (Address only):
+    .rodata:0x587c48 DATA XREF: mr_asp+0x5b4

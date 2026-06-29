@@ -1,0 +1,48 @@
+Variable: PTR_httpd_send_html_file_005d745c
+Address:  0x5d745c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d745c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: notify_htm (0x44cc2c)
+    Xref:     0x44cd68
+    Disasm: lw t9,-0x79c4(gp)
+
+    Function: auth_htm (0x44b8fc)
+    Xref:     0x44ba38
+    Disasm: lw t9,-0x79c4(gp)
+
+    Function: ddate_htm (0x44bdf0)
+    Xref:     0x44bf2c
+    Disasm: lw t9,-0x79c4(gp)
+
+    Function: flow_warn_htm (0x44c198)
+    Xref:     0x44c2d4
+    Disasm: lw t9,-0x79c4(gp)
+
+    Function: install_htm (0x44cd98)
+    Xref:     0x44ced4
+    Disasm: lw t9,-0x79c4(gp)
+
+    Function: org_html (0x425e9c)
+    Xref:     0x425f04
+    Disasm: lw t9,-0x79c4(gp)
+
+    Function: ddate_notify_htm (0x44c734)
+    Xref:     0x44c870
+    Disasm: lw t9,-0x79c4(gp)
+
+[*] All References (Address only):
+    .got:0x5d745c DATA XREF: notify_htm+0x13c
+    .got:0x5d745c DATA XREF: auth_htm+0x13c
+    .got:0x5d745c DATA XREF: ddate_htm+0x13c
+    .got:0x5d745c DATA XREF: flow_warn_htm+0x13c
+    .got:0x5d745c DATA XREF: install_htm+0x13c
+    .got:0x5d745c DATA XREF: org_html+0x68
+    .got:0x5d745c DATA XREF: ddate_notify_htm+0x13c

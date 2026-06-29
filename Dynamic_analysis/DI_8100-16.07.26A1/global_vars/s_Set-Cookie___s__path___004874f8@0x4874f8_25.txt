@@ -1,0 +1,18 @@
+Variable: s_Set-Cookie:_%s;_path=/_004874f8
+Address:  0x4874f8
+Segment:  .rodata
+Size:     25 bytes
+--------------------
+
+Definition:
+.rodata:0x4874f8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x410290
+    Disasm: _addiu a1,a1,0x74f8
+
+[*] All References (Address only):
+    .rodata:0x4874f8 DATA XREF: httpd_cgi_ret+0xc9c

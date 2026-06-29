@@ -1,0 +1,18 @@
+Variable: PTR_mail_firewall_data_005d7c80
+Address:  0x5d7c80
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7c80 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0045e3b4 (0x45e3b4)
+    Xref:     0x45e5b0
+    Disasm: lw t9,-0x71a0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7c80 DATA XREF: FUN_0045e3b4+0x1fc

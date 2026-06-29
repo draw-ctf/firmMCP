@@ -1,0 +1,28 @@
+Variable: s_dnsUrl_00587468
+Address:  0x587468
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x587468 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: dns_url_data (0x45d244)
+    Xref:     0x45d2a4
+    Disasm: addiu a0,a0,0x7468
+
+    Function: dns_url_asp (0x45da7c)
+    Xref:     0x45dbb8
+    Disasm: addiu a0,a0,0x7468
+
+    Function: dns_url_asp (0x45da7c)
+    Xref:     0x45dd24
+    Disasm: addiu a0,a0,0x7468
+
+[*] All References (Address only):
+    .rodata:0x587468 DATA XREF: dns_url_data+0x60
+    .rodata:0x587468 DATA XREF: dns_url_asp+0x13c
+    .rodata:0x587468 DATA XREF: dns_url_asp+0x2a8

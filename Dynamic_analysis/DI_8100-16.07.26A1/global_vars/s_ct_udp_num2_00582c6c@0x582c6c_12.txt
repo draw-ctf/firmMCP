@@ -1,0 +1,18 @@
+Variable: s_ct_udp_num2_00582c6c
+Address:  0x582c6c
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x582c6c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043085c (0x43085c)
+    Xref:     0x430b7c
+    Disasm: _addiu a1,a1,0x2c6c
+
+[*] All References (Address only):
+    .rodata:0x582c6c DATA XREF: FUN_0043085c+0x320

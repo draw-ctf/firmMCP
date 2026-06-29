@@ -1,0 +1,13 @@
+Variable: data_0048f3f6
+Address:  0x48f3f6
+Segment:  .rodata
+Size:     21 bytes
+--------------------
+
+Definition:
+.rodata:0x48f3f6 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

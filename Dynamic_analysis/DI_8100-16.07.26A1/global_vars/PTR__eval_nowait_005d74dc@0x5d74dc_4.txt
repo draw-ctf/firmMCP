@@ -1,0 +1,48 @@
+Variable: PTR__eval_nowait_005d74dc
+Address:  0x5d74dc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d74dc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: WPSRestart (0x478424)
+    Xref:     0x478608
+    Disasm: lw t9,-0x7944(gp)
+
+    Function: ipsec_state_asp (0x46d188)
+    Xref:     0x46d41c
+    Disasm: lw t9,-0x7944(gp)
+
+    Function: ipsec_state_asp (0x46d188)
+    Xref:     0x46d46c
+    Disasm: lw t9,-0x7944(gp)
+
+    Function: ipsec_state_asp (0x46d188)
+    Xref:     0x46d3d0
+    Disasm: lw t9,-0x7944(gp)
+
+    Function: ipsec_state_asp (0x46d188)
+    Xref:     0x46d378
+    Disasm: lw t9,-0x7944(gp)
+
+    Function: wan_line_detection_asp (0x4253f0)
+    Xref:     0x4254d8
+    Disasm: lw t9,-0x7944(gp)
+
+    Function: wan_line_detection_asp (0x4253f0)
+    Xref:     0x425548
+    Disasm: lw t9,-0x7944(gp)
+
+[*] All References (Address only):
+    .got:0x5d74dc DATA XREF: WPSRestart+0x1e4
+    .got:0x5d74dc DATA XREF: ipsec_state_asp+0x294
+    .got:0x5d74dc DATA XREF: ipsec_state_asp+0x2e4
+    .got:0x5d74dc DATA XREF: ipsec_state_asp+0x248
+    .got:0x5d74dc DATA XREF: ipsec_state_asp+0x1f0
+    .got:0x5d74dc DATA XREF: wan_line_detection_asp+0xe8
+    .got:0x5d74dc DATA XREF: wan_line_detection_asp+0x158

@@ -1,0 +1,18 @@
+Variable: PTR_jianbin_exception_data_005d7824
+Address:  0x5d7824
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7824 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: jianbin_exception_asp (0x42a3b4)
+    Xref:     0x42a478
+    Disasm: lw t9,-0x75fc(gp)
+
+[*] All References (Address only):
+    .got:0x5d7824 DATA XREF: jianbin_exception_asp+0xc4

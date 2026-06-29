@@ -1,0 +1,18 @@
+Variable: s_,"nat_list_onebyone":"%s"_00580518
+Address:  0x580518
+Segment:  .rodata
+Size:     26 bytes
+--------------------
+
+Definition:
+.rodata:0x580518 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: menu_nat_data (0x421b44)
+    Xref:     0x421c1c
+    Disasm: _addiu a1,a1,0x518
+
+[*] All References (Address only):
+    .rodata:0x580518 DATA XREF: menu_nat_data+0xd8

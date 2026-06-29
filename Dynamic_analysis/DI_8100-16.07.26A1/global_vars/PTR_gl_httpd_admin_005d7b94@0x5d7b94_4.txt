@@ -1,0 +1,33 @@
+Variable: PTR_gl_httpd_admin_005d7b94
+Address:  0x5d7b94
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7b94 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_cgi_user_check (0x416954)
+    Xref:     0x416aec
+    Disasm: lw a1,-0x728c(gp)
+
+    Function: jhl_httpd_reset_user (0x413264)
+    Xref:     0x413294
+    Disasm: lw a3,-0x728c(gp)
+
+    Function: httpd_user_check (0x415a08)
+    Xref:     0x415b58
+    Disasm: lw a1,-0x728c(gp)
+
+    Function: httpd_user_check_cookie (0x4162bc)
+    Xref:     0x416514
+    Disasm: lw a1,-0x728c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7b94 DATA XREF: httpd_cgi_user_check+0x198
+    .got:0x5d7b94 DATA XREF: jhl_httpd_reset_user+0x30
+    .got:0x5d7b94 DATA XREF: httpd_user_check+0x150
+    .got:0x5d7b94 DATA XREF: httpd_user_check_cookie+0x258

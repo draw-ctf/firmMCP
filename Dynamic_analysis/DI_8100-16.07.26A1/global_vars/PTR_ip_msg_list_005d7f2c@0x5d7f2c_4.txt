@@ -1,0 +1,28 @@
+Variable: PTR_ip_msg_list_005d7f2c
+Address:  0x5d7f2c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7f2c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00443d78 (0x443d78)
+    Xref:     0x443e70
+    Disasm: lw v1,-0x6ef4(gp)
+
+    Function: __ip_msg_find (0x443d38)
+    Xref:     0x443d44
+    Disasm: lw a1,-0x6ef4(gp)
+
+    Function: FUN_00443f3c (0x443f3c)
+    Xref:     0x443f70
+    Disasm: lw s2,-0x6ef4(gp)
+
+[*] All References (Address only):
+    .got:0x5d7f2c DATA XREF: FUN_00443d78+0xf8
+    .got:0x5d7f2c DATA XREF: __ip_msg_find+0xc
+    .got:0x5d7f2c DATA XREF: FUN_00443f3c+0x34

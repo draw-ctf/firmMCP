@@ -1,0 +1,18 @@
+Variable: PTR_lanip_change_005d78a8
+Address:  0x5d78a8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d78a8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41bd68
+    Disasm: lw t9,-0x7578(gp)
+
+[*] All References (Address only):
+    .got:0x5d78a8 DATA XREF: lan_webset+0x208

@@ -1,0 +1,28 @@
+Variable: s_email_to_00587500
+Address:  0x587500
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x587500 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mail_filter_data (0x45e0d8)
+    Xref:     0x45e124
+    Disasm: _addiu a0,a0,0x7500
+
+    Function: mail_filter_asp (0x45e1cc)
+    Xref:     0x45e230
+    Disasm: _addiu a1,s0,0x7500
+
+    Function: mail_filter_asp (0x45e1cc)
+    Xref:     0x45e268
+    Disasm: addiu a0,s0,0x7500
+
+[*] All References (Address only):
+    .rodata:0x587500 DATA XREF: mail_filter_data+0x4c
+    .rodata:0x587500 DATA XREF: mail_filter_asp+0x64
+    .rodata:0x587500 DATA XREF: mail_filter_asp+0x9c

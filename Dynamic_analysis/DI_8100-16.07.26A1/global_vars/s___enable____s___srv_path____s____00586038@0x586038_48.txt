@@ -1,0 +1,23 @@
+Variable: s_{"enable":"%s","srv_path":"%s","_00586038
+Address:  0x586038
+Segment:  .rodata
+Size:     48 bytes
+--------------------
+
+Definition:
+.rodata:0x586038 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: url_update_data (0x482a54)
+    Xref:     0x482b1c
+    Disasm: _addiu a1,a1,0x6038
+
+    Function: thd_update_data (0x450f50)
+    Xref:     0x451018
+    Disasm: _addiu a1,a1,0x6038
+
+[*] All References (Address only):
+    .rodata:0x586038 DATA XREF: url_update_data+0xc8
+    .rodata:0x586038 DATA XREF: thd_update_data+0xc8

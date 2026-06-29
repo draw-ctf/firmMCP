@@ -1,0 +1,29 @@
+Variable: s_yyxz_chat_00583644
+Address:  0x583644
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x583644 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: restart_yyxz (0x438f70)
+    Xref:     0x438fdc
+    Disasm: sw a1,0x17c0(sp)
+
+    Function: restart_yyxz (0x438f70)
+    Xref:     0x439054
+    Disasm: _lw a0,0x17a8(v0)
+
+    Function: restart_yyxz (0x438f70)
+    Xref:     0x43900c
+    Disasm: lw v0,0x17c0(sp)
+
+[*] All References (Address only):
+    .rodata:0x583644 DATA XREF: restart_yyxz+0x6c
+    .rodata:0x583644 DATA XREF: restart_yyxz+0xe4
+    .rodata:0x583644 DATA XREF: restart_yyxz+0x9c
+    .rodata:0x583644 DATA XREF: 0x5d4848

@@ -1,0 +1,18 @@
+Variable: s_AutoChannelSelect_0058a0e0
+Address:  0x58a0e0
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x58a0e0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x478f34
+    Disasm: _addiu a0,a0,-0x5f20
+
+[*] All References (Address only):
+    .rodata:0x58a0e0 DATA XREF: FUN_00478774+0x7c0

@@ -1,0 +1,18 @@
+Variable: s_ct_udp_wait_tm2_00582cb0
+Address:  0x582cb0
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x582cb0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043085c (0x43085c)
+    Xref:     0x430c08
+    Disasm: _addiu a1,a1,0x2cb0
+
+[*] All References (Address only):
+    .rodata:0x582cb0 DATA XREF: FUN_0043085c+0x3ac

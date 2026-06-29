@@ -1,0 +1,18 @@
+Variable: s_up_fast_0058293c
+Address:  0x58293c
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x58293c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: qos_asp (0x42fc90)
+    Xref:     0x4304f0
+    Disasm: _addiu a1,v0,0x293c
+
+[*] All References (Address only):
+    .rodata:0x58293c DATA XREF: qos_asp+0x860

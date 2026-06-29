@@ -1,0 +1,23 @@
+Variable: DAT_005843e4
+Address:  0x5843e4
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x5843e4 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: saveparm_usb_asp (0x440a60)
+    Xref:     0x440acc
+    Disasm: lw a2,0xc(v0)
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x440fdc
+    Disasm: lw a2,0xc(v0)
+
+[*] All References (Address only):
+    .rodata:0x5843e4 DATA XREF: saveparm_usb_asp+0x6c
+    .rodata:0x5843e4 DATA XREF: restore_usb_cgi+0x84

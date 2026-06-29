@@ -1,0 +1,19 @@
+Variable: s_WscMode=2_0058ac58
+Address:  0x58ac58
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x58ac58 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: WPSAPPBCStartAll (0x47eed4)
+    Xref:     0x47ef60
+    Disasm: sw t1,0x24(sp)
+
+[*] All References (Address only):
+    .rodata:0x58ac58 DATA XREF: WPSAPPBCStartAll+0x8c
+    .rodata:0x58ac58 DATA XREF: 0x5d4d68

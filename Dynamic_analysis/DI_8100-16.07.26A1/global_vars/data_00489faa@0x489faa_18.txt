@@ -1,0 +1,13 @@
+Variable: data_00489faa
+Address:  0x489faa
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x489faa .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

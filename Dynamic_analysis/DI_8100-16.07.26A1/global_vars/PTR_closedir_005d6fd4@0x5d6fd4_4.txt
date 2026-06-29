@@ -1,0 +1,23 @@
+Variable: PTR_closedir_005d6fd4
+Address:  0x5d6fd4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6fd4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: chk_qq_data (0x467e1c)
+    Xref:     0x467fa8
+    Disasm: lw t9,-0x7e4c(gp)
+
+    Function: httpd_send_usb_file (0x410780)
+    Xref:     0x410b18
+    Disasm: lw t9,-0x7e4c(gp)
+
+[*] All References (Address only):
+    .got:0x5d6fd4 DATA XREF: chk_qq_data+0x18c
+    .got:0x5d6fd4 DATA XREF: httpd_send_usb_file+0x398

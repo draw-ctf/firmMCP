@@ -1,0 +1,18 @@
+Variable: PTR_user_delall_005d7a4c
+Address:  0x5d7a4c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7a4c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: user_asp (0x44923c)
+    Xref:     0x4497c0
+    Disasm: lw t9,-0x73d4(gp)
+
+[*] All References (Address only):
+    .got:0x5d7a4c DATA XREF: user_asp+0x584

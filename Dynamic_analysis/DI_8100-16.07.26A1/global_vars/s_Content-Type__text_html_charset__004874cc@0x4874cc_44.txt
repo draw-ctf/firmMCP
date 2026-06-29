@@ -1,0 +1,33 @@
+Variable: s_Content-Type:_text/html;charset=_004874cc
+Address:  0x4874cc
+Segment:  .rodata
+Size:     44 bytes
+--------------------
+
+Definition:
+.rodata:0x4874cc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x4101c0
+    Disasm: lw v0,0x0(a3)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x410080
+    Disasm: lw v0,0x0(a3)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40fff0
+    Disasm: lw v0,0x0(a3)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x410130
+    Disasm: lw v0,0x0(a3)
+
+[*] All References (Address only):
+    .rodata:0x4874cc DATA XREF: httpd_cgi_ret+0xbcc
+    .rodata:0x4874cc DATA XREF: httpd_cgi_ret+0xa8c
+    .rodata:0x4874cc DATA XREF: httpd_cgi_ret+0x9fc
+    .rodata:0x4874cc DATA XREF: httpd_cgi_ret+0xb3c

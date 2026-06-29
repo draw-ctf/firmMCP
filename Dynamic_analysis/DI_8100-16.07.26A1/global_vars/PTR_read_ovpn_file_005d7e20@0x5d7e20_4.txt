@@ -1,0 +1,28 @@
+Variable: PTR_read_ovpn_file_005d7e20
+Address:  0x5d7e20
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7e20 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: sys_log_data (0x453ef8)
+    Xref:     0x454484
+    Disasm: lw t9,-0x7000(gp)
+
+    Function: sys_log_data (0x453ef8)
+    Xref:     0x454568
+    Disasm: lw t9,-0x7000(gp)
+
+    Function: sys_log_data (0x453ef8)
+    Xref:     0x45458c
+    Disasm: lw t9,-0x7000(gp)
+
+[*] All References (Address only):
+    .got:0x5d7e20 DATA XREF: sys_log_data+0x58c
+    .got:0x5d7e20 DATA XREF: sys_log_data+0x670
+    .got:0x5d7e20 DATA XREF: sys_log_data+0x694

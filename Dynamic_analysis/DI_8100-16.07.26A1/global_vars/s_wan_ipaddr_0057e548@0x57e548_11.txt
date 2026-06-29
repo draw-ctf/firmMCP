@@ -1,0 +1,28 @@
+Variable: s_wan_ipaddr_0057e548
+Address:  0x57e548
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x57e548 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: jhl_nat_onebyone_del_iface (0x421f44)
+    Xref:     0x4220e4
+    Disasm: _addiu a0,a0,-0x1ab8
+
+    Function: FUN_0041a3c4 (0x41a3c4)
+    Xref:     0x41a504
+    Disasm: _addiu a0,a0,-0x1ab8
+
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418b24
+    Disasm: _addiu a0,a0,-0x1ab8
+
+[*] All References (Address only):
+    .rodata:0x57e548 DATA XREF: jhl_nat_onebyone_del_iface+0x1a0
+    .rodata:0x57e548 DATA XREF: FUN_0041a3c4+0x140
+    .rodata:0x57e548 DATA XREF: state_view_data+0x344

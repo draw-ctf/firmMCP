@@ -1,0 +1,18 @@
+Variable: s_tcp_waiting_en_00582c00
+Address:  0x582c00
+Segment:  .rodata
+Size:     15 bytes
+--------------------
+
+Definition:
+.rodata:0x582c00 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043085c (0x43085c)
+    Xref:     0x430a9c
+    Disasm: _addiu a1,a1,0x2c00
+
+[*] All References (Address only):
+    .rodata:0x582c00 DATA XREF: FUN_0043085c+0x240

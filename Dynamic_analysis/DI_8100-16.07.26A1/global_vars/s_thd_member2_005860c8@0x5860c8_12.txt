@@ -1,0 +1,53 @@
+Variable: s_thd_member2_005860c8
+Address:  0x5860c8
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x5860c8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: thd_member_asp2 (0x452120)
+    Xref:     0x452354
+    Disasm: addiu a0,a0,0x60c8
+
+    Function: thd_member_asp2 (0x452120)
+    Xref:     0x4525e4
+    Disasm: addiu a0,a0,0x60c8
+
+    Function: thd_member_get_file (0x452674)
+    Xref:     0x45279c
+    Disasm: _addiu a0,a0,0x60c8
+
+    Function: thd_member_data (0x45160c)
+    Xref:     0x451690
+    Disasm: _addiu a0,a0,0x60c8
+
+    Function: thd_memberfile_cgi (0x452a20)
+    Xref:     0x452c18
+    Disasm: addiu a0,a0,0x60c8
+
+    Function: thd_memberfile_cgi (0x452a20)
+    Xref:     0x452df8
+    Disasm: addiu a0,a0,0x60c8
+
+    Function: thd_member_asp (0x451be0)
+    Xref:     0x451e44
+    Disasm: addiu a0,a0,0x60c8
+
+    Function: thd_member_asp (0x451be0)
+    Xref:     0x4520bc
+    Disasm: addiu a0,a0,0x60c8
+
+[*] All References (Address only):
+    .rodata:0x5860c8 DATA XREF: thd_member_asp2+0x234
+    .rodata:0x5860c8 DATA XREF: thd_member_asp2+0x4c4
+    .rodata:0x5860c8 DATA XREF: thd_member_get_file+0x128
+    .rodata:0x5860c8 DATA XREF: thd_member_data+0x84
+    .rodata:0x5860c8 DATA XREF: thd_memberfile_cgi+0x1f8
+    .rodata:0x5860c8 DATA XREF: thd_memberfile_cgi+0x3d8
+    .rodata:0x5860c8 DATA XREF: thd_member_asp+0x264
+    .rodata:0x5860c8 DATA XREF: thd_member_asp+0x4dc

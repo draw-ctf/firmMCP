@@ -1,0 +1,13 @@
+Variable: ElfComment[69]
+Address:  0x265
+Segment:  .comment
+Size:     17 bytes
+--------------------
+
+Definition:
+.comment:0x265 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

@@ -1,0 +1,23 @@
+Variable: PTR_tggl_data_005d8040
+Address:  0x5d8040
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8040 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: tggl_asp (0x426ee4)
+    Xref:     0x427260
+    Disasm: _lw t9,-0x6de0(gp)
+
+    Function: tggl_asp (0x426ee4)
+    Xref:     0x42728c
+    Disasm: lw t9,-0x6de0(gp)
+
+[*] All References (Address only):
+    .got:0x5d8040 DATA XREF: tggl_asp+0x37c
+    .got:0x5d8040 DATA XREF: tggl_asp+0x3a8

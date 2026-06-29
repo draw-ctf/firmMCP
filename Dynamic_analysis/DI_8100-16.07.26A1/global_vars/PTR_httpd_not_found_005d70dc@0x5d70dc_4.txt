@@ -1,0 +1,33 @@
+Variable: PTR_httpd_not_found_005d70dc
+Address:  0x5d70dc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d70dc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_file (0x410c48)
+    Xref:     0x410db8
+    Disasm: lw v0,-0x7d44(gp)
+
+    Function: httpd_send_file (0x410c48)
+    Xref:     0x410df0
+    Disasm: _lw v0,-0x7d44(gp)
+
+    Function: tgfile_htm (0x426964)
+    Xref:     0x4269fc
+    Disasm: lw v0,-0x7d44(gp)
+
+    Function: httpd_dowith_post (0x40e1c8)
+    Xref:     0x40e2c4
+    Disasm: lw v0,-0x7d44(gp)
+
+[*] All References (Address only):
+    .got:0x5d70dc DATA XREF: httpd_send_file+0x170
+    .got:0x5d70dc DATA XREF: httpd_send_file+0x1a8
+    .got:0x5d70dc DATA XREF: tgfile_htm+0x98
+    .got:0x5d70dc DATA XREF: httpd_dowith_post+0xfc

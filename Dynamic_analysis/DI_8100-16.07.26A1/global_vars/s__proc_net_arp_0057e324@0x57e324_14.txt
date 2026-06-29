@@ -1,0 +1,18 @@
+Variable: s_/proc/net/arp_0057e324
+Address:  0x57e324
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x57e324 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: get_client_info (0x417d2c)
+    Xref:     0x417d74
+    Disasm: addiu a0,a0,-0x1cdc
+
+[*] All References (Address only):
+    .rodata:0x57e324 DATA XREF: get_client_info+0x48

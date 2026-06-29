@@ -1,0 +1,23 @@
+Variable: PTR_cookie_realm_005d7658
+Address:  0x5d7658
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7658 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_cgi_user_check_admin (0x416d14)
+    Xref:     0x416e14
+    Disasm: lw a0,-0x77c8(gp)
+
+    Function: httpd_cgi_user_check_admin (0x416d14)
+    Xref:     0x416e8c
+    Disasm: lw v0,-0x77c8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7658 DATA XREF: httpd_cgi_user_check_admin+0x100
+    .got:0x5d7658 DATA XREF: httpd_cgi_user_check_admin+0x178

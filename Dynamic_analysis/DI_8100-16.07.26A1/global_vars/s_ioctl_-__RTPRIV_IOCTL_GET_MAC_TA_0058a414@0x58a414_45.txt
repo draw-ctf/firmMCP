@@ -1,0 +1,18 @@
+Variable: s_ioctl_->_RTPRIV_IOCTL_GET_MAC_TA_0058a414
+Address:  0x58a414
+Segment:  .rodata
+Size:     45 bytes
+--------------------
+
+Definition:
+.rodata:0x58a414 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: arp_getWlanStaInfo (0x47b2f4)
+    Xref:     0x47b520
+    Disasm: addiu a0,a0,-0x5bec
+
+[*] All References (Address only):
+    .rodata:0x58a414 DATA XREF: arp_getWlanStaInfo+0x22c

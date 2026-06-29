@@ -1,0 +1,18 @@
+Variable: PTR_s_yyxz_proxy_005d4854
+Address:  0x5d4854
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d4854 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: restart_yyxz (0x438f70)
+    Xref:     0x438fcc
+    Disasm: lw a2,0xc(v0)
+
+[*] All References (Address only):
+    .data:0x5d4854 DATA XREF: restart_yyxz+0x5c

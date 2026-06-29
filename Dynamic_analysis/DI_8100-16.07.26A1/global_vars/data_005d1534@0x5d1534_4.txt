@@ -1,0 +1,13 @@
+Variable: data_005d1534
+Address:  0x5d1534
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d1534 .ptr 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

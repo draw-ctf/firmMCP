@@ -1,0 +1,78 @@
+Variable: PTR_strncmp_005d7898
+Address:  0x5d7898
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7898 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_file (0x410c48)
+    Xref:     0x410d78
+    Disasm: lw t9,-0x7588(gp)
+
+    Function: httpd_send_file (0x410c48)
+    Xref:     0x410d9c
+    Disasm: lw t9,-0x7588(gp)
+
+    Function: wan_3g_set (0x455c78)
+    Xref:     0x455f60
+    Disasm: lw t9,-0x7588(gp)
+
+    Function: wan_3g_set (0x455c78)
+    Xref:     0x455ff4
+    Disasm: lw t9,-0x7588(gp)
+
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b3b8
+    Disasm: lw t9,-0x7588(gp)
+
+    Function: export_read_log_file_pg2 (0x458cb8)
+    Xref:     0x458d54
+    Disasm: lw t9,-0x7588(gp)
+
+    Function: httpd_send_auth_pic_file (0x410534)
+    Xref:     0x410588
+    Disasm: lw t9,-0x7588(gp)
+
+    Function: httpd_send_big_file (0x40e9d0)
+    Xref:     0x40ea4c
+    Disasm: _lw t9,-0x7588(gp)
+
+    Function: httpd_dowith_get (0x410e48)
+    Xref:     0x410f00
+    Disasm: lw t9,-0x7588(gp)
+
+    Function: spqos_cgi (0x437620)
+    Xref:     0x43781c
+    Disasm: lw t9,-0x7588(gp)
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x478f10
+    Disasm: lw t9,-0x7588(gp)
+
+    Function: FUN_0040d3b0 (0x40d3b0)
+    Xref:     0x40d458
+    Disasm: _lw t9,-0x7588(gp)
+
+    Function: FUN_0040d3b0 (0x40d3b0)
+    Xref:     0x40d478
+    Disasm: _lw t9,-0x7588(gp)
+
+[*] All References (Address only):
+    .got:0x5d7898 DATA XREF: httpd_send_file+0x130
+    .got:0x5d7898 DATA XREF: httpd_send_file+0x154
+    .got:0x5d7898 DATA XREF: wan_3g_set+0x2e8
+    .got:0x5d7898 DATA XREF: wan_3g_set+0x37c
+    .got:0x5d7898 DATA XREF: rzgl_asp+0x3b8
+    .got:0x5d7898 DATA XREF: export_read_log_file_pg2+0x9c
+    .got:0x5d7898 DATA XREF: httpd_send_auth_pic_file+0x54
+    .got:0x5d7898 DATA XREF: httpd_send_big_file+0x7c
+    .got:0x5d7898 DATA XREF: httpd_dowith_get+0xb8
+    .got:0x5d7898 DATA XREF: spqos_cgi+0x1fc
+    .got:0x5d7898 DATA XREF: FUN_00478774+0x79c
+    .got:0x5d7898 DATA XREF: FUN_0040d3b0+0xa8
+    .got:0x5d7898 DATA XREF: FUN_0040d3b0+0xc8

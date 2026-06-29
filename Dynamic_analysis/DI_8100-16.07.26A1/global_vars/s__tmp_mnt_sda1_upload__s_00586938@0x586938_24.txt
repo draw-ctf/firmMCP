@@ -1,0 +1,23 @@
+Variable: s_/tmp/mnt/sda1/upload/%s_00586938
+Address:  0x586938
+Segment:  .rodata
+Size:     24 bytes
+--------------------
+
+Definition:
+.rodata:0x586938 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x457550
+    Disasm: addiu a2,a2,0x6938
+
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x4579f0
+    Disasm: addiu a2,a2,0x6938
+
+[*] All References (Address only):
+    .rodata:0x586938 DATA XREF: usb_upload_do_rcv+0x2f8
+    .rodata:0x586938 DATA XREF: usb_upload_do_rcv+0x798

@@ -1,0 +1,18 @@
+Variable: PTR___uClibc_main_005d770c
+Address:  0x5d770c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d770c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: entry (0x40c2e0)
+    Xref:     0x40c328
+    Disasm: lw t9,-0x7714(gp)
+
+[*] All References (Address only):
+    .got:0x5d770c DATA XREF: entry+0x48

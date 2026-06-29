@@ -1,0 +1,123 @@
+Variable: PTR_memcpy_005d8024
+Address:  0x5d8024
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8024 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_webset (0x41c430)
+    Xref:     0x41ca2c
+    Disasm: lw t9,-0x6dfc(gp)
+
+    Function: httpd_do_recv (0x4110e4)
+    Xref:     0x4116d8
+    Disasm: _lw t9,-0x6dfc(gp)
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e9e0
+    Disasm: lw t9,-0x6dfc(gp)
+
+    Function: flash_Kernel_write (0x42cd44)
+    Xref:     0x42ce58
+    Disasm: lw t9,-0x6dfc(gp)
+
+    Function: show_ipsec_status (0x46c934)
+    Xref:     0x46cc24
+    Disasm: lw t9,-0x6dfc(gp)
+
+    Function: show_ipsec_status (0x46c934)
+    Xref:     0x46cdc0
+    Disasm: lw t9,-0x6dfc(gp)
+
+    Function: show_ipsec_status (0x46c934)
+    Xref:     0x46cea4
+    Disasm: lw t9,-0x6dfc(gp)
+
+    Function: get_rcv_file_name (0x45c9f8)
+    Xref:     0x45ca68
+    Disasm: lw t9,-0x6dfc(gp)
+
+    Function: sq_cgi (0x4501f0)
+    Xref:     0x45032c
+    Disasm: lw t9,-0x6dfc(gp)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40ff7c
+    Disasm: _lw t9,-0x6dfc(gp)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40fd48
+    Disasm: _lw t9,-0x6dfc(gp)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40fb4c
+    Disasm: _lw t9,-0x6dfc(gp)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40f92c
+    Disasm: _lw t9,-0x6dfc(gp)
+
+    Function: get_usb_mount_dir (0x4691b8)
+    Xref:     0x4693f8
+    Disasm: lw t9,-0x6dfc(gp)
+
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x4575e0
+    Disasm: lw t9,-0x6dfc(gp)
+
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x457644
+    Disasm: lw t9,-0x6dfc(gp)
+
+    Function: usb_upload_do_rcv (0x457258)
+    Xref:     0x457b2c
+    Disasm: lw t9,-0x6dfc(gp)
+
+    Function: do_file (0x424a28)
+    Xref:     0x424abc
+    Disasm: lw t9,-0x6dfc(gp)
+
+    Function: httpd_send_html_file (0x411afc)
+    Xref:     0x411d5c
+    Disasm: lw t9,-0x6dfc(gp)
+
+    Function: httpd_send_data_alloc (0x40cef8)
+    Xref:     0x40cfac
+    Disasm: lw t9,-0x6dfc(gp)
+
+    Function: flash_Uboot_write (0x42d35c)
+    Xref:     0x42d488
+    Disasm: lw t9,-0x6dfc(gp)
+
+    Function: httpd_send_mime_file (0x4117d8)
+    Xref:     0x411a60
+    Disasm: lw t9,-0x6dfc(gp)
+
+[*] All References (Address only):
+    .got:0x5d8024 DATA XREF: wan_webset+0x5fc
+    .got:0x5d8024 DATA XREF: httpd_do_recv+0x5f4
+    .got:0x5d8024 DATA XREF: FUN_0047e48c+0x554
+    .got:0x5d8024 DATA XREF: flash_Kernel_write+0x114
+    .got:0x5d8024 DATA XREF: show_ipsec_status+0x2f0
+    .got:0x5d8024 DATA XREF: show_ipsec_status+0x48c
+    .got:0x5d8024 DATA XREF: show_ipsec_status+0x570
+    .got:0x5d8024 DATA XREF: get_rcv_file_name+0x70
+    .got:0x5d8024 DATA XREF: sq_cgi+0x13c
+    .got:0x5d8024 DATA XREF: httpd_cgi_ret+0x988
+    .got:0x5d8024 DATA XREF: httpd_cgi_ret+0x754
+    .got:0x5d8024 DATA XREF: httpd_cgi_ret+0x558
+    .got:0x5d8024 DATA XREF: httpd_cgi_ret+0x338
+    .got:0x5d8024 DATA XREF: get_usb_mount_dir+0x240
+    .got:0x5d8024 DATA XREF: usb_upload_do_rcv+0x388
+    .got:0x5d8024 DATA XREF: usb_upload_do_rcv+0x3ec
+    .got:0x5d8024 DATA XREF: usb_upload_do_rcv+0x8d4
+    .got:0x5d8024 DATA XREF: do_file+0x94
+    .got:0x5d8024 DATA XREF: httpd_send_html_file+0x260
+    .got:0x5d8024 DATA XREF: httpd_send_data_alloc+0xb4
+    .got:0x5d8024 DATA XREF: flash_Uboot_write+0x12c
+    .got:0x5d8024 DATA XREF: httpd_send_mime_file+0x288

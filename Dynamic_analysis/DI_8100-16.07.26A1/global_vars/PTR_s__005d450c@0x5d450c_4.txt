@@ -1,0 +1,18 @@
+Variable: PTR_s__005d450c
+Address:  0x5d450c
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d450c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: router_data (0x420e0c)
+    Xref:     0x420e5c
+    Disasm: lw a1,0x8(v0)
+
+[*] All References (Address only):
+    .data:0x5d450c DATA XREF: router_data+0x50

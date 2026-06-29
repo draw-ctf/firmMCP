@@ -1,0 +1,23 @@
+Variable: PTR___register_frame_info_005d6f50
+Address:  0x5d6f50
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6f50 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0040c410 (0x40c410)
+    Xref:     0x40c428
+    Disasm: lw v0,-0x7ed0(gp)
+
+    Function: FUN_0040c410 (0x40c410)
+    Xref:     0x40c44c
+    Disasm: lw t9,-0x7ed0(gp)
+
+[*] All References (Address only):
+    .got:0x5d6f50 DATA XREF: FUN_0040c410+0x18
+    .got:0x5d6f50 DATA XREF: FUN_0040c410+0x3c

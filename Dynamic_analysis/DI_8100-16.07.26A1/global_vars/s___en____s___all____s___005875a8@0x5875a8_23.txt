@@ -1,0 +1,18 @@
+Variable: s_{"en":"%s","all":"%s"}_005875a8
+Address:  0x5875a8
+Segment:  .rodata
+Size:     23 bytes
+--------------------
+
+Definition:
+.rodata:0x5875a8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mail_white_list_data (0x45e77c)
+    Xref:     0x45e7f4
+    Disasm: _addiu a1,a1,0x75a8
+
+[*] All References (Address only):
+    .rodata:0x5875a8 DATA XREF: mail_white_list_data+0x78

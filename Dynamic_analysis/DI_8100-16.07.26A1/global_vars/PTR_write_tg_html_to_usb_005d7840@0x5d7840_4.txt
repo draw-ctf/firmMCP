@@ -1,0 +1,48 @@
+Variable: PTR_write_tg_html_to_usb_005d7840
+Address:  0x5d7840
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7840 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: installfile_cgi (0x44bc2c)
+    Xref:     0x44bd5c
+    Disasm: lw t9,-0x75e0(gp)
+
+    Function: tongguang_cgi (0x44ecf8)
+    Xref:     0x44ee28
+    Disasm: lw t9,-0x75e0(gp)
+
+    Function: ddate_notifyfile_cgi (0x44c8a0)
+    Xref:     0x44c9d0
+    Disasm: lw t9,-0x75e0(gp)
+
+    Function: ddatefile_cgi (0x44c570)
+    Xref:     0x44c6a0
+    Disasm: lw t9,-0x75e0(gp)
+
+    Function: tgfile_cgi (0x42759c)
+    Xref:     0x4276ec
+    Disasm: lw t9,-0x75e0(gp)
+
+    Function: webauthfile_cgi (0x44ba68)
+    Xref:     0x44bb98
+    Disasm: lw t9,-0x75e0(gp)
+
+    Function: flow_warn_file_cgi (0x44c304)
+    Xref:     0x44c434
+    Disasm: lw t9,-0x75e0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7840 DATA XREF: installfile_cgi+0x130
+    .got:0x5d7840 DATA XREF: tongguang_cgi+0x130
+    .got:0x5d7840 DATA XREF: ddate_notifyfile_cgi+0x130
+    .got:0x5d7840 DATA XREF: ddatefile_cgi+0x130
+    .got:0x5d7840 DATA XREF: tgfile_cgi+0x150
+    .got:0x5d7840 DATA XREF: webauthfile_cgi+0x130
+    .got:0x5d7840 DATA XREF: flow_warn_file_cgi+0x130

@@ -1,0 +1,18 @@
+Variable: s_/etc/mrcl/wangtong.txt_00581070
+Address:  0x581070
+Segment:  .rodata
+Size:     23 bytes
+--------------------
+
+Definition:
+.rodata:0x581070 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wangtong_txt (0x428598)
+    Xref:     0x4285b4
+    Disasm: _addiu a1,a1,0x1070
+
+[*] All References (Address only):
+    .rodata:0x581070 DATA XREF: wangtong_txt+0x1c

@@ -1,0 +1,33 @@
+Variable: PTR_localtime_005d76a0
+Address:  0x5d76a0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d76a0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: base_ddns_data (0x41ec8c)
+    Xref:     0x41f630
+    Disasm: lw t9,-0x7780(gp)
+
+    Function: base_ddns_data (0x41ec8c)
+    Xref:     0x41f718
+    Disasm: _lw t9,-0x7780(gp)
+
+    Function: asp_time (0x418128)
+    Xref:     0x418168
+    Disasm: lw t9,-0x7780(gp)
+
+    Function: httpd_send_usb_file (0x410780)
+    Xref:     0x410a90
+    Disasm: _lw t9,-0x7780(gp)
+
+[*] All References (Address only):
+    .got:0x5d76a0 DATA XREF: base_ddns_data+0x9a4
+    .got:0x5d76a0 DATA XREF: base_ddns_data+0xa8c
+    .got:0x5d76a0 DATA XREF: asp_time+0x40
+    .got:0x5d76a0 DATA XREF: httpd_send_usb_file+0x310

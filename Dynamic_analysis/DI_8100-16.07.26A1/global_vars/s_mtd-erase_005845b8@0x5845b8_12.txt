@@ -1,0 +1,19 @@
+Variable: s_mtd-erase_005845b8
+Address:  0x5845b8
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x5845b8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: defaults_asp_timer_fun (0x4426c0)
+    Xref:     0x442770
+    Disasm: _sw v0,0x28(sp)
+
+[*] All References (Address only):
+    .rodata:0x5845b8 DATA XREF: defaults_asp_timer_fun+0xb0
+    .rodata:0x5845b8 DATA XREF: 0x5d48f0

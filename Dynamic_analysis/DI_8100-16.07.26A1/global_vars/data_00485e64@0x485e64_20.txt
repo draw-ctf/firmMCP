@@ -1,0 +1,13 @@
+Variable: data_00485e64
+Address:  0x485e64
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x485e64 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

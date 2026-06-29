@@ -1,0 +1,18 @@
+Variable: s_zc_en_00587c94
+Address:  0x587c94
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x587c94 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mr_asp (0x464530)
+    Xref:     0x465200
+    Disasm: _addiu a1,v1,0x7c94
+
+[*] All References (Address only):
+    .rodata:0x587c94 DATA XREF: mr_asp+0xcd0

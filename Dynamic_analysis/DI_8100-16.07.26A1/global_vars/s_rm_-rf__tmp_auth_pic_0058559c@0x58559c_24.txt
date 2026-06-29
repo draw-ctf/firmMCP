@@ -1,0 +1,23 @@
+Variable: s_rm_-rf_/tmp/auth_pic_0058559c
+Address:  0x58559c
+Segment:  .rodata
+Size:     24 bytes
+--------------------
+
+Definition:
+.rodata:0x58559c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: filegl_asp (0x44ca64)
+    Xref:     0x44cbf8
+    Disasm: _addiu a0,a0,0x559c
+
+    Function: FUN_0045cac8 (0x45cac8)
+    Xref:     0x45cbf8
+    Disasm: _addiu a0,a0,0x559c
+
+[*] All References (Address only):
+    .rodata:0x58559c DATA XREF: filegl_asp+0x194
+    .rodata:0x58559c DATA XREF: FUN_0045cac8+0x130

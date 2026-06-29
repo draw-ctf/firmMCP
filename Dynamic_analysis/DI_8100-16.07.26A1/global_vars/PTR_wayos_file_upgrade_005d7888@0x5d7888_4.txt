@@ -1,0 +1,18 @@
+Variable: PTR_wayos_file_upgrade_005d7888
+Address:  0x5d7888
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7888 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: upgrade_filter_cgi (0x45f4d4)
+    Xref:     0x45f6fc
+    Disasm: lw t9,-0x7598(gp)
+
+[*] All References (Address only):
+    .got:0x5d7888 DATA XREF: upgrade_filter_cgi+0x228

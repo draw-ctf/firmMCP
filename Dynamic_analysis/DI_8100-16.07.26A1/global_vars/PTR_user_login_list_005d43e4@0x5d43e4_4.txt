@@ -1,0 +1,58 @@
+Variable: PTR_user_login_list_005d43e4
+Address:  0x5d43e4
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d43e4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: jhl_user_login_add (0x415564)
+    Xref:     0x415698
+    Disasm: sw a2,0x4(v1)
+
+    Function: jhl_user_login_add (0x415564)
+    Xref:     0x4156d8
+    Disasm: lw a2,0x4(s1)
+
+    Function: jhl_user_login_add (0x415564)
+    Xref:     0x4156e4
+    Disasm: lw a1,0x4(a2)
+
+    Function: jhl_user_login_add (0x415564)
+    Xref:     0x415700
+    Disasm: sw a1,0x4(a0)
+
+    Function: jhl_user_login_add (0x415564)
+    Xref:     0x415708
+    Disasm: sw v0,0x4(a2)
+
+    Function: jhl_user_login_init (0x41523c)
+    Xref:     0x4153cc
+    Disasm: sw a0,0x4(v1)
+
+    Function: weblogin_asp (0x41573c)
+    Xref:     0x41578c
+    Disasm: lw v1,0x4(v0)
+
+    Function: weblogin_asp (0x41573c)
+    Xref:     0x4157a0
+    Disasm: sw v1,0x4(s0)
+
+    Function: weblogin_asp (0x41573c)
+    Xref:     0x4157ac
+    Disasm: _sw s2,0x4(v0)
+
+[*] All References (Address only):
+    .data:0x5d43e4 DATA XREF: jhl_user_login_add+0x134
+    .data:0x5d43e4 DATA XREF: jhl_user_login_add+0x174
+    .data:0x5d43e4 DATA XREF: jhl_user_login_add+0x180
+    .data:0x5d43e4 DATA XREF: jhl_user_login_add+0x19c
+    .data:0x5d43e4 DATA XREF: jhl_user_login_add+0x1a4
+    .data:0x5d43e4 DATA XREF: jhl_user_login_init+0x190
+    .data:0x5d43e4 DATA XREF: weblogin_asp+0x50
+    .data:0x5d43e4 DATA XREF: weblogin_asp+0x64
+    .data:0x5d43e4 DATA XREF: weblogin_asp+0x70

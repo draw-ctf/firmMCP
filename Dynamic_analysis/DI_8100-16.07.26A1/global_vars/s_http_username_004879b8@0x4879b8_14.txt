@@ -1,0 +1,34 @@
+Variable: s_http_username_004879b8
+Address:  0x4879b8
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x4879b8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: huser_asp (0x4198ac)
+    Xref:     0x4198fc
+    Disasm: _addiu a1,a1,0x79b8
+
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x412e3c
+    Disasm: _addiu a0,a0,0x79b8
+
+    Function: webgl_data (0x419354)
+    Xref:     0x4193b4
+    Disasm: sw a1,0xc(a3)
+
+    Function: usb_paswd_asp (0x455754)
+    Xref:     0x455820
+    Disasm: _addiu a0,a0,0x79b8
+
+[*] All References (Address only):
+    .rodata:0x4879b8 DATA XREF: huser_asp+0x50
+    .rodata:0x4879b8 DATA XREF: set_jhttpd_info+0xd0
+    .rodata:0x4879b8 DATA XREF: webgl_data+0x60
+    .rodata:0x4879b8 DATA XREF: usb_paswd_asp+0xcc
+    .rodata:0x4879b8 DATA XREF: 0x5d443c

@@ -1,0 +1,23 @@
+Variable: PTR_rj_read_log_file_005d8270
+Address:  0x5d8270
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8270 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042c388 (0x42c388)
+    Xref:     0x42c3d8
+    Disasm: lw t9,-0x6bb0(gp)
+
+    Function: FUN_0042c388 (0x42c388)
+    Xref:     0x42c420
+    Disasm: lw t9,-0x6bb0(gp)
+
+[*] All References (Address only):
+    .got:0x5d8270 DATA XREF: FUN_0042c388+0x50
+    .got:0x5d8270 DATA XREF: FUN_0042c388+0x98

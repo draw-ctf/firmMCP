@@ -1,0 +1,18 @@
+Variable: s_get_wsc_profile_0058a864
+Address:  0x58a864
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x58a864 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: getCurrentWscProfile (0x47ddf8)
+    Xref:     0x47de54
+    Disasm: lw v1,-0x579c(v0)
+
+[*] All References (Address only):
+    .rodata:0x58a864 DATA XREF: getCurrentWscProfile+0x5c

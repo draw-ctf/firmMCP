@@ -1,0 +1,33 @@
+Variable: s_portforward_005803c0
+Address:  0x5803c0
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x5803c0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00421804 (0x421804)
+    Xref:     0x421858
+    Disasm: addiu a0,a0,0x3c0
+
+    Function: FUN_00421594 (0x421594)
+    Xref:     0x421640
+    Disasm: addiu a0,s5,0x3c0
+
+    Function: FUN_00421594 (0x421594)
+    Xref:     0x4216cc
+    Disasm: addiu a0,s5,0x3c0
+
+    Function: nat_base_data (0x42127c)
+    Xref:     0x421304
+    Disasm: _addiu a0,a0,0x3c0
+
+[*] All References (Address only):
+    .rodata:0x5803c0 DATA XREF: FUN_00421804+0x54
+    .rodata:0x5803c0 DATA XREF: FUN_00421594+0xac
+    .rodata:0x5803c0 DATA XREF: FUN_00421594+0x138
+    .rodata:0x5803c0 DATA XREF: nat_base_data+0x88

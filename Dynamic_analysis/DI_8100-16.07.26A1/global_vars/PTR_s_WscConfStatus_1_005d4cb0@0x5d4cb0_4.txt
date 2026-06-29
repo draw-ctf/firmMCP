@@ -1,0 +1,18 @@
+Variable: PTR_s_WscConfStatus=1_005d4cb0
+Address:  0x5d4cb0
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d4cb0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: WPSRestart (0x478424)
+    Xref:     0x4786c8
+    Disasm: lw a3,0xc(v0)
+
+[*] All References (Address only):
+    .data:0x5d4cb0 DATA XREF: WPSRestart+0x2a4

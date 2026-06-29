@@ -1,0 +1,63 @@
+Variable: DAT_005d1104
+Address:  0x5d1104
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d1104 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_poll (0x413864)
+    Xref:     0x413a64
+    Disasm: lw a0,0x1104(s1)
+
+    Function: httpd_poll (0x413864)
+    Xref:     0x413ab4
+    Disasm: lw a0,0x1104(s1)
+
+    Function: httpd_poll_init (0x412674)
+    Xref:     0x41268c
+    Disasm: lw a0,0x1104(v0)
+
+    Function: httpd_sever_init (0x4126f0)
+    Xref:     0x412758
+    Disasm: _sw v0,0x1104(s2)
+
+    Function: httpd_sever_init (0x4126f0)
+    Xref:     0x412770
+    Disasm: lw a0,0x1104(s2)
+
+    Function: httpd_sever_init (0x4126f0)
+    Xref:     0x4127c0
+    Disasm: lw a0,0x1104(s2)
+
+    Function: httpd_sever_init (0x4126f0)
+    Xref:     0x4127dc
+    Disasm: lw a0,0x1104(s2)
+
+    Function: httpd_sever_init (0x4126f0)
+    Xref:     0x412830
+    Disasm: lw a0,0x1104(s2)
+
+    Function: exit_clean (0x4122a8)
+    Xref:     0x4122d8
+    Disasm: lw v0,0x1104(s1)
+
+    Function: exit_clean (0x4122a8)
+    Xref:     0x4122f4
+    Disasm: sw s0,0x1104(s1)
+
+[*] All References (Address only):
+    .data:0x5d1104 DATA XREF: httpd_poll+0x200
+    .data:0x5d1104 DATA XREF: httpd_poll+0x250
+    .data:0x5d1104 DATA XREF: httpd_poll_init+0x18
+    .data:0x5d1104 DATA XREF: httpd_sever_init+0x68
+    .data:0x5d1104 DATA XREF: httpd_sever_init+0x80
+    .data:0x5d1104 DATA XREF: httpd_sever_init+0xd0
+    .data:0x5d1104 DATA XREF: httpd_sever_init+0xec
+    .data:0x5d1104 DATA XREF: httpd_sever_init+0x140
+    .data:0x5d1104 DATA XREF: exit_clean+0x30
+    .data:0x5d1104 DATA XREF: exit_clean+0x4c

@@ -1,0 +1,18 @@
+Variable: s_{"status":%d,"share_enable":"%s"_00586460
+Address:  0x586460
+Segment:  .rodata
+Size:     187 bytes
+--------------------
+
+Definition:
+.rodata:0x586460 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: usb_all_data (0x454f4c)
+    Xref:     0x455268
+    Disasm: _addiu a1,a1,0x6460
+
+[*] All References (Address only):
+    .rodata:0x586460 DATA XREF: usb_all_data+0x31c

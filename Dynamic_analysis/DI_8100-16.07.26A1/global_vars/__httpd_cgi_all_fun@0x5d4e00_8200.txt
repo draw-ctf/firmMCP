@@ -1,0 +1,20 @@
+Variable: __httpd_cgi_all_fun
+Address:  0x5d4e00
+Segment:  .data
+Size:     8200 bytes
+--------------------
+
+Definition:
+.data:0x5d4e00 .byte 8200
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_file_ext_init (0x482d60)
+    Xref:     0x482da4
+    Disasm: move a0,s0
+
+[*] All References (Address only):
+    .data:0x5d4e00 DATA XREF: 0x0
+    .data:0x5d4e00 DATA XREF: 0x5d7b10
+    .data:0x5d4e00 DATA XREF: httpd_file_ext_init+0x44

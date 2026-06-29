@@ -1,0 +1,28 @@
+Variable: DAT_005875dc
+Address:  0x5875dc
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x5875dc .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0045e83c (0x45e83c)
+    Xref:     0x45ebd4
+    Disasm: lw a1,0x4(v0)
+
+    Function: urlrd_asp (0x465db8)
+    Xref:     0x466424
+    Disasm: lw a1,0x4(v0)
+
+    Function: url_member_asp (0x480a04)
+    Xref:     0x480cdc
+    Disasm: lw a1,0x4(v0)
+
+[*] All References (Address only):
+    .rodata:0x5875dc DATA XREF: FUN_0045e83c+0x398
+    .rodata:0x5875dc DATA XREF: urlrd_asp+0x66c
+    .rodata:0x5875dc DATA XREF: url_member_asp+0x2d8

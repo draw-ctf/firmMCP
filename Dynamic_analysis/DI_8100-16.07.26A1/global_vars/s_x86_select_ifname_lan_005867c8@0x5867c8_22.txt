@@ -1,0 +1,23 @@
+Variable: s_x86_select_ifname_lan_005867c8
+Address:  0x5867c8
+Segment:  .rodata
+Size:     22 bytes
+--------------------
+
+Definition:
+.rodata:0x5867c8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00456878 (0x456878)
+    Xref:     0x4569dc
+    Disasm: _move a0,s0
+
+    Function: FUN_00456878 (0x456878)
+    Xref:     0x456a04
+    Disasm: move a0,s0
+
+[*] All References (Address only):
+    .rodata:0x5867c8 DATA XREF: FUN_00456878+0x164
+    .rodata:0x5867c8 DATA XREF: FUN_00456878+0x18c

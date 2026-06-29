@@ -1,0 +1,14 @@
+Variable: s_WscMode=1_0058ad9c
+Address:  0x58ad9c
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x58ad9c .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    .rodata:0x58ad9c DATA XREF: 0x5d4de0

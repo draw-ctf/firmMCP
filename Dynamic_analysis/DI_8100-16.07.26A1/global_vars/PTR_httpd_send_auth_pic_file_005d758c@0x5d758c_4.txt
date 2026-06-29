@@ -1,0 +1,18 @@
+Variable: PTR_httpd_send_auth_pic_file_005d758c
+Address:  0x5d758c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d758c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_file (0x410c48)
+    Xref:     0x410dd8
+    Disasm: lw t9,-0x7894(gp)
+
+[*] All References (Address only):
+    .got:0x5d758c DATA XREF: httpd_send_file+0x190

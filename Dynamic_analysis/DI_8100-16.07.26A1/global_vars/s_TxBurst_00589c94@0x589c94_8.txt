@@ -1,0 +1,24 @@
+Variable: s_TxBurst_00589c94
+Address:  0x589c94
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x589c94 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x479304
+    Disasm: _addiu a1,v0,-0x636c
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x4795ac
+    Disasm: _addiu a0,v0,-0x636c
+
+[*] All References (Address only):
+    .rodata:0x589c94 DATA XREF: FUN_00478774+0xb90
+    .rodata:0x589c94 DATA XREF: FUN_00478774+0xe38
+    .rodata:0x589c94 DATA XREF: 0x5d4c54

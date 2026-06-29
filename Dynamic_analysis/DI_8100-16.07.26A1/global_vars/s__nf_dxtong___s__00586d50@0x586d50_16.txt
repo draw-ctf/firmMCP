@@ -1,0 +1,18 @@
+Variable: s_,nf_dxtong:'%s'_00586d50
+Address:  0x586d50
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x586d50 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: upgrade_filter_auto_data (0x459ad4)
+    Xref:     0x459c14
+    Disasm: _addiu a1,a1,0x6d50
+
+[*] All References (Address only):
+    .rodata:0x586d50 DATA XREF: upgrade_filter_auto_data+0x140

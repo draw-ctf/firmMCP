@@ -1,0 +1,18 @@
+Variable: PTR_mktime_005d7940
+Address:  0x5d7940
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7940 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: timeconvert (0x4476f8)
+    Xref:     0x44779c
+    Disasm: lw t9,-0x74e0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7940 DATA XREF: timeconvert+0xa4

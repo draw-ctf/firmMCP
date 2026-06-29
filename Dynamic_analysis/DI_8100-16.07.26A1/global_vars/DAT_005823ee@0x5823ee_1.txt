@@ -1,0 +1,18 @@
+Variable: DAT_005823ee
+Address:  0x5823ee
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x5823ee .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: upfile_cgi (0x42da50)
+    Xref:     0x42e098
+    Disasm: lbu t0,0x12(v0)
+
+[*] All References (Address only):
+    .rodata:0x5823ee DATA XREF: upfile_cgi+0x648

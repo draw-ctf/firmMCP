@@ -1,0 +1,18 @@
+Variable: PTR_main_005d7688
+Address:  0x5d7688
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7688 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: entry (0x40c2e0)
+    Xref:     0x40c2fc
+    Disasm: lw a0,-0x7798(gp)
+
+[*] All References (Address only):
+    .got:0x5d7688 DATA XREF: entry+0x1c

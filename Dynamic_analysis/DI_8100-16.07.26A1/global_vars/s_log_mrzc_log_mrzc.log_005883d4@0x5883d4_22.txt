@@ -1,0 +1,14 @@
+Variable: s_log/mrzc_log/mrzc.log_005883d4
+Address:  0x5883d4
+Segment:  .rodata
+Size:     22 bytes
+--------------------
+
+Definition:
+.rodata:0x5883d4 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    .rodata:0x5883d4 DATA XREF: 0x5d4b10

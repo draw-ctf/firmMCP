@@ -1,0 +1,18 @@
+Variable: s_%s|%s|%d>_00581470
+Address:  0x581470
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x581470 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: port_mode_data (0x42987c)
+    Xref:     0x429a04
+    Disasm: addiu a1,s7,0x1470
+
+[*] All References (Address only):
+    .rodata:0x581470 DATA XREF: port_mode_data+0x188

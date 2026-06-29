@@ -1,0 +1,13 @@
+Variable: data_0055fc14
+Address:  0x55fc14
+Segment:  .rodata
+Size:     58 bytes
+--------------------
+
+Definition:
+.rodata:0x55fc14 .byte 58
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

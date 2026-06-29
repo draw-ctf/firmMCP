@@ -1,0 +1,18 @@
+Variable: PTR_s_menu_lst_005d44f8
+Address:  0x5d44f8
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d44f8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042073c (0x42073c)
+    Xref:     0x420778
+    Disasm: lw v1,0x8(v0)
+
+[*] All References (Address only):
+    .data:0x5d44f8 DATA XREF: FUN_0042073c+0x3c

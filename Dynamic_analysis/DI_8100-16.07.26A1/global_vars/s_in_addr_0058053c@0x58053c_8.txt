@@ -1,0 +1,23 @@
+Variable: s_in_addr_0058053c
+Address:  0x58053c
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x58053c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: menu_nat_asp (0x4221bc)
+    Xref:     0x42227c
+    Disasm: _addiu a1,a1,0x53c
+
+    Function: FUN_00422ae0 (0x422ae0)
+    Xref:     0x422bf4
+    Disasm: _addiu a1,a1,0x53c
+
+[*] All References (Address only):
+    .rodata:0x58053c DATA XREF: menu_nat_asp+0xc0
+    .rodata:0x58053c DATA XREF: FUN_00422ae0+0x114

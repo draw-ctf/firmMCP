@@ -1,0 +1,23 @@
+Variable: s_file_exten_defact_00589684
+Address:  0x589684
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x589684 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: file_exten_data (0x4734fc)
+    Xref:     0x473544
+    Disasm: _addiu a0,a0,-0x697c
+
+    Function: file_exten_asp (0x473d78)
+    Xref:     0x474294
+    Disasm: _addiu a0,a0,-0x697c
+
+[*] All References (Address only):
+    .rodata:0x589684 DATA XREF: file_exten_data+0x48
+    .rodata:0x589684 DATA XREF: file_exten_asp+0x51c

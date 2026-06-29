@@ -1,0 +1,18 @@
+Variable: DAT_00585ee0
+Address:  0x585ee0
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x585ee0 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: sq_file_get_fun (0x45005c)
+    Xref:     0x4501d4
+    Disasm: lw v1,0x5ee0(v0)
+
+[*] All References (Address only):
+    .rodata:0x585ee0 DATA XREF: sq_file_get_fun+0x178

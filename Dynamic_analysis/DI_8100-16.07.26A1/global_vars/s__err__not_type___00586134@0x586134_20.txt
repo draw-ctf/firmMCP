@@ -1,0 +1,18 @@
+Variable: s_{err:'not_type'}_00586134
+Address:  0x586134
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x586134 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: thd_member_asp (0x451be0)
+    Xref:     0x4520f4
+    Disasm: _lw a0,0x6134(v1)
+
+[*] All References (Address only):
+    .rodata:0x586134 DATA XREF: thd_member_asp+0x514

@@ -1,0 +1,23 @@
+Variable: s_witwon_web_en_00589978
+Address:  0x589978
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x589978 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047688c (0x47688c)
+    Xref:     0x4769a4
+    Disasm: _addiu a0,a0,-0x6688
+
+    Function: FUN_00476af4 (0x476af4)
+    Xref:     0x47703c
+    Disasm: _addiu a0,a0,-0x6688
+
+[*] All References (Address only):
+    .rodata:0x589978 DATA XREF: FUN_0047688c+0x118
+    .rodata:0x589978 DATA XREF: FUN_00476af4+0x548

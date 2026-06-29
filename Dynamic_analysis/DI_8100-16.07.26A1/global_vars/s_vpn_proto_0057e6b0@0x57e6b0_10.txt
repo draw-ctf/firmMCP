@@ -1,0 +1,78 @@
+Variable: s_vpn_proto_0057e6b0
+Address:  0x57e6b0
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x57e6b0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: get_vpn_state (0x46dcdc)
+    Xref:     0x46ddb0
+    Disasm: _addiu a0,s8,-0x1950
+
+    Function: qos_data (0x42f880)
+    Xref:     0x42fa74
+    Disasm: _addiu a0,s4,-0x1950
+
+    Function: mr_data (0x463d58)
+    Xref:     0x464058
+    Disasm: addiu a0,s6,-0x1950
+
+    Function: dns_tebie_data (0x45cd80)
+    Xref:     0x45ce88
+    Disasm: _addiu a0,s3,-0x1950
+
+    Function: menu_nat_more_data (0x423664)
+    Xref:     0x423778
+    Disasm: _addiu a0,s5,-0x1950
+
+    Function: wansvpns_data (0x432a10)
+    Xref:     0x432b04
+    Disasm: _addiu a0,s4,-0x1950
+
+    Function: router_data (0x420e0c)
+    Xref:     0x420f80
+    Disasm: _addiu a0,s4,-0x1950
+
+    Function: FUN_00419aa0 (0x419aa0)
+    Xref:     0x419cf0
+    Disasm: _addiu a0,s5,-0x1950
+
+    Function: vpn_client_asp (0x46e300)
+    Xref:     0x46e55c
+    Disasm: _addiu a0,a0,-0x1950
+
+    Function: vpn_client_asp (0x46e300)
+    Xref:     0x46e62c
+    Disasm: addiu a1,v0,-0x1950
+
+    Function: spqos_data (0x4363e0)
+    Xref:     0x436530
+    Disasm: _addiu a0,s5,-0x1950
+
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418ef8
+    Disasm: _addiu a0,s3,-0x1950
+
+    Function: mrprot_data (0x462f80)
+    Xref:     0x4630cc
+    Disasm: _addiu a0,s4,-0x1950
+
+[*] All References (Address only):
+    .rodata:0x57e6b0 DATA XREF: get_vpn_state+0xd4
+    .rodata:0x57e6b0 DATA XREF: qos_data+0x1f4
+    .rodata:0x57e6b0 DATA XREF: mr_data+0x300
+    .rodata:0x57e6b0 DATA XREF: dns_tebie_data+0x108
+    .rodata:0x57e6b0 DATA XREF: menu_nat_more_data+0x114
+    .rodata:0x57e6b0 DATA XREF: wansvpns_data+0xf4
+    .rodata:0x57e6b0 DATA XREF: router_data+0x174
+    .rodata:0x57e6b0 DATA XREF: FUN_00419aa0+0x250
+    .rodata:0x57e6b0 DATA XREF: vpn_client_asp+0x25c
+    .rodata:0x57e6b0 DATA XREF: vpn_client_asp+0x32c
+    .rodata:0x57e6b0 DATA XREF: spqos_data+0x150
+    .rodata:0x57e6b0 DATA XREF: state_view_data+0x718
+    .rodata:0x57e6b0 DATA XREF: mrprot_data+0x14c

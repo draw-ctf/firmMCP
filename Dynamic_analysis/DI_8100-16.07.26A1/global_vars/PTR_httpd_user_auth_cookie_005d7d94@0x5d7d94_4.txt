@@ -1,0 +1,23 @@
+Variable: PTR_httpd_user_auth_cookie_005d7d94
+Address:  0x5d7d94
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7d94 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_check_user (0x40dfd4)
+    Xref:     0x40e02c
+    Disasm: _lw t9,-0x708c(gp)
+
+    Function: httpd_check_user (0x40dfd4)
+    Xref:     0x40e08c
+    Disasm: _lw t9,-0x708c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7d94 DATA XREF: httpd_check_user+0x58
+    .got:0x5d7d94 DATA XREF: httpd_check_user+0xb8

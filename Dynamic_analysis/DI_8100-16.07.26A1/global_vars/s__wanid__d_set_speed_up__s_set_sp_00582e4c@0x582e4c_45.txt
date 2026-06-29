@@ -1,0 +1,18 @@
+Variable: s_{wanid:%d,set_speed_up:%s,set_sp_00582e4c
+Address:  0x582e4c
+Segment:  .rodata
+Size:     45 bytes
+--------------------
+
+Definition:
+.rodata:0x582e4c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00432c30 (0x432c30)
+    Xref:     0x432ef4
+    Disasm: addiu a1,a1,0x2e4c
+
+[*] All References (Address only):
+    .rodata:0x582e4c DATA XREF: FUN_00432c30+0x2c4

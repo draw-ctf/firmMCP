@@ -1,0 +1,18 @@
+Variable: PTR_s_yyxz_chat_005d4848
+Address:  0x5d4848
+Segment:  .data
+Size:     4 bytes
+--------------------
+
+Definition:
+.data:0x5d4848 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: restart_yyxz (0x438f70)
+    Xref:     0x438fc0
+    Disasm: lw a1,0x4848(a0)
+
+[*] All References (Address only):
+    .data:0x5d4848 DATA XREF: restart_yyxz+0x50

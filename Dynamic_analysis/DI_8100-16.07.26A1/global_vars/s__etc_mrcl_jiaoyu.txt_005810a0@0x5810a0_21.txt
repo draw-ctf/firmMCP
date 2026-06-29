@@ -1,0 +1,18 @@
+Variable: s_/etc/mrcl/jiaoyu.txt_005810a0
+Address:  0x5810a0
+Segment:  .rodata
+Size:     21 bytes
+--------------------
+
+Definition:
+.rodata:0x5810a0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: jiaoyu_txt (0x4285d8)
+    Xref:     0x4285f4
+    Disasm: _addiu a1,a1,0x10a0
+
+[*] All References (Address only):
+    .rodata:0x5810a0 DATA XREF: jiaoyu_txt+0x1c

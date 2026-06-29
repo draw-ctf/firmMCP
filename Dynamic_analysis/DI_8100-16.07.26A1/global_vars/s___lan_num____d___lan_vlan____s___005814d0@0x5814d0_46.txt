@@ -1,0 +1,18 @@
+Variable: s_{"lan_num":"%d","lan_vlan":"%s",_005814d0
+Address:  0x5814d0
+Segment:  .rodata
+Size:     46 bytes
+--------------------
+
+Definition:
+.rodata:0x5814d0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: lan_vlan_asp (0x429ea8)
+    Xref:     0x42a014
+    Disasm: _addiu a1,a1,0x14d0
+
+[*] All References (Address only):
+    .rodata:0x5814d0 DATA XREF: lan_vlan_asp+0x16c

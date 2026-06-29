@@ -1,0 +1,13 @@
+Variable: ElfComment[21]
+Address:  0xb5
+Segment:  .comment
+Size:     17 bytes
+--------------------
+
+Definition:
+.comment:0xb5 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

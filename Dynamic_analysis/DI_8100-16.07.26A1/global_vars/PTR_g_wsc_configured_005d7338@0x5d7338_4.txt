@@ -1,0 +1,33 @@
+Variable: PTR_g_wsc_configured_005d7338
+Address:  0x5d7338
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7338 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: WPSRestart (0x478424)
+    Xref:     0x478688
+    Disasm: lw v1,-0x7ae8(gp)
+
+    Function: WPSRestart (0x478424)
+    Xref:     0x47872c
+    Disasm: lw v0,-0x7ae8(gp)
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e514
+    Disasm: _lw v0,-0x7ae8(gp)
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e68c
+    Disasm: lw s3,-0x7ae8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7338 DATA XREF: WPSRestart+0x264
+    .got:0x5d7338 DATA XREF: WPSRestart+0x308
+    .got:0x5d7338 DATA XREF: FUN_0047e48c+0x88
+    .got:0x5d7338 DATA XREF: FUN_0047e48c+0x200

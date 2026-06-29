@@ -1,0 +1,28 @@
+Variable: s_wan_new_proto_0057fb34
+Address:  0x57fb34
+Segment:  .rodata
+Size:     14 bytes
+--------------------
+
+Definition:
+.rodata:0x57fb34 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_webset (0x41c430)
+    Xref:     0x41cbe8
+    Disasm: _addiu a0,a0,-0x4cc
+
+    Function: get_wan_nvarms (0x41a8a4)
+    Xref:     0x41aafc
+    Disasm: _addiu a0,a0,-0x4cc
+
+    Function: start_wan_reconn_parm (0x41bf98)
+    Xref:     0x41c3b4
+    Disasm: _addiu a0,a0,-0x4cc
+
+[*] All References (Address only):
+    .rodata:0x57fb34 DATA XREF: wan_webset+0x7b8
+    .rodata:0x57fb34 DATA XREF: get_wan_nvarms+0x258
+    .rodata:0x57fb34 DATA XREF: start_wan_reconn_parm+0x41c

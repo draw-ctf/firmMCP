@@ -1,0 +1,14 @@
+Variable: s_0e:b2:66:32:00:66_005843c4
+Address:  0x5843c4
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x5843c4 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    .rodata:0x5843c4 DATA XREF: 0x5d4914

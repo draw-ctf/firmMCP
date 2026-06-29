@@ -1,0 +1,23 @@
+Variable: s_ddatenotifyfile_00585564
+Address:  0x585564
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x585564 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ddate_notifyfile_cgi (0x44c8a0)
+    Xref:     0x44c9e0
+    Disasm: _addiu a2,a2,0x5564
+
+    Function: ddate_notify_htm (0x44c734)
+    Xref:     0x44c80c
+    Disasm: _addiu a2,a2,0x5564
+
+[*] All References (Address only):
+    .rodata:0x585564 DATA XREF: ddate_notifyfile_cgi+0x140
+    .rodata:0x585564 DATA XREF: ddate_notify_htm+0xd8

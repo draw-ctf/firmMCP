@@ -1,0 +1,68 @@
+Variable: PTR_puts_005d7f78
+Address:  0x5d7f78
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7f78 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: WPSRestart (0x478424)
+    Xref:     0x47874c
+    Disasm: lw t9,-0x6ea8(gp)
+
+    Function: router_asp (0x421170)
+    Xref:     0x4211a4
+    Disasm: lw t9,-0x6ea8(gp)
+
+    Function: FUN_00442e58 (0x442e58)
+    Xref:     0x443130
+    Disasm: lw t9,-0x6ea8(gp)
+
+    Function: char_replace (0x44d678)
+    Xref:     0x44d72c
+    Disasm: lw t9,-0x6ea8(gp)
+
+    Function: lan_vlan_asp (0x429ea8)
+    Xref:     0x429f30
+    Disasm: lw t9,-0x6ea8(gp)
+
+    Function: reinit_yun_hi_name_list (0x433374)
+    Xref:     0x433464
+    Disasm: lw t9,-0x6ea8(gp)
+
+    Function: httpd_send_usb_file (0x410780)
+    Xref:     0x410c34
+    Disasm: lw t9,-0x6ea8(gp)
+
+    Function: httpd_send_usb_file (0x410780)
+    Xref:     0x41094c
+    Disasm: lw t9,-0x6ea8(gp)
+
+    Function: httpd_send_usb_file (0x410780)
+    Xref:     0x410bf8
+    Disasm: lw t9,-0x6ea8(gp)
+
+    Function: httpd_send_usb_file (0x410780)
+    Xref:     0x410bb4
+    Disasm: lw t9,-0x6ea8(gp)
+
+    Function: httpd_send_usb_file (0x410780)
+    Xref:     0x410bd4
+    Disasm: lw t9,-0x6ea8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7f78 DATA XREF: WPSRestart+0x328
+    .got:0x5d7f78 DATA XREF: router_asp+0x34
+    .got:0x5d7f78 DATA XREF: FUN_00442e58+0x2d8
+    .got:0x5d7f78 DATA XREF: char_replace+0xb4
+    .got:0x5d7f78 DATA XREF: lan_vlan_asp+0x88
+    .got:0x5d7f78 DATA XREF: reinit_yun_hi_name_list+0xf0
+    .got:0x5d7f78 DATA XREF: httpd_send_usb_file+0x4b4
+    .got:0x5d7f78 DATA XREF: httpd_send_usb_file+0x1cc
+    .got:0x5d7f78 DATA XREF: httpd_send_usb_file+0x478
+    .got:0x5d7f78 DATA XREF: httpd_send_usb_file+0x434
+    .got:0x5d7f78 DATA XREF: httpd_send_usb_file+0x454

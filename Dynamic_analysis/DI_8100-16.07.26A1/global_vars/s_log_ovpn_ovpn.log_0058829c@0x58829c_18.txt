@@ -1,0 +1,24 @@
+Variable: s_log/ovpn/ovpn.log_0058829c
+Address:  0x58829c
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x58829c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00469444 (0x469444)
+    Xref:     0x469508
+    Disasm: sw a1,0xc(a3)
+
+    Function: FUN_00469444 (0x469444)
+    Xref:     0x469600
+    Disasm: lw a3,0x2a9c(s0)
+
+[*] All References (Address only):
+    .rodata:0x58829c DATA XREF: FUN_00469444+0xc4
+    .rodata:0x58829c DATA XREF: FUN_00469444+0x1bc
+    .rodata:0x58829c DATA XREF: 0x5d4ac8

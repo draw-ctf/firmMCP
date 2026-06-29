@@ -1,0 +1,74 @@
+Variable: s_Server:_HTTPD_1.0_00486d94
+Address:  0x486d94
+Segment:  .rodata
+Size:     21 bytes
+--------------------
+
+Definition:
+.rodata:0x486d94 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_realm (0x415d38)
+    Xref:     0x415dbc
+    Disasm: _lw a1,0x0(v0)
+
+    Function: httpd_send_big_file (0x40e9d0)
+    Xref:     0x40eabc
+    Disasm: _lw a1,0x0(v0)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40fdd4
+    Disasm: _lw a1,0x0(v0)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40fbfc
+    Disasm: _lw a1,0x0(v0)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40fa00
+    Disasm: _lw a1,0x0(v0)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40f7e0
+    Disasm: _lw a1,0x0(v0)
+
+    Function: httpd_send_info (0x40dd80)
+    Xref:     0x40dde8
+    Disasm: _lw a1,0x0(v0)
+
+    Function: httpd_send_html_file (0x411afc)
+    Xref:     0x411b84
+    Disasm: _lw a1,0x0(v0)
+
+    Function: httpd_send_realm_admin (0x415eb0)
+    Xref:     0x416068
+    Disasm: _lw a1,0x0(v0)
+
+    Function: httpd_start (0x40ef18)
+    Xref:     0x40efa0
+    Disasm: _lw a1,0x0(v0)
+
+    Function: httpd_send_mime_file (0x4117d8)
+    Xref:     0x411860
+    Disasm: _lw a1,0x0(v0)
+
+    Function: FUN_0040f398 (0x40f398)
+    Xref:     0x40f400
+    Disasm: _lw a1,0x0(v0)
+
+[*] All References (Address only):
+    .rodata:0x486d94 DATA XREF: httpd_send_realm+0x84
+    .rodata:0x486d94 DATA XREF: httpd_send_big_file+0xec
+    .rodata:0x486d94 DATA XREF: httpd_cgi_ret+0x7e0
+    .rodata:0x486d94 DATA XREF: httpd_cgi_ret+0x608
+    .rodata:0x486d94 DATA XREF: httpd_cgi_ret+0x40c
+    .rodata:0x486d94 DATA XREF: httpd_cgi_ret+0x1ec
+    .rodata:0x486d94 DATA XREF: httpd_send_info+0x68
+    .rodata:0x486d94 DATA XREF: httpd_send_html_file+0x88
+    .rodata:0x486d94 DATA XREF: httpd_send_realm_admin+0x1b8
+    .rodata:0x486d94 DATA XREF: httpd_start+0x88
+    .rodata:0x486d94 DATA XREF: httpd_send_mime_file+0x88
+    .rodata:0x486d94 DATA XREF: FUN_0040f398+0x68
+    .rodata:0x486d94 DATA XREF: 0x5d10b8

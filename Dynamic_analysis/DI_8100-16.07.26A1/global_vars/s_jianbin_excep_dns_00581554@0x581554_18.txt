@@ -1,0 +1,23 @@
+Variable: s_jianbin_excep_dns_00581554
+Address:  0x581554
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x581554 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: jianbin_exception_data (0x42a2c0)
+    Xref:     0x42a318
+    Disasm: _addiu a0,a0,0x1554
+
+    Function: jianbin_exception_asp (0x42a3b4)
+    Xref:     0x42a420
+    Disasm: _addiu a0,a0,0x1554
+
+[*] All References (Address only):
+    .rodata:0x581554 DATA XREF: jianbin_exception_data+0x58
+    .rodata:0x581554 DATA XREF: jianbin_exception_asp+0x6c

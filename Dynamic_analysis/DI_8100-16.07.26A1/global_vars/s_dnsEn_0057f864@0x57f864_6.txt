@@ -1,0 +1,33 @@
+Variable: s_dnsEn_0057f864
+Address:  0x57f864
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x57f864 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: dnsc_list_data (0x45f834)
+    Xref:     0x45f888
+    Disasm: _addiu a0,a0,-0x79c
+
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41bc68
+    Disasm: _addiu a1,a1,-0x79c
+
+    Function: FUN_0045d390 (0x45d390)
+    Xref:     0x45d4ac
+    Disasm: addiu a0,s1,-0x79c
+
+    Function: FUN_0045d390 (0x45d390)
+    Xref:     0x45d554
+    Disasm: addiu a0,s1,-0x79c
+
+[*] All References (Address only):
+    .rodata:0x57f864 DATA XREF: dnsc_list_data+0x54
+    .rodata:0x57f864 DATA XREF: lan_webset+0x108
+    .rodata:0x57f864 DATA XREF: FUN_0045d390+0x11c
+    .rodata:0x57f864 DATA XREF: FUN_0045d390+0x1c4

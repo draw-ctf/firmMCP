@@ -1,0 +1,18 @@
+Variable: s_mrcl_en_0058115c
+Address:  0x58115c
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x58115c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mrclen_asp (0x4287ac)
+    Xref:     0x428894
+    Disasm: sw v1,0x1b4(sp)
+
+[*] All References (Address only):
+    .rodata:0x58115c DATA XREF: mrclen_asp+0xe8

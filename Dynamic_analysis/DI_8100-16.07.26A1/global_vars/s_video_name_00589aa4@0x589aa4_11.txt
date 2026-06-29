@@ -1,0 +1,28 @@
+Variable: s_video_name_00589aa4
+Address:  0x589aa4
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x589aa4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00476af4 (0x476af4)
+    Xref:     0x476e9c
+    Disasm: sw v0,0x170(sp)
+
+    Function: FUN_00476af4 (0x476af4)
+    Xref:     0x476f44
+    Disasm: lw a2,0x170(sp)
+
+    Function: FUN_00476af4 (0x476af4)
+    Xref:     0x4773d0
+    Disasm: lw a3,0x170(sp)
+
+[*] All References (Address only):
+    .rodata:0x589aa4 DATA XREF: FUN_00476af4+0x3a8
+    .rodata:0x589aa4 DATA XREF: FUN_00476af4+0x450
+    .rodata:0x589aa4 DATA XREF: FUN_00476af4+0x8dc

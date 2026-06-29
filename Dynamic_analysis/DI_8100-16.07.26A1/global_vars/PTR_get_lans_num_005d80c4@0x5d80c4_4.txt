@@ -1,0 +1,23 @@
+Variable: PTR_get_lans_num_005d80c4
+Address:  0x5d80c4
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d80c4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: lan_vlan_data (0x429d34)
+    Xref:     0x429d98
+    Disasm: lw t9,-0x6d5c(gp)
+
+    Function: lan_vlan_asp (0x429ea8)
+    Xref:     0x429ee0
+    Disasm: lw t9,-0x6d5c(gp)
+
+[*] All References (Address only):
+    .got:0x5d80c4 DATA XREF: lan_vlan_data+0x64
+    .got:0x5d80c4 DATA XREF: lan_vlan_asp+0x38

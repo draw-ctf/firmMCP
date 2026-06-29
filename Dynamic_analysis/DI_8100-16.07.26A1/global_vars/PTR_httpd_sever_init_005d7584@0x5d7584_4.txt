@@ -1,0 +1,18 @@
+Variable: PTR_httpd_sever_init_005d7584
+Address:  0x5d7584
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7584 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: main (0x413b14)
+    Xref:     0x413c90
+    Disasm: lw t9,-0x789c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7584 DATA XREF: main+0x17c

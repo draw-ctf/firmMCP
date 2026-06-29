@@ -1,0 +1,13 @@
+Variable: data_0040b8f1
+Address:  0x40b8f1
+Segment:  .dynstr
+Size:     15 bytes
+--------------------
+
+Definition:
+.dynstr:0x40b8f1 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

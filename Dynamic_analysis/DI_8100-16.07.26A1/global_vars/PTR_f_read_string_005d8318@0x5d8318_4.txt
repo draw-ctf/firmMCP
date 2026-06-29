@@ -1,0 +1,33 @@
+Variable: PTR_f_read_string_005d8318
+Address:  0x5d8318
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8318 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: base_ddns_data (0x41ec8c)
+    Xref:     0x41f1e8
+    Disasm: lw t9,-0x6b08(gp)
+
+    Function: base_ddns_data (0x41ec8c)
+    Xref:     0x41f260
+    Disasm: lw t9,-0x6b08(gp)
+
+    Function: base_ddns_data (0x41ec8c)
+    Xref:     0x41f2e0
+    Disasm: lw t9,-0x6b08(gp)
+
+    Function: base_ddns_data (0x41ec8c)
+    Xref:     0x41f310
+    Disasm: lw t9,-0x6b08(gp)
+
+[*] All References (Address only):
+    .got:0x5d8318 DATA XREF: base_ddns_data+0x55c
+    .got:0x5d8318 DATA XREF: base_ddns_data+0x5d4
+    .got:0x5d8318 DATA XREF: base_ddns_data+0x654
+    .got:0x5d8318 DATA XREF: base_ddns_data+0x684

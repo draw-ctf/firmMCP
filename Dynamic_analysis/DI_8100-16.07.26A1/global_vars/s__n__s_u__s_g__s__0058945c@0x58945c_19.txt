@@ -1,0 +1,18 @@
+Variable: s_{n:%s,u:%s,g:%s}_0058945c
+Address:  0x58945c
+Segment:  .rodata
+Size:     19 bytes
+--------------------
+
+Definition:
+.rodata:0x58945c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: dns_member_get_file (0x47026c)
+    Xref:     0x470440
+    Disasm: _addiu a1,s7,-0x6ba4
+
+[*] All References (Address only):
+    .rodata:0x58945c DATA XREF: dns_member_get_file+0x1d4

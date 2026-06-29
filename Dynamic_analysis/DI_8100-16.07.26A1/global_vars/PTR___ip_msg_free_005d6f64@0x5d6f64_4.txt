@@ -1,0 +1,28 @@
+Variable: PTR___ip_msg_free_005d6f64
+Address:  0x5d6f64
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6f64 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00443f3c (0x443f3c)
+    Xref:     0x443fac
+    Disasm: lw t9,-0x7ebc(gp)
+
+    Function: FUN_00443f3c (0x443f3c)
+    Xref:     0x4440e4
+    Disasm: lw t9,-0x7ebc(gp)
+
+    Function: FUN_00443f3c (0x443f3c)
+    Xref:     0x444074
+    Disasm: lw t9,-0x7ebc(gp)
+
+[*] All References (Address only):
+    .got:0x5d6f64 DATA XREF: FUN_00443f3c+0x70
+    .got:0x5d6f64 DATA XREF: FUN_00443f3c+0x1a8
+    .got:0x5d6f64 DATA XREF: FUN_00443f3c+0x138

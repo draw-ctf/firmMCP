@@ -1,0 +1,38 @@
+Variable: PTR_jhl_httpd_reset_user_005d7224
+Address:  0x5d7224
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7224 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: huser_asp (0x4198ac)
+    Xref:     0x419994
+    Disasm: lw t9,-0x7bfc(gp)
+
+    Function: huser_asp (0x4198ac)
+    Xref:     0x419a28
+    Disasm: lw t9,-0x7bfc(gp)
+
+    Function: webgl_asp (0x419514)
+    Xref:     0x4197cc
+    Disasm: lw t9,-0x7bfc(gp)
+
+    Function: main (0x413b14)
+    Xref:     0x413c58
+    Disasm: lw t9,-0x7bfc(gp)
+
+    Function: radius_asp (0x454788)
+    Xref:     0x454eac
+    Disasm: lw t9,-0x7bfc(gp)
+
+[*] All References (Address only):
+    .got:0x5d7224 DATA XREF: huser_asp+0xe8
+    .got:0x5d7224 DATA XREF: huser_asp+0x17c
+    .got:0x5d7224 DATA XREF: webgl_asp+0x2b8
+    .got:0x5d7224 DATA XREF: main+0x144
+    .got:0x5d7224 DATA XREF: radius_asp+0x724

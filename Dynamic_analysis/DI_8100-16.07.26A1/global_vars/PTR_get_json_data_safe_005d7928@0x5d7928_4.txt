@@ -1,0 +1,38 @@
+Variable: PTR_get_json_data_safe_005d7928
+Address:  0x5d7928
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7928 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: trace_data (0x42f08c)
+    Xref:     0x42f194
+    Disasm: lw t9,-0x74f8(gp)
+
+    Function: exec_wait_child_timeout (0x42e930)
+    Xref:     0x42e9b8
+    Disasm: lw t9,-0x74f8(gp)
+
+    Function: FUN_0043e264 (0x43e264)
+    Xref:     0x43e2b8
+    Disasm: _lw t9,-0x74f8(gp)
+
+    Function: ping_data (0x42eb1c)
+    Xref:     0x42ec14
+    Disasm: lw t9,-0x74f8(gp)
+
+    Function: state_view_data (0x4187e0)
+    Xref:     0x4188a4
+    Disasm: lw t9,-0x74f8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7928 DATA XREF: trace_data+0x108
+    .got:0x5d7928 DATA XREF: exec_wait_child_timeout+0x88
+    .got:0x5d7928 DATA XREF: FUN_0043e264+0x54
+    .got:0x5d7928 DATA XREF: ping_data+0xf8
+    .got:0x5d7928 DATA XREF: state_view_data+0xc4

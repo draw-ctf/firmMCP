@@ -1,0 +1,23 @@
+Variable: s_mrcl_ips_00580ee0
+Address:  0x580ee0
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x580ee0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mrclfile_del_asp (0x427f48)
+    Xref:     0x4281bc
+    Disasm: sw v1,0x734(sp)
+
+    Function: mrclfile_cgi (0x427bbc)
+    Xref:     0x427d6c
+    Disasm: sw v1,0x624(sp)
+
+[*] All References (Address only):
+    .rodata:0x580ee0 DATA XREF: mrclfile_del_asp+0x274
+    .rodata:0x580ee0 DATA XREF: mrclfile_cgi+0x1b0

@@ -1,0 +1,23 @@
+Variable: PTR_dns_tebie_data_005d77e0
+Address:  0x5d77e0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d77e0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: dns_tebie_asp (0x45de08)
+    Xref:     0x45de98
+    Disasm: lw t9,-0x7640(gp)
+
+    Function: dns_tebie_asp (0x45de08)
+    Xref:     0x45deec
+    Disasm: lw t9,-0x7640(gp)
+
+[*] All References (Address only):
+    .got:0x5d77e0 DATA XREF: dns_tebie_asp+0x90
+    .got:0x5d77e0 DATA XREF: dns_tebie_asp+0xe4

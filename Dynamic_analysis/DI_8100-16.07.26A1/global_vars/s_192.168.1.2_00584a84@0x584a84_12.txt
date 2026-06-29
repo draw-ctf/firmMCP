@@ -1,0 +1,23 @@
+Variable: s_192.168.1.2_00584a84
+Address:  0x584a84
+Segment:  .rodata
+Size:     12 bytes
+--------------------
+
+Definition:
+.rodata:0x584a84 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: jingx_data (0x445320)
+    Xref:     0x4453d0
+    Disasm: sw a0,0x2838(sp)
+
+    Function: jingx_data (0x445320)
+    Xref:     0x445410
+    Disasm: sw a0,0x10(sp)
+
+[*] All References (Address only):
+    .rodata:0x584a84 DATA XREF: jingx_data+0xb0
+    .rodata:0x584a84 DATA XREF: jingx_data+0xf0

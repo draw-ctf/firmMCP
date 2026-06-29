@@ -1,0 +1,23 @@
+Variable: s_myexec:_execvp_error_in_child_pr_0057e25c
+Address:  0x57e25c
+Segment:  .rodata
+Size:     38 bytes
+--------------------
+
+Definition:
+.rodata:0x57e25c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00417440 (0x417440)
+    Xref:     0x417510
+    Disasm: _addiu a0,a0,-0x1da4
+
+    Function: FUN_00417080 (0x417080)
+    Xref:     0x417278
+    Disasm: _addiu a0,a0,-0x1da4
+
+[*] All References (Address only):
+    .rodata:0x57e25c DATA XREF: FUN_00417440+0xd0
+    .rodata:0x57e25c DATA XREF: FUN_00417080+0x1f8

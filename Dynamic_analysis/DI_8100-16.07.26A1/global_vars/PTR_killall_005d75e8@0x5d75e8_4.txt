@@ -1,0 +1,43 @@
+Variable: PTR_killall_005d75e8
+Address:  0x5d75e8
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d75e8 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: ovpn_state_data (0x425868)
+    Xref:     0x4258f0
+    Disasm: lw t9,-0x7838(gp)
+
+    Function: upnp_ctrl_asp (0x425000)
+    Xref:     0x425150
+    Disasm: lw t9,-0x7838(gp)
+
+    Function: dbsrv_asp (0x43d0c4)
+    Xref:     0x43d4a4
+    Disasm: lw t9,-0x7838(gp)
+
+    Function: upgrade_filter_timeout (0x459ddc)
+    Xref:     0x459e58
+    Disasm: lw t9,-0x7838(gp)
+
+    Function: upnp_data (0x424e4c)
+    Xref:     0x424ebc
+    Disasm: lw t9,-0x7838(gp)
+
+    Function: defaults_asp_timer_fun (0x4426c0)
+    Xref:     0x4426f4
+    Disasm: lw t9,-0x7838(gp)
+
+[*] All References (Address only):
+    .got:0x5d75e8 DATA XREF: ovpn_state_data+0x88
+    .got:0x5d75e8 DATA XREF: upnp_ctrl_asp+0x150
+    .got:0x5d75e8 DATA XREF: dbsrv_asp+0x3e0
+    .got:0x5d75e8 DATA XREF: upgrade_filter_timeout+0x7c
+    .got:0x5d75e8 DATA XREF: upnp_data+0x70
+    .got:0x5d75e8 DATA XREF: defaults_asp_timer_fun+0x34

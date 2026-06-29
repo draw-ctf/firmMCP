@@ -1,0 +1,18 @@
+Variable: PTR_init_def_thd_param_005d7c84
+Address:  0x5d7c84
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7c84 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: thd_member_asp2 (0x452120)
+    Xref:     0x452584
+    Disasm: _lw t9,-0x719c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7c84 DATA XREF: thd_member_asp2+0x464

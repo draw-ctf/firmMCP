@@ -1,0 +1,13 @@
+Variable: data_.shstrtab::00000059
+Address:  0x59
+Segment:  .shstrtab
+Size:     8 bytes
+--------------------
+
+Definition:
+.shstrtab:0x59 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

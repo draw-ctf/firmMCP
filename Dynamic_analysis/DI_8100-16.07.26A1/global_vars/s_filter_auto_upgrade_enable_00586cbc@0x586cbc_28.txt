@@ -1,0 +1,38 @@
+Variable: s_filter_auto_upgrade_enable_00586cbc
+Address:  0x586cbc
+Segment:  .rodata
+Size:     28 bytes
+--------------------
+
+Definition:
+.rodata:0x586cbc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: upgrade_filter_auto_asp (0x459c78)
+    Xref:     0x459d3c
+    Disasm: _addiu a0,a0,0x6cbc
+
+    Function: FUN_0045a0d0 (0x45a0d0)
+    Xref:     0x45a164
+    Disasm: _move a1,s2
+
+    Function: FUN_0045a0d0 (0x45a0d0)
+    Xref:     0x45a240
+    Disasm: move a0,s2
+
+    Function: upgrade_filter_auto_data (0x459ad4)
+    Xref:     0x459b58
+    Disasm: _addiu a0,a0,0x6cbc
+
+    Function: FUN_0045a2bc (0x45a2bc)
+    Xref:     0x45a344
+    Disasm: _addiu a0,a0,0x6cbc
+
+[*] All References (Address only):
+    .rodata:0x586cbc DATA XREF: upgrade_filter_auto_asp+0xc4
+    .rodata:0x586cbc DATA XREF: FUN_0045a0d0+0x94
+    .rodata:0x586cbc DATA XREF: FUN_0045a0d0+0x170
+    .rodata:0x586cbc DATA XREF: upgrade_filter_auto_data+0x84
+    .rodata:0x586cbc DATA XREF: FUN_0045a2bc+0x88

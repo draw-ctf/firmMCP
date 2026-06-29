@@ -1,0 +1,18 @@
+Variable: s_{"err":"not_mode"}_00580d38
+Address:  0x580d38
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x580d38 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: tggl_asp (0x426ee4)
+    Xref:     0x4274ec
+    Disasm: lw a0,0xd38(v1)
+
+[*] All References (Address only):
+    .rodata:0x580d38 DATA XREF: tggl_asp+0x608

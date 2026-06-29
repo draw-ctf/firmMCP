@@ -1,0 +1,18 @@
+Variable: PTR_J_ato10_005d7564
+Address:  0x5d7564
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7564 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: usb_all_data (0x454f4c)
+    Xref:     0x4551c0
+    Disasm: _lw t9,-0x78bc(gp)
+
+[*] All References (Address only):
+    .got:0x5d7564 DATA XREF: usb_all_data+0x274

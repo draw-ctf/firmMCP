@@ -1,0 +1,23 @@
+Variable: s_/upgrade_info.htm_00584638
+Address:  0x584638
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x584638 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: reboot_asp (0x44299c)
+    Xref:     0x4429e0
+    Disasm: lw a1,0x4638(v1)
+
+    Function: FUN_00442e58 (0x442e58)
+    Xref:     0x442ef4
+    Disasm: lw a1,0x4638(v1)
+
+[*] All References (Address only):
+    .rodata:0x584638 DATA XREF: reboot_asp+0x44
+    .rodata:0x584638 DATA XREF: FUN_00442e58+0x9c

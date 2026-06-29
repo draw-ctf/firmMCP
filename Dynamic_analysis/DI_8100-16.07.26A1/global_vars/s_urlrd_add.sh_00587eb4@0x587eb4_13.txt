@@ -1,0 +1,18 @@
+Variable: s_urlrd_add.sh_00587eb4
+Address:  0x587eb4
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x587eb4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: urlrd_asp (0x465db8)
+    Xref:     0x4664c0
+    Disasm: sw v0,0x2c18(v1)
+
+[*] All References (Address only):
+    .rodata:0x587eb4 DATA XREF: urlrd_asp+0x708

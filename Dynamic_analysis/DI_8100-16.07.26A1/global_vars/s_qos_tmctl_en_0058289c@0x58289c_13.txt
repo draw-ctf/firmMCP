@@ -1,0 +1,18 @@
+Variable: s_qos_tmctl_en_0058289c
+Address:  0x58289c
+Segment:  .rodata
+Size:     13 bytes
+--------------------
+
+Definition:
+.rodata:0x58289c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: qos_data (0x42f880)
+    Xref:     0x42fba4
+    Disasm: _addiu a0,a0,0x289c
+
+[*] All References (Address only):
+    .rodata:0x58289c DATA XREF: qos_data+0x324

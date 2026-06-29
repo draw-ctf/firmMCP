@@ -1,0 +1,14 @@
+Variable: s_log/dhcp_log/dhcp.log_00588364
+Address:  0x588364
+Segment:  .rodata
+Size:     22 bytes
+--------------------
+
+Definition:
+.rodata:0x588364 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):
+    .rodata:0x588364 DATA XREF: 0x5d4af8

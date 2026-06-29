@@ -1,0 +1,18 @@
+Variable: s_{"wanid":%d,"status":%d,"jh_en":_00587cc8
+Address:  0x587cc8
+Segment:  .rodata
+Size:     149 bytes
+--------------------
+
+Definition:
+.rodata:0x587cc8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mr_list_get (0x465380)
+    Xref:     0x4653ec
+    Disasm: addiu a2,s6,0x7cc8
+
+[*] All References (Address only):
+    .rodata:0x587cc8 DATA XREF: mr_list_get+0x6c

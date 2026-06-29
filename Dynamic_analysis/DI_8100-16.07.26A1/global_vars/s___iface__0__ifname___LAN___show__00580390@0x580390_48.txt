@@ -1,0 +1,18 @@
+Variable: s_{"iface":0,"ifname":"LAN","show__00580390
+Address:  0x580390
+Segment:  .rodata
+Size:     48 bytes
+--------------------
+
+Definition:
+.rodata:0x580390 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: router_data (0x420e0c)
+    Xref:     0x421058
+    Disasm: lw v0,0x0(a3)
+
+[*] All References (Address only):
+    .rodata:0x580390 DATA XREF: router_data+0x24c

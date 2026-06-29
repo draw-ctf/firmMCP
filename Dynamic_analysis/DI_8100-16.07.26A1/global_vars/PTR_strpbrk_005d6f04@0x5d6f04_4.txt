@@ -1,0 +1,23 @@
+Variable: PTR_strpbrk_005d6f04
+Address:  0x5d6f04
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6f04 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0040c860 (0x40c860)
+    Xref:     0x40c8a4
+    Disasm: lw t9,-0x7f1c(gp)
+
+    Function: FUN_0040c860 (0x40c860)
+    Xref:     0x40c8e8
+    Disasm: lw t9,-0x7f1c(gp)
+
+[*] All References (Address only):
+    .got:0x5d6f04 DATA XREF: FUN_0040c860+0x44
+    .got:0x5d6f04 DATA XREF: FUN_0040c860+0x88

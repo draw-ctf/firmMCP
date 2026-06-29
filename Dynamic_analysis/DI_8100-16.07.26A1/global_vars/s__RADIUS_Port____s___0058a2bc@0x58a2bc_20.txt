@@ -1,0 +1,18 @@
+Variable: s_"RADIUS_Port":"%s",_0058a2bc
+Address:  0x58a2bc
+Segment:  .rodata
+Size:     20 bytes
+--------------------
+
+Definition:
+.rodata:0x58a2bc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: rtwl_security_buf (0x479dfc)
+    Xref:     0x47a66c
+    Disasm: _addiu a1,a1,-0x5d44
+
+[*] All References (Address only):
+    .rodata:0x58a2bc DATA XREF: rtwl_security_buf+0x870

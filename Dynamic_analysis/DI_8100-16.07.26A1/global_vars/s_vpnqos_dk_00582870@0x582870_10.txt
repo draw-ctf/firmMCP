@@ -1,0 +1,48 @@
+Variable: s_vpnqos_dk_00582870
+Address:  0x582870
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x582870 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: qos_parm_apply (0x4318f0)
+    Xref:     0x43194c
+    Disasm: _addiu a0,a0,0x2870
+
+    Function: qos_parm_apply (0x4318f0)
+    Xref:     0x431d60
+    Disasm: _addiu a0,a0,0x2870
+
+    Function: qos_asp (0x42fc90)
+    Xref:     0x4303c0
+    Disasm: addiu a0,s1,0x2870
+
+    Function: qos_asp (0x42fc90)
+    Xref:     0x4303f0
+    Disasm: _addiu a0,s1,0x2870
+
+    Function: qos_asp (0x42fc90)
+    Xref:     0x430424
+    Disasm: addiu a0,s1,0x2870
+
+    Function: qos_data (0x42f880)
+    Xref:     0x42fab8
+    Disasm: _addiu a0,s6,0x2870
+
+    Function: vpn_client_asp (0x46e300)
+    Xref:     0x46e5b8
+    Disasm: _addiu a1,v1,0x2870
+
+[*] All References (Address only):
+    .rodata:0x582870 DATA XREF: qos_parm_apply+0x5c
+    .rodata:0x582870 DATA XREF: qos_parm_apply+0x470
+    .rodata:0x582870 DATA XREF: qos_asp+0x730
+    .rodata:0x582870 DATA XREF: qos_asp+0x760
+    .rodata:0x582870 DATA XREF: qos_asp+0x794
+    .rodata:0x582870 DATA XREF: qos_data+0x238
+    .rodata:0x582870 DATA XREF: vpn_client_asp+0x2b8

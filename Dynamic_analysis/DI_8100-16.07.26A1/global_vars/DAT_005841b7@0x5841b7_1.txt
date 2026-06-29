@@ -1,0 +1,23 @@
+Variable: DAT_005841b7
+Address:  0x5841b7
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x5841b7 .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: thd_member_data (0x45160c)
+    Xref:     0x451700
+    Disasm: lbu a0,0x0(v1)
+
+    Function: url_member_data (0x4807f0)
+    Xref:     0x480904
+    Disasm: lbu v1,0x0(a0)
+
+[*] All References (Address only):
+    .rodata:0x5841b7 DATA XREF: thd_member_data+0xf4
+    .rodata:0x5841b7 DATA XREF: url_member_data+0x114

@@ -1,0 +1,18 @@
+Variable: s_{"ret":0,"tm":%u,"up":%u,"down":_00585c88
+Address:  0x585c88
+Segment:  .rodata
+Size:     169 bytes
+--------------------
+
+Definition:
+.rodata:0x585c88 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: userinfo_data (0x44f3d4)
+    Xref:     0x44f680
+    Disasm: addiu a1,a1,0x5c88
+
+[*] All References (Address only):
+    .rodata:0x585c88 DATA XREF: userinfo_data+0x2ac

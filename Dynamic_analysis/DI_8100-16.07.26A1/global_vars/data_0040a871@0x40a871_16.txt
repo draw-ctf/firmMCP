@@ -1,0 +1,13 @@
+Variable: data_0040a871
+Address:  0x40a871
+Segment:  .dynstr
+Size:     16 bytes
+--------------------
+
+Definition:
+.dynstr:0x40a871 .string 
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

@@ -1,0 +1,18 @@
+Variable: PTR_jhl_start_redial_005d701c
+Address:  0x5d701c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d701c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_3g_set (0x455c78)
+    Xref:     0x456008
+    Disasm: lw t9,-0x7e04(gp)
+
+[*] All References (Address only):
+    .got:0x5d701c DATA XREF: wan_3g_set+0x390

@@ -1,0 +1,18 @@
+Variable: PTR_jingx_do_005d6ecc
+Address:  0x5d6ecc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d6ecc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: jingx_asp (0x4454f4)
+    Xref:     0x44562c
+    Disasm: lw t9,-0x7f54(gp)
+
+[*] All References (Address only):
+    .got:0x5d6ecc DATA XREF: jingx_asp+0x138

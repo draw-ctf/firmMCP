@@ -1,0 +1,18 @@
+Variable: PTR_trace_data_005d8300
+Address:  0x5d8300
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8300 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: trace_asp (0x42f2ac)
+    Xref:     0x42f55c
+    Disasm: lw t9,-0x6b20(gp)
+
+[*] All References (Address only):
+    .got:0x5d8300 DATA XREF: trace_asp+0x2b0

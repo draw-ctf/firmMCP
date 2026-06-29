@@ -1,0 +1,18 @@
+Variable: PTR_add_cgi_dns_to_kernel_005d7e50
+Address:  0x5d7e50
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7e50 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_004705c4 (0x4705c4)
+    Xref:     0x470654
+    Disasm: lw t9,-0x6fd0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7e50 DATA XREF: FUN_004705c4+0x90

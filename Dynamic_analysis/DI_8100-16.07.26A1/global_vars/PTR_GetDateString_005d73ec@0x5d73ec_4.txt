@@ -1,0 +1,23 @@
+Variable: PTR_GetDateString_005d73ec
+Address:  0x5d73ec
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d73ec .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_big_file (0x40e9d0)
+    Xref:     0x40eb70
+    Disasm: lw t9,-0x7a34(gp)
+
+    Function: httpd_start (0x40ef18)
+    Xref:     0x40f054
+    Disasm: lw t9,-0x7a34(gp)
+
+[*] All References (Address only):
+    .got:0x5d73ec DATA XREF: httpd_send_big_file+0x1a0
+    .got:0x5d73ec DATA XREF: httpd_start+0x13c

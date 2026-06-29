@@ -1,0 +1,18 @@
+Variable: PTR_nvparm_del_str_too_loog_005d7f88
+Address:  0x5d7f88
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7f88 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: macfilter_asp (0x461538)
+    Xref:     0x461968
+    Disasm: lw t9,-0x6e98(gp)
+
+[*] All References (Address only):
+    .got:0x5d7f88 DATA XREF: macfilter_asp+0x430

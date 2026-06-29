@@ -1,0 +1,18 @@
+Variable: s_manual_005867a8
+Address:  0x5867a8
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x5867a8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: usb_3g_connect_asp (0x4564c8)
+    Xref:     0x456680
+    Disasm: _addiu a1,a1,0x67a8
+
+[*] All References (Address only):
+    .rodata:0x5867a8 DATA XREF: usb_3g_connect_asp+0x1b8

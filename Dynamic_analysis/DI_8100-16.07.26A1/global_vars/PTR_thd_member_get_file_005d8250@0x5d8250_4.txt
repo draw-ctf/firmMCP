@@ -1,0 +1,18 @@
+Variable: PTR_thd_member_get_file_005d8250
+Address:  0x5d8250
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8250 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: thd_member_txt (0x452918)
+    Xref:     0x452954
+    Disasm: lw t9,-0x6bd0(gp)
+
+[*] All References (Address only):
+    .got:0x5d8250 DATA XREF: thd_member_txt+0x3c

@@ -1,0 +1,23 @@
+Variable: s_ppp_gw_0057e6dc
+Address:  0x57e6dc
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x57e6dc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0041a3c4 (0x41a3c4)
+    Xref:     0x41a6ac
+    Disasm: addiu a0,a0,-0x1924
+
+    Function: state_view_data (0x4187e0)
+    Xref:     0x4190a0
+    Disasm: addiu a0,a0,-0x1924
+
+[*] All References (Address only):
+    .rodata:0x57e6dc DATA XREF: FUN_0041a3c4+0x2e8
+    .rodata:0x57e6dc DATA XREF: state_view_data+0x8c0

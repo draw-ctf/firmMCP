@@ -1,0 +1,18 @@
+Variable: s_ERROR_005862b8
+Address:  0x5862b8
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x5862b8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: read_error_by_ipsec_file (0x453c68)
+    Xref:     0x453d60
+    Disasm: _addiu a1,s6,0x62b8
+
+[*] All References (Address only):
+    .rodata:0x5862b8 DATA XREF: read_error_by_ipsec_file+0xf8

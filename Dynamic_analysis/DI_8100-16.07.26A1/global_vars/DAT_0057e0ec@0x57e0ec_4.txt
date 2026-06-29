@@ -1,0 +1,193 @@
+Variable: DAT_0057e0ec
+Address:  0x57e0ec
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x57e0ec .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: nat_base_asp (0x42145c)
+    Xref:     0x4214ec
+    Disasm: lw a2,0xc(v0)
+
+    Function: FUN_00456878 (0x456878)
+    Xref:     0x456adc
+    Disasm: lw a3,0xc(v0)
+
+    Function: FUN_00456878 (0x456878)
+    Xref:     0x456bbc
+    Disasm: lw a3,0xc(v0)
+
+    Function: FUN_0046a860 (0x46a860)
+    Xref:     0x46a8c4
+    Disasm: lw a3,0xc(v0)
+
+    Function: rzgl_asp (0x44b000)
+    Xref:     0x44b684
+    Disasm: lw a3,0xc(v0)
+
+    Function: ddns_asp (0x41f82c)
+    Xref:     0x41fc84
+    Disasm: lw a2,0xc(v0)
+
+    Function: pppoe_base_asp (0x446024)
+    Xref:     0x446530
+    Disasm: lw a2,0xc(v0)
+
+    Function: pppoe_base_asp (0x446024)
+    Xref:     0x44661c
+    Disasm: lw a2,0xc(v0)
+
+    Function: usb_3g_connect_asp (0x4564c8)
+    Xref:     0x45658c
+    Disasm: lw a3,0xc(v0)
+
+    Function: usb_3g_connect_asp (0x4564c8)
+    Xref:     0x456608
+    Disasm: lw a3,0xc(v0)
+
+    Function: jingx_asp (0x4454f4)
+    Xref:     0x445658
+    Disasm: lw a2,0xc(v0)
+
+    Function: wx_mode_asp (0x46a0e0)
+    Xref:     0x46a1b4
+    Disasm: lw t2,0xc(v0)
+
+    Function: wx_mode_asp (0x46a0e0)
+    Xref:     0x46a220
+    Disasm: lw t2,0xc(v0)
+
+    Function: qos_asp (0x42fc90)
+    Xref:     0x42ffd0
+    Disasm: lw a3,0xc(v0)
+
+    Function: FUN_0042b08c (0x42b08c)
+    Xref:     0x42b4ac
+    Disasm: lw a2,0xc(v0)
+
+    Function: ovpn_def_asp (0x4264b0)
+    Xref:     0x426668
+    Disasm: lw a3,0xc(v0)
+
+    Function: arp_sys_asp (0x43e550)
+    Xref:     0x43e7d0
+    Disasm: lw a3,0xc(v0)
+
+    Function: webgl_asp (0x419514)
+    Xref:     0x41972c
+    Disasm: lw a2,0xc(v0)
+
+    Function: mr_asp (0x464530)
+    Xref:     0x464854
+    Disasm: lw a3,0xc(v0)
+
+    Function: exec_service_timeout (0x4179dc)
+    Xref:     0x417c40
+    Disasm: lw a3,0xc(v0)
+
+    Function: sqnum_asp (0x4509e8)
+    Xref:     0x450a50
+    Disasm: lw a3,0xc(v0)
+
+    Function: portset_asp (0x445a4c)
+    Xref:     0x445ad4
+    Disasm: lw a2,0xc(v0)
+
+    Function: portset_asp (0x445a4c)
+    Xref:     0x445b58
+    Disasm: lw a2,0xc(v0)
+
+    Function: wakeup_asp (0x42f61c)
+    Xref:     0x42f7c4
+    Disasm: lw a3,0xc(v0)
+
+    Function: upgrade_filter_asp (0x45f20c)
+    Xref:     0x45f3f0
+    Disasm: lw a2,0xc(v0)
+
+    Function: usb_paswd_asp (0x455754)
+    Xref:     0x455930
+    Disasm: lw a2,0xc(v0)
+
+    Function: vpn_asp (0x46ab7c)
+    Xref:     0x46ac20
+    Disasm: lw a3,0xc(v0)
+
+    Function: base_network1_asp (0x41e374)
+    Xref:     0x41e67c
+    Disasm: lw a2,0xc(v0)
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x478be4
+    Disasm: lw a3,0xc(v0)
+
+    Function: weblogin_asp (0x41573c)
+    Xref:     0x415804
+    Disasm: lw a3,0xc(v0)
+
+    Function: FUN_0042abdc (0x42abdc)
+    Xref:     0x42ad4c
+    Disasm: lw a3,0xc(v0)
+
+    Function: FUN_0047cbd0 (0x47cbd0)
+    Xref:     0x47cd70
+    Disasm: lw a3,0xc(v0)
+
+    Function: usb_umount_asp (0x4553f8)
+    Xref:     0x455638
+    Disasm: lw a3,0xc(v0)
+
+    Function: usb_umount_asp (0x4553f8)
+    Xref:     0x4556e8
+    Disasm: lw a3,0xc(v0)
+
+    Function: vpn_connect_asp (0x46e7b0)
+    Xref:     0x46e894
+    Disasm: lw t2,0xc(v0)
+
+    Function: vpn_connect_asp (0x46e7b0)
+    Xref:     0x46e90c
+    Disasm: lw t2,0xc(v0)
+
+[*] All References (Address only):
+    .rodata:0x57e0ec DATA XREF: nat_base_asp+0x90
+    .rodata:0x57e0ec DATA XREF: FUN_00456878+0x264
+    .rodata:0x57e0ec DATA XREF: FUN_00456878+0x344
+    .rodata:0x57e0ec DATA XREF: FUN_0046a860+0x64
+    .rodata:0x57e0ec DATA XREF: rzgl_asp+0x684
+    .rodata:0x57e0ec DATA XREF: ddns_asp+0x458
+    .rodata:0x57e0ec DATA XREF: pppoe_base_asp+0x50c
+    .rodata:0x57e0ec DATA XREF: pppoe_base_asp+0x5f8
+    .rodata:0x57e0ec DATA XREF: usb_3g_connect_asp+0xc4
+    .rodata:0x57e0ec DATA XREF: usb_3g_connect_asp+0x140
+    .rodata:0x57e0ec DATA XREF: jingx_asp+0x164
+    .rodata:0x57e0ec DATA XREF: wx_mode_asp+0xd4
+    .rodata:0x57e0ec DATA XREF: wx_mode_asp+0x140
+    .rodata:0x57e0ec DATA XREF: qos_asp+0x340
+    .rodata:0x57e0ec DATA XREF: FUN_0042b08c+0x420
+    .rodata:0x57e0ec DATA XREF: ovpn_def_asp+0x1b8
+    .rodata:0x57e0ec DATA XREF: arp_sys_asp+0x280
+    .rodata:0x57e0ec DATA XREF: webgl_asp+0x218
+    .rodata:0x57e0ec DATA XREF: mr_asp+0x324
+    .rodata:0x57e0ec DATA XREF: exec_service_timeout+0x264
+    .rodata:0x57e0ec DATA XREF: sqnum_asp+0x68
+    .rodata:0x57e0ec DATA XREF: portset_asp+0x88
+    .rodata:0x57e0ec DATA XREF: portset_asp+0x10c
+    .rodata:0x57e0ec DATA XREF: wakeup_asp+0x1a8
+    .rodata:0x57e0ec DATA XREF: upgrade_filter_asp+0x1e4
+    .rodata:0x57e0ec DATA XREF: usb_paswd_asp+0x1dc
+    .rodata:0x57e0ec DATA XREF: vpn_asp+0xa4
+    .rodata:0x57e0ec DATA XREF: base_network1_asp+0x308
+    .rodata:0x57e0ec DATA XREF: FUN_00478774+0x470
+    .rodata:0x57e0ec DATA XREF: weblogin_asp+0xc8
+    .rodata:0x57e0ec DATA XREF: FUN_0042abdc+0x170
+    .rodata:0x57e0ec DATA XREF: FUN_0047cbd0+0x1a0
+    .rodata:0x57e0ec DATA XREF: usb_umount_asp+0x240
+    .rodata:0x57e0ec DATA XREF: usb_umount_asp+0x2f0
+    .rodata:0x57e0ec DATA XREF: vpn_connect_asp+0xe4
+    .rodata:0x57e0ec DATA XREF: vpn_connect_asp+0x15c

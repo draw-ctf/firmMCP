@@ -1,0 +1,18 @@
+Variable: DAT_00589428
+Address:  0x589428
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x589428 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: dns_member_get_file (0x47026c)
+    Xref:     0x470320
+    Disasm: lw v0,0x0(a2)
+
+[*] All References (Address only):
+    .rodata:0x589428 DATA XREF: dns_member_get_file+0xb4

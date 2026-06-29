@@ -1,0 +1,18 @@
+Variable: s_{"mac":"%02X:%02X:%02X:%02X:%02X_0058416c
+Address:  0x58416c
+Segment:  .rodata
+Size:     40 bytes
+--------------------
+
+Definition:
+.rodata:0x58416c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: find_mac_asp (0x43fc08)
+    Xref:     0x43fd44
+    Disasm: addiu a1,a1,0x416c
+
+[*] All References (Address only):
+    .rodata:0x58416c DATA XREF: find_mac_asp+0x13c

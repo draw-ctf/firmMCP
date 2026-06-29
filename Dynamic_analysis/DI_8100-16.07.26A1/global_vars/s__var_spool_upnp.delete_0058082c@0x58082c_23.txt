@@ -1,0 +1,23 @@
+Variable: s_/var/spool/upnp.delete_0058082c
+Address:  0x58082c
+Segment:  .rodata
+Size:     23 bytes
+--------------------
+
+Definition:
+.rodata:0x58082c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: upnp_ctrl_asp (0x425000)
+    Xref:     0x425140
+    Disasm: _addiu a0,a0,0x82c
+
+    Function: upnp_ctrl_file_exists (0x424f18)
+    Xref:     0x424f58
+    Disasm: _addiu a0,a0,0x82c
+
+[*] All References (Address only):
+    .rodata:0x58082c DATA XREF: upnp_ctrl_asp+0x140
+    .rodata:0x58082c DATA XREF: upnp_ctrl_file_exists+0x40

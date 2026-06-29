@@ -1,0 +1,18 @@
+Variable: PTR_poll_005d75ec
+Address:  0x5d75ec
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d75ec .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_poll (0x413864)
+    Xref:     0x4138a0
+    Disasm: lw t9,-0x7834(gp)
+
+[*] All References (Address only):
+    .got:0x5d75ec DATA XREF: httpd_poll+0x3c

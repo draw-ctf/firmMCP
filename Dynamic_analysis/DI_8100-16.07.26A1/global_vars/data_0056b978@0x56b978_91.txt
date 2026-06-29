@@ -1,0 +1,13 @@
+Variable: data_0056b978
+Address:  0x56b978
+Segment:  .rodata
+Size:     91 bytes
+--------------------
+
+Definition:
+.rodata:0x56b978 .byte 91
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

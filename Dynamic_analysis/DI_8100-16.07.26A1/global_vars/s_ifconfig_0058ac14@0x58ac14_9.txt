@@ -1,0 +1,25 @@
+Variable: s_ifconfig_0058ac14
+Address:  0x58ac14
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x58ac14 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e894
+    Disasm: sw v1,0x508(sp)
+
+    Function: FUN_0047e48c (0x47e48c)
+    Xref:     0x47e8e8
+    Disasm: sw v1,0x518(sp)
+
+[*] All References (Address only):
+    .rodata:0x58ac14 DATA XREF: FUN_0047e48c+0x408
+    .rodata:0x58ac14 DATA XREF: FUN_0047e48c+0x45c
+    .rodata:0x58ac14 DATA XREF: 0x5d4d3c
+    .rodata:0x58ac14 DATA XREF: 0x5d4d4c

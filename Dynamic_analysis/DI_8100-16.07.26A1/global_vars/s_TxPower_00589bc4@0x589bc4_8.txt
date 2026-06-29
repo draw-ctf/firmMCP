@@ -1,0 +1,24 @@
+Variable: s_TxPower_00589bc4
+Address:  0x589bc4
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x589bc4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x478980
+    Disasm: _addiu a1,v0,-0x643c
+
+    Function: FUN_00478774 (0x478774)
+    Xref:     0x478e4c
+    Disasm: _addiu a0,v0,-0x643c
+
+[*] All References (Address only):
+    .rodata:0x589bc4 DATA XREF: FUN_00478774+0x20c
+    .rodata:0x589bc4 DATA XREF: FUN_00478774+0x6d8
+    .rodata:0x589bc4 DATA XREF: 0x5d4c1c

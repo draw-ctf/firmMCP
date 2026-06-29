@@ -1,0 +1,108 @@
+Variable: PTR_jhl_data_giz_005d7668
+Address:  0x5d7668
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7668 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: thdctlist_data (0x468c54)
+    Xref:     0x468f6c
+    Disasm: lw t9,-0x77b8(gp)
+
+    Function: user_data (0x449070)
+    Xref:     0x449174
+    Disasm: lw t9,-0x77b8(gp)
+
+    Function: hictlistxx2_data (0x434814)
+    Xref:     0x434b3c
+    Disasm: lw t9,-0x77b8(gp)
+
+    Function: qqlist_data (0x4360cc)
+    Xref:     0x436254
+    Disasm: lw t9,-0x77b8(gp)
+
+    Function: arp_st_data (0x43f49c)
+    Xref:     0x43f580
+    Disasm: lw t9,-0x77b8(gp)
+
+    Function: urlgidlist_data (0x48289c)
+    Xref:     0x48294c
+    Disasm: lw t9,-0x77b8(gp)
+
+    Function: hictlistxx_data (0x434d78)
+    Xref:     0x4350a8
+    Disasm: lw t9,-0x77b8(gp)
+
+    Function: thdname_list_data (0x467988)
+    Xref:     0x467c60
+    Disasm: lw t9,-0x77b8(gp)
+
+    Function: thdgid_list_data (0x451a08)
+    Xref:     0x451acc
+    Disasm: lw t9,-0x77b8(gp)
+
+    Function: thd_member_data (0x45160c)
+    Xref:     0x451718
+    Disasm: lw t9,-0x77b8(gp)
+
+    Function: web_user_data (0x448230)
+    Xref:     0x44864c
+    Disasm: lw t9,-0x77b8(gp)
+
+    Function: hictlist_data (0x4342fc)
+    Xref:     0x4345d0
+    Disasm: lw t9,-0x77b8(gp)
+
+    Function: shibie_id_data (0x4352e8)
+    Xref:     0x43550c
+    Disasm: lw t9,-0x77b8(gp)
+
+    Function: FUN_004826ec (0x4826ec)
+    Xref:     0x48279c
+    Disasm: lw t9,-0x77b8(gp)
+
+    Function: FUN_00448694 (0x448694)
+    Xref:     0x44887c
+    Disasm: lw t9,-0x77b8(gp)
+
+    Function: hilist_data (0x433e80)
+    Xref:     0x43411c
+    Disasm: lw t9,-0x77b8(gp)
+
+    Function: url_member_data (0x4807f0)
+    Xref:     0x48091c
+    Disasm: lw t9,-0x77b8(gp)
+
+    Function: nthdlist_data (0x466fb4)
+    Xref:     0x4672d0
+    Disasm: lw t9,-0x77b8(gp)
+
+    Function: pppoe_list_data (0x4467b4)
+    Xref:     0x4468cc
+    Disasm: lw t9,-0x77b8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7668 DATA XREF: thdctlist_data+0x318
+    .got:0x5d7668 DATA XREF: user_data+0x104
+    .got:0x5d7668 DATA XREF: hictlistxx2_data+0x328
+    .got:0x5d7668 DATA XREF: qqlist_data+0x188
+    .got:0x5d7668 DATA XREF: arp_st_data+0xe4
+    .got:0x5d7668 DATA XREF: urlgidlist_data+0xb0
+    .got:0x5d7668 DATA XREF: hictlistxx_data+0x330
+    .got:0x5d7668 DATA XREF: thdname_list_data+0x2d8
+    .got:0x5d7668 DATA XREF: thdgid_list_data+0xc4
+    .got:0x5d7668 DATA XREF: thd_member_data+0x10c
+    .got:0x5d7668 DATA XREF: web_user_data+0x41c
+    .got:0x5d7668 DATA XREF: hictlist_data+0x2d4
+    .got:0x5d7668 DATA XREF: shibie_id_data+0x224
+    .got:0x5d7668 DATA XREF: FUN_004826ec+0xb0
+    .got:0x5d7668 DATA XREF: FUN_00448694+0x1e8
+    .got:0x5d7668 DATA XREF: hilist_data+0x29c
+    .got:0x5d7668 DATA XREF: url_member_data+0x12c
+    .got:0x5d7668 DATA XREF: nthdlist_data+0x31c
+    .got:0x5d7668 DATA XREF: pppoe_list_data+0x118

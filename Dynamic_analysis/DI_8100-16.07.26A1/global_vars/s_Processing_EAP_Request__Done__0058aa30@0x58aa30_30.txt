@@ -1,0 +1,18 @@
+Variable: s_Processing_EAP_Request_(Done)_0058aa30
+Address:  0x58aa30
+Segment:  .rodata
+Size:     30 bytes
+--------------------
+
+Definition:
+.rodata:0x58aa30 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: getWscStatusStr (0x47e1fc)
+    Xref:     0x47e338
+    Disasm: _addiu v0,v0,-0x55d0
+
+[*] All References (Address only):
+    .rodata:0x58aa30 DATA XREF: getWscStatusStr+0x13c

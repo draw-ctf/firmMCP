@@ -1,0 +1,28 @@
+Variable: PTR_all_mem_malloc_num_005d7e0c
+Address:  0x5d7e0c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7e0c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: mem_free (0x4135d0)
+    Xref:     0x4135dc
+    Disasm: lw v1,-0x7014(gp)
+
+    Function: FUN_004132b4 (0x4132b4)
+    Xref:     0x413314
+    Disasm: lw v0,-0x7014(gp)
+
+    Function: mem_malloc (0x413330)
+    Xref:     0x413374
+    Disasm: lw v1,-0x7014(gp)
+
+[*] All References (Address only):
+    .got:0x5d7e0c DATA XREF: mem_free+0xc
+    .got:0x5d7e0c DATA XREF: FUN_004132b4+0x60
+    .got:0x5d7e0c DATA XREF: mem_malloc+0x44

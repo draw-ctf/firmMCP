@@ -1,0 +1,29 @@
+Variable: s_wangtong_0057f67c
+Address:  0x57f67c
+Segment:  .rodata
+Size:     9 bytes
+--------------------
+
+Definition:
+.rodata:0x57f67c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mrcl_ips_get_type (0x4279dc)
+    Xref:     0x427a28
+    Disasm: lw a0,0x4(s0)
+
+    Function: mrcl_wangtong_cgi (0x428208)
+    Xref:     0x428228
+    Disasm: _addiu a2,a2,-0x984
+
+    Function: mrclfile_del_asp (0x427f48)
+    Xref:     0x427fb8
+    Disasm: lw a1,0x0(v0)
+
+[*] All References (Address only):
+    .rodata:0x57f67c DATA XREF: mrcl_ips_get_type+0x4c
+    .rodata:0x57f67c DATA XREF: mrcl_wangtong_cgi+0x20
+    .rodata:0x57f67c DATA XREF: mrclfile_del_asp+0x70
+    .rodata:0x57f67c DATA XREF: 0x5d460c

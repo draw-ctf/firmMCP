@@ -1,0 +1,18 @@
+Variable: PTR_sys_find_ip_005d8168
+Address:  0x5d8168
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8168 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: arp_getWlanStaInfo (0x47b2f4)
+    Xref:     0x47b3dc
+    Disasm: lw t9,-0x6cb8(gp)
+
+[*] All References (Address only):
+    .got:0x5d8168 DATA XREF: arp_getWlanStaInfo+0xe8

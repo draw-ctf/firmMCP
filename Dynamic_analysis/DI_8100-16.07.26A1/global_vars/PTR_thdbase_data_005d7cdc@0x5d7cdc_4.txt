@@ -1,0 +1,18 @@
+Variable: PTR_thdbase_data_005d7cdc
+Address:  0x5d7cdc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7cdc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: thdbase_asp (0x45318c)
+    Xref:     0x4532a4
+    Disasm: lw t9,-0x7144(gp)
+
+[*] All References (Address only):
+    .got:0x5d7cdc DATA XREF: thdbase_asp+0x118

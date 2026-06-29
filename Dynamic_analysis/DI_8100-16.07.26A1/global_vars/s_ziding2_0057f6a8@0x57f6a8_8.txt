@@ -1,0 +1,19 @@
+Variable: s_ziding2_0057f6a8
+Address:  0x57f6a8
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x57f6a8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mrcl_ziding2_cgi (0x428554)
+    Xref:     0x428574
+    Disasm: _addiu a2,a2,-0x958
+
+[*] All References (Address only):
+    .rodata:0x57f6a8 DATA XREF: mrcl_ziding2_cgi+0x20
+    .rodata:0x57f6a8 DATA XREF: 0x5d4634

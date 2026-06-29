@@ -1,0 +1,18 @@
+Variable: s_{"mode":"%s","dhcp":"%s"}_00588620
+Address:  0x588620
+Segment:  .rodata
+Size:     26 bytes
+--------------------
+
+Definition:
+.rodata:0x588620 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wx_mode_data (0x46a020)
+    Xref:     0x46a090
+    Disasm: _addiu a1,a1,-0x79e0
+
+[*] All References (Address only):
+    .rodata:0x588620 DATA XREF: wx_mode_data+0x70

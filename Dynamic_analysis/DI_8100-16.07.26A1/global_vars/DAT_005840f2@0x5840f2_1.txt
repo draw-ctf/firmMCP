@@ -1,0 +1,28 @@
+Variable: DAT_005840f2
+Address:  0x5840f2
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x5840f2 .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: find_mac_asp (0x43fc08)
+    Xref:     0x43fc88
+    Disasm: lbu t0,0x16(a3)
+
+    Function: arp_st_asp (0x43f658)
+    Xref:     0x43f99c
+    Disasm: lbu t1,0x16(v0)
+
+    Function: arp_list_st_asp (0x4402f0)
+    Xref:     0x44067c
+    Disasm: lbu t1,0x16(v0)
+
+[*] All References (Address only):
+    .rodata:0x5840f2 DATA XREF: find_mac_asp+0x80
+    .rodata:0x5840f2 DATA XREF: arp_st_asp+0x344
+    .rodata:0x5840f2 DATA XREF: arp_list_st_asp+0x38c

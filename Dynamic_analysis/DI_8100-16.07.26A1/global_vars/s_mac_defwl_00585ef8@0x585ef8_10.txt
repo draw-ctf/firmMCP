@@ -1,0 +1,23 @@
+Variable: s_mac_defwl_00585ef8
+Address:  0x585ef8
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x585ef8 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00450508 (0x450508)
+    Xref:     0x450648
+    Disasm: _addiu a0,a0,0x5ef8
+
+    Function: sq_cgi (0x4501f0)
+    Xref:     0x450380
+    Disasm: _addiu a0,a0,0x5ef8
+
+[*] All References (Address only):
+    .rodata:0x585ef8 DATA XREF: FUN_00450508+0x140
+    .rodata:0x585ef8 DATA XREF: sq_cgi+0x190

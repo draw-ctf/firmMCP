@@ -1,0 +1,18 @@
+Variable: s_{ret:'0',msg:'trace...',pid:'%d'_00582814
+Address:  0x582814
+Segment:  .rodata
+Size:     34 bytes
+--------------------
+
+Definition:
+.rodata:0x582814 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: trace_asp (0x42f2ac)
+    Xref:     0x42f4d0
+    Disasm: _addiu a1,a1,0x2814
+
+[*] All References (Address only):
+    .rodata:0x582814 DATA XREF: trace_asp+0x224

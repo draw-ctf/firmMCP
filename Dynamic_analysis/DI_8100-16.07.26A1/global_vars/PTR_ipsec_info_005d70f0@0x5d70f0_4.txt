@@ -1,0 +1,43 @@
+Variable: PTR_ipsec_info_005d70f0
+Address:  0x5d70f0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d70f0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: show_ipsec_status (0x46c934)
+    Xref:     0x46c99c
+    Disasm: lw a0,-0x7d30(gp)
+
+    Function: show_ipsec_status (0x46c934)
+    Xref:     0x46cc20
+    Disasm: lw a1,-0x7d30(gp)
+
+    Function: show_ipsec_status (0x46c934)
+    Xref:     0x46cc44
+    Disasm: lw t9,-0x7d30(gp)
+
+    Function: show_ipsec_status (0x46c934)
+    Xref:     0x46cd50
+    Disasm: lw s7,-0x7d30(gp)
+
+    Function: show_ipsec_status (0x46c934)
+    Xref:     0x46cda4
+    Disasm: lw v1,-0x7d30(gp)
+
+    Function: ipsec_state_data (0x46cf88)
+    Xref:     0x46d01c
+    Disasm: lw s7,-0x7d30(gp)
+
+[*] All References (Address only):
+    .got:0x5d70f0 DATA XREF: show_ipsec_status+0x68
+    .got:0x5d70f0 DATA XREF: show_ipsec_status+0x2ec
+    .got:0x5d70f0 DATA XREF: show_ipsec_status+0x310
+    .got:0x5d70f0 DATA XREF: show_ipsec_status+0x41c
+    .got:0x5d70f0 DATA XREF: show_ipsec_status+0x470
+    .got:0x5d70f0 DATA XREF: ipsec_state_data+0x94

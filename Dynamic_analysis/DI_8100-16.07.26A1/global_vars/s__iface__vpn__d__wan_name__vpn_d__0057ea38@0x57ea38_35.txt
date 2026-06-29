@@ -1,0 +1,18 @@
+Variable: s_{iface:'vpn_%d',wan_name:'vpn%d'_0057ea38
+Address:  0x57ea38
+Segment:  .rodata
+Size:     35 bytes
+--------------------
+
+Definition:
+.rodata:0x57ea38 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00419aa0 (0x419aa0)
+    Xref:     0x419d3c
+    Disasm: addiu a1,s6,-0x15c8
+
+[*] All References (Address only):
+    .rodata:0x57ea38 DATA XREF: FUN_00419aa0+0x29c

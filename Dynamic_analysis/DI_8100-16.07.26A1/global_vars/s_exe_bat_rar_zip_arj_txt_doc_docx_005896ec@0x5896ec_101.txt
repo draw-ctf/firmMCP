@@ -1,0 +1,18 @@
+Variable: s_exe,bat,rar,zip,arj,txt,doc,docx_005896ec
+Address:  0x5896ec
+Segment:  .rodata
+Size:     101 bytes
+--------------------
+
+Definition:
+.rodata:0x5896ec .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: file_exten_data (0x4734fc)
+    Xref:     0x4735b4
+    Disasm: addiu a3,a3,-0x6914
+
+[*] All References (Address only):
+    .rodata:0x5896ec DATA XREF: file_exten_data+0xb8

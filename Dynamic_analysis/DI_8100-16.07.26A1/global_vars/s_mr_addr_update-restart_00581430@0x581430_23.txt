@@ -1,0 +1,18 @@
+Variable: s_mr_addr_update-restart_00581430
+Address:  0x581430
+Segment:  .rodata
+Size:     23 bytes
+--------------------
+
+Definition:
+.rodata:0x581430 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mr_addr_update_asp (0x429590)
+    Xref:     0x4297d8
+    Disasm: _addiu a0,a0,0x1430
+
+[*] All References (Address only):
+    .rodata:0x581430 DATA XREF: mr_addr_update_asp+0x248

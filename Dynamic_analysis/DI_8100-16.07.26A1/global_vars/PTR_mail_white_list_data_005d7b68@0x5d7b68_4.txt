@@ -1,0 +1,23 @@
+Variable: PTR_mail_white_list_data_005d7b68
+Address:  0x5d7b68
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7b68 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0045e83c (0x45e83c)
+    Xref:     0x45eb20
+    Disasm: lw t9,-0x72b8(gp)
+
+    Function: FUN_0045e83c (0x45e83c)
+    Xref:     0x45ece0
+    Disasm: _lw t9,-0x72b8(gp)
+
+[*] All References (Address only):
+    .got:0x5d7b68 DATA XREF: FUN_0045e83c+0x2e4
+    .got:0x5d7b68 DATA XREF: FUN_0045e83c+0x4a4

@@ -1,0 +1,28 @@
+Variable: PTR_web_post_data_005d80dc
+Address:  0x5d80dc
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d80dc .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: web_post_asp (0x473628)
+    Xref:     0x4738dc
+    Disasm: _lw t9,-0x6d44(gp)
+
+    Function: web_post_asp (0x473628)
+    Xref:     0x473914
+    Disasm: lw t9,-0x6d44(gp)
+
+    Function: web_post_asp (0x473628)
+    Xref:     0x473ab8
+    Disasm: _lw t9,-0x6d44(gp)
+
+[*] All References (Address only):
+    .got:0x5d80dc DATA XREF: web_post_asp+0x2b4
+    .got:0x5d80dc DATA XREF: web_post_asp+0x2ec
+    .got:0x5d80dc DATA XREF: web_post_asp+0x490

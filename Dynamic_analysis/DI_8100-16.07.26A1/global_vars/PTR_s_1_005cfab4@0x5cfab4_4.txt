@@ -1,0 +1,18 @@
+Variable: PTR_s_1_005cfab4
+Address:  0x5cfab4
+Segment:  .data.rel.ro
+Size:     4 bytes
+--------------------
+
+Definition:
+.data.rel.ro:0x5cfab4 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: start_wan_reconn_parm (0x41bf98)
+    Xref:     0x41c250
+    Disasm: _lw a1,0x0(v1)
+
+[*] All References (Address only):
+    .data.rel.ro:0x5cfab4 DATA XREF: start_wan_reconn_parm+0x2b8

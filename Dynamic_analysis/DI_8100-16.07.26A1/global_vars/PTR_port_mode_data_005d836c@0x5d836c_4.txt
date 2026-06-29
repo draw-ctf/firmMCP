@@ -1,0 +1,18 @@
+Variable: PTR_port_mode_data_005d836c
+Address:  0x5d836c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d836c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: port_mode_asp (0x429a98)
+    Xref:     0x429c70
+    Disasm: lw t9,-0x6ab4(gp)
+
+[*] All References (Address only):
+    .got:0x5d836c DATA XREF: port_mode_asp+0x1d8

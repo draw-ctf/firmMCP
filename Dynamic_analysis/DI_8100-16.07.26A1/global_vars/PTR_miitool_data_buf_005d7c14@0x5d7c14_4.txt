@@ -1,0 +1,23 @@
+Variable: PTR_miitool_data_buf_005d7c14
+Address:  0x5d7c14
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7c14 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: state_view_data (0x4187e0)
+    Xref:     0x418d98
+    Disasm: lw t9,-0x720c(gp)
+
+    Function: FUN_00445bb4 (0x445bb4)
+    Xref:     0x445bf0
+    Disasm: lw t9,-0x720c(gp)
+
+[*] All References (Address only):
+    .got:0x5d7c14 DATA XREF: state_view_data+0x5b8
+    .got:0x5d7c14 DATA XREF: FUN_00445bb4+0x3c

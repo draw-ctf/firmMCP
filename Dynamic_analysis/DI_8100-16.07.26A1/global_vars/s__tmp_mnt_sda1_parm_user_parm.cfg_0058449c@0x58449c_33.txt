@@ -1,0 +1,23 @@
+Variable: s_/tmp/mnt/sda1/parm/user_parm.cfg_0058449c
+Address:  0x58449c
+Segment:  .rodata
+Size:     33 bytes
+--------------------
+
+Definition:
+.rodata:0x58449c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: saveparm_usb_asp (0x440a60)
+    Xref:     0x440eac
+    Disasm: _addiu a0,a0,0x449c
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x4415ec
+    Disasm: addiu a0,a0,0x449c
+
+[*] All References (Address only):
+    .rodata:0x58449c DATA XREF: saveparm_usb_asp+0x44c
+    .rodata:0x58449c DATA XREF: restore_usb_cgi+0x694

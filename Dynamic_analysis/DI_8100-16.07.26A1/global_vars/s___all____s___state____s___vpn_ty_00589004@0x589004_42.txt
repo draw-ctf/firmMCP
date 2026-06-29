@@ -1,0 +1,18 @@
+Variable: s_{"all":"%s","state":"%s","vpn_ty_00589004
+Address:  0x589004
+Segment:  .rodata
+Size:     42 bytes
+--------------------
+
+Definition:
+.rodata:0x589004 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: vpn_user_data (0x46d4c4)
+    Xref:     0x46d590
+    Disasm: addiu a1,a1,-0x6ffc
+
+[*] All References (Address only):
+    .rodata:0x589004 DATA XREF: vpn_user_data+0xcc

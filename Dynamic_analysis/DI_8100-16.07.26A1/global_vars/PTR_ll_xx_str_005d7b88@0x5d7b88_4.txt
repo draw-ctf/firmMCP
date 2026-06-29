@@ -1,0 +1,18 @@
+Variable: PTR_ll_xx_str_005d7b88
+Address:  0x5d7b88
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7b88 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_find_xx (0x417640)
+    Xref:     0x417664
+    Disasm: lw s1,-0x7298(gp)
+
+[*] All References (Address only):
+    .got:0x5d7b88 DATA XREF: httpd_find_xx+0x24

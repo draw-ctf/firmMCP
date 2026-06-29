@@ -1,0 +1,19 @@
+Variable: s_shibie_init.sh_005816d4
+Address:  0x5816d4
+Segment:  .rodata
+Size:     15 bytes
+--------------------
+
+Definition:
+.rodata:0x5816d4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0042a6fc (0x42a6fc)
+    Xref:     0x42a9d0
+    Disasm: sw a2,0x8a8(sp)
+
+[*] All References (Address only):
+    .rodata:0x5816d4 DATA XREF: FUN_0042a6fc+0x2d4
+    .rodata:0x5816d4 DATA XREF: 0x5d45f4

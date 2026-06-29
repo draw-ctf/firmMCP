@@ -1,0 +1,18 @@
+Variable: s_user-agent_00487198
+Address:  0x487198
+Segment:  .rodata
+Size:     11 bytes
+--------------------
+
+Definition:
+.rodata:0x487198 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_do_wwwparm (0x40d83c)
+    Xref:     0x40dc4c
+    Disasm: _addiu a1,a1,0x7198
+
+[*] All References (Address only):
+    .rodata:0x487198 DATA XREF: httpd_do_wwwparm+0x410

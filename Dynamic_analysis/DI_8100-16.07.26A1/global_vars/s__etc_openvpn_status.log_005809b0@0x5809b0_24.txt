@@ -1,0 +1,18 @@
+Variable: s_/etc/openvpn/status.log_005809b0
+Address:  0x5809b0
+Segment:  .rodata
+Size:     24 bytes
+--------------------
+
+Definition:
+.rodata:0x5809b0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: ovpn_state_data (0x425868)
+    Xref:     0x42594c
+    Disasm: addiu a0,a0,0x9b0
+
+[*] All References (Address only):
+    .rodata:0x5809b0 DATA XREF: ovpn_state_data+0xe4

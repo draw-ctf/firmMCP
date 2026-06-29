@@ -1,0 +1,23 @@
+Variable: s_ddos_fy_rule%d_005837e0
+Address:  0x5837e0
+Segment:  .rodata
+Size:     15 bytes
+--------------------
+
+Definition:
+.rodata:0x5837e0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0043ac34 (0x43ac34)
+    Xref:     0x43ad00
+    Disasm: _addiu a1,a1,0x37e0
+
+    Function: FUN_0043ac34 (0x43ac34)
+    Xref:     0x43ae44
+    Disasm: _addiu a1,a1,0x37e0
+
+[*] All References (Address only):
+    .rodata:0x5837e0 DATA XREF: FUN_0043ac34+0xcc
+    .rodata:0x5837e0 DATA XREF: FUN_0043ac34+0x210

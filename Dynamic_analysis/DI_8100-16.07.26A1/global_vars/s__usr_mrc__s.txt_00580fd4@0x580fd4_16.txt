@@ -1,0 +1,18 @@
+Variable: s_/usr/mrc/%s.txt_00580fd4
+Address:  0x580fd4
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x580fd4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: mrclfile_del_asp (0x427f48)
+    Xref:     0x428068
+    Disasm: addiu a1,a1,0xfd4
+
+[*] All References (Address only):
+    .rodata:0x580fd4 DATA XREF: mrclfile_del_asp+0x120

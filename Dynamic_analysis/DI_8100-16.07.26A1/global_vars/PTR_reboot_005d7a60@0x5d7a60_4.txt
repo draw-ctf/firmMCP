@@ -1,0 +1,23 @@
+Variable: PTR_reboot_005d7a60
+Address:  0x5d7a60
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7a60 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: defaults_asp_timer_fun (0x4426c0)
+    Xref:     0x4427b0
+    Disasm: lw t9,-0x73c0(gp)
+
+    Function: defaults_asp_timer_fun (0x4426c0)
+    Xref:     0x442830
+    Disasm: lw t9,-0x73c0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7a60 DATA XREF: defaults_asp_timer_fun+0xf0
+    .got:0x5d7a60 DATA XREF: defaults_asp_timer_fun+0x170

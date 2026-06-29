@@ -1,0 +1,54 @@
+Variable: s_Content-Length:_%d_00486cf0
+Address:  0x486cf0
+Segment:  .rodata
+Size:     21 bytes
+--------------------
+
+Definition:
+.rodata:0x486cf0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_send_big_file (0x40e9d0)
+    Xref:     0x40eaa0
+    Disasm: _lw a1,0x0(v0)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40fe48
+    Disasm: lw a1,0x0(v1)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40fc1c
+    Disasm: _lw a1,0x0(v0)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40fa20
+    Disasm: _lw a1,0x0(v0)
+
+    Function: httpd_cgi_ret (0x40f5f4)
+    Xref:     0x40f800
+    Disasm: _lw a1,0x0(v0)
+
+    Function: httpd_send_html_file (0x411afc)
+    Xref:     0x411bc0
+    Disasm: _lw a1,0x0(v0)
+
+    Function: httpd_start (0x40ef18)
+    Xref:     0x40f1bc
+    Disasm: lw a1,0x0(v0)
+
+    Function: httpd_send_mime_file (0x4117d8)
+    Xref:     0x41189c
+    Disasm: _lw a1,0x0(v0)
+
+[*] All References (Address only):
+    .rodata:0x486cf0 DATA XREF: httpd_send_big_file+0xd0
+    .rodata:0x486cf0 DATA XREF: httpd_cgi_ret+0x854
+    .rodata:0x486cf0 DATA XREF: httpd_cgi_ret+0x628
+    .rodata:0x486cf0 DATA XREF: httpd_cgi_ret+0x42c
+    .rodata:0x486cf0 DATA XREF: httpd_cgi_ret+0x20c
+    .rodata:0x486cf0 DATA XREF: httpd_send_html_file+0xc4
+    .rodata:0x486cf0 DATA XREF: httpd_start+0x2a4
+    .rodata:0x486cf0 DATA XREF: httpd_send_mime_file+0xc4
+    .rodata:0x486cf0 DATA XREF: 0x5d10a4

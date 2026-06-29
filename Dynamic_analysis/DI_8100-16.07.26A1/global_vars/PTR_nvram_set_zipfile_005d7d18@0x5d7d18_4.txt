@@ -1,0 +1,18 @@
+Variable: PTR_nvram_set_zipfile_005d7d18
+Address:  0x5d7d18
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7d18 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: mrclfile_cgi (0x427bbc)
+    Xref:     0x427d9c
+    Disasm: lw t9,-0x7108(gp)
+
+[*] All References (Address only):
+    .got:0x5d7d18 DATA XREF: mrclfile_cgi+0x1e0

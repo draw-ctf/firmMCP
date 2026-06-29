@@ -1,0 +1,28 @@
+Variable: s_df_>_/tmp/df_file_00586404
+Address:  0x586404
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x586404 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: get_usb_mount_dir (0x4691b8)
+    Xref:     0x46928c
+    Disasm: _addiu a0,a0,0x6404
+
+    Function: usb_all_data (0x454f4c)
+    Xref:     0x455018
+    Disasm: _addiu a0,a0,0x6404
+
+    Function: usb_umount_asp (0x4553f8)
+    Xref:     0x4554a8
+    Disasm: _addiu a0,a0,0x6404
+
+[*] All References (Address only):
+    .rodata:0x586404 DATA XREF: get_usb_mount_dir+0xd4
+    .rodata:0x586404 DATA XREF: usb_all_data+0xcc
+    .rodata:0x586404 DATA XREF: usb_umount_asp+0xb0

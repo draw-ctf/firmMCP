@@ -1,0 +1,38 @@
+Variable: PTR_user_opt_log_add_005d722c
+Address:  0x5d722c
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d722c .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_webset (0x41c430)
+    Xref:     0x41c560
+    Disasm: _lw t9,-0x7bf4(gp)
+
+    Function: reboot_asp (0x44299c)
+    Xref:     0x4429bc
+    Disasm: lw t9,-0x7bf4(gp)
+
+    Function: upfile_cgi (0x42da50)
+    Xref:     0x42df58
+    Disasm: lw t9,-0x7bf4(gp)
+
+    Function: reboot_bar_asp (0x442a3c)
+    Xref:     0x442a64
+    Disasm: lw t9,-0x7bf4(gp)
+
+    Function: lan_webset (0x41bb60)
+    Xref:     0x41bd38
+    Disasm: lw t9,-0x7bf4(gp)
+
+[*] All References (Address only):
+    .got:0x5d722c DATA XREF: wan_webset+0x130
+    .got:0x5d722c DATA XREF: reboot_asp+0x20
+    .got:0x5d722c DATA XREF: upfile_cgi+0x508
+    .got:0x5d722c DATA XREF: reboot_bar_asp+0x28
+    .got:0x5d722c DATA XREF: lan_webset+0x1d8

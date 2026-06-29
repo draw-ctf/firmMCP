@@ -1,0 +1,18 @@
+Variable: s_,"rzgl_localIp":"%d"_00585364
+Address:  0x585364
+Segment:  .rodata
+Size:     21 bytes
+--------------------
+
+Definition:
+.rodata:0x585364 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: rzgl_data (0x44a60c)
+    Xref:     0x44ab14
+    Disasm: _addiu a1,a1,0x5364
+
+[*] All References (Address only):
+    .rodata:0x585364 DATA XREF: rzgl_data+0x508

@@ -1,0 +1,38 @@
+Variable: s_wys_userid=%s,wys_passwd=%s_0057e180
+Address:  0x57e180
+Segment:  .rodata
+Size:     28 bytes
+--------------------
+
+Definition:
+.rodata:0x57e180 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_cgi_user_check (0x416954)
+    Xref:     0x4169fc
+    Disasm: addiu a1,a1,-0x1e80
+
+    Function: httpd_cgi_user_check (0x416954)
+    Xref:     0x416c90
+    Disasm: addiu a1,a1,-0x1e80
+
+    Function: httpd_cgi_user_check (0x416954)
+    Xref:     0x416cf4
+    Disasm: addiu a1,a1,-0x1e80
+
+    Function: httpd_cgi_user_check (0x416954)
+    Xref:     0x416acc
+    Disasm: addiu a1,a1,-0x1e80
+
+    Function: httpd_cgi_user_check (0x416954)
+    Xref:     0x416b8c
+    Disasm: addiu a1,a1,-0x1e80
+
+[*] All References (Address only):
+    .rodata:0x57e180 DATA XREF: httpd_cgi_user_check+0xa8
+    .rodata:0x57e180 DATA XREF: httpd_cgi_user_check+0x33c
+    .rodata:0x57e180 DATA XREF: httpd_cgi_user_check+0x3a0
+    .rodata:0x57e180 DATA XREF: httpd_cgi_user_check+0x178
+    .rodata:0x57e180 DATA XREF: httpd_cgi_user_check+0x238

@@ -1,0 +1,38 @@
+Variable: s_{err:'get_opt_false'}_00582ea4
+Address:  0x582ea4
+Segment:  .rodata
+Size:     24 bytes
+--------------------
+
+Definition:
+.rodata:0x582ea4 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: thdctlist_data (0x468c54)
+    Xref:     0x4690dc
+    Disasm: lw v1,0x2ea4(v0)
+
+    Function: FUN_00432c30 (0x432c30)
+    Xref:     0x433078
+    Disasm: lw v0,0x2ea4(v1)
+
+    Function: hictlistxx_data (0x434d78)
+    Xref:     0x435194
+    Disasm: lw v1,0x2ea4(v0)
+
+    Function: hictlist_data (0x4342fc)
+    Xref:     0x4346bc
+    Disasm: lw v1,0x2ea4(v0)
+
+    Function: dhcp_detect_list_data_send (0x44fab4)
+    Xref:     0x44fcb4
+    Disasm: lw v1,0x2ea4(v0)
+
+[*] All References (Address only):
+    .rodata:0x582ea4 DATA XREF: thdctlist_data+0x488
+    .rodata:0x582ea4 DATA XREF: FUN_00432c30+0x448
+    .rodata:0x582ea4 DATA XREF: hictlistxx_data+0x41c
+    .rodata:0x582ea4 DATA XREF: hictlist_data+0x3c0
+    .rodata:0x582ea4 DATA XREF: dhcp_detect_list_data_send+0x200

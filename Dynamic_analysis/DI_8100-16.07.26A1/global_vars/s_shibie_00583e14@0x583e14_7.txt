@@ -1,0 +1,28 @@
+Variable: s_shibie_00583e14
+Address:  0x583e14
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x583e14 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: shibie_enable_asp (0x47485c)
+    Xref:     0x474888
+    Disasm: _addiu a1,a1,0x3e14
+
+    Function: FUN_0043dadc (0x43dadc)
+    Xref:     0x43dbac
+    Disasm: _sw v1,0x34(sp)
+
+    Function: FUN_0043dadc (0x43dadc)
+    Xref:     0x43dbd8
+    Disasm: sw v1,0x1c(sp)
+
+[*] All References (Address only):
+    .rodata:0x583e14 DATA XREF: shibie_enable_asp+0x2c
+    .rodata:0x583e14 DATA XREF: FUN_0043dadc+0xd0
+    .rodata:0x583e14 DATA XREF: FUN_0043dadc+0xfc

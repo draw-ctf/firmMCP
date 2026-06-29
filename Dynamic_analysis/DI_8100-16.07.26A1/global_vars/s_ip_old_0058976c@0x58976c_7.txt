@@ -1,0 +1,18 @@
+Variable: s_ip_old_0058976c
+Address:  0x58976c
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x58976c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_00474680 (0x474680)
+    Xref:     0x4746ac
+    Disasm: _addiu a1,a1,-0x6894
+
+[*] All References (Address only):
+    .rodata:0x58976c DATA XREF: FUN_00474680+0x2c

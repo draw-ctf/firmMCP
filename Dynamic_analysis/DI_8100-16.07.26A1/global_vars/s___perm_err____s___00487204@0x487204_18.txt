@@ -1,0 +1,18 @@
+Variable: s_{"perm_err":"%s"}_00487204
+Address:  0x487204
+Segment:  .rodata
+Size:     18 bytes
+--------------------
+
+Definition:
+.rodata:0x487204 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_check_user (0x40dfd4)
+    Xref:     0x40e0d4
+    Disasm: addiu a1,a1,0x7204
+
+[*] All References (Address only):
+    .rodata:0x487204 DATA XREF: httpd_check_user+0x100

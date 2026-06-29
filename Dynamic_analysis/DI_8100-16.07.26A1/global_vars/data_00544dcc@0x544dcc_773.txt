@@ -1,0 +1,13 @@
+Variable: data_00544dcc
+Address:  0x544dcc
+Segment:  .rodata
+Size:     773 bytes
+--------------------
+
+Definition:
+.rodata:0x544dcc .byte 773
+
+
+[*] Usage Context:
+--------------------
+[*] All References (Address only):

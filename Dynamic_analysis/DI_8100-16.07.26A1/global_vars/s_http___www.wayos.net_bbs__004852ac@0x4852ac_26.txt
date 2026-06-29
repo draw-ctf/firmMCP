@@ -1,0 +1,19 @@
+Variable: s_http://www.wayos.net/bbs/_004852ac
+Address:  0x4852ac
+Segment:  .rodata
+Size:     26 bytes
+--------------------
+
+Definition:
+.rodata:0x4852ac .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_0040d3b0 (0x40d3b0)
+    Xref:     0x40d464
+    Disasm: _lw a1,0x0(v0)
+
+[*] All References (Address only):
+    .rodata:0x4852ac DATA XREF: FUN_0040d3b0+0xb4
+    .rodata:0x4852ac DATA XREF: 0x5cfb7c

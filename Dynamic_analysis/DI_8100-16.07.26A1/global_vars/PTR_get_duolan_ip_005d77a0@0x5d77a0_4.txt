@@ -1,0 +1,23 @@
+Variable: PTR_get_duolan_ip_005d77a0
+Address:  0x5d77a0
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d77a0 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: jhl_nat_onebyone_add_iface (0x421cd4)
+    Xref:     0x421d94
+    Disasm: lw t9,-0x7680(gp)
+
+    Function: jhl_nat_more_add_wanip (0x423af0)
+    Xref:     0x423da8
+    Disasm: lw t9,-0x7680(gp)
+
+[*] All References (Address only):
+    .got:0x5d77a0 DATA XREF: jhl_nat_onebyone_add_iface+0xc0
+    .got:0x5d77a0 DATA XREF: jhl_nat_more_add_wanip+0x2b8

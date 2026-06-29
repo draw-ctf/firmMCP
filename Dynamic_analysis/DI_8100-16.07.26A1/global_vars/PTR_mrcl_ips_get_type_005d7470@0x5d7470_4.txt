@@ -1,0 +1,18 @@
+Variable: PTR_mrcl_ips_get_type_005d7470
+Address:  0x5d7470
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7470 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: mrclen_asp (0x4287ac)
+    Xref:     0x42881c
+    Disasm: _lw t9,-0x79b0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7470 DATA XREF: mrclen_asp+0x70

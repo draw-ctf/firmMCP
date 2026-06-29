@@ -1,0 +1,18 @@
+Variable: s_{n:%s,u:%s,g:%u}_0058b3c0
+Address:  0x58b3c0
+Segment:  .rodata
+Size:     19 bytes
+--------------------
+
+Definition:
+.rodata:0x58b3c0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: url_member_get_file (0x480f48)
+    Xref:     0x4810cc
+    Disasm: _addiu a1,s7,-0x4c40
+
+[*] All References (Address only):
+    .rodata:0x58b3c0 DATA XREF: url_member_get_file+0x184

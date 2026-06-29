@@ -1,0 +1,18 @@
+Variable: s_default_0057e374
+Address:  0x57e374
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x57e374 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: asp_activeroutes (0x417e70)
+    Xref:     0x417f38
+    Disasm: lw s8,-0x1c8c(v0)
+
+[*] All References (Address only):
+    .rodata:0x57e374 DATA XREF: asp_activeroutes+0xc8

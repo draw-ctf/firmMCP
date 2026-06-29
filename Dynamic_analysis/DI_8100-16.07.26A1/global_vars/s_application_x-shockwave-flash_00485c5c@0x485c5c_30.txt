@@ -1,0 +1,18 @@
+Variable: s_application/x-shockwave-flash_00485c5c
+Address:  0x485c5c
+Segment:  .rodata
+Size:     30 bytes
+--------------------
+
+Definition:
+.rodata:0x485c5c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: httpd_find_type (0x40c4c0)
+    Xref:     0x40c5f4
+    Disasm: _lw v0,0x28(v0)
+
+[*] All References (Address only):
+    .rodata:0x485c5c DATA XREF: httpd_find_type+0x134

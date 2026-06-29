@@ -1,0 +1,23 @@
+Variable: s_{"msg":"ok","ip":"%s"}_00584668
+Address:  0x584668
+Segment:  .rodata
+Size:     23 bytes
+--------------------
+
+Definition:
+.rodata:0x584668 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: reboot_bar_asp (0x442a3c)
+    Xref:     0x442b6c
+    Disasm: _addiu a1,a1,0x4668
+
+    Function: FUN_00442bbc (0x442bbc)
+    Xref:     0x442d20
+    Disasm: _addiu a1,a1,0x4668
+
+[*] All References (Address only):
+    .rodata:0x584668 DATA XREF: reboot_bar_asp+0x130
+    .rodata:0x584668 DATA XREF: FUN_00442bbc+0x164

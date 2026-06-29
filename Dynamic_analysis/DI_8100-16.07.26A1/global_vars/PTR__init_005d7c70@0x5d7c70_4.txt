@@ -1,0 +1,18 @@
+Variable: PTR__init_005d7c70
+Address:  0x5d7c70
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d7c70 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: entry (0x40c2e0)
+    Xref:     0x40c314
+    Disasm: lw a3,-0x71b0(gp)
+
+[*] All References (Address only):
+    .got:0x5d7c70 DATA XREF: entry+0x34

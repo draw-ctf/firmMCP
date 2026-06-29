@@ -1,0 +1,18 @@
+Variable: DAT_00580384
+Address:  0x580384
+Segment:  .rodata
+Size:     4 bytes
+--------------------
+
+Definition:
+.rodata:0x580384 .byte 4
+
+
+[*] Usage Context:
+--------------------
+    Function: router_data (0x420e0c)
+    Xref:     0x420ffc
+    Disasm: lw a3,0x384(v1)
+
+[*] All References (Address only):
+    .rodata:0x580384 DATA XREF: router_data+0x1f0

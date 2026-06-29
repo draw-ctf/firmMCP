@@ -1,0 +1,23 @@
+Variable: PTR___ctype_b_005d8164
+Address:  0x5d8164
+Segment:  .got
+Size:     4 bytes
+--------------------
+
+Definition:
+.got:0x5d8164 .ptr 
+
+
+[*] Usage Context:
+--------------------
+    Function: strlower (0x40c7e4)
+    Xref:     0x40c804
+    Disasm: lw a3,-0x6cbc(gp)
+
+    Function: FUN_0046c8dc (0x46c8dc)
+    Xref:     0x46c8f0
+    Disasm: lw a3,-0x6cbc(gp)
+
+[*] All References (Address only):
+    .got:0x5d8164 DATA XREF: strlower+0x20
+    .got:0x5d8164 DATA XREF: FUN_0046c8dc+0x14

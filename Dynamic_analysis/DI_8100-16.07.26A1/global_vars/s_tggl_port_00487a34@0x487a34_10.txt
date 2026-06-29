@@ -1,0 +1,39 @@
+Variable: s_tggl_port_00487a34
+Address:  0x487a34
+Segment:  .rodata
+Size:     10 bytes
+--------------------
+
+Definition:
+.rodata:0x487a34 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: set_jhttpd_info (0x412d6c)
+    Xref:     0x412fb4
+    Disasm: _addiu a0,a0,0x7a34
+
+    Function: webgl_asp (0x419514)
+    Xref:     0x4195cc
+    Disasm: _addiu a1,s0,0x7a34
+
+    Function: webgl_asp (0x419514)
+    Xref:     0x4195e4
+    Disasm: _addiu a0,s0,0x7a34
+
+    Function: rzgl_data (0x44a60c)
+    Xref:     0x44abfc
+    Disasm: _addiu a0,a0,0x7a34
+
+    Function: usb_all_data (0x454f4c)
+    Xref:     0x4551a8
+    Disasm: _addiu a0,a0,0x7a34
+
+[*] All References (Address only):
+    .rodata:0x487a34 DATA XREF: set_jhttpd_info+0x248
+    .rodata:0x487a34 DATA XREF: webgl_asp+0xb8
+    .rodata:0x487a34 DATA XREF: webgl_asp+0xd0
+    .rodata:0x487a34 DATA XREF: rzgl_data+0x5f0
+    .rodata:0x487a34 DATA XREF: usb_all_data+0x25c
+    .rodata:0x487a34 DATA XREF: 0x5d4470

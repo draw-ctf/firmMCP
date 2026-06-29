@@ -1,0 +1,18 @@
+Variable: s_/dev/sd_00586428
+Address:  0x586428
+Segment:  .rodata
+Size:     8 bytes
+--------------------
+
+Definition:
+.rodata:0x586428 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: usb_all_data (0x454f4c)
+    Xref:     0x4550b4
+    Disasm: addiu a1,s4,0x6428
+
+[*] All References (Address only):
+    .rodata:0x586428 DATA XREF: usb_all_data+0x168

@@ -1,0 +1,18 @@
+Variable: s_{"ret":1,"err":"the_path_of_file_005885bc
+Address:  0x5885bc
+Segment:  .rodata
+Size:     52 bytes
+--------------------
+
+Definition:
+.rodata:0x5885bc .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: FUN_004696f8 (0x4696f8)
+    Xref:     0x469af8
+    Disasm: lw v0,0x0(a2)
+
+[*] All References (Address only):
+    .rodata:0x5885bc DATA XREF: FUN_004696f8+0x400

@@ -1,0 +1,18 @@
+Variable: s_gids:_0058619c
+Address:  0x58619c
+Segment:  .rodata
+Size:     6 bytes
+--------------------
+
+Definition:
+.rodata:0x58619c .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: thd_memberfile_cgi (0x452a20)
+    Xref:     0x452b78
+    Disasm: addiu a1,s3,0x619c
+
+[*] All References (Address only):
+    .rodata:0x58619c DATA XREF: thd_memberfile_cgi+0x158

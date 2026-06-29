@@ -1,0 +1,113 @@
+Variable: s_mrprot_0057fdb0
+Address:  0x57fdb0
+Segment:  .rodata
+Size:     7 bytes
+--------------------
+
+Definition:
+.rodata:0x57fdb0 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: wan_bh_att_apply_real (0x41dcc4)
+    Xref:     0x41ddcc
+    Disasm: _addiu a0,a0,-0x250
+
+    Function: wan_bh_att_apply_real (0x41dcc4)
+    Xref:     0x41defc
+    Disasm: addiu a0,a0,-0x250
+
+    Function: wan_bh_att_apply_real (0x41dcc4)
+    Xref:     0x41df5c
+    Disasm: addiu a0,a0,-0x250
+
+    Function: FUN_0042b08c (0x42b08c)
+    Xref:     0x42b170
+    Disasm: addiu a0,v0,-0x250
+
+    Function: FUN_0042b08c (0x42b08c)
+    Xref:     0x42b47c
+    Disasm: _addiu a0,a3,-0x250
+
+    Function: mrprot_txt (0x4629dc)
+    Xref:     0x462a30
+    Disasm: addiu a0,a0,-0x250
+
+    Function: saveparm_usb_asp (0x440a60)
+    Xref:     0x440dbc
+    Disasm: _addiu a0,a0,-0x250
+
+    Function: wan_isp_apply_real (0x41d63c)
+    Xref:     0x41d824
+    Disasm: addiu a0,s1,-0x250
+
+    Function: wan_isp_apply_real (0x41d63c)
+    Xref:     0x41d870
+    Disasm: addiu a0,s1,-0x250
+
+    Function: mrprot_asp (0x4632d4)
+    Xref:     0x46399c
+    Disasm: _addiu a0,a0,-0x250
+
+    Function: mrprot_asp (0x4632d4)
+    Xref:     0x463b38
+    Disasm: addiu a0,a0,-0x250
+
+    Function: mrprot_asp (0x4632d4)
+    Xref:     0x463c84
+    Disasm: addiu a0,a0,-0x250
+
+    Function: mrprot_asp (0x4632d4)
+    Xref:     0x463bc0
+    Disasm: addiu a0,a0,-0x250
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x441388
+    Disasm: addiu a0,v1,-0x250
+
+    Function: restore_usb_cgi (0x440f58)
+    Xref:     0x441818
+    Disasm: addiu a0,a1,-0x250
+
+    Function: delete_all_default_mr (0x41d318)
+    Xref:     0x41d3d0
+    Disasm: addiu a0,v0,-0x250
+
+    Function: delete_all_default_mr (0x41d318)
+    Xref:     0x41d62c
+    Disasm: _addiu a0,v0,-0x250
+
+    Function: mrprot_cgi (0x462b10)
+    Xref:     0x462bd8
+    Disasm: addiu a0,v1,-0x250
+
+    Function: mrprot_cgi (0x462b10)
+    Xref:     0x462e1c
+    Disasm: addiu a0,a1,-0x250
+
+    Function: mrprot_data (0x462f80)
+    Xref:     0x463028
+    Disasm: _addiu a0,a0,-0x250
+
+[*] All References (Address only):
+    .rodata:0x57fdb0 DATA XREF: wan_bh_att_apply_real+0x108
+    .rodata:0x57fdb0 DATA XREF: wan_bh_att_apply_real+0x238
+    .rodata:0x57fdb0 DATA XREF: wan_bh_att_apply_real+0x298
+    .rodata:0x57fdb0 DATA XREF: FUN_0042b08c+0xe4
+    .rodata:0x57fdb0 DATA XREF: FUN_0042b08c+0x3f0
+    .rodata:0x57fdb0 DATA XREF: mrprot_txt+0x54
+    .rodata:0x57fdb0 DATA XREF: saveparm_usb_asp+0x35c
+    .rodata:0x57fdb0 DATA XREF: wan_isp_apply_real+0x1e8
+    .rodata:0x57fdb0 DATA XREF: wan_isp_apply_real+0x234
+    .rodata:0x57fdb0 DATA XREF: mrprot_asp+0x6c8
+    .rodata:0x57fdb0 DATA XREF: mrprot_asp+0x864
+    .rodata:0x57fdb0 DATA XREF: mrprot_asp+0x9b0
+    .rodata:0x57fdb0 DATA XREF: mrprot_asp+0x8ec
+    .rodata:0x57fdb0 DATA XREF: restore_usb_cgi+0x430
+    .rodata:0x57fdb0 DATA XREF: restore_usb_cgi+0x8c0
+    .rodata:0x57fdb0 DATA XREF: delete_all_default_mr+0xb8
+    .rodata:0x57fdb0 DATA XREF: delete_all_default_mr+0x314
+    .rodata:0x57fdb0 DATA XREF: mrprot_cgi+0xc8
+    .rodata:0x57fdb0 DATA XREF: mrprot_cgi+0x30c
+    .rodata:0x57fdb0 DATA XREF: mrprot_data+0xa8

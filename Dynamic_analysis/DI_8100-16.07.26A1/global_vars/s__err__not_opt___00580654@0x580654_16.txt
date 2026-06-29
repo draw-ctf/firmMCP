@@ -1,0 +1,88 @@
+Variable: s_{err:'not_opt'}_00580654
+Address:  0x580654
+Segment:  .rodata
+Size:     16 bytes
+--------------------
+
+Definition:
+.rodata:0x580654 .string 
+
+
+[*] Usage Context:
+--------------------
+    Function: pppoe_list_opt_asp (0x446c48)
+    Xref:     0x446ccc
+    Disasm: lw a0,0x654(v1)
+
+    Function: user_group_asp (0x46ecec)
+    Xref:     0x46f0b0
+    Disasm: lw a0,0x654(v1)
+
+    Function: dns_group_asp (0x46f484)
+    Xref:     0x46f768
+    Disasm: lw a0,0x654(v1)
+
+    Function: dns_member_asp (0x46fcb4)
+    Xref:     0x470068
+    Disasm: lw a0,0x654(v1)
+
+    Function: FUN_004449d8 (0x4449d8)
+    Xref:     0x444ce0
+    Disasm: lw a0,0x654(v1)
+
+    Function: FUN_004471bc (0x4471bc)
+    Xref:     0x447288
+    Disasm: lw a0,0x654(v1)
+
+    Function: web_keyword_asp (0x472664)
+    Xref:     0x472af0
+    Disasm: lw v1,0x654(a1)
+
+    Function: ip_group_asp (0x439a18)
+    Xref:     0x439c74
+    Disasm: lw a0,0x654(v1)
+
+    Function: web_list_opt_asp (0x448a1c)
+    Xref:     0x448a9c
+    Disasm: lw a0,0x654(v1)
+
+    Function: qos_type_asp (0x461efc)
+    Xref:     0x462650
+    Disasm: lw a0,0x654(v1)
+
+    Function: time_group_asp (0x471298)
+    Xref:     0x47155c
+    Disasm: lw a0,0x654(v1)
+
+    Function: FUN_00422ae0 (0x422ae0)
+    Xref:     0x422e24
+    Disasm: lw a0,0x654(v1)
+
+    Function: ips_group_asp (0x470744)
+    Xref:     0x470ca4
+    Disasm: lw a0,0x654(v1)
+
+    Function: thd_member_asp (0x451be0)
+    Xref:     0x451f14
+    Disasm: lw a0,0x654(v1)
+
+    Function: url_rule_asp (0x481784)
+    Xref:     0x481c50
+    Disasm: _lw a0,0x654(v1)
+
+[*] All References (Address only):
+    .rodata:0x580654 DATA XREF: pppoe_list_opt_asp+0x84
+    .rodata:0x580654 DATA XREF: user_group_asp+0x3c4
+    .rodata:0x580654 DATA XREF: dns_group_asp+0x2e4
+    .rodata:0x580654 DATA XREF: dns_member_asp+0x3b4
+    .rodata:0x580654 DATA XREF: FUN_004449d8+0x308
+    .rodata:0x580654 DATA XREF: FUN_004471bc+0xcc
+    .rodata:0x580654 DATA XREF: web_keyword_asp+0x48c
+    .rodata:0x580654 DATA XREF: ip_group_asp+0x25c
+    .rodata:0x580654 DATA XREF: web_list_opt_asp+0x80
+    .rodata:0x580654 DATA XREF: qos_type_asp+0x754
+    .rodata:0x580654 DATA XREF: time_group_asp+0x2c4
+    .rodata:0x580654 DATA XREF: FUN_00422ae0+0x344
+    .rodata:0x580654 DATA XREF: ips_group_asp+0x560
+    .rodata:0x580654 DATA XREF: thd_member_asp+0x334
+    .rodata:0x580654 DATA XREF: url_rule_asp+0x4cc

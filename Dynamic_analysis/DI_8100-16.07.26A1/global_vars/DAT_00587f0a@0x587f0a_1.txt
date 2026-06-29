@@ -1,0 +1,28 @@
+Variable: DAT_00587f0a
+Address:  0x587f0a
+Segment:  .rodata
+Size:     1 bytes
+--------------------
+
+Definition:
+.rodata:0x587f0a .byte 1
+
+
+[*] Usage Context:
+--------------------
+    Function: thdinfo_list_data (0x4674c8)
+    Xref:     0x4676e4
+    Disasm: lbu a2,0xa(v1)
+
+    Function: thdname_list_data (0x467988)
+    Xref:     0x467ad8
+    Disasm: lbu a2,0xa(v1)
+
+    Function: nthdlist_data (0x466fb4)
+    Xref:     0x4670fc
+    Disasm: lbu a2,0xa(v1)
+
+[*] All References (Address only):
+    .rodata:0x587f0a DATA XREF: thdinfo_list_data+0x21c
+    .rodata:0x587f0a DATA XREF: thdname_list_data+0x150
+    .rodata:0x587f0a DATA XREF: nthdlist_data+0x148
